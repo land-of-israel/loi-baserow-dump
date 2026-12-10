@@ -176,6 +176,11 @@
         "id": 329,
         "value": "Yerushalayim shel Shiʿbud",
         "order": "74.00000000000000000000"
+      },
+      {
+        "id": 333,
+        "value": "Qehala Qaddisha di-Yrushalayim",
+        "order": "78.00000000000000000000"
       }
     ],
     "edition": [
@@ -486,6 +491,11 @@
         "id": 261,
         "value": "Kaftor wa-Feraḥ",
         "order": "37.00000000000000000000"
+      },
+      {
+        "id": 299,
+        "value": "Teshuvot Geonim Qadmonim (Cassel)",
+        "order": "75.00000000000000000000"
       }
     ]
   },
@@ -574,6 +584,11 @@
         "id": 262,
         "value": "Sefer ha-Yovel le-Veit ha-Midrash le-Rabbanim",
         "order": "38.00000000000000000000"
+      },
+      {
+        "id": 301,
+        "value": "„Seridim min ha-Genizah“, in: Sefer ha-Yovel le-Veit ha-Midrash le-Rabbanim",
+        "order": "77.00000000000000000000"
       }
     ]
   },
@@ -803,6 +818,11 @@
         "id": 307,
         "value": "Frankiya",
         "order": "52.00000000000000000000"
+      },
+      {
+        "id": 337,
+        "value": "Ẓarfat",
+        "order": "82.00000000000000000000"
       }
     ],
     "edition": []
@@ -921,6 +941,23 @@
         "id": 332,
         "value": "Wormaisa",
         "order": "77.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "229": {
+    "id": 229,
+    "order": "38.00000000000000000000",
+    "name": "Rome",
+    "geonames": "",
+    "loi_id": "loi_place__229",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 336,
+        "value": "Romi",
+        "order": "81.00000000000000000000"
       }
     ],
     "edition": []

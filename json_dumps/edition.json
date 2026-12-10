@@ -261,6 +261,11 @@
         "id": 150,
         "value": "Responsum of Rav Hai Gaon on the Authority of the Talmud of the Land of Israel",
         "order": "22.00000000000000000000"
+      },
+      {
+        "id": 389,
+        "value": "Geonic responsum on Samson's twenty-two years",
+        "order": "132.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -748,6 +753,11 @@
         "id": 379,
         "value": "Geonic responsum on the expansion of Jerusalem",
         "order": "122.00000000000000000000"
+      },
+      {
+        "id": 381,
+        "value": "Geonic responsum explaining qarṭigya",
+        "order": "124.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -1292,6 +1302,11 @@
         "id": 366,
         "value": "Geonic text on the writing of Torah scrolls",
         "order": "109.00000000000000000000"
+      },
+      {
+        "id": 384,
+        "value": "Geonic exposition of the Kaddish",
+        "order": "127.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -1541,6 +1556,11 @@
         "id": 340,
         "value": "Geonic notice on the breaking of bread in the Land of Israel",
         "order": "83.00000000000000000000"
+      },
+      {
+        "id": 383,
+        "value": "Responsum of Rav Sherira Gaon on the holy congregation of Jerusalem",
+        "order": "126.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -1775,6 +1795,11 @@
         "id": 377,
         "value": "Geonic notice on the order of the redemption",
         "order": "120.00000000000000000000"
+      },
+      {
+        "id": 388,
+        "value": "Narrative of Hai Gaon on the Mount of Olives",
+        "order": "131.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -1859,7 +1884,7 @@
   "287": {
     "id": 287,
     "order": "63.00000000000000000000",
-    "label": "Otzar ha-Geonim Yevamo",
+    "label": "Otzar ha-Geonim Yevamot",
     "editor": [],
     "loi_id": "loi_parallel__287",
     "works": [
@@ -1867,6 +1892,11 @@
         "id": 350,
         "value": "Geonic notice on the yevamah",
         "order": "93.00000000000000000000"
+      },
+      {
+        "id": 382,
+        "value": "Geonic responsum on the followers of a false messiah",
+        "order": "125.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -2130,6 +2160,11 @@
         "id": 375,
         "value": "Responsum on the order of the redemption",
         "order": "118.00000000000000000000"
+      },
+      {
+        "id": 387,
+        "value": "Responsum of Rav Hai Gaon on the divine names",
+        "order": "130.00000000000000000000"
       }
     ],
     "publisher": "Verlag der hebräisch-antiquarischen Buchhandlung von I. Kauffmann",
@@ -2164,5 +2199,73 @@
     "publisher": "",
     "place": [],
     "year": null
+  },
+  "299": {
+    "id": 299,
+    "order": "75.00000000000000000000",
+    "label": "Teshuvot Geonim Qadmonim (Cassel)",
+    "editor": [
+      {
+        "id": 349,
+        "value": "David Cassel",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_parallel__299",
+    "works": [
+      {
+        "id": 380,
+        "value": "Geonic exposition on the tabernacle furnishings",
+        "order": "123.00000000000000000000"
+      },
+      {
+        "id": 386,
+        "value": "Geonic explanation of the Hadrianic denar",
+        "order": "129.00000000000000000000"
+      }
+    ],
+    "publisher": "Friedländer",
+    "place": [
+      {
+        "id": 108,
+        "value": "Berlin",
+        "order": "13.00000000000000000000"
+      }
+    ],
+    "year": "1848"
+  },
+  "300": {
+    "id": 300,
+    "order": "76.00000000000000000000",
+    "label": "",
+    "editor": [],
+    "loi_id": "loi_parallel__300",
+    "works": [],
+    "publisher": "",
+    "place": [],
+    "year": null
+  },
+  "301": {
+    "id": 301,
+    "order": "77.00000000000000000000",
+    "label": "„Seridim min ha-Genizah“, in: Sefer ha-Yovel le-Veit ha-Midrash le-Rabbanim",
+    "editor": [],
+    "loi_id": "loi_parallel__301",
+    "works": [
+      {
+        "id": 385,
+        "value": "Geonic fragment explaining atneṭilo de-Mesonai",
+        "order": "128.00000000000000000000"
+      }
+    ],
+    "publisher": "",
+    "place": [
+      {
+        "id": 176,
+        "value": "Budapest",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "year": "1928"
   }
 }

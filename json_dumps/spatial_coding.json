@@ -705,6 +705,11 @@
         "id": 221,
         "value": "You Were Not Worthy of an Answer: The Rhineland Letter to the Land of Israel",
         "order": "192.00000000000000000000"
+      },
+      {
+        "id": 230,
+        "value": "The Mesonai Who Came to Litigate over the Land of Israel",
+        "order": "201.00000000000000000000"
       }
     ]
   },
@@ -1404,6 +1409,36 @@
         "id": 222,
         "value": "A Thousand Gardens and Towers: Explaining the Expansion of Jerusalem",
         "order": "193.00000000000000000000"
+      },
+      {
+        "id": 226,
+        "value": "A Hundred Blessings Instituted by David: A Teaching from the Gemara of the Land",
+        "order": "197.00000000000000000000"
+      },
+      {
+        "id": 227,
+        "value": "The Holy Congregation of Jerusalem: Sherira on the Name",
+        "order": "198.00000000000000000000"
+      },
+      {
+        "id": 229,
+        "value": "The Kaddish Expounded: Its Praises Fulfilled at the Coming of the Messiah",
+        "order": "200.00000000000000000000"
+      },
+      {
+        "id": 231,
+        "value": "David and Solomon on One Side, Jerusalem the Holy City on the Other",
+        "order": "202.00000000000000000000"
+      },
+      {
+        "id": 232,
+        "value": "Perhaps an Impostor Met Them and Said, I Am Natronai: Hai Gaon on Miracles and Names",
+        "order": "203.00000000000000000000"
+      },
+      {
+        "id": 233,
+        "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
+        "order": "204.00000000000000000000"
       }
     ]
   },
@@ -1583,6 +1618,31 @@
         "id": 222,
         "value": "A Thousand Gardens and Towers: Explaining the Expansion of Jerusalem",
         "order": "193.00000000000000000000"
+      },
+      {
+        "id": 223,
+        "value": "Jerusalem Rebuilt with Precious Stones: The Onyx and the Sixteen Sockets",
+        "order": "194.00000000000000000000"
+      },
+      {
+        "id": 229,
+        "value": "The Kaddish Expounded: Its Praises Fulfilled at the Coming of the Messiah",
+        "order": "200.00000000000000000000"
+      },
+      {
+        "id": 230,
+        "value": "The Mesonai Who Came to Litigate over the Land of Israel",
+        "order": "201.00000000000000000000"
+      },
+      {
+        "id": 231,
+        "value": "David and Solomon on One Side, Jerusalem the Holy City on the Other",
+        "order": "202.00000000000000000000"
+      },
+      {
+        "id": 233,
+        "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
+        "order": "204.00000000000000000000"
       }
     ]
   }

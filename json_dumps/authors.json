@@ -1121,5 +1121,22 @@
     "birth_date": [],
     "death_date": [],
     "parallel_texts 2": []
+  },
+  "349": {
+    "id": 349,
+    "order": "72.00000000000000000000",
+    "name": "David Cassel",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__349",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": [
+      {
+        "id": 299,
+        "value": "Teshuvot Geonim Qadmonim (Cassel)",
+        "order": "75.00000000000000000000"
+      }
+    ]
   }
 }

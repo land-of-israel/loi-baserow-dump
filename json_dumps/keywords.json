@@ -1646,6 +1646,11 @@
         "id": 120,
         "value": "Error, Ignorance and Folly: Amram Gaon against Standing for the Shemaʿ",
         "order": "91.00000000000000000000"
+      },
+      {
+        "id": 226,
+        "value": "A Hundred Blessings Instituted by David: A Teaching from the Gemara of the Land",
+        "order": "197.00000000000000000000"
       }
     ]
   },
@@ -5227,6 +5232,11 @@
         "id": 220,
         "value": "Through Hard Decrees to Repentance: A Compressed Account of the Redemption",
         "order": "191.00000000000000000000"
+      },
+      {
+        "id": 233,
+        "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
+        "order": "204.00000000000000000000"
       }
     ]
   },
@@ -5428,6 +5438,16 @@
         "id": 219,
         "value": "The Messiah Comes Only When All the Souls Have Been Created",
         "order": "190.00000000000000000000"
+      },
+      {
+        "id": 229,
+        "value": "The Kaddish Expounded: Its Praises Fulfilled at the Coming of the Messiah",
+        "order": "200.00000000000000000000"
+      },
+      {
+        "id": 233,
+        "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
+        "order": "204.00000000000000000000"
       }
     ]
   },
@@ -5540,6 +5560,11 @@
         "id": 222,
         "value": "A Thousand Gardens and Towers: Explaining the Expansion of Jerusalem",
         "order": "193.00000000000000000000"
+      },
+      {
+        "id": 223,
+        "value": "Jerusalem Rebuilt with Precious Stones: The Onyx and the Sixteen Sockets",
+        "order": "194.00000000000000000000"
       }
     ]
   },
@@ -5568,6 +5593,384 @@
         "id": 222,
         "value": "A Thousand Gardens and Towers: Explaining the Expansion of Jerusalem",
         "order": "193.00000000000000000000"
+      }
+    ]
+  },
+  "505": {
+    "id": 505,
+    "order": "289.00000000000000000000",
+    "label": "precious stones",
+    "notes": "",
+    "loi_id": "loi_keyword__505",
+    "passages": [
+      {
+        "id": 223,
+        "value": "Jerusalem Rebuilt with Precious Stones: The Onyx and the Sixteen Sockets",
+        "order": "194.00000000000000000000"
+      }
+    ]
+  },
+  "506": {
+    "id": 506,
+    "order": "290.00000000000000000000",
+    "label": "sockets of the tabernacle",
+    "notes": "",
+    "loi_id": "loi_keyword__506",
+    "passages": [
+      {
+        "id": 223,
+        "value": "Jerusalem Rebuilt with Precious Stones: The Onyx and the Sixteen Sockets",
+        "order": "194.00000000000000000000"
+      }
+    ]
+  },
+  "507": {
+    "id": 507,
+    "order": "291.00000000000000000000",
+    "label": "kings of Judah",
+    "notes": "",
+    "loi_id": "loi_keyword__507",
+    "passages": [
+      {
+        "id": 223,
+        "value": "Jerusalem Rebuilt with Precious Stones: The Onyx and the Sixteen Sockets",
+        "order": "194.00000000000000000000"
+      }
+    ]
+  },
+  "508": {
+    "id": 508,
+    "order": "292.00000000000000000000",
+    "label": "qarṭigya",
+    "notes": "",
+    "loi_id": "loi_keyword__508",
+    "passages": [
+      {
+        "id": 224,
+        "value": "Refining after Refining: The Qarṭigya of the Last Generation",
+        "order": "195.00000000000000000000"
+      }
+    ]
+  },
+  "509": {
+    "id": 509,
+    "order": "293.00000000000000000000",
+    "label": "last generation",
+    "notes": "",
+    "loi_id": "loi_keyword__509",
+    "passages": [
+      {
+        "id": 224,
+        "value": "Refining after Refining: The Qarṭigya of the Last Generation",
+        "order": "195.00000000000000000000"
+      }
+    ]
+  },
+  "510": {
+    "id": 510,
+    "order": "294.00000000000000000000",
+    "label": "false messiah",
+    "notes": "",
+    "loi_id": "loi_keyword__510",
+    "passages": [
+      {
+        "id": 225,
+        "value": "A Deceiver Who Said, I Am the Messiah: Receiving Back His Followers",
+        "order": "196.00000000000000000000"
+      }
+    ]
+  },
+  "511": {
+    "id": 511,
+    "order": "295.00000000000000000000",
+    "label": "hundred blessings",
+    "notes": "",
+    "loi_id": "loi_keyword__511",
+    "passages": [
+      {
+        "id": 226,
+        "value": "A Hundred Blessings Instituted by David: A Teaching from the Gemara of the Land",
+        "order": "197.00000000000000000000"
+      }
+    ]
+  },
+  "512": {
+    "id": 512,
+    "order": "296.00000000000000000000",
+    "label": "David",
+    "notes": "",
+    "loi_id": "loi_keyword__512",
+    "passages": [
+      {
+        "id": 226,
+        "value": "A Hundred Blessings Instituted by David: A Teaching from the Gemara of the Land",
+        "order": "197.00000000000000000000"
+      }
+    ]
+  },
+  "513": {
+    "id": 513,
+    "order": "297.00000000000000000000",
+    "label": "gematria",
+    "notes": "",
+    "loi_id": "loi_keyword__513",
+    "passages": [
+      {
+        "id": 226,
+        "value": "A Hundred Blessings Instituted by David: A Teaching from the Gemara of the Land",
+        "order": "197.00000000000000000000"
+      }
+    ]
+  },
+  "514": {
+    "id": 514,
+    "order": "298.00000000000000000000",
+    "label": "holy congregation of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__514",
+    "passages": [
+      {
+        "id": 227,
+        "value": "The Holy Congregation of Jerusalem: Sherira on the Name",
+        "order": "198.00000000000000000000"
+      }
+    ]
+  },
+  "515": {
+    "id": 515,
+    "order": "299.00000000000000000000",
+    "label": "Sherira",
+    "notes": "",
+    "loi_id": "loi_keyword__515",
+    "passages": [
+      {
+        "id": 227,
+        "value": "The Holy Congregation of Jerusalem: Sherira on the Name",
+        "order": "198.00000000000000000000"
+      }
+    ]
+  },
+  "516": {
+    "id": 516,
+    "order": "300.00000000000000000000",
+    "label": "Kaddish",
+    "notes": "",
+    "loi_id": "loi_keyword__516",
+    "passages": [
+      {
+        "id": 229,
+        "value": "The Kaddish Expounded: Its Praises Fulfilled at the Coming of the Messiah",
+        "order": "200.00000000000000000000"
+      }
+    ]
+  },
+  "517": {
+    "id": 517,
+    "order": "301.00000000000000000000",
+    "label": "war of the nations",
+    "notes": "",
+    "loi_id": "loi_keyword__517",
+    "passages": [
+      {
+        "id": 229,
+        "value": "The Kaddish Expounded: Its Praises Fulfilled at the Coming of the Messiah",
+        "order": "200.00000000000000000000"
+      }
+    ]
+  },
+  "518": {
+    "id": 518,
+    "order": "302.00000000000000000000",
+    "label": "claim to the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__518",
+    "passages": [
+      {
+        "id": 230,
+        "value": "The Mesonai Who Came to Litigate over the Land of Israel",
+        "order": "201.00000000000000000000"
+      }
+    ]
+  },
+  "519": {
+    "id": 519,
+    "order": "303.00000000000000000000",
+    "label": "Canaanites",
+    "notes": "",
+    "loi_id": "loi_keyword__519",
+    "passages": [
+      {
+        "id": 230,
+        "value": "The Mesonai Who Came to Litigate over the Land of Israel",
+        "order": "201.00000000000000000000"
+      }
+    ]
+  },
+  "520": {
+    "id": 520,
+    "order": "304.00000000000000000000",
+    "label": "Egyptians",
+    "notes": "",
+    "loi_id": "loi_keyword__520",
+    "passages": [
+      {
+        "id": 230,
+        "value": "The Mesonai Who Came to Litigate over the Land of Israel",
+        "order": "201.00000000000000000000"
+      }
+    ]
+  },
+  "521": {
+    "id": 521,
+    "order": "305.00000000000000000000",
+    "label": "coinage",
+    "notes": "",
+    "loi_id": "loi_keyword__521",
+    "passages": [
+      {
+        "id": 231,
+        "value": "David and Solomon on One Side, Jerusalem the Holy City on the Other",
+        "order": "202.00000000000000000000"
+      }
+    ]
+  },
+  "522": {
+    "id": 522,
+    "order": "306.00000000000000000000",
+    "label": "Hadrianic denar",
+    "notes": "",
+    "loi_id": "loi_keyword__522",
+    "passages": [
+      {
+        "id": 231,
+        "value": "David and Solomon on One Side, Jerusalem the Holy City on the Other",
+        "order": "202.00000000000000000000"
+      }
+    ]
+  },
+  "523": {
+    "id": 523,
+    "order": "307.00000000000000000000",
+    "label": "Jerusalem the holy city",
+    "notes": "",
+    "loi_id": "loi_keyword__523",
+    "passages": [
+      {
+        "id": 231,
+        "value": "David and Solomon on One Side, Jerusalem the Holy City on the Other",
+        "order": "202.00000000000000000000"
+      }
+    ]
+  },
+  "524": {
+    "id": 524,
+    "order": "308.00000000000000000000",
+    "label": "divine names",
+    "notes": "",
+    "loi_id": "loi_keyword__524",
+    "passages": [
+      {
+        "id": 232,
+        "value": "Perhaps an Impostor Met Them and Said, I Am Natronai: Hai Gaon on Miracles and Names",
+        "order": "203.00000000000000000000"
+      }
+    ]
+  },
+  "525": {
+    "id": 525,
+    "order": "309.00000000000000000000",
+    "label": "miracles",
+    "notes": "",
+    "loi_id": "loi_keyword__525",
+    "passages": [
+      {
+        "id": 232,
+        "value": "Perhaps an Impostor Met Them and Said, I Am Natronai: Hai Gaon on Miracles and Names",
+        "order": "203.00000000000000000000"
+      }
+    ]
+  },
+  "526": {
+    "id": 526,
+    "order": "310.00000000000000000000",
+    "label": "qefiẓat ha-derekh",
+    "notes": "",
+    "loi_id": "loi_keyword__526",
+    "passages": [
+      {
+        "id": 232,
+        "value": "Perhaps an Impostor Met Them and Said, I Am Natronai: Hai Gaon on Miracles and Names",
+        "order": "203.00000000000000000000"
+      }
+    ]
+  },
+  "527": {
+    "id": 527,
+    "order": "311.00000000000000000000",
+    "label": "Natronai legend",
+    "notes": "",
+    "loi_id": "loi_keyword__527",
+    "passages": [
+      {
+        "id": 232,
+        "value": "Perhaps an Impostor Met Them and Said, I Am Natronai: Hai Gaon on Miracles and Names",
+        "order": "203.00000000000000000000"
+      }
+    ]
+  },
+  "528": {
+    "id": 528,
+    "order": "312.00000000000000000000",
+    "label": "Mount of Olives",
+    "notes": "",
+    "loi_id": "loi_keyword__528",
+    "passages": [
+      {
+        "id": 233,
+        "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
+        "order": "204.00000000000000000000"
+      }
+    ]
+  },
+  "529": {
+    "id": 529,
+    "order": "313.00000000000000000000",
+    "label": "Hoshana Rabba",
+    "notes": "",
+    "loi_id": "loi_keyword__529",
+    "passages": [
+      {
+        "id": 233,
+        "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
+        "order": "204.00000000000000000000"
+      }
+    ]
+  },
+  "530": {
+    "id": 530,
+    "order": "314.00000000000000000000",
+    "label": "Samson",
+    "notes": "",
+    "loi_id": "loi_keyword__530",
+    "passages": [
+      {
+        "id": 234,
+        "value": "The Two Additional Years of Samson: A Question Yehudai Gaon Left Unanswered",
+        "order": "205.00000000000000000000"
+      }
+    ]
+  },
+  "531": {
+    "id": 531,
+    "order": "315.00000000000000000000",
+    "label": "Yehudai Gaon",
+    "notes": "",
+    "loi_id": "loi_keyword__531",
+    "passages": [
+      {
+        "id": 234,
+        "value": "The Two Additional Years of Samson: A Question Yehudai Gaon Left Unanswered",
+        "order": "205.00000000000000000000"
       }
     ]
   }

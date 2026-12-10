@@ -13499,35 +13499,119 @@
   "223": {
     "id": 223,
     "order": "194.00000000000000000000",
-    "title": "The construction of the future Jerusalem. From the answers of the Geonim. II",
+    "title": "Jerusalem Rebuilt with Precious Stones: The Onyx and the Sixteen Sockets",
     "text": "אבני שוהם ואבני מילואים למה, שעתיד הקב\"ה לבנות ירושלים באבנים טובות\nומרגליות טובות שנאמר : הנה אנכי מרביץ בפוך וגומר, ושמתי כדכד שמשותיך וגומר\nי''ו אדנים כנגד ששה עשר מלכים שהיו בירושלים והיו הארון והקרבן עמהם --- מן שלמה\nועד יאשיהו זכר צדיק לברכה.",
     "loi_id": "loi_passage__223",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 405,
+        "value": "Exodus 25:7",
+        "order": "220.00000000000000000000"
+      },
+      {
+        "id": 406,
+        "value": "Isaiah 54:11",
+        "order": "221.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 380,
+        "value": "Geonic exposition on the tabernacle furnishings",
+        "order": "123.00000000000000000000"
+      }
+    ],
+    "german_translation": "Wozu Onyxsteine und Einfassungssteine (Ex 25,7)? Weil der Heilige, gepriesen sei er, künftig Jerusalem aus guten Steinen und guten Perlen bauen wird, wie es heißt: „Siehe, ich bette deine Steine in Antimon“ usw. „und ich mache deine Zinnen aus kadkod“ usw. (Jes 54,11–12).\n\nSechzehn Sockel — entsprechend den sechzehn Königen, die in Jerusalem waren und bei denen die Lade und das Opfer waren, von Salomo bis Joschija, des Gerechten Andenken sei zum Segen.",
+    "page": "no. 15",
+    "keywords": [
+      {
+        "id": 502,
+        "value": "future Jerusalem",
+        "order": "286.00000000000000000000"
+      },
+      {
+        "id": 505,
+        "value": "precious stones",
+        "order": "289.00000000000000000000"
+      },
+      {
+        "id": 506,
+        "value": "sockets of the tabernacle",
+        "order": "290.00000000000000000000"
+      },
+      {
+        "id": 507,
+        "value": "kings of Judah",
+        "order": "291.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      }
+    ]
   },
   "224": {
     "id": 224,
     "order": "195.00000000000000000000",
-    "title": "Ropes of the Messiah",
+    "title": "Refining after Refining: The Qarṭigya of the Last Generation",
     "text": "ודאמר ר' זירא אמר רבה בר ירמיה דור שבן דוד בא בו נעשה קרנטיגיא לתלמידי\nחכמ'. ופירוש קרטיגיא אמ' שמואל צירוף אחר צירוף מלשון וצרפתים וג' אותו ואת\nשוביו.",
     "loi_id": "loi_passage__224",
     "translation": "",
-    "parallel_text": [],
-    "bibl_quotes": [],
+    "parallel_text": [
+      {
+        "id": 173,
+        "value": "bKetubbot 112b",
+        "order": "77.00000000000000000000"
+      },
+      {
+        "id": 174,
+        "value": "bSanhedrin 97a",
+        "order": "78.00000000000000000000"
+      }
+    ],
+    "bibl_quotes": [
+      {
+        "id": 407,
+        "value": "Zechariah 13:9",
+        "order": "222.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
+    "work": [
+      {
+        "id": 381,
+        "value": "Geonic responsum explaining qarṭigya",
+        "order": "124.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und was R. Zeira sagte im Namen des Rabbah bar Jirmeja: Die Generation, in der der Sohn Davids kommt — in ihr geschieht eine qarṭigya an den Schülern der Weisen (vgl. bKetubbot 112b). Und die Erklärung von qarṭigya gab Schmuel: Läuterung nach Läuterung, von der Sprache „und ich werde sie läutern“ usw. (Sach 13,9), ihn und [Crux: שוביו].",
+    "page": "no. 269",
+    "keywords": [
+      {
+        "id": 508,
+        "value": "qarṭigya",
+        "order": "292.00000000000000000000"
+      },
+      {
+        "id": 509,
+        "value": "last generation",
+        "order": "293.00000000000000000000"
+      }
+    ],
     "spatial_coding": [],
     "diaspora_type_cohen": [],
     "designations": []
@@ -13535,179 +13619,590 @@
   "225": {
     "id": 225,
     "order": "196.00000000000000000000",
-    "title": "False Messiahs",
+    "title": "A Deceiver Who Said, I Am the Messiah: Receiving Back His Followers",
     "text": "וששאלתם בשביל מטעה שעמד בגולותנו ישרינו שמו והיה אומד אני משיח ותעו\nאחריו בני אדם ויצאו למינות ואינם מתפללין תפילה ואינן רואין את הטריפה ואינם\nמשמרים את יינם משום יין נסך ... ועוד אותו מטעה תהיר להם עריות ואם אנו מקבלים\nאותן ואתו לאיערובי בכשרים מי איכא למיחש להא מילתא או לא...\nכך ראינו שאילו פושעים אע\"פ שיצאו לתרבות רעה -- -- טוב לקרבן מלדחותן...\nאבל ודאי צריכין אנו לבדוק אחריהם ולחקור ולדרוש אם פרצו בעריות והתירו עריות\nוכל שיש עמו אשה מן עריות הפרישו אותן מהן והכריזו על זרעם, כל מי שנתברר עליו בן\nערוה הוציאו לממזרות והכריזו עליו שהוא פסול לבוא בקהל ...",
     "loi_id": "loi_passage__225",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
-    "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
+    "commentary": "related? Rheinland-Brief 959/60 (Gerücht von der Ankunft des Messias)",
+    "work": [
+      {
+        "id": 382,
+        "value": "Geonic responsum on the followers of a false messiah",
+        "order": "125.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und was ihr gefragt habt wegen eines Verführers, der in unserer Verbannung aufgestanden ist, [Jeschrinu?] sein Name, und er sagte: Ich bin der Messias; und Menschen gingen ihm nach in die Irre und traten aus zur Ketzerei, und sie beten kein Gebet und prüfen die Terefah nicht und hüten ihren Wein nicht wegen des Libationsweins … Und ferner hat jener Verführer ihnen die Verwandtenehen (ʿarayot) erlaubt. Und wenn wir sie aufnehmen und sie kommen, sich unter die Tauglichen zu mischen — ist in dieser Sache etwas zu besorgen oder nicht? …\n\nSo haben wir gesehen: Diese Frevler, obwohl sie auf schlechte Bahn geraten sind — besser, sie heranzuziehen, als sie fortzustoßen … Aber gewiss müssen wir ihnen nachforschen und untersuchen und erkunden, ob sie in die Verwandtenehen eingebrochen sind und die ʿarayot erlaubt haben. Und jeden, bei dem eine Frau aus den ʿarayot ist, trennt von ihr, und ruft es aus über ihre Nachkommenschaft; und jeden, über den festgestellt wird, dass er Sohn einer ʿerwah ist, bringt hinaus zur Mamzerschaft und ruft über ihn aus, dass er untauglich ist, in die Gemeinde zu kommen (vgl. Dtn 23,3).",
+    "page": "nos. 261–262",
+    "keywords": [
+      {
+        "id": 510,
+        "value": "false messiah",
+        "order": "294.00000000000000000000"
+      }
+    ],
     "spatial_coding": [],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 86,
+        "value": "Galuyot",
+        "order": "22.00000000000000000000"
+      }
+    ]
   },
   "226": {
     "id": 226,
     "order": "197.00000000000000000000",
-    "title": "A hundred blessings every day",
+    "title": "A Hundred Blessings Instituted by David: A Teaching from the Gemara of the Land",
     "text": "ובגמרא דארץ ישראל גרסינן: הכי תניא בשם רבי מאיר, אין לך אדם מישראל\nשאינו עושה מאה מצוות בכל יום שנאמר: ועתה ישראל מה ד' אלקיך שואל מעמך,\nאל תקרי מה אלא מאה ודוד מלך ישראל תיקנן כשהודיעוהו יושבי ירושלים שמתים\nמישראל מאה בכל ום עמד ותיקנן. ונראה שנשתכחו ועמדו תנאים ואמוראים ויסדום.\nודקא אמרינן דדוד מלך ישראל תקנינהו דכתיב: נאום דוד בן ישי ונאום הגבר\nהוקם על, ,,על\" בגימטריא מאה הן. ובכל יום ויום היו מתים בישראל מאה איש ולא\nהיו יודעין בשביל מה עד שבא דוד וחקר בדבר והבין ברוח הקודש ותיקן מאה ברכות.",
     "loi_id": "loi_passage__226",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 408,
+        "value": "Deuteronomy 10:12",
+        "order": "223.00000000000000000000"
+      },
+      {
+        "id": 409,
+        "value": "II Samuel 23:1",
+        "order": "224.00000000000000000000"
+      },
+      {
+        "id": 410,
+        "value": "yBerakhot 9:5",
+        "order": "225.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 266,
+        "value": "Seder Rav Amram Gaon",
+        "order": "41.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und in der Gemara von Ereẓ Israel lesen wir: So ist gelehrt im Namen des R. Meïr: Es gibt keinen Menschen aus Israel, der nicht hundert Gebote an jedem Tag tut, wie es heißt: „Und nun, Israel, was (mah) fordert der Herr, dein Gott, von dir“ (Dtn 10,12) — lies nicht mah, sondern me'ah (vgl. yBerakhot 9,5). Und David, der König Israels, hat sie eingerichtet, als ihm die Bewohner Jerusalems kundtaten, dass täglich hundert aus Israel sterben; da stand er auf und richtete sie ein. Und es scheint, dass sie vergessen wurden und Tannaiten und Amoräer aufstanden und sie begründeten.\n\nUnd dass wir sagen, David, der König Israels, habe sie eingerichtet: weil geschrieben steht „Spruch Davids, des Sohnes Jischais, und Spruch des Mannes, der aufgerichtet ist ʿal“ (2 Sam 23,1) — ʿal ist in Gematria hundert. Und an jedem einzelnen Tag starben in Israel hundert Mann, und man wusste nicht, weshalb, bis David kam und der Sache nachforschte und es durch den heiligen Geist einsah und hundert Benediktionen einrichtete.",
+    "page": "p. 25",
+    "keywords": [
+      {
+        "id": 281,
+        "value": "Yerushalmi as authority",
+        "order": "65.00000000000000000000"
+      },
+      {
+        "id": 511,
+        "value": "hundred blessings",
+        "order": "295.00000000000000000000"
+      },
+      {
+        "id": 512,
+        "value": "David",
+        "order": "296.00000000000000000000"
+      },
+      {
+        "id": 513,
+        "value": "gematria",
+        "order": "297.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      }
+    ]
   },
   "227": {
     "id": 227,
     "order": "198.00000000000000000000",
-    "title": "Interpretations",
-    "text": "קהלא קדישא דבירושלים. מצאתי כתוב בתשובות רבינו שרירא זצ\"ל סיומן של",
+    "title": "The Holy Congregation of Jerusalem: Sherira on the Name",
+    "text": "קהלא קדישא דבירושלים. מצאתי כתוב בתשובות רבינו שרירא זצ\"ל סיומן של\n\nחכמים, שנקראו קהלא קדישא שבירושלים מההיא דתניא: העיד ר' שמע' בן  \nאליקים משום קהלא קדישא שבירושלים שכל הסומך גאולה לתפילה אינו ניזוק כל היום.",
     "loi_id": "loi_passage__227",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 411,
+        "value": "bBerakhot 9b",
+        "order": "226.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 383,
+        "value": "Responsum of Rav Sherira Gaon on the holy congregation of Jerusalem",
+        "order": "126.00000000000000000000"
+      }
+    ],
+    "german_translation": "„Die heilige Gemeinde in Jerusalem“: Ich fand geschrieben in den Responsen unseres Lehrers Scherira, das Andenken des Gerechten sei zum Segen, [dass es] die Letzten der Weisen [waren], die „die heilige Gemeinde in Jerusalem“ genannt wurden — aus jenem, was gelehrt ist (bBerakhot 9b): Es bezeugte R. Schimʿon ben Eljaqim im Namen der heiligen Gemeinde in Jerusalem, dass jeder, der die Erlösung an das Gebet anschließt, den ganzen Tag keinen Schaden erleidet.",
+    "page": "no. 43",
+    "keywords": [
+      {
+        "id": 514,
+        "value": "holy congregation of Jerusalem",
+        "order": "298.00000000000000000000"
+      },
+      {
+        "id": 515,
+        "value": "Sherira",
+        "order": "299.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
-  },
-  "228": {
-    "id": 228,
-    "order": "199.00000000000000000000",
-    "title": "The Holy Community of Jerusalem",
-    "text": "חכמים, שנקראו קהלא קדישא שבירושלים מההיא דתניא: העיד ר' שמע' בן\nאליקים משום קהלא קדישא שבירושלים שכל הסומך גאולה לתפילה אינו ניזוק כל היום.",
-    "loi_id": "loi_passage__228",
-    "translation": "",
-    "parallel_text": [],
-    "bibl_quotes": [],
-    "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
-    "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 333,
+        "value": "Qehala Qaddisha di-Yrushalayim",
+        "order": "78.00000000000000000000"
+      }
+    ]
   },
   "229": {
     "id": 229,
     "order": "200.00000000000000000000",
-    "title": "Explanation of the Kaddish",
+    "title": "The Kaddish Expounded: Its Praises Fulfilled at the Coming of the Messiah",
     "text": "פירוש הקדיש. . . לפיכך אנחנו אומרים לאחר יתגדל ויתקדש ,,יתברך... ויתרומם\nויתנשא\" על הכל ותהיה אימתו על הכל כמו שכתוב: עתה אקום יאמר ד' [וגו]...\nיתהדר\", כמו שכתוב: מפני פחד ד' ומהדר גאונו וגו'.. . ,,ויתפאר\", כמו שכתוב: כי\nגאל ד' יעקב ובישראל יתפאר, וזאת תהיה בביאת משיח כמו שכתוב: למה רגשו גוים\nולאומים יהגו ריק יתיצבו מלכי ארץ וגו, יתקבצו כל אומות העולם לעשות מלחמה עם\nישראל וישראל בורחין לירושלים כמו שכתוב ; ואספתי את כל הגוים אל ירושלים\nלמלחמה. והקב\"\"ה יתעלה זכרו נגלה עליהם בירושלים ועושה מלחמה.",
     "loi_id": "loi_passage__229",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 363,
+        "value": "Zechariah 14:2",
+        "order": "178.00000000000000000000"
+      },
+      {
+        "id": 412,
+        "value": "Isaiah 33:10",
+        "order": "227.00000000000000000000"
+      },
+      {
+        "id": 413,
+        "value": "Isaiah 2:10",
+        "order": "228.00000000000000000000"
+      },
+      {
+        "id": 414,
+        "value": "Isaiah 44:23",
+        "order": "229.00000000000000000000"
+      },
+      {
+        "id": 415,
+        "value": "Psalms 2:1",
+        "order": "230.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 384,
+        "value": "Geonic exposition of the Kaddish",
+        "order": "127.00000000000000000000"
+      }
+    ],
+    "german_translation": "Erklärung des Qaddisch … Darum sagen wir nach „er werde groß gemacht und geheiligt“: „er werde gepriesen … und erhoben und emporgehoben“ über alles, damit seine Furcht über allem sei, wie geschrieben steht: „Jetzt will ich aufstehen, spricht der Herr“ [usw.] (Jes 33,10). „Er werde geehrt“, wie geschrieben steht: „vor dem Schrecken des Herrn und vor der Ehre seiner Hoheit“ usw. (Jes 2,10). „Er werde verherrlicht“, wie geschrieben steht: „denn der Herr hat Jakob erlöst, und an Israel wird er sich verherrlichen“ (Jes 44,23).\n\nUnd dies wird geschehen bei der Ankunft des Messias, wie geschrieben steht: „Warum toben die Völker und sinnen die Nationen Nichtiges? Es treten auf die Könige der Erde“ usw. (Ps 2,1–2). Alle Völker der Welt werden sich sammeln, Krieg mit Israel zu führen, und Israel flieht nach Jerusalem, wie geschrieben steht: „Und ich werde alle Völker nach Jerusalem zum Kriege sammeln“ (Sach 14,2). Und der Heilige, gepriesen sei er — erhaben sei sein Gedenken —, offenbart sich ihnen in Jerusalem und führt Krieg.",
+    "page": "pp. 163–165",
+    "keywords": [
+      {
+        "id": 494,
+        "value": "coming of the Messiah",
+        "order": "278.00000000000000000000"
+      },
+      {
+        "id": 516,
+        "value": "Kaddish",
+        "order": "300.00000000000000000000"
+      },
+      {
+        "id": 517,
+        "value": "war of the nations",
+        "order": "301.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      }
+    ]
   },
   "230": {
     "id": 230,
     "order": "201.00000000000000000000",
-    "title": "Atnetilo de-Mefonai",
+    "title": "The Mesonai Who Came to Litigate over the Land of Israel",
     "text": "אתנטילו דמפונאי. מהו אתנטילו דמסונאי, כך אנו שונים: נטלו דמסונאי, נסעו\nמעוררין, שבאו בני כנען ובני מצרים בעצה על ישראל לדין על ארץ ישראל והיו עושין\nמריבה כל יום, וכיון שנצח אותן גבוהה נסעו הן וריבם עמהן, ומפני כן נקראו ,,דמסונאי\",\nשבאו ועצה בפיהם לנצח את ישראל,",
     "loi_id": "loi_passage__230",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 416,
+        "value": "bSanhedrin 91a",
+        "order": "231.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 385,
+        "value": "Geonic fragment explaining atneṭilo de-Mesonai",
+        "order": "128.00000000000000000000"
+      }
+    ],
+    "german_translation": "Atneṭilo de-Mesonai: Was ist atneṭilo de-Mesonai? So lehren wir: Sie nahmen [auf] von den Mesonai, sie zogen aus als Aufwiegler; denn die Söhne Kenaʿans und die Söhne Ägyptens kamen im Rat zusammen gegen Israel, um über Ereẓ Israel zu rechten, und sie machten jeden Tag Streit. Und als der Höchste sie besiegte, zogen sie fort, und ihr Streit mit ihnen; und deshalb wurden sie Mesonai genannt, weil sie kamen und einen Plan in ihrem Munde hatten, Israel zu besiegen (vgl. bSanhedrin 91a).",
+    "page": "p. 80",
+    "keywords": [
+      {
+        "id": 518,
+        "value": "claim to the Land",
+        "order": "302.00000000000000000000"
+      },
+      {
+        "id": 519,
+        "value": "Canaanites",
+        "order": "303.00000000000000000000"
+      },
+      {
+        "id": 520,
+        "value": "Egyptians",
+        "order": "304.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 259,
+        "value": "Miẓrayim",
+        "order": "36.00000000000000000000"
+      },
+      {
+        "id": 334,
+        "value": "Kenaʿan",
+        "order": "79.00000000000000000000"
+      }
+    ]
   },
   "231": {
     "id": 231,
     "order": "202.00000000000000000000",
-    "title": "The Hadrianic dinar",
+    "title": "David and Solomon on One Side, Jerusalem the Holy City on the Other",
     "text": "דינרא הדריינאה פירושה הכין קאמר ר' יהושע ,,בקשו לגנוז דינרא הדריינאה\\\nטיריינא שיפא\" -- ,,הדריינא\", שהוא מהודר כמות טיריינא ששמו טרסקל. ,,שיפא\", שלא\\\nהיה עליו צורות, אלא כתב דוד ושלמה מצד זה וירושלים עיר הקודש מצד אחר, דהנך\\\nודאי מוחזקין דטיבעה של ירושלים הן.",
     "loi_id": "loi_passage__231",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 418,
+        "value": "bʿAvodah Zarah 52b",
+        "order": "233.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 386,
+        "value": "Geonic explanation of the Hadrianic denar",
+        "order": "129.00000000000000000000"
+      }
+    ],
+    "german_translation": "„Hadrianischer Denar“: Seine Erklärung ist so. R. Jehoschuaʿ sagte: „Sie wollten den hadriana ṭiriana shifa-Denar beiseitelegen“ (bʿAvodah Zarah 52b). Hadriana — dass er schön geprägt war wie der tyrische, dessen Name ṭarseqal ist. Shifa — dass keine Bilder darauf waren, sondern die Inschrift „David und Salomo“ auf dieser Seite und „Jerusalem, die heilige Stadt“ auf der anderen; denn diese gelten gewiss als Prägung Jerusalems.",
+    "page": "no. 40 (p. 114)",
+    "keywords": [
+      {
+        "id": 521,
+        "value": "coinage",
+        "order": "305.00000000000000000000"
+      },
+      {
+        "id": 522,
+        "value": "Hadrianic denar",
+        "order": "306.00000000000000000000"
+      },
+      {
+        "id": 523,
+        "value": "Jerusalem the holy city",
+        "order": "307.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 2,
+        "value": "Ir ha-Kodesh",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      }
+    ]
   },
   "232": {
     "id": 232,
     "order": "203.00000000000000000000",
-    "title": "Belief in the power of names",
+    "title": "Perhaps an Impostor Met Them and Said, I Am Natronai: Hai Gaon on Miracles and Names",
     "text": "תשובת רב האי גאון על שאלה דשאילו מניה מר רב יוסף בר מר ברכיה ורבנן\nותלמידיה דבי מדרשא דמר רב יעקב ראש כלה בר מר נסים על אודות השם. כי יש\nכמה שמות שיעשה בהם מעשים גדולים שלא יתכן לאדם לעשותם אלא בדרך אות\nומופת -- --. ותמהנו מזה, כי כמה מחכמי ארץ ישראל ומחכמי ארץ אדום אנשים חכמים\nחברים ונאמנים מגידים כי ראו זאת בפרהסיא מי שלוקח עלים של קנים ושל זית וכותב\nעליהם שם ומשליכן כנגד הלסטים ולא יכלו לעבור. ויש מי שכותב אותו על חרס חדש\nומשליכו על הים והוא נח מזעפו. ומשליכו לאדם והוא מת לאלתר . .. ודבר ברור ומפורסם\nלאנשי צרפת ומסורת בידם מאבותיהם כי מר רב נטרונאי בקפיצת הדרך בא אליהם מבבל\nוריבץ תורה וחזר...\nתשובה. כך ראינו שיש בשאלה זו כמה עניינים, מהם ראויים לתשובה ומהם תואנות\nותסקופין ודברים שאינם כדאי -- -- ולא ידענו ממי תמהתם: ממני או מהם... וזה\nשכתבתם כי הגידו לכם אנשים מרומי ומארץ ישראל... אין טענותיהם של אלו ראיה...\nשמא אדם רמאי נזדמן להם ואמר אני נטרונאי.",
     "loi_id": "loi_passage__232",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 387,
+        "value": "Responsum of Rav Hai Gaon on the divine names",
+        "order": "130.00000000000000000000"
+      }
+    ],
+    "german_translation": "Antwort Rav Hai Gaons auf eine Frage, die ihn Mar Rav Josef bar Mar Berakhja gefragt hat und die Rabbanan und Schüler des Lehrhauses des Mar Rav Jaʿaqov Rosch Kalla bar Mar Nissim, betreffend den Namen:\n\nDass es mehrere Namen gibt, durch die man große Taten tut, die einem Menschen zu tun nicht möglich ist außer auf dem Wege von Zeichen und Wunder … Und wir wunderten uns darüber, denn mehrere von den Weisen von Ereẓ Israel und von den Weisen des Landes Edom, weise, verbundene und zuverlässige Männer, berichten, dass sie dies öffentlich gesehen haben: wie einer Blätter von Rohr und von Ölbaum nimmt und einen Namen darauf schreibt und sie den Räubern entgegenwirft, und sie konnten nicht vorüber. Und es gibt einen, der ihn auf eine neue Scherbe schreibt und sie ins Meer wirft, und es ruht von seinem Toben. Und man wirft ihn auf einen Menschen, und er stirbt sogleich … Und es ist eine klare und bekannte Sache bei den Leuten von Ẓarfat, und Überlieferung ist in ihrer Hand von ihren Vätern, dass Mar Rav Naṭronai durch Wegverkürzung (qefiẓat ha-derekh) aus Bavel zu ihnen kam und Tora lehrte und zurückkehrte …\n\nAntwort: So haben wir gesehen, dass in dieser Frage mehrere Dinge sind, davon manche einer Antwort würdig und manche Vorwände und Anwürfe und Dinge, die nicht taugen … Und wir wissen nicht, über wen ihr euch gewundert habt: über mich oder über jene … Und dies, was ihr geschrieben habt, dass euch Menschen aus Romi und aus Ereẓ Israel berichtet haben — die Behauptungen dieser sind kein Beweis … Vielleicht ist ihnen ein betrügerischer Mensch begegnet und hat gesagt: Ich bin Naṭronai.",
+    "page": "p. 54",
+    "keywords": [
+      {
+        "id": 524,
+        "value": "divine names",
+        "order": "308.00000000000000000000"
+      },
+      {
+        "id": 525,
+        "value": "miracles",
+        "order": "309.00000000000000000000"
+      },
+      {
+        "id": 526,
+        "value": "qefiẓat ha-derekh",
+        "order": "310.00000000000000000000"
+      },
+      {
+        "id": 527,
+        "value": "Natronai legend",
+        "order": "311.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      },
+      {
+        "id": 335,
+        "value": "Ereẓ Edom",
+        "order": "80.00000000000000000000"
+      },
+      {
+        "id": 336,
+        "value": "Romi",
+        "order": "81.00000000000000000000"
+      },
+      {
+        "id": 337,
+        "value": "Ẓarfat",
+        "order": "82.00000000000000000000"
+      }
+    ]
   },
   "233": {
     "id": 233,
     "order": "204.00000000000000000000",
-    "title": "[Midrash and Aggadot] (untitled)",
+    "title": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
     "text": "רב היי ורב אביתר כהן צדק היו בירושלים ובא לפניהם רוצח וציוה רב היי ורב\\\nאביתר להכותו מלקות בהר הזיתים...ורב היי היה עולה בכל שנה לירושלים מבבל\\\nוהיה שם בחג הסוכות, כי היו מקיפין את הר הזיתים בהושענא רבה שבע פעמים ואומרים\\\nמזמורים שסידר להם רב היי. ולפני רב היי הולכים כהנים מלובשים סריקין ומעילים,\\\nואחריו העם והוא בתווך ורחוק מאלה שלפניו מאה אמה וכן משל אחריו. והיה רב היי\\\nשוחק. לאחר הסעודה ראה הרוצח בעל התשובה את רב היי שלבו שמח, אמר לו הרוצח:\\\nרבי, למה היית הולך לבד כשהייתם מקיפים את הר הזיתים? ואמר לו רב היי: מפני\\\nשאני עולה בכל שנה מבבל להקיף את הר הזיתים בסוכות ואני מטהר את עצמי, בהושענא\\\nרבה, אליהו הולך עמי ולכן נרחקין מאשר לפנינו ומאשר לאחרינו ומדבר עמי. ושאלתי\\\nלו: מתי יבוא משיח ? ואמר לי: כשיקיפו הר הזיתים עם כהנים. ולקחתי כל הכהנים\\\nשאתה רואה מלובשים מעילים והולכים בגיאות, אין שום אחד מזרע אהרן רק אחד שהוא\\\nהולך אחר כולם שנבזה להם והוא נמאס בעיניהם והולך בבגדים רעים ואינו חפץ\\\nבכבוד ומשים את עצמו כמי שאינו, והוא חיגר ברגלו אחת ומצד אחד חסר עין, אמר,\\\nזה כהן אמת מזרע אהרן, אמר רב היי: חיי! מזה שחקתי, שבכולם לא היה כהן אלא\\\nאותו בעל מום!",
     "loi_id": "loi_passage__233",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
-    "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "commentary": "Historisch nicht haltbar — Hai († 1038) und Evyatar (Gaon nach 1083) sind keine Zeitgenossen. Zu behandeln als aschkenasische Erzählung um 1200, nicht als Zeugnis über Hai",
+    "work": [
+      {
+        "id": 388,
+        "value": "Narrative of Hai Gaon on the Mount of Olives",
+        "order": "131.00000000000000000000"
+      }
+    ],
+    "german_translation": "Rav Hai und Rav Evyatar Kohen Ṣedeq waren in Jerusalem, und es kam ein Mörder vor sie, und Rav Hai und Rav Evyatar befahlen, ihn mit Geißelhieben zu schlagen auf dem Ölberg (Har ha-Zeitim) …\n\nUnd Rav Hai pflegte jedes Jahr aus Bavel nach Jerusalem hinaufzuziehen und war dort am Sukkotfest, denn man umkreiste den Ölberg an Hoschana Rabba siebenmal und sprach Psalmen, die Rav Hai ihnen geordnet hatte. Und vor Rav Hai gingen Priester, gekleidet in feine Gewänder und Mäntel, und hinter ihm das Volk, und er in der Mitte, und fern von denen vor ihm hundert Ellen und ebenso von denen hinter ihm. Und Rav Hai lachte.\n\nNach der Mahlzeit sah der Mörder, der Umkehr getan hatte, dass Rav Hais Herz fröhlich war. Da sagte der Mörder zu ihm: Rabbi, weshalb bist du allein gegangen, als ihr den Ölberg umkreistet?\n\nUnd Rav Hai sagte ihm: Weil ich jedes Jahr aus Bavel hinaufziehe, den Ölberg am Sukkot zu umkreisen, und ich reinige mich; an Hoschana Rabba geht Elija mit mir, und darum halten die vor uns und die hinter uns Abstand, und er redet mit mir. Und ich fragte ihn: Wann kommt der Messias? Und er sagte mir: Wenn man den Ölberg mit Priestern umkreist.\n\nUnd ich nahm mir all die Priester vor, die du siehst, gekleidet in Mäntel und in Hoffart einhergehend: Nicht ein einziger von ihnen ist vom Samen Aharons, außer einem, der hinter ihnen allen geht, der ihnen verachtet und in ihren Augen verworfen ist und in schlechten Kleidern geht und keine Ehre begehrt und sich selbst hält wie einen, der nicht ist; und er hinkt auf einem seiner Füße und ist auf einer Seite ohne Auge. Da sagte [Elija]: Dieser ist ein wahrer Priester vom Samen Aharons.\n\nSagte Rav Hai: Bei meinem Leben! Darüber habe ich gelacht — dass unter ihnen allen kein Priester war außer jenem Makelbehafteten.",
+    "page": "no. 630",
+    "keywords": [
+      {
+        "id": 480,
+        "value": "Elijah",
+        "order": "264.00000000000000000000"
+      },
+      {
+        "id": 494,
+        "value": "coming of the Messiah",
+        "order": "278.00000000000000000000"
+      },
+      {
+        "id": 528,
+        "value": "Mount of Olives",
+        "order": "312.00000000000000000000"
+      },
+      {
+        "id": 529,
+        "value": "Hoshana Rabba",
+        "order": "313.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 38,
+        "value": "Har ha-Zeitim",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      }
+    ]
   },
   "234": {
     "id": 234,
     "order": "205.00000000000000000000",
-    "title": "How many years did Samson serve Israel?",
+    "title": "The Two Additional Years of Samson: A Question Yehudai Gaon Left Unanswered",
     "text": "תוב שאלו מקמיה: הא דאמר רב יהודה אמר רב אמר שמשון לפני הקב\"ה\nרבונו של עולם זכור לי כ\"ב שנה והא כתיב והוא שפט את ישראל עשרים שנה. ולא פשט.\nעוד בענין הנ'יל. וששאלתם הא דאמרי רבנן אמר שמשון לפני הקב\"ה זכור לי כ\"ב\nשנה ששמשתי את ישראל, והכתוב אמר: והוא שפט את ישראל עשרים שנה מה טיבן של\nשתי שנים הללו.\nכך ראינו ששאלה זו אמרו שנשאל עליה מר רב יהודאי גאון ז\"ל ולא השיב.\nושמא לא חפץ לומר דבר שלא שמע מרבותיו. אבל כך אנו שמענו שאמרו חכמים שלאחריו,\nכי שתי שנים היה חבוש בבית האסורים אצל פלשתים. ושמא סוף שנה ותחילת אחרת\nעולות לחשבון שתי שנים, וודאי כי גם ימי אסירותו כמשמש את ישראל היה, כי בעבורם\nהגיעו כל אלה.",
     "loi_id": "loi_passage__234",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 420,
+        "value": "bSoṭah 10a",
+        "order": "235.00000000000000000000"
+      },
+      {
+        "id": 421,
+        "value": "Judges 15:20",
+        "order": "236.00000000000000000000"
+      },
+      {
+        "id": 422,
+        "value": "Judges 16:31",
+        "order": "237.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
+    "work": [
+      {
+        "id": 389,
+        "value": "Geonic responsum on Samson's twenty-two years",
+        "order": "132.00000000000000000000"
+      }
+    ],
+    "german_translation": "Ferner fragten sie vor ihm: Das, was Rav Jehuda im Namen Ravs sagte, dass Schimschon vor dem Heiligen, gepriesen sei er, sprach: Herr der Welt, gedenke mir zweiundzwanzig Jahre (bSoṭah 10a) — und es steht doch geschrieben: „Und er richtete Israel zwanzig Jahre“ (Ri 15,20; 16,31)? Und er löste es nicht auf.\n\nFerner in derselben Sache. Und was ihr gefragt habt, das, was die Rabbanan sagen, dass Schimschon vor dem Heiligen, gepriesen sei er, sprach: Gedenke mir zweiundzwanzig Jahre, die ich Israel gedient habe — und die Schrift sagt: „Und er richtete Israel zwanzig Jahre“: Was hat es mit diesen zwei Jahren auf sich?\n\nSo haben wir gesehen: Diese Frage, so sagt man, wurde Mar Rav Jehudai Gaon seligen Andenkens vorgelegt, und er antwortete nicht. Und vielleicht wollte er nicht eine Sache sagen, die er nicht von seinen Lehrern gehört hatte. Aber so haben wir gehört, dass die Weisen nach ihm sagten: dass er zwei Jahre bei den Philistern im Gefängnis gefangen war. Und vielleicht gehen das Ende eines Jahres und der Anfang eines anderen in die Rechnung von zwei Jahren ein. Und gewiss waren auch die Tage seiner Gefangenschaft wie ein Dienen an Israel, denn um ihretwillen ist ihm dies alles widerfahren.",
+    "page": "no. 45",
+    "keywords": [
+      {
+        "id": 530,
+        "value": "Samson",
+        "order": "314.00000000000000000000"
+      },
+      {
+        "id": 531,
+        "value": "Yehudai Gaon",
+        "order": "315.00000000000000000000"
+      }
+    ],
     "spatial_coding": [],
     "diaspora_type_cohen": [],
     "designations": []

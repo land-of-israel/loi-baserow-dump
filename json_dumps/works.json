@@ -3154,7 +3154,7 @@
     "edition": [
       {
         "id": 287,
-        "value": "Otzar ha-Geonim Yevamo",
+        "value": "Otzar ha-Geonim Yevamot",
         "order": "63.00000000000000000000"
       }
     ]
@@ -3902,6 +3902,276 @@
         "id": 181,
         "value": "Teshuvot ha-Geonim (Harkavy)",
         "order": "21.00000000000000000000"
+      }
+    ]
+  },
+  "380": {
+    "id": 380,
+    "order": "123.00000000000000000000",
+    "title": "Geonic exposition on the tabernacle furnishings",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__380",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 299,
+        "value": "Teshuvot Geonim Qadmonim (Cassel)",
+        "order": "75.00000000000000000000"
+      }
+    ]
+  },
+  "381": {
+    "id": 381,
+    "order": "124.00000000000000000000",
+    "title": "Geonic responsum explaining qarṭigya",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__381",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 181,
+        "value": "Teshuvot ha-Geonim (Harkavy)",
+        "order": "21.00000000000000000000"
+      }
+    ]
+  },
+  "382": {
+    "id": 382,
+    "order": "125.00000000000000000000",
+    "title": "Geonic responsum on the followers of a false messiah",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__382",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 287,
+        "value": "Otzar ha-Geonim Yevamot",
+        "order": "63.00000000000000000000"
+      }
+    ]
+  },
+  "383": {
+    "id": 383,
+    "order": "126.00000000000000000000",
+    "title": "Responsum of Rav Sherira Gaon on the holy congregation of Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 43,
+        "value": "Sherira ben Ḥananyah Gaon",
+        "order": "12.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__383",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 274,
+        "value": "Otzar Ha-Geonim Berakhot",
+        "order": "50.00000000000000000000"
+      }
+    ]
+  },
+  "384": {
+    "id": 384,
+    "order": "127.00000000000000000000",
+    "title": "Geonic exposition of the Kaddish",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__384",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 263,
+        "value": "Ginzei Schechter II",
+        "order": "39.00000000000000000000"
+      }
+    ]
+  },
+  "385": {
+    "id": 385,
+    "order": "128.00000000000000000000",
+    "title": "Geonic fragment explaining atneṭilo de-Mesonai",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__385",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 301,
+        "value": "„Seridim min ha-Genizah“, in: Sefer ha-Yovel le-Veit ha-Midrash le-Rabbanim",
+        "order": "77.00000000000000000000"
+      }
+    ]
+  },
+  "386": {
+    "id": 386,
+    "order": "129.00000000000000000000",
+    "title": "Geonic explanation of the Hadrianic denar",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__386",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 299,
+        "value": "Teshuvot Geonim Qadmonim (Cassel)",
+        "order": "75.00000000000000000000"
+      }
+    ]
+  },
+  "387": {
+    "id": 387,
+    "order": "130.00000000000000000000",
+    "title": "Responsum of Rav Hai Gaon on the divine names",
+    "reference": "",
+    "author": [
+      {
+        "id": 40,
+        "value": "Hai Gaon",
+        "order": "9.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__387",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 297,
+        "value": "Ṭaʿam Zeqenim",
+        "order": "73.00000000000000000000"
+      }
+    ]
+  },
+  "388": {
+    "id": 388,
+    "order": "131.00000000000000000000",
+    "title": "Narrative of Hai Gaon on the Mount of Olives",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__388",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 283,
+        "value": "Otzar Ha-Geonim Sukkah",
+        "order": "59.00000000000000000000"
+      }
+    ]
+  },
+  "389": {
+    "id": 389,
+    "order": "132.00000000000000000000",
+    "title": "Geonic responsum on Samson's twenty-two years",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__389",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 39,
+        "value": "Teshuvot haGeonim Leik",
+        "order": "7.00000000000000000000"
       }
     ]
   }

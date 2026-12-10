@@ -682,5 +682,23 @@
     "loi_id": "loi_parallel__172",
     "excerpt_he": "",
     "url": ""
+  },
+  "173": {
+    "id": 173,
+    "order": "77.00000000000000000000",
+    "label": "bKetubbot 112b",
+    "excerpt": "",
+    "loi_id": "loi_parallel__173",
+    "excerpt_he": "",
+    "url": ""
+  },
+  "174": {
+    "id": 174,
+    "order": "78.00000000000000000000",
+    "label": "bSanhedrin 97a",
+    "excerpt": "",
+    "loi_id": "loi_parallel__174",
+    "excerpt_he": "",
+    "url": ""
   }
 }
