@@ -124,6 +124,16 @@
         "id": 327,
         "value": "Ha-Kikkar",
         "order": "72.00000000000000000000"
+      },
+      {
+        "id": 339,
+        "value": "Yizreʿel",
+        "order": "84.00000000000000000000"
+      },
+      {
+        "id": 340,
+        "value": "Betulia",
+        "order": "85.00000000000000000000"
       }
     ],
     "edition": []
@@ -958,6 +968,23 @@
         "id": 336,
         "value": "Romi",
         "order": "81.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "230": {
+    "id": 230,
+    "order": "39.00000000000000000000",
+    "name": "Samaria",
+    "geonames": "",
+    "loi_id": "loi_place__230",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 338,
+        "value": "Shomron",
+        "order": "83.00000000000000000000"
       }
     ],
     "edition": []

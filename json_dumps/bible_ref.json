@@ -1879,7 +1879,13 @@
     "url": "https://www.sefaria.org/Numbers.24.24?lang=bi&aliyot=0",
     "loi_id": "loi_biblref__350",
     "text_he": "וְצִים מִיַּד כִּתִּים וְעִנּוּ אַשּׁוּר וְעִנּוּ־עֵבֶר וְגַם־הוּא עֲדֵי אֹבֵד",
-    "designations": []
+    "designations": [
+      {
+        "id": 341,
+        "value": "Kittim",
+        "order": "86.00000000000000000000"
+      }
+    ]
   },
   "351": {
     "id": 351,
@@ -2695,5 +2701,21 @@
     "loi_id": "loi_biblref__422",
     "text_he": "וַיֵּרְדוּ אֶחָיו וְכׇל־בֵּית אָבִיהוּ וַיִּשְׂאוּ אֹתוֹ וַיַּעֲלוּ  וַיִּקְבְּרוּ אוֹתוֹ בֵּין צׇרְעָה וּבֵין אֶשְׁתָּאֹל בְּקֶבֶר מָנוֹחַ אָבִיו וְהוּא שָׁפַט אֶת־יִשְׂרָאֵל עֶשְׂרִים שָׁנָה",
     "designations": []
+  },
+  "423": {
+    "id": 423,
+    "order": "238.00000000000000000000",
+    "bible": "Judith 4:8",
+    "text": "wrote to those who lived in Bethulia and Betomestham, which is opposite Esdraelon toward the open country near Dothaim,",
+    "url": "https://www.sefaria.org/Book_of_Judith.4.8?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__423",
+    "text_he": "וַיִּשְׁלַח סְפָרִים אֶל יֹשְׁבֵי בְתוּל וּבֵית שֶׁמֶשׁ אֲשֶׁר עַל פְּנֵי יִזְרְעֶאל קָרוֹב לְעַרְבוֹת דּוֹתָיִם",
+    "designations": [
+      {
+        "id": 340,
+        "value": "Betulia",
+        "order": "85.00000000000000000000"
+      }
+    ]
   }
 }

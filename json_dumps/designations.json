@@ -398,6 +398,11 @@
         "id": 233,
         "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
         "order": "204.00000000000000000000"
+      },
+      {
+        "id": 235,
+        "value": "The Judith Narrative in the She'ilta for Hanukkah",
+        "order": "206.00000000000000000000"
       }
     ],
     "form_he": "ירושלים",
@@ -2083,6 +2088,11 @@
         "id": 220,
         "value": "Through Hard Decrees to Repentance: A Compressed Account of the Redemption",
         "order": "191.00000000000000000000"
+      },
+      {
+        "id": 235,
+        "value": "The Judith Narrative in the She'ilta for Hanukkah",
+        "order": "206.00000000000000000000"
       }
     ],
     "form_he": "גליל",
@@ -2190,6 +2200,11 @@
         "id": 16,
         "value": "A Condition from the Days of Joshua: The Two Days Built into the Land",
         "order": "16.00000000000000000000"
+      },
+      {
+        "id": 235,
+        "value": "The Judith Narrative in the She'ilta for Hanukkah",
+        "order": "206.00000000000000000000"
       }
     ],
     "form_he": "עבר הירדן",
@@ -3883,6 +3898,108 @@
         "order": "30.00000000000000000000"
       }
     ],
+    "commentary": ""
+  },
+  "338": {
+    "id": 338,
+    "order": "83.00000000000000000000",
+    "label": "Shomron",
+    "loi_id": "loi_parallel__338",
+    "passages": [
+      {
+        "id": 235,
+        "value": "The Judith Narrative in the She'ilta for Hanukkah",
+        "order": "206.00000000000000000000"
+      }
+    ],
+    "form_he": "שומרון",
+    "source": [],
+    "gloss_en": "Samaria",
+    "referent": [
+      {
+        "id": 230,
+        "value": "Samaria",
+        "order": "39.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "339": {
+    "id": 339,
+    "order": "84.00000000000000000000",
+    "label": "Yizreʿel",
+    "loi_id": "loi_parallel__339",
+    "passages": [
+      {
+        "id": 235,
+        "value": "The Judith Narrative in the She'ilta for Hanukkah",
+        "order": "206.00000000000000000000"
+      }
+    ],
+    "form_he": "יזרעאל",
+    "source": [],
+    "gloss_en": "Jezreel",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "340": {
+    "id": 340,
+    "order": "85.00000000000000000000",
+    "label": "Betulia",
+    "loi_id": "loi_parallel__340",
+    "passages": [
+      {
+        "id": 235,
+        "value": "The Judith Narrative in the She'ilta for Hanukkah",
+        "order": "206.00000000000000000000"
+      }
+    ],
+    "form_he": "בתוליה",
+    "source": [
+      {
+        "id": 423,
+        "value": "Judith 4:8",
+        "order": "238.00000000000000000000"
+      }
+    ],
+    "gloss_en": "Bethulia",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "341": {
+    "id": 341,
+    "order": "86.00000000000000000000",
+    "label": "Kittim",
+    "loi_id": "loi_parallel__341",
+    "passages": [
+      {
+        "id": 235,
+        "value": "The Judith Narrative in the She'ilta for Hanukkah",
+        "order": "206.00000000000000000000"
+      }
+    ],
+    "form_he": "כתיים",
+    "source": [
+      {
+        "id": 350,
+        "value": "Numbers 24:24",
+        "order": "165.00000000000000000000"
+      }
+    ],
+    "gloss_en": "the coastlands, Kittim",
+    "referent": [],
     "commentary": ""
   }
 }

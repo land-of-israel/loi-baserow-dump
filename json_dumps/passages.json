@@ -14210,20 +14210,95 @@
   "235": {
     "id": 235,
     "order": "206.00000000000000000000",
-    "title": "The sequence of the Hanukkah miracle",
+    "title": "The Judith Narrative in the She'ilta for Hanukkah",
     "text": "שאילתא לחנוכה. שאילתא דמיחייבין דבית ישראל לאודויי ולשבוחי על כל ניסא... כגון\nחנוכה... היכי הוה עובדא, אמרו רבותינו: בימי אבותינו בבנין בית שני ארפכשד מלך מדי\nכיבש עמים רבים למלכותו. .. ובשתים עשרה למלכותו נלחם עם נבוכדנאצר מלך אשור...\nולכד נבוכדנאצר את ארפכשד... בראותו שנצח... גבה לבו ושלח מלאכים לכל יושבי\nכתיים... ולקצת השוכנים בגליל ולכל שהיו בשומרון מעבר לירדן עד ירושלים, שהיו\nתחת ממשלתו לקבל מהם המס שהיו פורעים שנה בשנה ולבוא אצלו עם כל חיילותיהם\nלשלחם לעבר הים בספיגות להלחם עם אלכסנדרוס המקדוני... וסרבו כל האומות...\nלנבוכדנצר...ולא רצו לבוא אצלו וקצף עליהם המלך...וקרא לאליפורני שר צבאו\nויצוהו: לך וקבץ מאה ועשרים אלף בעלי מלחמה ופרשים... וכבש כל המדינות שמרדו...\nהלך אליפורני ועשה כמצות המלך... וכיון שראו כך כל העמים שלחו מלאכים ושרים\nלאליפורני... ואמרו לו: סלק מעלינו זעמך ונעבוד את נבוכדנצר... אף-על-פייכן לא\nשמע להם [מפני] שצוהו המלך נבוכדנצר שיכבוש כל המדינות... ואליקום הכהן הגדול\nכתב לכל אשר היו ביזרעאל... וחזק העם בדבריו...\nושמע אליפורני שישראל מכוונין לבם להציל נפשם מידו, חרה אפו... אמרו זה\nלזה: אנשים בלא כח ובלא כלי מלחמה... האיך יכולין לעמוד לפנינו. .. יום אחד צוה\nאליפורני את חילו לרדת לבתול, והיו מאה ועשרים אלף רגלי עושי מלחמה, ופרשים\nעשרים ושנים אלף, מלבד העומדים אתם מן המדינות והמקומות שכיבש, עם רב כחול אשר\nעל שפת הים לרוב, וכולן מכוונין למלחמה כנגד ישראל... נאספו כל ישראל אל עזיהו\nואמרו לו: ישפוט ד' בינינו וביניך שלא רצית להשלים נפשינו עם אשוריים מוטב לנו\nשנמסור עצמינו בידי אליפורני... וכיון ששמעה כך אשה אחת שחיתה בירושלים ושמה\nיהודית, אלמנה בת מרדכי בן מידנא בן יוסף בן עוזיהו.. . מבני ראובן... והיתה יפיפיה\nביותר... אמרה בטוחה אני בהקב\"ה שעל ידו תהיה תשועה לישראל.",
     "loi_id": "loi_passage__235",
     "translation": "",
-    "parallel_text": [],
+    "parallel_text": [
+      {
+        "id": 175,
+        "value": "Book of Judith",
+        "order": "79.00000000000000000000"
+      }
+    ],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 5,
+        "value": "Sheiltot d'Rav Achai Gaon",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "german_translation": "Eine She'ilta zu Chanukka. Eine She'ilta darüber, dass die vom Hause Israel verpflichtet sind, über jedes Wunder zu danken und zu loben … wie bei Chanukka.\n\nWie war die Begebenheit? Es sagten unsere Lehrer: In den Tagen unserer Väter, beim Bau des Zweiten Hauses, unterwarf Arpakhschad, der König von Madai, viele Völker seiner Herrschaft … Und im zwölften Jahr seiner Herrschaft kämpfte er mit Nevukhadneṣṣar, dem König von Aschschur … und Nevukhadneṣṣar ergriff den Arpakhschad … Als er sah, dass er gesiegt hatte, erhob sich sein Herz, und er sandte Boten zu allen Bewohnern von Kittim … und zu einem Teil derer, die im Galil wohnen, und zu allen, die in Schomron waren, von ʿEver ha-Jarden bis Jerusalem, die unter seiner Herrschaft standen, um von ihnen den Tribut zu empfangen, den sie Jahr für Jahr entrichteten, und dass sie mit all ihren Heeren zu ihm kämen, um sie auf Schiffen über das Meer zu senden, mit Alexandros dem Makedonier zu kämpfen …\n\nUnd alle Völker weigerten sich gegen Nevukhadneṣṣar … und wollten nicht zu ihm kommen, und der König ergrimmte über sie … Und er rief den Aliforni, den Obersten seines Heeres, und befahl ihm: Geh und sammle hundertzwanzigtausend Kriegsleute und Reiter … und unterwirf alle Provinzen, die sich empört haben … Und Aliforni ging und tat nach dem Befehl des Königs …\n\nUnd als alle Völker das sahen, sandten sie Boten und Fürsten zu Aliforni … und sagten ihm: Nimm deinen Zorn von uns, und wir wollen dem Nevukhadneṣṣar dienen … Und dennoch hörte er nicht auf sie, [weil] der König Nevukhadneṣṣar ihm befohlen hatte, alle Provinzen zu unterwerfen …\n\nUnd Eljaqim, der Hohepriester, schrieb an alle, die in Jizreʿel waren … und stärkte das Volk mit seinen Worten …\n\nUnd Aliforni hörte, dass Israel sein Herz darauf richtete, seine Seele aus seiner Hand zu retten, und sein Zorn entbrannte … Sie sagten einer zum andern: Menschen ohne Kraft und ohne Kriegsgerät … wie können sie vor uns bestehen? …\n\nEines Tages befahl Aliforni seinem Heer, nach Betulia hinabzuziehen; und es waren hundertzwanzigtausend kriegführende Fußsoldaten und zweiundzwanzigtausend Reiter, außer denen, die bei ihnen standen aus den Provinzen und Orten, die er unterworfen hatte, ein Volk, zahlreich wie der Sand am Ufer des Meeres an Menge, und alle gerichtet auf den Krieg gegen Israel …\n\nDa versammelte sich ganz Israel zu ʿUzziahu und sagte ihm: Der Herr richte zwischen uns und dir, dass du unsere Seelen nicht mit den Assyrern Frieden schließen lassen wolltest; besser ist es für uns, dass wir uns selbst in die Hand Aliforni geben …\n\nUnd als das eine Frau hörte, die in Jerusalem lebte und deren Name Jehudit war, eine Witwe, Tochter des Mordekhai, des Sohnes Midnas, des Sohnes Josefs, des Sohnes ʿUzziahus … von den Söhnen Reuvens … und sie war über die Maßen schön … da sprach sie: Ich vertraue auf den Heiligen, gepriesen sei er, dass durch ihn Rettung für Israel sein wird.",
+    "page": "no. 26",
+    "keywords": [
+      {
+        "id": 525,
+        "value": "miracles",
+        "order": "309.00000000000000000000"
+      },
+      {
+        "id": 532,
+        "value": "Hanukkah",
+        "order": "316.00000000000000000000"
+      },
+      {
+        "id": 533,
+        "value": "Judith",
+        "order": "317.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 84,
+        "value": "Galil",
+        "order": "20.00000000000000000000"
+      },
+      {
+        "id": 87,
+        "value": "Ever ha-Yarden",
+        "order": "23.00000000000000000000"
+      },
+      {
+        "id": 338,
+        "value": "Shomron",
+        "order": "83.00000000000000000000"
+      },
+      {
+        "id": 339,
+        "value": "Yizreʿel",
+        "order": "84.00000000000000000000"
+      },
+      {
+        "id": 340,
+        "value": "Betulia",
+        "order": "85.00000000000000000000"
+      },
+      {
+        "id": 341,
+        "value": "Kittim",
+        "order": "86.00000000000000000000"
+      }
+    ]
   },
   "236": {
     "id": 236,

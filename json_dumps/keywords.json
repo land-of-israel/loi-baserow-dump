@@ -5887,6 +5887,11 @@
         "id": 232,
         "value": "Perhaps an Impostor Met Them and Said, I Am Natronai: Hai Gaon on Miracles and Names",
         "order": "203.00000000000000000000"
+      },
+      {
+        "id": 235,
+        "value": "The Judith Narrative in the She'ilta for Hanukkah",
+        "order": "206.00000000000000000000"
       }
     ]
   },
@@ -5971,6 +5976,34 @@
         "id": 234,
         "value": "The Two Additional Years of Samson: A Question Yehudai Gaon Left Unanswered",
         "order": "205.00000000000000000000"
+      }
+    ]
+  },
+  "532": {
+    "id": 532,
+    "order": "316.00000000000000000000",
+    "label": "Hanukkah",
+    "notes": "",
+    "loi_id": "loi_keyword__532",
+    "passages": [
+      {
+        "id": 235,
+        "value": "The Judith Narrative in the She'ilta for Hanukkah",
+        "order": "206.00000000000000000000"
+      }
+    ]
+  },
+  "533": {
+    "id": 533,
+    "order": "317.00000000000000000000",
+    "label": "Judith",
+    "notes": "",
+    "loi_id": "loi_keyword__533",
+    "passages": [
+      {
+        "id": 235,
+        "value": "The Judith Narrative in the She'ilta for Hanukkah",
+        "order": "206.00000000000000000000"
       }
     ]
   }
