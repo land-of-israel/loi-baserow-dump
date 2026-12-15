@@ -134,6 +134,16 @@
         "id": 340,
         "value": "Betulia",
         "order": "85.00000000000000000000"
+      },
+      {
+        "id": 375,
+        "value": "Ereẓ ha-Qedoshah",
+        "order": "89.00000000000000000000"
+      },
+      {
+        "id": 382,
+        "value": "Yavneh",
+        "order": "96.00000000000000000000"
       }
     ],
     "edition": []
@@ -329,6 +339,26 @@
         "id": 303,
         "value": "Mizraḥ",
         "order": "48.00000000000000000000"
+      },
+      {
+        "id": 379,
+        "value": "Nehardeʿa",
+        "order": "93.00000000000000000000"
+      },
+      {
+        "id": 383,
+        "value": "Sura",
+        "order": "97.00000000000000000000"
+      },
+      {
+        "id": 384,
+        "value": "Mata Meḥasya",
+        "order": "98.00000000000000000000"
+      },
+      {
+        "id": 385,
+        "value": "Bagdad",
+        "order": "99.00000000000000000000"
       }
     ],
     "edition": []
@@ -422,6 +452,16 @@
         "id": 316,
         "value": "Galil ha-ʿElyon",
         "order": "61.00000000000000000000"
+      },
+      {
+        "id": 380,
+        "value": "Ṣippori",
+        "order": "94.00000000000000000000"
+      },
+      {
+        "id": 381,
+        "value": "Beit Sheʿarim",
+        "order": "95.00000000000000000000"
       }
     ],
     "edition": []
@@ -884,7 +924,13 @@
     "loi_id": "loi_place__224",
     "wikidata": "",
     "note": "",
-    "designations": [],
+    "designations": [
+      {
+        "id": 377,
+        "value": "Qairawan",
+        "order": "91.00000000000000000000"
+      }
+    ],
     "edition": []
   },
   "225": {
@@ -985,6 +1031,57 @@
         "id": 338,
         "value": "Shomron",
         "order": "83.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "263": {
+    "id": 263,
+    "order": "40.00000000000000000000",
+    "name": "Spain",
+    "geonames": "",
+    "loi_id": "loi_place__263",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 373,
+        "value": "Andalus",
+        "order": "87.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "264": {
+    "id": 264,
+    "order": "41.00000000000000000000",
+    "name": "India",
+    "geonames": "",
+    "loi_id": "loi_place__264",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 376,
+        "value": "Hodu",
+        "order": "90.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "265": {
+    "id": 265,
+    "order": "42.00000000000000000000",
+    "name": "Betar",
+    "geonames": "",
+    "loi_id": "loi_place__265",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 378,
+        "value": "Beitar",
+        "order": "92.00000000000000000000"
       }
     ],
     "edition": []

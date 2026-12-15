@@ -181,6 +181,11 @@
         "id": 3,
         "value": "Responsa of a Babylonian Gaon",
         "order": "3.00000000000000000000"
+      },
+      {
+        "id": 427,
+        "value": "Geonic notice on Saadia's correspondence from the Land",
+        "order": "138.00000000000000000000"
       }
     ],
     "publisher": null,
@@ -266,6 +271,16 @@
         "id": 389,
         "value": "Geonic responsum on Samson's twenty-two years",
         "order": "132.00000000000000000000"
+      },
+      {
+        "id": 422,
+        "value": "Responsum of Rav Hai Gaon on eruvin and handwashing",
+        "order": "133.00000000000000000000"
+      },
+      {
+        "id": 423,
+        "value": "Geonic responsum on Rahab and the seven nations",
+        "order": "134.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -758,6 +773,11 @@
         "id": 381,
         "value": "Geonic responsum explaining qarṭigya",
         "order": "124.00000000000000000000"
+      },
+      {
+        "id": 426,
+        "value": "Geonic responsum on the Targum of the Land of Israel",
+        "order": "137.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -1307,6 +1327,11 @@
         "id": 384,
         "value": "Geonic exposition of the Kaddish",
         "order": "127.00000000000000000000"
+      },
+      {
+        "id": 425,
+        "value": "Geonic fragment on the chronology of the wars",
+        "order": "136.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -2267,5 +2292,22 @@
       }
     ],
     "year": "1928"
+  },
+  "334": {
+    "id": 334,
+    "order": "78.00000000000000000000",
+    "label": "Teshuvot ha-Geonim (Livorno)",
+    "editor": [],
+    "loi_id": "loi_parallel__334",
+    "works": [
+      {
+        "id": 424,
+        "value": "Letter of Rav Hai Gaon to the rabbis of al-Andalus",
+        "order": "135.00000000000000000000"
+      }
+    ],
+    "publisher": "",
+    "place": [],
+    "year": null
   }
 }

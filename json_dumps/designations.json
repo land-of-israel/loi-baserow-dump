@@ -403,6 +403,21 @@
         "id": 235,
         "value": "The Judith Narrative in the She'ilta for Hanukkah",
         "order": "206.00000000000000000000"
+      },
+      {
+        "id": 236,
+        "value": "Judith in the Camp and the Cruse of Oil: The Conclusion of the She'ilta",
+        "order": "207.00000000000000000000"
+      },
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      },
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
       }
     ],
     "form_he": "ירושלים",
@@ -1162,6 +1177,41 @@
         "id": 232,
         "value": "Perhaps an Impostor Met Them and Said, I Am Natronai: Hai Gaon on Miracles and Names",
         "order": "203.00000000000000000000"
+      },
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      },
+      {
+        "id": 242,
+        "value": "We Do Not Know Who Made the Targum of the Land of Israel",
+        "order": "213.00000000000000000000"
+      },
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      },
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      },
+      {
+        "id": 245,
+        "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
+        "order": "216.00000000000000000000"
+      },
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
+      },
+      {
+        "id": 247,
+        "value": "A Question Saadia Put from the Land of Israel before He Came to Babylonia",
+        "order": "218.00000000000000000000"
       }
     ],
     "form_he": "ארץ ישראל",
@@ -1332,6 +1382,21 @@
         "id": 165,
         "value": "Thirty Days outside the Land, Immediately within It",
         "order": "136.00000000000000000000"
+      },
+      {
+        "id": 237,
+        "value": "No Leisure to Measure between Cities: Hai Gaon on Why Solomon Instituted Eruv and Handwashing",
+        "order": "208.00000000000000000000"
+      },
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      },
+      {
+        "id": 240,
+        "value": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
+        "order": "211.00000000000000000000"
       }
     ],
     "form_he": "חוצה לארץ",
@@ -1375,6 +1440,16 @@
         "id": 133,
         "value": "A Dry Land and a Damp One: Why the Rain Is Asked Sixty Days Later",
         "order": "104.00000000000000000000"
+      },
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      },
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
       }
     ],
     "form_he": "הגולה",
@@ -1475,6 +1550,21 @@
         "id": 214,
         "value": "Armilos, the Slain Messiah, and the Coming of Gog",
         "order": "185.00000000000000000000"
+      },
+      {
+        "id": 237,
+        "value": "No Leisure to Measure between Cities: Hai Gaon on Why Solomon Instituted Eruv and Handwashing",
+        "order": "208.00000000000000000000"
+      },
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      },
+      {
+        "id": 240,
+        "value": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
+        "order": "211.00000000000000000000"
       }
     ],
     "form_he": "הארץ",
@@ -1879,6 +1969,31 @@
         "id": 233,
         "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
         "order": "204.00000000000000000000"
+      },
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      },
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      },
+      {
+        "id": 245,
+        "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
+        "order": "216.00000000000000000000"
+      },
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
+      },
+      {
+        "id": 247,
+        "value": "A Question Saadia Put from the Land of Israel before He Came to Babylonia",
+        "order": "218.00000000000000000000"
       }
     ],
     "form_he": "בבל",
@@ -2049,6 +2164,16 @@
         "id": 214,
         "value": "Armilos, the Slain Messiah, and the Coming of Gog",
         "order": "185.00000000000000000000"
+      },
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      },
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
       }
     ],
     "form_he": "יהודה",
@@ -4000,6 +4125,318 @@
     ],
     "gloss_en": "the coastlands, Kittim",
     "referent": [],
+    "commentary": ""
+  },
+  "373": {
+    "id": 373,
+    "order": "87.00000000000000000000",
+    "label": "Andalus",
+    "loi_id": "loi_parallel__373",
+    "passages": [
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      }
+    ],
+    "form_he": "אנדלוס",
+    "source": [],
+    "gloss_en": "al-Andalus",
+    "referent": [
+      {
+        "id": 263,
+        "value": "Spain",
+        "order": "40.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "374": {
+    "id": 374,
+    "order": "88.00000000000000000000",
+    "label": "Sof Yam Maʿaravi",
+    "loi_id": "loi_parallel__374",
+    "passages": [
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      }
+    ],
+    "form_he": "סוף ים מערב",
+    "source": [],
+    "gloss_en": "the end of the western sea",
+    "referent": [],
+    "commentary": ""
+  },
+  "375": {
+    "id": 375,
+    "order": "89.00000000000000000000",
+    "label": "Ereẓ ha-Qedoshah",
+    "loi_id": "loi_parallel__375",
+    "passages": [
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      }
+    ],
+    "form_he": "ארץ הקדושה",
+    "source": [],
+    "gloss_en": "the holy land",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "376": {
+    "id": 376,
+    "order": "90.00000000000000000000",
+    "label": "Hodu",
+    "loi_id": "loi_parallel__376",
+    "passages": [
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      }
+    ],
+    "form_he": "הודו",
+    "source": [
+      {
+        "id": 459,
+        "value": "Esther 1:1",
+        "order": "242.00000000000000000000"
+      }
+    ],
+    "gloss_en": "India",
+    "referent": [
+      {
+        "id": 264,
+        "value": "India",
+        "order": "41.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "377": {
+    "id": 377,
+    "order": "91.00000000000000000000",
+    "label": "Qairawan",
+    "loi_id": "loi_parallel__377",
+    "passages": [
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      }
+    ],
+    "form_he": "קירואן",
+    "source": [],
+    "gloss_en": "Qairawan",
+    "referent": [
+      {
+        "id": 224,
+        "value": "Qairawan",
+        "order": "33.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "378": {
+    "id": 378,
+    "order": "92.00000000000000000000",
+    "label": "Beitar",
+    "loi_id": "loi_parallel__378",
+    "passages": [
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      }
+    ],
+    "form_he": "ביתר",
+    "source": [],
+    "gloss_en": "Betar",
+    "referent": [
+      {
+        "id": 265,
+        "value": "Betar",
+        "order": "42.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "379": {
+    "id": 379,
+    "order": "93.00000000000000000000",
+    "label": "Nehardeʿa",
+    "loi_id": "loi_parallel__379",
+    "passages": [
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      }
+    ],
+    "form_he": "נהרדעא",
+    "source": [],
+    "gloss_en": "Nehardea",
+    "referent": [
+      {
+        "id": 37,
+        "value": "Babylonia",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "380": {
+    "id": 380,
+    "order": "94.00000000000000000000",
+    "label": "Ṣippori",
+    "loi_id": "loi_parallel__380",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ],
+    "form_he": "צפורי",
+    "source": [],
+    "gloss_en": "Sepphoris",
+    "referent": [
+      {
+        "id": 72,
+        "value": "Galilee",
+        "order": "9.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "381": {
+    "id": 381,
+    "order": "95.00000000000000000000",
+    "label": "Beit Sheʿarim",
+    "loi_id": "loi_parallel__381",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ],
+    "form_he": "בית שערים",
+    "source": [],
+    "gloss_en": "Beit Sheʿarim",
+    "referent": [
+      {
+        "id": 72,
+        "value": "Galilee",
+        "order": "9.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "382": {
+    "id": 382,
+    "order": "96.00000000000000000000",
+    "label": "Yavneh",
+    "loi_id": "loi_parallel__382",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ],
+    "form_he": "יבנה",
+    "source": [],
+    "gloss_en": "Yavneh",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "383": {
+    "id": 383,
+    "order": "97.00000000000000000000",
+    "label": "Sura",
+    "loi_id": "loi_parallel__383",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ],
+    "form_he": "סורא",
+    "source": [],
+    "gloss_en": "Sura",
+    "referent": [
+      {
+        "id": 37,
+        "value": "Babylonia",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "384": {
+    "id": 384,
+    "order": "98.00000000000000000000",
+    "label": "Mata Meḥasya",
+    "loi_id": "loi_parallel__384",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ],
+    "form_he": "מתא מחסיא",
+    "source": [],
+    "gloss_en": "Mata Meḥasya",
+    "referent": [
+      {
+        "id": 37,
+        "value": "Babylonia",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "385": {
+    "id": 385,
+    "order": "99.00000000000000000000",
+    "label": "Bagdad",
+    "loi_id": "loi_parallel__385",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ],
+    "form_he": "בגדד",
+    "source": [],
+    "gloss_en": "Baghdad",
+    "referent": [
+      {
+        "id": 37,
+        "value": "Babylonia",
+        "order": "5.00000000000000000000"
+      }
+    ],
     "commentary": ""
   }
 }

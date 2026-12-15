@@ -1138,5 +1138,16 @@
         "order": "75.00000000000000000000"
       }
     ]
+  },
+  "382": {
+    "id": 382,
+    "order": "73.00000000000000000000",
+    "name": "Yehudai Gaon",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__382",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
   }
 }

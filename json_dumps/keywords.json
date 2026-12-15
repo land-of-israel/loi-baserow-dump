@@ -5892,6 +5892,11 @@
         "id": 235,
         "value": "The Judith Narrative in the She'ilta for Hanukkah",
         "order": "206.00000000000000000000"
+      },
+      {
+        "id": 236,
+        "value": "Judith in the Camp and the Cruse of Oil: The Conclusion of the She'ilta",
+        "order": "207.00000000000000000000"
       }
     ]
   },
@@ -5990,6 +5995,11 @@
         "id": 235,
         "value": "The Judith Narrative in the She'ilta for Hanukkah",
         "order": "206.00000000000000000000"
+      },
+      {
+        "id": 236,
+        "value": "Judith in the Camp and the Cruse of Oil: The Conclusion of the She'ilta",
+        "order": "207.00000000000000000000"
       }
     ]
   },
@@ -6004,6 +6014,553 @@
         "id": 235,
         "value": "The Judith Narrative in the She'ilta for Hanukkah",
         "order": "206.00000000000000000000"
+      },
+      {
+        "id": 236,
+        "value": "Judith in the Camp and the Cruse of Oil: The Conclusion of the She'ilta",
+        "order": "207.00000000000000000000"
+      }
+    ]
+  },
+  "565": {
+    "id": 565,
+    "order": "318.00000000000000000000",
+    "label": "eruv",
+    "notes": "",
+    "loi_id": "loi_keyword__565",
+    "passages": [
+      {
+        "id": 237,
+        "value": "No Leisure to Measure between Cities: Hai Gaon on Why Solomon Instituted Eruv and Handwashing",
+        "order": "208.00000000000000000000"
+      }
+    ]
+  },
+  "566": {
+    "id": 566,
+    "order": "319.00000000000000000000",
+    "label": "handwashing",
+    "notes": "",
+    "loi_id": "loi_keyword__566",
+    "passages": [
+      {
+        "id": 237,
+        "value": "No Leisure to Measure between Cities: Hai Gaon on Why Solomon Instituted Eruv and Handwashing",
+        "order": "208.00000000000000000000"
+      }
+    ]
+  },
+  "567": {
+    "id": 567,
+    "order": "320.00000000000000000000",
+    "label": "ʿAlenu",
+    "notes": "",
+    "loi_id": "loi_keyword__567",
+    "passages": [
+      {
+        "id": 237,
+        "value": "No Leisure to Measure between Cities: Hai Gaon on Why Solomon Instituted Eruv and Handwashing",
+        "order": "208.00000000000000000000"
+      },
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      }
+    ]
+  },
+  "568": {
+    "id": 568,
+    "order": "321.00000000000000000000",
+    "label": "throne of glory",
+    "notes": "",
+    "loi_id": "loi_keyword__568",
+    "passages": [
+      {
+        "id": 237,
+        "value": "No Leisure to Measure between Cities: Hai Gaon on Why Solomon Instituted Eruv and Handwashing",
+        "order": "208.00000000000000000000"
+      }
+    ]
+  },
+  "569": {
+    "id": 569,
+    "order": "322.00000000000000000000",
+    "label": "seven nations",
+    "notes": "",
+    "loi_id": "loi_keyword__569",
+    "passages": [
+      {
+        "id": 240,
+        "value": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
+        "order": "211.00000000000000000000"
+      }
+    ]
+  },
+  "570": {
+    "id": 570,
+    "order": "323.00000000000000000000",
+    "label": "Rahab",
+    "notes": "",
+    "loi_id": "loi_keyword__570",
+    "passages": [
+      {
+        "id": 240,
+        "value": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
+        "order": "211.00000000000000000000"
+      }
+    ]
+  },
+  "571": {
+    "id": 571,
+    "order": "324.00000000000000000000",
+    "label": "intermarriage",
+    "notes": "",
+    "loi_id": "loi_keyword__571",
+    "passages": [
+      {
+        "id": 240,
+        "value": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
+        "order": "211.00000000000000000000"
+      }
+    ]
+  },
+  "572": {
+    "id": 572,
+    "order": "325.00000000000000000000",
+    "label": "conversion",
+    "notes": "",
+    "loi_id": "loi_keyword__572",
+    "passages": [
+      {
+        "id": 240,
+        "value": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
+        "order": "211.00000000000000000000"
+      }
+    ]
+  },
+  "573": {
+    "id": 573,
+    "order": "326.00000000000000000000",
+    "label": "Yoḥanan ben Zakkai",
+    "notes": "",
+    "loi_id": "loi_keyword__573",
+    "passages": [
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      }
+    ]
+  },
+  "574": {
+    "id": 574,
+    "order": "327.00000000000000000000",
+    "label": "al-Andalus",
+    "notes": "",
+    "loi_id": "loi_keyword__574",
+    "passages": [
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      }
+    ]
+  },
+  "575": {
+    "id": 575,
+    "order": "328.00000000000000000000",
+    "label": "Titus",
+    "notes": "",
+    "loi_id": "loi_keyword__575",
+    "passages": [
+      {
+        "id": 241,
+        "value": "Titus Was Not Yet King: A Chronological Difficulty from Seder Olam",
+        "order": "212.00000000000000000000"
+      }
+    ]
+  },
+  "576": {
+    "id": 576,
+    "order": "329.00000000000000000000",
+    "label": "Vespasian",
+    "notes": "",
+    "loi_id": "loi_keyword__576",
+    "passages": [
+      {
+        "id": 241,
+        "value": "Titus Was Not Yet King: A Chronological Difficulty from Seder Olam",
+        "order": "212.00000000000000000000"
+      }
+    ]
+  },
+  "577": {
+    "id": 577,
+    "order": "330.00000000000000000000",
+    "label": "chronology",
+    "notes": "",
+    "loi_id": "loi_keyword__577",
+    "passages": [
+      {
+        "id": 241,
+        "value": "Titus Was Not Yet King: A Chronological Difficulty from Seder Olam",
+        "order": "212.00000000000000000000"
+      }
+    ]
+  },
+  "578": {
+    "id": 578,
+    "order": "331.00000000000000000000",
+    "label": "Targum of the Land of Israel",
+    "notes": "",
+    "loi_id": "loi_keyword__578",
+    "passages": [
+      {
+        "id": 242,
+        "value": "We Do Not Know Who Made the Targum of the Land of Israel",
+        "order": "213.00000000000000000000"
+      }
+    ]
+  },
+  "579": {
+    "id": 579,
+    "order": "332.00000000000000000000",
+    "label": "public recitation",
+    "notes": "",
+    "loi_id": "loi_keyword__579",
+    "passages": [
+      {
+        "id": 242,
+        "value": "We Do Not Know Who Made the Targum of the Land of Israel",
+        "order": "213.00000000000000000000"
+      }
+    ]
+  },
+  "580": {
+    "id": 580,
+    "order": "333.00000000000000000000",
+    "label": "aggadic additions",
+    "notes": "",
+    "loi_id": "loi_keyword__580",
+    "passages": [
+      {
+        "id": 242,
+        "value": "We Do Not Know Who Made the Targum of the Land of Israel",
+        "order": "213.00000000000000000000"
+      }
+    ]
+  },
+  "581": {
+    "id": 581,
+    "order": "334.00000000000000000000",
+    "label": "authority by audience",
+    "notes": "",
+    "loi_id": "loi_keyword__581",
+    "passages": [
+      {
+        "id": 242,
+        "value": "We Do Not Know Who Made the Targum of the Land of Israel",
+        "order": "213.00000000000000000000"
+      }
+    ]
+  },
+  "582": {
+    "id": 582,
+    "order": "335.00000000000000000000",
+    "label": "Sherira's letter",
+    "notes": "",
+    "loi_id": "loi_keyword__582",
+    "passages": [
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      }
+    ]
+  },
+  "583": {
+    "id": 583,
+    "order": "336.00000000000000000000",
+    "label": "transmission of the Mishnah",
+    "notes": "",
+    "loi_id": "loi_keyword__583",
+    "passages": [
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      }
+    ]
+  },
+  "584": {
+    "id": 584,
+    "order": "337.00000000000000000000",
+    "label": "Nehardea",
+    "notes": "",
+    "loi_id": "loi_keyword__584",
+    "passages": [
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      }
+    ]
+  },
+  "585": {
+    "id": 585,
+    "order": "338.00000000000000000000",
+    "label": "stones of the Temple",
+    "notes": "",
+    "loi_id": "loi_keyword__585",
+    "passages": [
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      }
+    ]
+  },
+  "586": {
+    "id": 586,
+    "order": "339.00000000000000000000",
+    "label": "Iggeret Rav Sherira",
+    "notes": "",
+    "loi_id": "loi_keyword__586",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ]
+  },
+  "587": {
+    "id": 587,
+    "order": "340.00000000000000000000",
+    "label": "chain of transmission",
+    "notes": "",
+    "loi_id": "loi_keyword__587",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ]
+  },
+  "588": {
+    "id": 588,
+    "order": "341.00000000000000000000",
+    "label": "Yavneh",
+    "notes": "",
+    "loi_id": "loi_keyword__588",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ]
+  },
+  "589": {
+    "id": 589,
+    "order": "342.00000000000000000000",
+    "label": "Sura and Nehardea",
+    "notes": "",
+    "loi_id": "loi_keyword__589",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ]
+  },
+  "590": {
+    "id": 590,
+    "order": "343.00000000000000000000",
+    "label": "decline of hora'ah",
+    "notes": "",
+    "loi_id": "loi_keyword__590",
+    "passages": [
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      }
+    ]
+  },
+  "591": {
+    "id": 591,
+    "order": "344.00000000000000000000",
+    "label": "titles",
+    "notes": "",
+    "loi_id": "loi_keyword__591",
+    "passages": [
+      {
+        "id": 245,
+        "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
+        "order": "216.00000000000000000000"
+      }
+    ]
+  },
+  "592": {
+    "id": 592,
+    "order": "345.00000000000000000000",
+    "label": "semikha",
+    "notes": "",
+    "loi_id": "loi_keyword__592",
+    "passages": [
+      {
+        "id": 245,
+        "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
+        "order": "216.00000000000000000000"
+      }
+    ]
+  },
+  "593": {
+    "id": 593,
+    "order": "346.00000000000000000000",
+    "label": "dinei qenasot",
+    "notes": "",
+    "loi_id": "loi_keyword__593",
+    "passages": [
+      {
+        "id": 245,
+        "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
+        "order": "216.00000000000000000000"
+      }
+    ]
+  },
+  "594": {
+    "id": 594,
+    "order": "347.00000000000000000000",
+    "label": "Rabbi and Rav",
+    "notes": "",
+    "loi_id": "loi_keyword__594",
+    "passages": [
+      {
+        "id": 245,
+        "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
+        "order": "216.00000000000000000000"
+      }
+    ]
+  },
+  "595": {
+    "id": 595,
+    "order": "348.00000000000000000000",
+    "label": "exilarchs",
+    "notes": "",
+    "loi_id": "loi_keyword__595",
+    "passages": [
+      {
+        "id": 245,
+        "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
+        "order": "216.00000000000000000000"
+      },
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
+      }
+    ]
+  },
+  "596": {
+    "id": 596,
+    "order": "349.00000000000000000000",
+    "label": "Nesi'im",
+    "notes": "",
+    "loi_id": "loi_keyword__596",
+    "passages": [
+      {
+        "id": 245,
+        "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
+        "order": "216.00000000000000000000"
+      }
+    ]
+  },
+  "597": {
+    "id": 597,
+    "order": "350.00000000000000000000",
+    "label": "Bavli primacy",
+    "notes": "",
+    "loi_id": "loi_keyword__597",
+    "passages": [
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
+      }
+    ]
+  },
+  "598": {
+    "id": 598,
+    "order": "351.00000000000000000000",
+    "label": "Yerushalmi",
+    "notes": "",
+    "loi_id": "loi_keyword__598",
+    "passages": [
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
+      }
+    ]
+  },
+  "599": {
+    "id": 599,
+    "order": "352.00000000000000000000",
+    "label": "descent of the Nasi",
+    "notes": "",
+    "loi_id": "loi_keyword__599",
+    "passages": [
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
+      }
+    ]
+  },
+  "600": {
+    "id": 600,
+    "order": "353.00000000000000000000",
+    "label": "house of David",
+    "notes": "",
+    "loi_id": "loi_keyword__600",
+    "passages": [
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
+      }
+    ]
+  },
+  "601": {
+    "id": 601,
+    "order": "354.00000000000000000000",
+    "label": "Saadia Gaon",
+    "notes": "",
+    "loi_id": "loi_keyword__601",
+    "passages": [
+      {
+        "id": 247,
+        "value": "A Question Saadia Put from the Land of Israel before He Came to Babylonia",
+        "order": "218.00000000000000000000"
+      }
+    ]
+  },
+  "602": {
+    "id": 602,
+    "order": "355.00000000000000000000",
+    "label": "correspondence",
+    "notes": "",
+    "loi_id": "loi_keyword__602",
+    "passages": [
+      {
+        "id": 247,
+        "value": "A Question Saadia Put from the Land of Israel before He Came to Babylonia",
+        "order": "218.00000000000000000000"
       }
     ]
   }

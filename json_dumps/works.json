@@ -4174,5 +4174,161 @@
         "order": "7.00000000000000000000"
       }
     ]
+  },
+  "422": {
+    "id": 422,
+    "order": "133.00000000000000000000",
+    "title": "Responsum of Rav Hai Gaon on eruvin and handwashing",
+    "reference": "",
+    "author": [
+      {
+        "id": 40,
+        "value": "Hai Gaon",
+        "order": "9.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__422",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 39,
+        "value": "Teshuvot haGeonim Leik",
+        "order": "7.00000000000000000000"
+      }
+    ]
+  },
+  "423": {
+    "id": 423,
+    "order": "134.00000000000000000000",
+    "title": "Geonic responsum on Rahab and the seven nations",
+    "reference": "",
+    "author": [
+      {
+        "id": 382,
+        "value": "Yehudai Gaon",
+        "order": "73.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__423",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 39,
+        "value": "Teshuvot haGeonim Leik",
+        "order": "7.00000000000000000000"
+      }
+    ]
+  },
+  "424": {
+    "id": 424,
+    "order": "135.00000000000000000000",
+    "title": "Letter of Rav Hai Gaon to the rabbis of al-Andalus",
+    "reference": "",
+    "author": [
+      {
+        "id": 40,
+        "value": "Hai Gaon",
+        "order": "9.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__424",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 334,
+        "value": "Teshuvot ha-Geonim (Livorno)",
+        "order": "78.00000000000000000000"
+      }
+    ]
+  },
+  "425": {
+    "id": 425,
+    "order": "136.00000000000000000000",
+    "title": "Geonic fragment on the chronology of the wars",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__425",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 263,
+        "value": "Ginzei Schechter II",
+        "order": "39.00000000000000000000"
+      }
+    ]
+  },
+  "426": {
+    "id": 426,
+    "order": "137.00000000000000000000",
+    "title": "Geonic responsum on the Targum of the Land of Israel",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__426",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 181,
+        "value": "Teshuvot ha-Geonim (Harkavy)",
+        "order": "21.00000000000000000000"
+      }
+    ]
+  },
+  "427": {
+    "id": 427,
+    "order": "138.00000000000000000000",
+    "title": "Geonic notice on Saadia's correspondence from the Land",
+    "reference": "",
+    "author": [],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__427",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 36,
+        "value": "Otzar HaGeonim Rosh Hashana",
+        "order": "4.00000000000000000000"
+      }
+    ]
   }
 }

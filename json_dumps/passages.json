@@ -14303,107 +14303,377 @@
   "236": {
     "id": 236,
     "order": "207.00000000000000000000",
-    "title": "[historical] (untitled)",
+    "title": "Judith in the Camp and the Cruse of Oil: The Conclusion of the She'ilta",
     "text": "מה עשתה. הלכה עם שפחתה אצל שומרי פתח העיר אמרה להם : פתחו לי השערים\nשעל ידי יהיה נס לישראל, אמרו לה: אי את מתביישת מן המקום שנתת עיניך בערל וטמא\nהזה, אמרה להם: חס ושלום! שאיני עושה לשום זנות אלא לשום שמים, פתחו לה\nהשערים. .. כיון שראה אותה המלך חמד אותה, אמר לה: מה שאלתך ? אמרה לו : אחיי\nובית אבא נביאים הם ושמעתי שהם מתנבאים שלמחר תפול ירושלים בידך. .. כיון ששמע\nהמלך כך שמח... ועשה סעודה גדולה. ושאל אותה אשה ואמר לה: רצונך הנשאי לי.\nאמרה... אותה אשה היום בנדתה עומדת ואם רצונך אטבול לערב, ועכשיו הוציא כרוז...\nבמחנות יווניים שכל מי שרואה שתי נשים הולכות אצל מעיין שיש בחומות ירושלים אל\nיגע בהן... לערב אכל עם שריו. .. ושתה הרבה. .. ונשתכרו, והמלך נשתכר מכולם, כיון\nשראו שריו כך אמרו: ... הוא רוצה לבעול אותה, מיד הלכו כולם . .. ונשאר המלך ישן כמת.\nכיון שראתה יהודית כך נטלה סייף שלו וחתכה את ראשו והלכה לה עם שפחתה\nאצל מעיין שבצד ירושלים ומשם אצל שערי ירושלים. אמרה להם: פתחו לי שערים שכבר\nעשה הקב\"ה נס על ידי... ואם אין אתם מאמינים לי הרי ראשו של מלך בידי... מיד...\nפתחו השערים וצעקו בקול גדול: שמע ישראל... וכיון ששמעו יוונים כך אמרו: שמא\nלמלחמה באין עלינו, כיון שראו. . . ומצאו את המלך בלא ראש נפל בהם פחד ואימה ורדפו\nישראל [את] היווניים והרגו בהם בלא מספר... וישובו לירושלים בהלל וזמר ושמחה...\nוחיפשו ומצאו פך אחד...",
     "loi_id": "loi_passage__236",
     "translation": "",
-    "parallel_text": [],
+    "parallel_text": [
+      {
+        "id": 175,
+        "value": "Book of Judith",
+        "order": "79.00000000000000000000"
+      }
+    ],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 5,
+        "value": "Sheiltot d'Rav Achai Gaon",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "german_translation": "Was tat sie? Sie ging mit ihrer Magd zu den Wächtern am Eingang der Stadt und sagte ihnen: Öffnet mir die Tore, denn durch mich wird ein Wunder für Israel geschehen. Sie sagten ihr: Schämst du dich nicht vor dem Ort (ha-Maqom), dass du deine Augen auf diesen Unbeschnittenen und Unreinen geworfen hast? Sie sagte ihnen: Gott behüte! Dass ich es nicht um der Unzucht willen tue, sondern um des Himmels willen. Da öffneten sie ihr die Tore …\n\nAls der König sie sah, begehrte er sie. Er sagte ihr: Was ist dein Begehr? Sie sagte ihm: Meine Brüder und das Haus meines Vaters sind Propheten, und ich habe gehört, dass sie weissagen, morgen werde Jerusalem in deine Hand fallen … Als der König das hörte, freute er sich … und machte ein großes Mahl. Und er fragte jene Frau und sagte ihr: Willst du, so heirate mich. Sie sagte: … Jene Frau steht heute in ihrer Niddah; und wenn du willst, tauche ich zum Abend unter. Und nun lass einen Ausruf ergehen … in den griechischen Lagern, dass jeder, der zwei Frauen zu einer Quelle gehen sieht, die in den Mauern Jerusalems ist, sie nicht anrühre …\n\nZum Abend aß er mit seinen Fürsten … und trank viel … und sie wurden trunken, und der König wurde trunkener als alle. Als seine Fürsten das sahen, sagten sie: … Er will ihr beiwohnen. Sogleich gingen sie alle fort … und der König blieb schlafend wie ein Toter.\n\nAls Jehudit das sah, nahm sie sein Schwert und schlug ihm den Kopf ab und ging mit ihrer Magd zur Quelle, die an der Seite Jerusalems ist, und von dort zu den Toren Jerusalems. Sie sagte ihnen: Öffnet mir die Tore, denn der Heilige, gepriesen sei er, hat schon ein Wunder durch mich getan … Und wenn ihr mir nicht glaubt — siehe, der Kopf des Königs ist in meiner Hand.\n\nSogleich … öffneten sie die Tore und riefen mit großer Stimme: Höre, Israel! Und als die Griechen das hörten, sagten sie: Vielleicht kommen sie zum Kriege über uns. Als sie aber sahen … und den König ohne Kopf fanden, fiel Furcht und Schrecken über sie, und Israel verfolgte die Griechen und tötete unter ihnen ohne Zahl … Und sie kehrten nach Jerusalem zurück mit Hallel und Gesang und Freude … Und sie suchten und fanden einen Krug (vgl. bSchabbat 21b) …",
+    "page": "no. 26",
+    "keywords": [
+      {
+        "id": 525,
+        "value": "miracles",
+        "order": "309.00000000000000000000"
+      },
+      {
+        "id": 532,
+        "value": "Hanukkah",
+        "order": "316.00000000000000000000"
+      },
+      {
+        "id": 533,
+        "value": "Judith",
+        "order": "317.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      }
+    ]
   },
   "237": {
     "id": 237,
     "order": "208.00000000000000000000",
-    "title": "Aleinu, handwashing and Eiruvin",
-    "text": "וששאלתם לענין עירובין וידים, בשלמא. . . יהושע תיקן עלינו לשבח . . . כשנכנסו",
+    "title": "No Leisure to Measure between Cities: Hai Gaon on Why Solomon Instituted Eruv and Handwashing",
+    "text": "וששאלתם לענין עירובין וידים, בשלמא. . . יהושע תיקן עלינו לשבח . . . כשנכנסו\n\nישראל לארץ, שיאמרו זה התיקון להבדיל בין משפחות האדמה וגויי הארצות, ושכבר  \nקיבלו עליהם אלוה, ועל כך תיקן לפני מלך מלכי המלכים הקב\"ה שמשתחוים, מה שלא  \nהיו משתחוים בחוצה לארץ. אבל עירובין וידים. .. האיך תיקן שלמה, וכי לא היו נוהגין  \nישראל בהם קודם שלמה ? תינח עלינו לשבח תקנת יהושע, שהיו קודם בחוצה לארץ ועכשיו  \nנכנסו לארץ מקום מכוון לנגד כסא הכבוד והוצרך לתקנו... אבל עירובין האיך לא היו  \nנוהגין קודם.  \nוהשיב הגאון רבינו האיי ז\"ל כי ודאי כך הם הדברים. אבל כל אותן השנים שהיו  \nישראל טרודים במלחמות ובאויבים... לא היה להם פנאי למדוד בין עיר לעיר ולתקן  \nפתחי מבואות ולהניח עירובין, שהיה להם במחנות ולא נהגו בעירוב, כי במחנה הם פטורים  \nכמו ששנינו: ארבעה דברים פטורים במחנה, מביאים עצים מכל מקום ופטורים מנטילת  \nידים ומדמאי ומלערב, וכשעמד שלמה שנאמר בימיו: יהודה וישראל רבים כחול כו'  \nתיקנו להם ידים ועירובין. שלא נהגו ישראל מקודם עד אותו זמן.",
     "loi_id": "loi_passage__237",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 456,
+        "value": "mEruvin 1:10",
+        "order": "239.00000000000000000000"
+      },
+      {
+        "id": 457,
+        "value": "I Kings 4:20",
+        "order": "240.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 422,
+        "value": "Responsum of Rav Hai Gaon on eruvin and handwashing",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und was ihr gefragt habt zur Sache der ʿEruvin und der Hände: Wohl … hat Jehoschuaʿ das ʿAlenu le-schabbeaḥ für uns eingerichtet … als Israel ins Land kam, dass man diese Einrichtung spreche, um zu scheiden zwischen den Familien der Erde und den Völkern der Länder, und dass sie schon einen Gott auf sich genommen haben; und darum richtete er ein, dass man sich niederwirft vor dem König der Könige der Könige, dem Heiligen, gepriesen sei er — was sie außerhalb des Landes nicht taten.\n\nAber ʿEruvin und Hände … wie hat Schelomo sie eingerichtet? Und hielten Israel sie denn nicht vor Schelomo? Beim ʿAlenu le-schabbeaḥ ist die Einrichtung Jehoschuaʿs verständlich, denn vorher waren sie außerhalb des Landes und jetzt kamen sie ins Land, einen Ort, der dem Thron der Herrlichkeit gegenüber gerichtet ist, und es bedurfte der Einrichtung … Aber ʿEruvin — wie sollten sie vorher nicht geübt worden sein?\n\nUnd es antwortete der Gaon, unser Lehrer Hai seligen Andenkens: Gewiss verhält es sich so. Aber all jene Jahre, in denen Israel mit Kriegen und Feinden beschäftigt war … hatten sie keine Muße, zwischen Stadt und Stadt zu messen und die Eingänge der Gassen herzurichten und ʿEruvin niederzulegen; denn sie lebten in Lagern und übten den ʿEruv nicht, weil man im Lager befreit ist, wie wir gelernt haben (mʿEruvin 1,10): Vier Dinge sind im Lager erlaubt — man bringt Holz von jedem Ort, und sie sind befreit vom Händewaschen und vom Demai und vom ʿEruv-Machen.\n\nUnd als Schelomo aufstand, von dessen Tagen gesagt ist: „Jehuda und Israel waren zahlreich wie der Sand“ usw. (1 Kön 4,20), da richtete man ihnen Hände und ʿEruvin ein, weil Israel sie vorher bis zu jener Zeit nicht geübt hatte.",
+    "page": "no. 76 (p. 27)",
+    "keywords": [
+      {
+        "id": 565,
+        "value": "eruv",
+        "order": "318.00000000000000000000"
+      },
+      {
+        "id": 566,
+        "value": "handwashing",
+        "order": "319.00000000000000000000"
+      },
+      {
+        "id": 567,
+        "value": "ʿAlenu",
+        "order": "320.00000000000000000000"
+      },
+      {
+        "id": 568,
+        "value": "throne of glory",
+        "order": "321.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
-  },
-  "238": {
-    "id": 238,
-    "order": "209.00000000000000000000",
-    "title": "to Rav Hai",
-    "text": "ישראל לארץ, שיאמרו זה התיקון להבדיל בין משפחות האדמה וגויי הארצות, ושכבר\nקיבלו עליהם אלוה, ועל כך תיקן לפני מלך מלכי המלכים הקב\"ה שמשתחוים, מה שלא\nהיו משתחוים בחוצה לארץ. אבל עירובין וידים. .. האיך תיקן שלמה, וכי לא היו נוהגין\nישראל בהם קודם שלמה ? תינח עלינו לשבח תקנת יהושע, שהיו קודם בחוצה לארץ ועכשיו\nנכנסו לארץ מקום מכוון לנגד כסא הכבוד והוצרך לתקנו... אבל עירובין האיך לא היו\nנוהגין קודם.\nוהשיב הגאון רבינו האיי ז\"ל כי ודאי כך הם הדברים. אבל כל אותן השנים שהיו\nישראל טרודים במלחמות ובאויבים... לא היה להם פנאי למדוד בין עיר לעיר ולתקן\nפתחי מבואות ולהניח עירובין, שהיה להם במחנות ולא נהגו בעירוב, כי במחנה הם פטורים\nכמו ששנינו: ארבעה דברים פטורים במחנה, מביאים עצים מכל מקום ופטורים מנטילת\nידים ומדמאי ומלערב, וכשעמד שלמה שנאמר בימיו: יהודה וישראל רבים כחול כו'\nתיקנו להם ידים ועירובין. שלא נהגו ישראל מקודם עד אותו זמן.",
-    "loi_id": "loi_passage__238",
-    "translation": "",
-    "parallel_text": [],
-    "bibl_quotes": [],
-    "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
-    "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 42,
+        "value": "Ḥuẓ la-Areẓ",
+        "order": "10.00000000000000000000"
+      },
+      {
+        "id": 44,
+        "value": "Ha-Areẓ",
+        "order": "12.00000000000000000000"
+      }
+    ]
   },
   "239": {
     "id": 239,
     "order": "210.00000000000000000000",
-    "title": "Letter to Andalusia",
+    "title": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
     "text": "נוסת האגרת ששלח רבינו האי ז\"ל לרבני אנדלוס אשר בסוף ים מערב בארץ\nהודו(?) על ענין עלינו לשבח. . . ואשר שאלתם מפני מה אומרים אותו בחוצה לארץ...\nויהושע לא אמר זה אלא שתהא זה בארץ, והתשובה שלא היתה מעשה עבודה מעבודת בית\nהמקדש שאסור לעשותה בחוצה לארץ, אבל עבודה שהיא בדיבור ולא במעשה יש לנו\nלומר.\nומה שהודעתם שהרב ר' גרשם ז\"ל אמר בענין אחר, שעלינו לשבח יהושע בן\nנון תיקנו כשהנחיל את ישראל הארץ וכבר היה לחם אלוה ,,ובשמים ממעל ועל הארץ מתחת\nואין עוד\", מה שלא היה קודם לכן, אבל אעפ\"י שכל אותן מעלות היה להם בימי משה\nרבינו עליו השלום, לא נתקיים זה בשמים ממעל ועל הארץ מתחת אלא בארץ הקדושה...\nומפני מה אומרים אותו בחוצה לארץ, תקנה זו תיקן רבן יוחנן בן זכאי עם כל התקנות\nשהתקין. .. ואחר שנחרב הבית שני, לפי שבימיו נחרב...\nוהטעם לאומרו בחוצה לארץ אחר התפילה הוא, מפני כי צריכין תפילתם וכוונתם\nלצד הארץ כד\"א: וכיון פתיחן ליה בעיליתיה נגד ירושלים . . . ובמה שלמדנו מרבותינו...\nיש לנו להשיב כי... באמת... יהושע תיקן אותו לאחר קדושת הארץ כדברי חז\"ל...\nועל כל פנים תקנת רבן יוחנן בן זכאי היא מפני שקיום האמונה הוא חובה על האדם בכל\nיום לקיים אותה. ומאי דרש ? ,,וידעת היום והשבות אל לבבך\" -- בחוצה לארץ, אי הכי\nמשה אמאי לא אמר חוצה לארץ ? מפני דאין אדם יהיב שבחא על מה דלא אתא לידיה.\nואנן, אע\"ג דהוינן בחוצה לארץ, כבר אתא לידן...\nהאיי בר שרירא גאון בר סעדיא גאון מדגלו של יהודה בז יעקב ע\"ה.",
     "loi_id": "loi_passage__239",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 460,
+        "value": "Daniel 6:11",
+        "order": "243.00000000000000000000"
+      },
+      {
+        "id": 461,
+        "value": "Deuteronomy 4:39",
+        "order": "244.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 424,
+        "value": "Letter of Rav Hai Gaon to the rabbis of al-Andalus",
+        "order": "135.00000000000000000000"
+      }
+    ],
+    "german_translation": "Wortlaut des Briefes, den unser Lehrer Hai seligen Andenkens an die Rabbanan von Andalus sandte, die am Ende des westlichen Meeres sind, im Lande [Hodu? — verderbt], in der Sache des ʿAlenu le-schabbeaḥ.\n\nUnd was ihr gefragt habt, weshalb man es außerhalb des Landes sagt … und Jehoschuaʿ hat dies nur gesagt, damit es in Ereẓ Israel sei: Die Antwort ist, dass es kein Werk des Dienstes vom Dienst des Heiligtums war, das außerhalb des Landes zu tun verboten ist; sondern ein Dienst, der im Wort ist und nicht im Werk — den haben wir zu sagen.\n\nUnd was ihr kundgetan habt, dass der Rav R. Gerschom seligen Andenkens in anderer Sache gesprochen hat: dass Jehoschuaʿ bin Nun das ʿAlenu le-schabbeaḥ einrichtete, als er Israel das Land zum Erbe gab, und da schon war „im Himmel oben und auf der Erde unten, und keiner mehr“ (Dtn 4,39), was vorher nicht war — denn obgleich sie alle jene Vorzüge in den Tagen des Mosche, unseres Lehrers, Friede über ihn, hatten, erfüllte sich dieses „im Himmel oben und auf der Erde unten“ nur im heiligen Lande …\n\nUnd weshalb sagt man es außerhalb des Landes? Diese Einrichtung richtete Rabban Joḥanan ben Zakkai ein, mit allen Einrichtungen, die er einrichtete … und nachdem das Zweite Haus zerstört war, da es in seinen Tagen zerstört wurde …\n\nUnd der Grund, es außerhalb des Landes nach dem Gebet zu sagen, ist: weil ihr Gebet und ihre Ausrichtung zur Seite des Landes hin sein müssen, wie es heißt: „und Fenster waren ihm offen in seinem Obergemach gegen Jerusalem“ (Dan 6,11) …\n\nUnd nach dem, was wir von unseren Lehrern gelernt haben …, haben wir zu antworten, dass … in Wahrheit … Jehoschuaʿ es nach der Heiligung des Landes einrichtete, nach den Worten unserer Weisen seligen Andenkens … Und in jedem Fall ist es die Einrichtung Rabban Joḥanan ben Zakkais, weil das Aufrechthalten des Glaubens dem Menschen an jedem Tag Pflicht ist, sie zu erfüllen.\n\nUnd was hat er ausgelegt? „Und du sollst es heute erkennen und zu deinem Herzen zurückbringen“ (Dtn 4,39) — außerhalb des Landes. Wenn dem so ist, weshalb sagte Mosche es nicht außerhalb des Landes? Weil ein Mensch kein Lob gibt über das, was ihm noch nicht in die Hand gekommen ist. Wir aber — obgleich wir außerhalb des Landes sind, ist es uns schon in die Hand gekommen …\n\nHai bar Scherira Gaon bar Seʿadja Gaon, vom Banner Jehudas, des Sohnes Jaʿaqovs, Friede über ihn.",
+    "page": "no. 20 (p. 41)",
+    "keywords": [
+      {
+        "id": 567,
+        "value": "ʿAlenu",
+        "order": "320.00000000000000000000"
+      },
+      {
+        "id": 573,
+        "value": "Yoḥanan ben Zakkai",
+        "order": "326.00000000000000000000"
+      },
+      {
+        "id": 574,
+        "value": "al-Andalus",
+        "order": "327.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 42,
+        "value": "Ḥuẓ la-Areẓ",
+        "order": "10.00000000000000000000"
+      },
+      {
+        "id": 44,
+        "value": "Ha-Areẓ",
+        "order": "12.00000000000000000000"
+      },
+      {
+        "id": 373,
+        "value": "Andalus",
+        "order": "87.00000000000000000000"
+      },
+      {
+        "id": 374,
+        "value": "Sof Yam Maʿaravi",
+        "order": "88.00000000000000000000"
+      },
+      {
+        "id": 375,
+        "value": "Ereẓ ha-Qedoshah",
+        "order": "89.00000000000000000000"
+      },
+      {
+        "id": 376,
+        "value": "Hodu",
+        "order": "90.00000000000000000000"
+      }
+    ]
   },
   "240": {
     "id": 240,
     "order": "211.00000000000000000000",
-    "title": "Rahab (Josua)",
-    "text": "שאילו מן קמאי רב יהודאי גאון רחב משבעה גויים היתה ? ואמר: אין. ואמרו\nקמיה, האמרינן: הדר אמר רבא לאו מילתא היא דאמרי בגיותן לית להו חתנות כי מגיירי\nאית להו חתנות וכו' יהושע היכי נסבה ? ואמר: הני מילי לאחר שנכנסו ישראל לארץ,\nרחב משנכנסו מרגלים דיהושע נתגיירה, ועדיין לא נכנסו ישראל לארץ.\n[נוסחה אחרת] : שבעה גוים דאשלימו מן קמי כיבוש הארץ שרי להו למיעל בקהל.\nדכי אסר רחמנא שבעה גויים דאיתנהו בארץ ישראל אבל דשרו בחוץ לארץ לא אסר\nרחמנא... ואף על גב דמיגיירי קיימי בלא תתחתן בם... ואי קשיא לך רחב הזוגה\nדאיגיירא ונסבה יהושע ? רוסתיקיאתא הות ולא משבעה גוים הות.",
+    "title": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
+    "text": "שאילו מן קמאי רב יהודאי גאון רחב משבעה גויים היתה ? ואמר: אין. ואמרו  \nקמיה, האמרינן: הדר אמר רבא לאו מילתא היא דאמרי בגיותן לית להו חתנות כי מגיירי  \nאית להו חתנות וכו' יהושע היכי נסבה ? ואמר: הני מילי לאחר שנכנסו ישראל לארץ,  \nרחב משנכנסו מרגלים דיהושע נתגיירה, ועדיין לא נכנסו ישראל לארץ.  \n\\[נוסחה אחרת\\] : שבעה גוים דאשלימו מן קמי כיבוש הארץ שרי להו למיעל בקהל.  \nדכי אסר רחמנא שבעה גויים דאיתנהו בארץ ישראל אבל דשרו בחוץ לארץ לא אסר  \nרחמנא... ואף על גב דמיגיירי קיימי בלא תתחתן בם... ואי קשיא לך רחב הזוגה  \nדאיגיירא ונסבה יהושע ? רוסתיקיאתא הות ולא משבעה גוים הות.",
     "loi_id": "loi_passage__240",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 458,
+        "value": "bYevamot 76a",
+        "order": "241.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 423,
+        "value": "Geonic responsum on Rahab and the seven nations",
+        "order": "134.00000000000000000000"
+      }
+    ],
+    "german_translation": "Es fragten die Früheren vor Rav Jehudai Gaon: War Raḥav von den sieben Völkern? Und er sagte: Nein. Und sie sagten vor ihm: Sagen wir denn nicht — Rava sagte wiederum: Das ist keine Sache, was sie sagen, dass sie in ihrem Heidentum keine Eheverbindung haben und, wenn sie übertreten, eine Eheverbindung haben usw. (bJevamot 76a) —, wie hat Jehoschuaʿ sie dann geheiratet? Und er sagte: Dies gilt, nachdem Israel ins Land gekommen war; Raḥav aber trat über, als die Kundschafter Jehoschuaʿs gekommen waren, und Israel war noch nicht ins Land gekommen.\n\n[Andere Fassung:] Die sieben Völker, die sich vor der Eroberung des Landes ergeben haben — es ist ihnen erlaubt, in die Gemeinde zu kommen. Denn als der Barmherzige die sieben Völker verbot, [waren es] die, welche in Ereẓ Israel sind; aber die, welche außerhalb des Landes [wohnen], hat der Barmherzige nicht verboten … Und obgleich sie übertreten, stehen sie unter „du sollst dich nicht mit ihnen verschwägern“ (Dtn 7,3) … Und wenn dir Raḥav schwerfällt, die übertrat und die Jehoschuaʿ heiratete: Eine rustiqaita war sie und nicht von den sieben Völkern.",
+    "page": "Lyck, no. 45 (p. 34)",
+    "keywords": [
+      {
+        "id": 569,
+        "value": "seven nations",
+        "order": "322.00000000000000000000"
+      },
+      {
+        "id": 570,
+        "value": "Rahab",
+        "order": "323.00000000000000000000"
+      },
+      {
+        "id": 571,
+        "value": "intermarriage",
+        "order": "324.00000000000000000000"
+      },
+      {
+        "id": 572,
+        "value": "conversion",
+        "order": "325.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 42,
+        "value": "Ḥuẓ la-Areẓ",
+        "order": "10.00000000000000000000"
+      },
+      {
+        "id": 44,
+        "value": "Ha-Areẓ",
+        "order": "12.00000000000000000000"
+      }
+    ]
   },
   "241": {
     "id": 241,
     "order": "212.00000000000000000000",
-    "title": "Titus",
+    "title": "Titus Was Not Yet King: A Chronological Difficulty from Seder Olam",
     "text": "והיכין? האי טיטוס וקא איכא במשנה גופה בפולמוס האחרון ובתר טיטוס ליכא\n[פולמוס] והאי טיטוס מלכא מן מלכי יוונים הוא דבתר אספסיאנוס הוה כמו שלמדונו\nרבינו בסוף סדר עולם רבה, מפולמוס של אסוירוס ועד פולמוס של אספסינוס כ' שנה,\nומפולמוס של אספסינוס ועד פולמוס של טיטוס נ\"ב שנה ומן פולמוס של [טיטוס עד|\nמלחמת בן כוזיבא י\"ו ,וטיטוס בזמנא דפולמוס לאו מלכא הוה ושמועה, דאספסינוס\nמלכא הוה כדמפרש בגמרא דהנזקין.",
     "loi_id": "loi_passage__241",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 462,
+        "value": "mSoṭah 9:14",
+        "order": "245.00000000000000000000"
+      },
+      {
+        "id": 463,
+        "value": "Seder Olam Rabbah 30",
+        "order": "246.00000000000000000000"
+      },
+      {
+        "id": 464,
+        "value": "bGiṭṭin 56a–b",
+        "order": "247.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
+    "work": [
+      {
+        "id": 425,
+        "value": "Geonic fragment on the chronology of the wars",
+        "order": "136.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und wie? Dieser Titus — und es steht doch in der Mischna selbst „im letzten Krieg“ (mSoṭah 9,14), und nach Titus gibt es keinen [Krieg]. Und dieser Titus war ein König von den Königen der Griechen, der nach Aspasianus war, wie uns unsere Lehrer am Ende des Seder ʿOlam Rabbah gelehrt haben: Vom Krieg des Asverus bis zum Krieg des Aspasianus zwanzig Jahre, und vom Krieg des Aspasianus bis zum Krieg des Titus zweiundfünfzig Jahre, und vom Krieg des [Titus bis zum] Krieg des Ben Koziva sechzehn. Und Titus war zur Zeit des Krieges kein König, und die Überlieferung ist, dass Aspasianus König war, wie in der Gemara von ha-Nizzaqin ausgeführt ist (bGiṭṭin 56a–b).",
+    "page": "pp. 248–249",
+    "keywords": [
+      {
+        "id": 575,
+        "value": "Titus",
+        "order": "328.00000000000000000000"
+      },
+      {
+        "id": 576,
+        "value": "Vespasian",
+        "order": "329.00000000000000000000"
+      },
+      {
+        "id": 577,
+        "value": "chronology",
+        "order": "330.00000000000000000000"
+      }
+    ],
     "spatial_coding": [],
     "diaspora_type_cohen": [],
     "designations": []
@@ -14411,110 +14681,558 @@
   "242": {
     "id": 242,
     "order": "213.00000000000000000000",
-    "title": "Tafrum Eretz Israel",
+    "title": "We Do Not Know Who Made the Targum of the Land of Israel",
     "text": "וששאלתם תרגום ארץ ישראל משום מאן איתמר. .. אין אנו יודעים תרגום ארץ\nישראל מי אמרו ואף אין אנו יודעים אותו גופו ולא שמענו ממנו אלא מעט. ואם מסורת\nבידם כי מימות חכמים הראשונים היה נאמר בציבור כמו ר' אמי [ור' אסי] ור' אלעאי ור'\nאבון ור' אבא ור' יצחק נפחא, או אפילו בימי ר' אבא ור' חנינא האחרונים שהיו בימי רב\nאשי א, גם הוא כתרגומא חשוב, שאילולי כן לא היה נאמר בפני איתני עולם כאלה.\nותרגום של ארץ ישראל שיש בו תוספת הגדות, זה הוסיפו חזנין שלהן מחמתן.\nואמרו, שמותר לאמרו בבית הכנסת, מפני שפירוש הוא.",
     "loi_id": "loi_passage__242",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 426,
+        "value": "Geonic responsum on the Targum of the Land of Israel",
+        "order": "137.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und was ihr gefragt habt: Der Targum von Ereẓ Israel — in wessen Namen ist er gesagt? … Wir wissen nicht, wer den Targum von Ereẓ Israel gesagt hat, und wir kennen auch ihn selbst nicht, und wir haben von ihm nur wenig gehört. Und wenn Überlieferung in ihrer Hand ist, dass er seit den Tagen der frühen Weisen in der Gemeinde gesagt wurde — wie R. Ammi [und R. Assi] und R. Ilaʿi und R. Avun und R. Abba und R. Jiẓḥaq Nappaḥa —, oder auch in den Tagen des R. Abba und des R. Ḥanina, der Späteren, die in den Tagen des Rav Aschi waren, dann ist auch er wie ein gewichtiger Targum; denn sonst wäre er nicht vor solchen Starken der Welt gesagt worden (vgl. Mi 6,2).\n\nUnd der Targum von Ereẓ Israel, in dem Zusätze von Aggadot sind — die haben ihre Vorbeter (ḥazzanim) von sich aus hinzugefügt. Und sie sagten, dass es erlaubt sei, ihn in der Synagoge zu sagen, weil er Auslegung ist.",
+    "page": "no. 248",
+    "keywords": [
+      {
+        "id": 578,
+        "value": "Targum of the Land of Israel",
+        "order": "331.00000000000000000000"
+      },
+      {
+        "id": 579,
+        "value": "public recitation",
+        "order": "332.00000000000000000000"
+      },
+      {
+        "id": 580,
+        "value": "aggadic additions",
+        "order": "333.00000000000000000000"
+      },
+      {
+        "id": 581,
+        "value": "authority by audience",
+        "order": "334.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   },
   "243": {
     "id": 243,
     "order": "214.00000000000000000000",
-    "title": "Sherira Gaon",
+    "title": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
     "text": "מה ששאל מרגא ורבנא יעקב בי רבי נסים בי רבי יאשיהו מלפני אדוננו גאוננו...\nשרירא ראש הישיבה של גולה בשם הקהל הקדוש קהל קירואן וציוה וכתבו לו תשובותיהם\nבשנת [אלף] רצ\"ט.\nוששאלתם כיצד נכתבה המשנה... וכן התלמוד... תשובה... כמה דהוה בית\nהמקדש קיים כל חד וחד מן רבוואתה הוה מגמר להו לתלמידיה טעמי דאורייתא ודמשנה\nודתלמוד במילי דמחבר להון בשעתיה ומידע להון... והוה נפיש חכמה ולא הוה צריכין\nלטרחי. וההיא פלוגתא דסמיכא בלחוד דהות ביניהון. וכד אתוא שמאי והלל נמי בתלת\nמילי לחוד הוא דאיפליגו... וכיון דחרב בית המקדש ואזלו לביתר וחרבה נמי ביתר\nואיפליגו רבנן לכל צד... לא שימשו כל צרכן ונפישו מחלוקות...\nוהלל הזקן עלה מבבל והיה נשיא בארץ ישראל\nודכתבתון כיצד נכתבה המשנה ונכתב התלמוד... והיכי אתפלגון תרתין\nמתיבתא... הוו יודעין דמעיקרא כד גלו ישראל בגלות יכניה... אייתינהו לגהרדעא.\nובנו יכניה מלך יהודה וסיעתו בי כנישתא ויסדוה באבנים ועפר שהביאו עמהם מבית\nהמקדש לקיים עליהם מה שנאמר: ,,כי רצו עבדיך את אבניה ואת עפרה יחוננו\". וקריוה\nלההוא בי כנישתא ,,בי כנישתא דשף ויתיב בנהרדעא\" כלומר, שנסע בית המקדש וישב\nכאן.\nוכיון שעלה עזרא [וזרובבל] מבבל והגולה עמהם ובנו בית המקדש והוו שם ראשי\nסנהדרין, כגון שמעון הצדיק ואנטיגנוס איש שוכו... ואעפ\"כ היו מרביצין תורה הכא\nוהוה להו ראשי גליות מבית דוד. אבל ריש מתיבתא וסנהדרין לא הות בהון.",
     "loi_id": "loi_passage__243",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 465,
+        "value": "Psalms 102:15",
+        "order": "248.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "bMegillah 29a",
+        "order": "249.00000000000000000000"
+      },
+      {
+        "id": 467,
+        "value": "bRosh ha-Shanah 24b",
+        "order": "250.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 263,
+        "value": "Iggeret Rav Sherira Gaon",
+        "order": "38.00000000000000000000"
+      }
+    ],
+    "german_translation": "Was Mar und Rabbana Jaʿaqov, Sohn des R. Nissim, Sohnes des R. Joschijahu, vor unserem Herrn, unserem Gaon … Scherira, dem Haupt der Jeschiwa der Golah, gefragt hat im Namen der heiligen Gemeinde, der Gemeinde von Qairawan, und [wozu] er befahl, und man schrieb ihnen ihre Antworten im Jahre [tausend] 299 [der seleukidischen Zählung = 987].\n\nUnd was ihr gefragt habt, wie die Mischna geschrieben wurde … und ebenso der Talmud … Antwort: … Solange das Heiligtum bestand, lehrte ein jeder der Lehrer seine Schüler die Begründungen der Tora und der Mischna und des Talmuds mit Worten, die er ihm zur Stunde zusammenfügte, und machte sie ihnen kund … Und die Weisheit war reichlich, und sie brauchten sich nicht zu mühen. Und jener Streit allein war es, der zwischen ihnen bestand. Und als Schammai und Hillel kamen, stritten sie auch nur in drei Dingen …\n\nUnd als das Heiligtum zerstört wurde und sie nach Beitar gingen und auch Beitar zerstört wurde und die Rabbanan sich nach allen Seiten zerstreuten … dienten sie [ihren Lehrern] nicht nach Bedarf, und die Streitigkeiten mehrten sich …\n\nUnd Hillel der Alte zog aus Bavel hinauf und war Nasi in Ereẓ Israel.\n\nUnd was ihr geschrieben habt, wie die Mischna geschrieben wurde und der Talmud geschrieben wurde … und wie die zwei Lehrhäuser sich geschieden haben: Wisset, dass ursprünglich, als Israel in die Verbannung Jekhonjas ging …, man sie nach Nehardeʿa brachte. Und Jekhonja, der König von Jehuda, und sein Gefolge bauten eine Synagoge und gründeten sie mit Steinen und Erde, die sie mit sich aus dem Heiligtum gebracht hatten, um an sich zu erfüllen, was gesagt ist: „denn deine Knechte haben Wohlgefallen an ihren Steinen und erbarmen sich ihres Staubes“ (Ps 102,15). Und sie nannten jene Synagoge „die Synagoge, die fortzog und sich niederließ, in Nehardeʿa“ — das heißt: dass das Heiligtum fortzog und sich hier niederließ (vgl. bMegillah 29a).\n\nUnd als ʿEzra [und Zerubbavel] aus Bavel hinaufzogen und die Golah mit ihnen und sie das Heiligtum bauten und dort die Häupter des Sanhedrin waren, wie Schimʿon der Gerechte und Antigonos, der Mann aus Sokho … und gleichwohl verbreiteten sie Tora auch hier, und sie hatten Häupter der Golah aus dem Hause Davids. Aber ein Haupt der Jeschiwa und einen Sanhedrin hatten sie nicht.",
+    "page": "p. 45, no. 21",
+    "keywords": [
+      {
+        "id": 582,
+        "value": "Sherira's letter",
+        "order": "335.00000000000000000000"
+      },
+      {
+        "id": 583,
+        "value": "transmission of the Mishnah",
+        "order": "336.00000000000000000000"
+      },
+      {
+        "id": 584,
+        "value": "Nehardea",
+        "order": "337.00000000000000000000"
+      },
+      {
+        "id": 585,
+        "value": "stones of the Temple",
+        "order": "338.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 43,
+        "value": "Ha-Golah",
+        "order": "11.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      },
+      {
+        "id": 83,
+        "value": "Yehudah",
+        "order": "19.00000000000000000000"
+      },
+      {
+        "id": 377,
+        "value": "Qairawan",
+        "order": "91.00000000000000000000"
+      },
+      {
+        "id": 378,
+        "value": "Beitar",
+        "order": "92.00000000000000000000"
+      },
+      {
+        "id": 379,
+        "value": "Nehardeʿa",
+        "order": "93.00000000000000000000"
+      }
+    ]
   },
   "244": {
     "id": 244,
     "order": "215.00000000000000000000",
-    "title": "[historical] (untitled)",
+    "title": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
     "text": "ועד דאפטר רבי בריש גלותא הוו נהיגין ולא בראשי מתיבתא. ונשיאים, דאינון\nראשי סנהדרין, בארץ ישראל הוו, כדמפרש באבות עד הלל ושמאי.\nובתריה שמעון בנו, ובתריה רבן גמליאל הזקן בנו, ובתריה רבן שמעון בן גמליאל\nקמא, דאקטיל קמי חורבן הבית ורבי ישמעאל בן אלישע היה כהן גדול.\nואלין ארבעה דרי הוה בכלל הנהו מאה שני, דאמרינן ביציאות השבת: הלל\nושמעון, גמליאל ושמעון נהגו נשיאותן בפני הבית מאה שנה.\nובתר רבן שמעון בן גמליאל דאקטיל בהרוגי מלכות הוה רבן יוחנן בן זכאי. והוא\nהוה בעידן חורבן הבית, ואפקוהו ליות אספסינוס קיסר וביקש ממנו שושילתא דרבן גמליאל\nויבנה וחכמיה, וכד שקט רבן יוחנן בן זכאי ורבנן ביבגה תקינו להו עשר תקנות דתנן:\nמשחרב בית המקדש התקין רבן יוחנן בן זכאי.\nובתריה רבן גמליאל בנו של רבן שמעון בן גמליאל הזקן שנהרג עם עשרה הרוגי\nמלכות. ואותו רבן גמליאל היה נשיא ביבנה ור' יהושע אב בית דין וכיון דצעריה רבן\nגמליאל לרבי יהושע תלתא זימני עברוה ואוקמוהו לרבי אלעזר בן עזריה דהוה עשיר\nוהוה עשירי לעזרא הסופר. והדר פייסיה ואהדרוה לרבן גמליאל ולא עברוהו לרבי אלעזר\nבן עזריה. אלא רבן גמליאל תרתי שבתא ורבי אלעזר בן עזריא חדא שבתא, כדמפרש בגמרא\nדתפילת השחר .\nובתריה רבן שמעון בנו היה נשיא, ובתריה רבינו הקדוש בריה שהיה בצפורי ובית\nשערים.\nוביומי דרבי ובתריה, הנהו מתנייתא דבבלאי הוו מקריין: משנת רבי נתן בארץ\nישראל.\nובתר רבי הוו תנאי מן התם, כגון ר' נתן ור' שמעון ורבן גמליאל ברבי.\nוהוו נמי רבנן אחריני דאיתינון תנאי ואמוראי, כגון ר' חנינא ור' ינאי ורב דהוה\nתלמידיה דרבי וגמריה מרבי ור' חייא, דאמרינן בחולין: אמר ר' יוחנן נהירא כד הוינא\nיתבין שבע עשרה שורן אחורי דרב, ורב קמיה דרבי, והוו נפקין זקוקין דנור מפומיה דרבי\nלפומיה דרב ומפומיה דרב לפומיה דרבי ולא הוה ידענא מאי קאמרי.\nוביומי דרבי נחית רב לבבל בשנת תק\"ל שנה למלכות יון.\nוהוו נמי רבנן אחריני דהוו אמוראי בלחוד, כגון שמואל ור' שילא ורבה בר\nבר חנא ורב כהנא קמא ורב אסי. ובימיהם, בסופם, רב אדא בר אהבה ורבה בר אבוה\nזקננו ומן דבית נשיא הוה, דאנחנא נקיטנא בקבלה דמן בית נשיאה אנחנא ומזרעיה דרבה\nבר אבוה.\nובתר הכי ר' חנינא התם ור' ינאי ור' יוחנן ור' שמעון בן לקיש ור' יהושע בן\nלוי ורי אלעזר דהוה שמעיהון ושמעא דרב ושמואל בבבל,  ואפילו הכי חכמה בבבל הוה\nנפישא טפי.\nוהוה הכא ר' שילא בי רבנן... וכד נח נפשיה דר' שילא הוו רב ושמואל הכא...\nשבקיה רב לשמואל בנהרדעא דהוא דוכתיה והוא מקום תורה ואתרחק לדוכתא דלא הוה\nביה תורה, והוא סורא דהיא מתא מחסיא. והוו בבבל שני בתי דינין גדולים, חד\nבנהרדעא שהיה כבר, וחד בסורא דקבעיה רב.\nובתר דרלהון רב נחמו ורב יהודה ורב הונא ורב חסדא ורב ששת בבבל, ורבנן\nאחריני דהוו סלקין ונחתין, כגון עולא ור' חייא בר אבא ור' שמואל בר נחמני,\nורבנן דהתם דסליקו מהכא, ר' אמי ור' אסי.\nובתר שמואל מלך רב הונא... וביומיה דרב הונא שכיב ר' יוחנן בארץ ישראל\nואמרינן דתמנין שנין מלך ר' יוחנן בארץ ישראל בתר ר' חנינא דהוה בתר ר' אפס דהוה\nבתר רבינו הקדוש, כדמפרש בפרק הנושא, ובשנת תק\"ץ  אפטר ר' יוחנן ור' אלעזר\nבשתא חדא ומלך ר' אמי .\nושכיב רב הונא בשנת תר\"ח ואסקוהו לארונו לארץ ישראל כי היכי דמפרש באלו\nמגלחין במועד.\nובתר הכי רבה ורב יוסף בבבל, ורבנן דהוו סלקין ונחתין כגון ר' אבא דהוא יתר\nראשונים ור' יצחק נפחא ור' זירא ור' ירמיה ור' אבהו ור' חנינא בר פפי.\nובתר הכי אביי ורבא, ונפיש שמדא בארץ ישראל ואימעיטא הוראה תמן טובא\nונחית מאן דהוה תמן מן בבלאי כגון רבין ורב דימי וכולהו נחותי דנחיתו להכא.\n[אחר שמונה הגאון סדר הדורות של גאוני בבל] ובתריה מלך מר רב נטרוי\nכהנא בן מר רב אמונה, ומן בגדד הוה. .. וביומייה סליק רב אחא משבחא לארץ ישראל,\nדמר רב נטרוי שמעיה הוה וכד .אדברינהו נשיאה עלוהי סליק להתם.",
     "loi_id": "loi_passage__244",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 468,
+        "value": "mAvot 1",
+        "order": "251.00000000000000000000"
+      },
+      {
+        "id": 469,
+        "value": "mRosh ha-Shanah 4:1–4",
+        "order": "252.00000000000000000000"
+      },
+      {
+        "id": 470,
+        "value": "bShabbat 15a",
+        "order": "253.00000000000000000000"
+      },
+      {
+        "id": 471,
+        "value": "bBerakhot 27b–28a",
+        "order": "254.00000000000000000000"
+      },
+      {
+        "id": 472,
+        "value": "bḤullin 137b",
+        "order": "255.00000000000000000000"
+      },
+      {
+        "id": 473,
+        "value": "bMoʿed Qaṭan 25a",
+        "order": "256.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 263,
+        "value": "Iggeret Rav Sherira Gaon",
+        "order": "38.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und bis Rabbi verschied, hielten sie es mit dem Exilarchen (Rosch Galuta) und nicht mit den Häuptern der Lehrhäuser. Und die Nesi'im, das sind die Häupter des Sanhedrin, waren in Ereẓ Israel, wie in Avot ausgeführt ist, bis Hillel und Schammai (mAvot 1).\n\nUnd nach ihm Schimʿon, sein Sohn, und nach ihm Rabban Gamliel der Alte, sein Sohn, und nach ihm Rabban Schimʿon ben Gamliel der Erste, der vor der Zerstörung des Hauses getötet wurde; und R. Jischmaʿel ben Elischaʿ war Hoherpriester.\n\nUnd diese vier Geschlechter waren in jenen hundert Jahren einbegriffen, von denen wir in Jeẓi'ot ha-Schabbat sagen (bSchabbat 15a): Hillel und Schimʿon, Gamliel und Schimʿon übten ihr Nasi-Amt vor dem Hause hundert Jahre aus.\n\nUnd nach Rabban Schimʿon ben Gamliel, der unter den von der Herrschaft Getöteten getötet wurde, war Rabban Joḥanan ben Zakkai. Und er war zur Zeit der Zerstörung des Hauses, und man brachte ihn hinaus zu Aspasianus Caesar, und er erbat von ihm die Kette Rabban Gamliels und Javne und seine Weisen (vgl. bGiṭṭin 56b). Und als Rabban Joḥanan ben Zakkai und die Rabbanan in Javne zur Ruhe kamen, richteten sie ihnen zehn Einrichtungen ein, wie wir lehren (mRosch ha-Schana 4,1): Seit das Heiligtum zerstört wurde, richtete Rabban Joḥanan ben Zakkai ein …\n\nUnd nach ihm Rabban Gamliel, der Sohn Rabban Schimʿon ben Gamliels des Alten, der mit den zehn von der Herrschaft Getöteten getötet wurde. Und jener Rabban Gamliel war Nasi in Javne, und R. Jehoschuaʿ Av Beit Din. Und als Rabban Gamliel den R. Jehoschuaʿ dreimal kränkte, setzten sie ihn ab und stellten R. Elʿazar ben ʿAzarja auf, der reich war und der Zehnte von ʿEzra dem Schreiber. Und danach besänftigte er ihn, und sie setzten Rabban Gamliel wieder ein und setzten R. Elʿazar ben ʿAzarja nicht ab; sondern Rabban Gamliel zwei Wochen und R. Elʿazar ben ʿAzarja eine Woche, wie in der Gemara von Tefillat ha-Schaḥar ausgeführt ist (bBerakhot 27b–28a).\n\nUnd nach ihm war Rabban Schimʿon, sein Sohn, Nasi, und nach ihm unser heiliger Lehrer, sein Sohn, der in Ẓippori und Beit Scheʿarim war.\n\nUnd in den Tagen Rabbis und nach ihm wurden jene Baraitot der Babylonier genannt: die Mischna des R. Natan in Ereẓ Israel.\n\nUnd nach Rabbi waren dort Tannaiten, wie R. Natan und R. Schimʿon und Rabban Gamliel be-Rabbi. Und es waren auch andere Rabbanan, die Tannaiten und Amoräer sind, wie R. Ḥanina und R. Jannai und Rav, der Rabbis Schüler war und von Rabbi lernte, und R. Ḥijja — wie wir in Ḥullin sagen (bḤullin 137b): Es sagte R. Joḥanan: Mir ist es noch hell, wie ich siebzehn Reihen hinter Rav saß und Rav vor Rabbi, und es gingen Feuerfunken aus dem Munde Rabbis in den Mund Ravs und aus dem Munde Ravs in den Mund Rabbis, und ich wusste nicht, was sie sagten.\n\nUnd in den Tagen Rabbis zog Rav hinab nach Bavel, im Jahre 530 der griechischen Herrschaft [= 219 n. Chr.].\n\nUnd es waren auch andere Rabbanan, die allein Amoräer waren, wie Schmuel und R. Schila und Rabba bar bar Ḥana und Rav Kahana der Erste und Rav Assi. Und in ihren Tagen, an ihrem Ende, Rav Adda bar Ahava und Rabba bar Avuha, unser Ahn, und er war vom Hause des Nasi; denn wir halten in der Überlieferung fest, dass wir vom Hause des Nasi sind und vom Samen Rabba bar Avuhas.\n\nUnd danach R. Ḥanina dort und R. Jannai und R. Joḥanan und R. Schimʿon ben Laqisch und R. Jehoschuaʿ ben Levi und R. Elʿazar, die ihre Lehrer hatten und die Lehre Ravs und Schmuels in Bavel; und gleichwohl war die Weisheit in Bavel reichlicher.\n\nUnd hier war R. Schila im Lehrhaus … Und als R. Schila verschied, waren Rav und Schmuel hier … Rav ließ Schmuel in Nehardeʿa, denn das war sein Ort und ein Ort der Tora, und entfernte sich an einen Ort, an dem keine Tora war, und das ist Sura, welches Mata Meḥasja ist. Und es waren in Bavel zwei große Gerichtshöfe, einer in Nehardeʿa, der schon bestand, und einer in Sura, den Rav festsetzte.\n\nUnd nach ihnen Rav Naḥman und Rav Jehuda und Rav Huna und Rav Ḥisda und Rav Scheschet in Bavel; und andere Rabbanan, die hinaufzogen und hinabzogen, wie ʿUlla und R. Ḥijja bar Abba und R. Schmuel bar Naḥmani; und Rabbanan von dort, die von hier hinaufgezogen waren: R. Ammi und R. Assi.\n\nUnd nach Schmuel herrschte Rav Huna … Und in seinen Tagen verschied R. Joḥanan in Ereẓ Israel; und wir sagen, dass achtzig Jahre R. Joḥanan in Ereẓ Israel herrschte, nach R. Ḥanina, der nach R. Afes war, der nach unserem heiligen Lehrer war, wie im Kapitel ha-Nose ausgeführt ist. Und im Jahre 590 [= 279 n. Chr.] verschieden R. Joḥanan und R. Elʿazar in einem Jahr, und R. Ammi herrschte.\n\nUnd Rav Huna verschied im Jahre 608 [= 297 n. Chr.], und man brachte seinen Sarg hinauf nach Ereẓ Israel, wie in Ellu Megallḥin im Moʿed ausgeführt ist (bMoʿed Qaṭan 25a).\n\nUnd danach Rabba und Rav Josef in Bavel; und Rabbanan, die hinaufzogen und hinabzogen, wie R. Abba, der einer der Früheren ist, und R. Jiẓḥaq Nappaḥa und R. Zeira und R. Jirmeja und R. Abbahu und R. Ḥanina bar Pappi.\n\nUnd danach Abbaje und Rava. Und die Verfolgung (schemad) in Ereẓ Israel nahm überhand, und die Lehrentscheidung (hora'ah) wurde dort sehr gering, und es zog hinab, wer von den Babyloniern dort war, wie Ravin und Rav Dimi und alle Neḥotei, die hierher hinabzogen.\n\n[Nachdem der Gaon die Abfolge der Geschlechter der Geonim Bavels aufgezählt hat:] Und nach ihm herrschte Mar Rav Naṭronai Kahana, Sohn des Mar Rav Emuna, und er war aus Bagdad … Und in seinen Tagen zog Rav Aḥa aus Schabḥa nach Ereẓ Israel hinauf, denn er war ein Schüler des Mar Rav Naṭronai; und als der Nasi ihn verfolgte, zog er dorthin hinauf.",
+    "page": "p. 45 ff.",
+    "keywords": [
+      {
+        "id": 586,
+        "value": "Iggeret Rav Sherira",
+        "order": "339.00000000000000000000"
+      },
+      {
+        "id": 587,
+        "value": "chain of transmission",
+        "order": "340.00000000000000000000"
+      },
+      {
+        "id": 588,
+        "value": "Yavneh",
+        "order": "341.00000000000000000000"
+      },
+      {
+        "id": 589,
+        "value": "Sura and Nehardea",
+        "order": "342.00000000000000000000"
+      },
+      {
+        "id": 590,
+        "value": "decline of hora'ah",
+        "order": "343.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      },
+      {
+        "id": 380,
+        "value": "Ṣippori",
+        "order": "94.00000000000000000000"
+      },
+      {
+        "id": 381,
+        "value": "Beit Sheʿarim",
+        "order": "95.00000000000000000000"
+      },
+      {
+        "id": 382,
+        "value": "Yavneh",
+        "order": "96.00000000000000000000"
+      },
+      {
+        "id": 383,
+        "value": "Sura",
+        "order": "97.00000000000000000000"
+      },
+      {
+        "id": 384,
+        "value": "Mata Meḥasya",
+        "order": "98.00000000000000000000"
+      },
+      {
+        "id": 385,
+        "value": "Bagdad",
+        "order": "99.00000000000000000000"
+      }
+    ]
   },
   "245": {
     "id": 245,
     "order": "216.00000000000000000000",
-    "title": "Zweiter Brief an Sherira Gaon",
+    "title": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
     "text": "וששאלתם אית בפירושי דגבן כל רב מבבל וכל רבי מארץ ישראל... ודאי\nכמו ששמעת. כי רבי מחכמי ארץ ישראל הסמוכין שם בסנהדרין שלהן, דאמרינן לענין\nסמיכת זקנים: דסמכין ליה וקרו לה רבי ויהבין ליה רשות למידין דיני קנסות. ורב\nמחכמי בבל הסמוכין בישיבות שלהן.\nוהדורות הראשונים שהיו גדולים מאוד לא היו צריכים לרברבם, לא ברבן ולא\nברבי ולא ברב, לא לחכמי בבל ולא לחכמי ארץ ישראל; שהרי ,הלל עלה מבבל\" ולא\nנאמרה רבנות בשמו.. . ,לא עלה עזרא מבבל\" ואין מרברבין אותן עם הזכרת שמותיהן,\nולא שמענו כי התחילה זו אלא בנשיאים מרבן גמליאל הזקן ורבן שמעון בנו שנהרג\nבחורבן בית שני ורבן יוחנן בן זכאי כולן נשיאים. ואף רבי התחיל מסמוכים מאותה\nשעה... וסדור בפי הכל : גדול מרב -- רבי. גדול מרבי -- רבן. גדול מרבן -- שמו.\nנוסחה אחרת לפיכך ראשי החכמים נקראו ,,רבי\" בארץ ישראל אבל ראשי חכמי\nבבל נקראו ,,רב\", לפי שאמרו: כל רב מבבל וכל רבי מארץ ישראל . וראשי גליות\nנקראו ,,רבנא\" -- הם המתיחסים מאבותם עד דוד המלך, מלך ישראל.",
     "loi_id": "loi_passage__245",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 474,
+        "value": "bSanhedrin 13b–14a",
+        "order": "257.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 263,
+        "value": "Iggeret Rav Sherira Gaon",
+        "order": "38.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und was ihr gefragt habt: Steht in unseren Erklärungen, dass jeder „Rav“ aus Bavel und jeder „Rabbi“ aus Ereẓ Israel ist? … Gewiss, wie du gehört hast. Denn „Rabbi“ [bezeichnet einen] von den Weisen von Ereẓ Israel, den dort Ordinierten in ihrem Sanhedrin, wie wir zur Sache der Ordination der Ältesten sagen: dass sie ihn ordinieren und ihn „Rabbi“ nennen und ihm die Vollmacht geben, Strafgeldsachen (dinei qenasot) zu richten. Und „Rav“ [bezeichnet einen] von den Weisen Bavels, den in ihren Jeschiwot Ordinierten.\n\nUnd die ersten Geschlechter, die sehr groß waren, brauchten es nicht, sie mit Titeln zu erheben: nicht mit „Rabban“ und nicht mit „Rabbi“ und nicht mit „Rav“, weder bei den Weisen Bavels noch bei den Weisen von Ereẓ Israel. Denn „Hillel zog hinauf aus Bavel“, und keine Rabbinenwürde ist bei seinem Namen genannt … „ʿEzra zog hinauf aus Bavel“, und man erhebt sie nicht mit der Nennung ihrer Namen. Und wir haben nicht gehört, dass dies begonnen hätte außer bei den Nesi'im, von Rabban Gamliel dem Alten und Rabban Schimʿon, seinem Sohn, der bei der Zerstörung des Zweiten Hauses getötet wurde, und Rabban Joḥanan ben Zakkai — alle Nesi'im. Und auch „Rabbi“ begann von den Ordinierten jener Stunde an … Und geordnet im Munde aller: Größer als Rav — Rabbi. Größer als Rabbi — Rabban. Größer als Rabban — sein Name.\n\n[Andere Fassung:] Darum wurden die Häupter der Weisen in Ereẓ Israel „Rabbi“ genannt, aber die Häupter der Weisen Bavels wurden „Rav“ genannt, weil sie sagten: Jeder Rav aus Bavel und jeder Rabbi aus Ereẓ Israel. Und die Häupter der Golah wurden „Rabbana“ genannt — sie, die sich von ihren Vätern her bis zu David dem König herleiten, dem König Israels.",
+    "page": "p. 125",
+    "keywords": [
+      {
+        "id": 591,
+        "value": "titles",
+        "order": "344.00000000000000000000"
+      },
+      {
+        "id": 592,
+        "value": "semikha",
+        "order": "345.00000000000000000000"
+      },
+      {
+        "id": 593,
+        "value": "dinei qenasot",
+        "order": "346.00000000000000000000"
+      },
+      {
+        "id": 594,
+        "value": "Rabbi and Rav",
+        "order": "347.00000000000000000000"
+      },
+      {
+        "id": 595,
+        "value": "exilarchs",
+        "order": "348.00000000000000000000"
+      },
+      {
+        "id": 596,
+        "value": "Nesi'im",
+        "order": "349.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      }
+    ]
   },
   "246": {
     "id": 246,
     "order": "217.00000000000000000000",
-    "title": "Antwort Rav Scherira Gaon",
+    "title": "Our Talmud Decides: Rabbi's Descent from the House of David",
     "text": "וששאלתם .. . רבי מבנימין הוא ולאו מבית דוד?... דע כי דברים אלו... ישנם\nבתלמוד ארץ ישראל במסכת דכתובות בפרקא דהנושא. ובמקום אחר מתלמודם בסוף\nפרק שבתעניות יש כך: אמר ר' לוי מגילת יוחסין מצאו בירושלים כתוב בה: הלל מן\nדדוד... וכך דומה כי חלוקה היא בתלמוד שלהן. יש מהן אומרין מדוד הוא ויש מהן אומרין\nמבנימין הוא, ותלמוד שלנו שעליו אנו סומכין ועליו כל ישראל סמוכין מכריע כי מבית\nדוד הוא. דאמרינן בכתובות... אשכחו רבי אתי משפטיה בן אביטל ר' חייא קא אתי\nמשמעא אחי דוד. ובדיני ממונות אנו אומרים: תניא, לא יסור שבט מיהודה -- אלו\nראשי גליות שבבבל, ומחוקק מבין רגליו -- אלו בני בניו של הלל.",
     "loi_id": "loi_passage__246",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 475,
+        "value": "yKetubbot 12",
+        "order": "258.00000000000000000000"
+      },
+      {
+        "id": 476,
+        "value": "yTaʿanit 4:2",
+        "order": "259.00000000000000000000"
+      },
+      {
+        "id": 477,
+        "value": "bKetubbot 62b",
+        "order": "260.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "Genesis 49:10",
+        "order": "261.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 263,
+        "value": "Iggeret Rav Sherira Gaon",
+        "order": "38.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und was ihr gefragt habt … Ist Rabbi von Binjamin und nicht vom Hause Davids? … Wisse, dass diese Dinge … im Talmud von Ereẓ Israel sind, im Traktat Ketubbot, im Kapitel ha-Nose. Und an anderer Stelle ihres Talmuds, am Ende des Kapitels in Taʿaniot, steht so: Es sagte R. Levi: Eine Geschlechterrolle fanden sie in Jerusalem, darin war geschrieben: Hillel ist von David … Und so scheint es, dass eine Teilung in ihrem Talmud ist: Es gibt unter ihnen solche, die sagen, er sei von David, und es gibt unter ihnen solche, die sagen, er sei von Binjamin.\n\nUnd unser Talmud, auf den wir uns stützen und auf den ganz Israel sich stützt, entscheidet, dass er vom Hause Davids ist. Denn wir sagen in Ketubbot … Man fand bei Rabbi, dass er von Schefatja ben Avital kommt; R. Ḥijja kommt von Schimʿa, dem Bruder Davids (bKetubbot 62b).\n\nUnd in Geldsachen sagen wir: Es ist gelehrt: „Nicht weicht das Zepter von Jehuda“ — das sind die Häupter der Golah in Bavel; „und der Gesetzgeberstab zwischen seinen Füßen“ — das sind die Söhne der Söhne Hillels (Gen 49,10; vgl. bSanhedrin 5a).",
+    "page": "p. XI",
+    "keywords": [
+      {
+        "id": 595,
+        "value": "exilarchs",
+        "order": "348.00000000000000000000"
+      },
+      {
+        "id": 597,
+        "value": "Bavli primacy",
+        "order": "350.00000000000000000000"
+      },
+      {
+        "id": 598,
+        "value": "Yerushalmi",
+        "order": "351.00000000000000000000"
+      },
+      {
+        "id": 599,
+        "value": "descent of the Nasi",
+        "order": "352.00000000000000000000"
+      },
+      {
+        "id": 600,
+        "value": "house of David",
+        "order": "353.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 43,
+        "value": "Ha-Golah",
+        "order": "11.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      },
+      {
+        "id": 83,
+        "value": "Yehudah",
+        "order": "19.00000000000000000000"
+      }
+    ]
   },
   "247": {
     "id": 247,
     "order": "218.00000000000000000000",
-    "title": "Rav Saadya Gaon",
+    "title": "A Question Saadia Put from the Land of Israel before He Came to Babylonia",
     "text": "דבר זה... היתה אחת השאלות אשר שאל רב סעדיה גאון עודנו בארץ\nישראל טרם בא בבלה את אדונינו מר רב יהודה גאון זקנינו זכר שניהם לברכה.",
     "loi_id": "loi_passage__247",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 427,
+        "value": "Geonic notice on Saadia's correspondence from the Land",
+        "order": "138.00000000000000000000"
+      }
+    ],
+    "german_translation": "Diese Sache … war eine der Fragen, die Rav Seʿadja Gaon, als er noch in Ereẓ Israel war, bevor er nach Bavel kam, an unseren Herrn Mar Rav Jehuda Gaon, unseren Ahn, richtete; das Andenken beider sei zum Segen.",
+    "page": "no. 9",
+    "keywords": [
+      {
+        "id": 601,
+        "value": "Saadia Gaon",
+        "order": "354.00000000000000000000"
+      },
+      {
+        "id": 602,
+        "value": "correspondence",
+        "order": "355.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      }
+    ]
   },
   "248": {
     "id": 248,

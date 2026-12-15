@@ -710,6 +710,41 @@
         "id": 230,
         "value": "The Mesonai Who Came to Litigate over the Land of Israel",
         "order": "201.00000000000000000000"
+      },
+      {
+        "id": 237,
+        "value": "No Leisure to Measure between Cities: Hai Gaon on Why Solomon Instituted Eruv and Handwashing",
+        "order": "208.00000000000000000000"
+      },
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      },
+      {
+        "id": 240,
+        "value": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
+        "order": "211.00000000000000000000"
+      },
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      },
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      },
+      {
+        "id": 245,
+        "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
+        "order": "216.00000000000000000000"
+      },
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
       }
     ]
   },
@@ -1444,6 +1479,51 @@
         "id": 235,
         "value": "The Judith Narrative in the She'ilta for Hanukkah",
         "order": "206.00000000000000000000"
+      },
+      {
+        "id": 236,
+        "value": "Judith in the Camp and the Cruse of Oil: The Conclusion of the She'ilta",
+        "order": "207.00000000000000000000"
+      },
+      {
+        "id": 237,
+        "value": "No Leisure to Measure between Cities: Hai Gaon on Why Solomon Instituted Eruv and Handwashing",
+        "order": "208.00000000000000000000"
+      },
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      },
+      {
+        "id": 242,
+        "value": "We Do Not Know Who Made the Targum of the Land of Israel",
+        "order": "213.00000000000000000000"
+      },
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      },
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      },
+      {
+        "id": 245,
+        "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
+        "order": "216.00000000000000000000"
+      },
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
+      },
+      {
+        "id": 247,
+        "value": "A Question Saadia Put from the Land of Israel before He Came to Babylonia",
+        "order": "218.00000000000000000000"
       }
     ]
   },
@@ -1653,6 +1733,36 @@
         "id": 235,
         "value": "The Judith Narrative in the She'ilta for Hanukkah",
         "order": "206.00000000000000000000"
+      },
+      {
+        "id": 236,
+        "value": "Judith in the Camp and the Cruse of Oil: The Conclusion of the She'ilta",
+        "order": "207.00000000000000000000"
+      },
+      {
+        "id": 237,
+        "value": "No Leisure to Measure between Cities: Hai Gaon on Why Solomon Instituted Eruv and Handwashing",
+        "order": "208.00000000000000000000"
+      },
+      {
+        "id": 239,
+        "value": "A Service of Word and Not of Deed: Hai Gaon to al-Andalus on ʿAlenu outside the Land",
+        "order": "210.00000000000000000000"
+      },
+      {
+        "id": 243,
+        "value": "The Synagogue That Moved and Settled in Nehardea: The Opening of Sherira's Letter",
+        "order": "214.00000000000000000000"
+      },
+      {
+        "id": 244,
+        "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
+        "order": "215.00000000000000000000"
+      },
+      {
+        "id": 246,
+        "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
+        "order": "217.00000000000000000000"
       }
     ]
   }
