@@ -2953,5 +2953,131 @@
     "loi_id": "loi_biblref__478",
     "text_he": "לֹא־יָסוּר שֵׁבֶט מִיהוּדָה וּמְחֹקֵק מִבֵּין רַגְלָיו עַד כִּי־יָבֹא שִׁילֹה וְלוֹ יִקְּהַת עַמִּים",
     "designations": []
+  },
+  "479": {
+    "id": 479,
+    "order": "262.00000000000000000000",
+    "bible": "Numbers 11:26",
+    "text": "Two of the men, one named Eldad and the other Medad, had remained in camp; yet the spirit rested upon them—they were among those recorded, but they had not gone out to the Tent—and they spoke in ecstasy in the camp.",
+    "url": "https://www.sefaria.org/Numbers.11.26?lang=bi&aliyot=0&with=all&lang2=en",
+    "loi_id": "loi_biblref__479",
+    "text_he": "וַיִּשָּׁאֲרוּ שְׁנֵי־אֲנָשִׁים  בַּמַּחֲנֶה שֵׁם הָאֶחָד  אֶלְדָּד וְשֵׁם הַשֵּׁנִי מֵידָד וַתָּנַח עֲלֵהֶם הָרוּחַ וְהֵמָּה בַּכְּתֻבִים וְלֹא יָצְאוּ הָאֹהֱלָה וַיִּתְנַבְּאוּ בַּמַּחֲנֶה",
+    "designations": [
+      {
+        "id": 386,
+        "value": "Qivrei Eldad u-Medad",
+        "order": "100.00000000000000000000"
+      }
+    ]
+  },
+  "480": {
+    "id": 480,
+    "order": "263.00000000000000000000",
+    "bible": "Isaiah 2:3",
+    "text": "And the many peoples shall go and say:\n“Come,\nLet us go up to the Mount of  GOD,\nTo the House of the God of Jacob;\nThat we may be instructed in God’s ways,\nAnd that we may walk in God’s paths.”\nFor instruction shall come forth from Zion,\nThe word of  GOD from Jerusalem.",
+    "url": "https://www.sefaria.org/Isaiah.2.3?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__480",
+    "text_he": "וְהָלְכוּ עַמִּים רַבִּים וְאָמְרוּ לְכוּ  וְנַעֲלֶה אֶל־הַר־יְהֹוָה אֶל־בֵּית אֱלֹהֵי יַעֲקֹב וְיֹרֵנוּ מִדְּרָכָיו וְנֵלְכָה בְּאֹרְחֹתָיו כִּי מִצִּיּוֹן תֵּצֵא תוֹרָה וּדְבַר־יְהֹוָה מִירוּשָׁלָ͏ִם",
+    "designations": []
+  },
+  "481": {
+    "id": 481,
+    "order": "264.00000000000000000000",
+    "bible": "Isaiah 52:2",
+    "text": "Arise, shake off the dust,\nSit [on your throne], Jerusalem!\nLoose the bonds from your neck,\nO captive one, Fair Zion!",
+    "url": "https://www.sefaria.org/Isaiah.52.2?lang=bi",
+    "loi_id": "loi_biblref__481",
+    "text_he": "הִתְנַעֲרִי מֵעָפָר קוּמִי שְּׁבִי יְרוּשָׁלָ͏ִם (התפתחו) [הִתְפַּתְּחִי] מוֹסְרֵי צַוָּארֵךְ שְׁבִיָּה בַּת־צִיּוֹן",
+    "designations": []
+  },
+  "482": {
+    "id": 482,
+    "order": "265.00000000000000000000",
+    "bible": "Deuteronomy 19:14",
+    "text": "You shall not move your neighbor’s landmarks, set up by previous generations, in the property that will be allotted to you in the land that the ETERNAL your God is giving you to possess.",
+    "url": "https://www.sefaria.org/Deuteronomy.19.14?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__482",
+    "text_he": "לֹא תַסִּיג גְּבוּל רֵעֲךָ אֲשֶׁר גָּבְלוּ רִאשֹׁנִים בְּנַחֲלָתְךָ אֲשֶׁר תִּנְחַל בָּאָרֶץ אֲשֶׁר יְהֹוָה אֱלֹהֶיךָ נֹתֵן לְךָ לְרִשְׁתָּהּ",
+    "designations": []
+  },
+  "483": {
+    "id": 483,
+    "order": "266.00000000000000000000",
+    "bible": "Proverbs 22:28",
+    "text": "Do not remove the ancient boundary stone\nThat your ancestors set up.",
+    "url": "https://www.sefaria.org/Proverbs.22.28?lang=bi",
+    "loi_id": "loi_biblref__483",
+    "text_he": "אַל־תַּסֵּג גְּבוּל עוֹלָם אֲשֶׁר עָשׂוּ אֲבוֹתֶיךָ",
+    "designations": []
+  },
+  "484": {
+    "id": 484,
+    "order": "267.00000000000000000000",
+    "bible": "mMoʿed Qaṭan 1:7",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__484",
+    "text_he": "",
+    "designations": []
+  },
+  "485": {
+    "id": 485,
+    "order": "268.00000000000000000000",
+    "bible": "bKeritot 6a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__485",
+    "text_he": "",
+    "designations": []
+  },
+  "486": {
+    "id": 486,
+    "order": "269.00000000000000000000",
+    "bible": "mḤallah 1,1",
+    "text": "Five species [of grains] are subject to [the law of] hallah: wheat, barley, spelt, oats and rye. These are subject to hallah, and [dough made from different types of these grains] are accounted together one with another [as one quantity]. And their “new” [harvest] is prohibited prior to Pesah, and [they are subject] to [the prohibition of] reaping prior to the Omer. If they took root prior to the Omer, the omer permits them. If not, they are prohibited until the next Omer has come.",
+    "url": "https://www.sefaria.org/Mishnah_Challah.1.1?lang=bi",
+    "loi_id": "loi_biblref__486",
+    "text_he": "חֲמִשָּׁה דְּבָרִים חַיָּבִים בַּחַלָּה: הַחִטִּים, וְהַשְּׂעוֹרִים, וְהַכֻּסְּמִין, וְשִׁבֹּלֶת שׁוּעָל, וְהַשִּׁיפוֹן. הֲרֵי אֵלּוּ חַיָּבִין בַּחַלָּה, וּמִצְטָרְפִין זֶה עִם זֶה; וַאֲסוּרִין בֶּחָדָשׁ מִלִּפְנֵי הַפֶּסַח, וּמִלִּקְצוֹר מִלִּפְנֵי הָעֹמֶר. וְאִם הִשְׁרִישׁוּ קֹדֶם לָעֹמֶר — הָעֹמֶר מַתִּירָן; וְאִם לָאו — אֲסוּרִין עַד שֶׁיָּבֹא הָעֹמֶר הַבָּא.",
+    "designations": []
+  },
+  "487": {
+    "id": 487,
+    "order": "270.00000000000000000000",
+    "bible": "bPesaḥim 48b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__487",
+    "text_he": "",
+    "designations": []
+  },
+  "488": {
+    "id": 488,
+    "order": "271.00000000000000000000",
+    "bible": "Deuteronomy 6:9",
+    "text": "inscribe them on the doorposts of your house and on your gates.",
+    "url": "https://www.sefaria.org/Deuteronomy.6.9?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__488",
+    "text_he": "וּכְתַבְתָּם עַל־מְזֻזוֹת בֵּיתֶךָ וּבִשְׁעָרֶיךָ",
+    "designations": []
+  },
+  "489": {
+    "id": 489,
+    "order": "272.00000000000000000000",
+    "bible": "Leviticus 26:31",
+    "text": "I will lay your cities in ruin and make your sanctuaries desolate, and I will not savor your pleasing odors.",
+    "url": "https://www.sefaria.org/Leviticus.26.31?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__489",
+    "text_he": "וְנָתַתִּי אֶת־עָרֵיכֶם חׇרְבָּה וַהֲשִׁמּוֹתִי אֶת־מִקְדְּשֵׁיכֶם וְלֹא אָרִיחַ בְּרֵיחַ נִיחֹחֲכֶם",
+    "designations": []
+  },
+  "490": {
+    "id": 490,
+    "order": "273.00000000000000000000",
+    "bible": "bYoma 11a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__490",
+    "text_he": "",
+    "designations": []
   }
 }

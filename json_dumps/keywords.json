@@ -1174,6 +1174,11 @@
         "id": 165,
         "value": "Thirty Days outside the Land, Immediately within It",
         "order": "136.00000000000000000000"
+      },
+      {
+        "id": 258,
+        "value": "Ḥallah of the Land Is Rabbinic, Ḥallah outside It from the Torah",
+        "order": "229.00000000000000000000"
       }
     ]
   },
@@ -1293,6 +1298,16 @@
         "id": 91,
         "value": "Ḥallah but Not Terumah: What the Diaspora Keeps as Remembrance",
         "order": "62.00000000000000000000"
+      },
+      {
+        "id": 258,
+        "value": "Ḥallah of the Land Is Rabbinic, Ḥallah outside It from the Torah",
+        "order": "229.00000000000000000000"
+      },
+      {
+        "id": 259,
+        "value": "Lest the Law of Ḥallah Be Forgotten",
+        "order": "230.00000000000000000000"
       }
     ]
   },
@@ -1627,6 +1642,11 @@
         "id": 108,
         "value": "A Palestinian Ruling on the Kenas for Injury",
         "order": "79.00000000000000000000"
+      },
+      {
+        "id": 252,
+        "value": "A Reply of Joseph ha-Kohen he-Ḥaver on a Bill of Divorce",
+        "order": "223.00000000000000000000"
       }
     ]
   },
@@ -1937,6 +1957,11 @@
         "id": 118,
         "value": "A Release without a Torah Scroll: The Community of Tiberias",
         "order": "89.00000000000000000000"
+      },
+      {
+        "id": 437,
+        "value": "The Qista of Ṣippori and the Tamnita of Tiberias",
+        "order": "230.66666666666665719276"
       }
     ]
   },
@@ -3467,6 +3492,11 @@
         "id": 165,
         "value": "Thirty Days outside the Land, Immediately within It",
         "order": "136.00000000000000000000"
+      },
+      {
+        "id": 260,
+        "value": "What Is Holy Is Exempt: The Temple Mount, the Synagogue and the Mezuzah",
+        "order": "231.00000000000000000000"
       }
     ]
   },
@@ -6561,6 +6591,562 @@
         "id": 247,
         "value": "A Question Saadia Put from the Land of Israel before He Came to Babylonia",
         "order": "218.00000000000000000000"
+      }
+    ]
+  },
+  "603": {
+    "id": 603,
+    "order": "356.00000000000000000000",
+    "label": "qundresin",
+    "notes": "",
+    "loi_id": "loi_keyword__603",
+    "passages": [
+      {
+        "id": 248,
+        "value": "I, Hillel, Saw the Graves of Eldad and Medad",
+        "order": "219.00000000000000000000"
+      }
+    ]
+  },
+  "604": {
+    "id": 604,
+    "order": "357.00000000000000000000",
+    "label": "written transmission from the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__604",
+    "passages": [
+      {
+        "id": 248,
+        "value": "I, Hillel, Saw the Graves of Eldad and Medad",
+        "order": "219.00000000000000000000"
+      }
+    ]
+  },
+  "605": {
+    "id": 605,
+    "order": "358.00000000000000000000",
+    "label": "eyewitness report",
+    "notes": "",
+    "loi_id": "loi_keyword__605",
+    "passages": [
+      {
+        "id": 248,
+        "value": "I, Hillel, Saw the Graves of Eldad and Medad",
+        "order": "219.00000000000000000000"
+      }
+    ]
+  },
+  "606": {
+    "id": 606,
+    "order": "359.00000000000000000000",
+    "label": "graves of biblical figures",
+    "notes": "",
+    "loi_id": "loi_keyword__606",
+    "passages": [
+      {
+        "id": 248,
+        "value": "I, Hillel, Saw the Graves of Eldad and Medad",
+        "order": "219.00000000000000000000"
+      }
+    ]
+  },
+  "607": {
+    "id": 607,
+    "order": "360.00000000000000000000",
+    "label": "Eldad and Medad",
+    "notes": "",
+    "loi_id": "loi_keyword__607",
+    "passages": [
+      {
+        "id": 248,
+        "value": "I, Hillel, Saw the Graves of Eldad and Medad",
+        "order": "219.00000000000000000000"
+      }
+    ]
+  },
+  "608": {
+    "id": 608,
+    "order": "361.00000000000000000000",
+    "label": "Qairawan",
+    "notes": "",
+    "loi_id": "loi_keyword__608",
+    "passages": [
+      {
+        "id": 249,
+        "value": "From Whom Torah Goes Forth to All Israel: A Question from the Land to Qairawan",
+        "order": "220.00000000000000000000"
+      }
+    ]
+  },
+  "609": {
+    "id": 609,
+    "order": "362.00000000000000000000",
+    "label": "question from the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__609",
+    "passages": [
+      {
+        "id": 249,
+        "value": "From Whom Torah Goes Forth to All Israel: A Question from the Land to Qairawan",
+        "order": "220.00000000000000000000"
+      },
+      {
+        "id": 253,
+        "value": "The Ḥaverim of Jerusalem Ask about the Eleven Spices of the Incense",
+        "order": "224.00000000000000000000"
+      }
+    ]
+  },
+  "610": {
+    "id": 610,
+    "order": "363.00000000000000000000",
+    "label": "Ḥananel; Ḥushiel",
+    "notes": "",
+    "loi_id": "loi_keyword__610",
+    "passages": [
+      {
+        "id": 249,
+        "value": "From Whom Torah Goes Forth to All Israel: A Question from the Land to Qairawan",
+        "order": "220.00000000000000000000"
+      }
+    ]
+  },
+  "611": {
+    "id": 611,
+    "order": "364.00000000000000000000",
+    "label": "collection of responsa",
+    "notes": "",
+    "loi_id": "loi_keyword__611",
+    "passages": [
+      {
+        "id": 250,
+        "value": "Responsa Issued from the Heads of the Academies of Babylonia and of Jerusalem",
+        "order": "221.00000000000000000000"
+      }
+    ]
+  },
+  "612": {
+    "id": 612,
+    "order": "365.00000000000000000000",
+    "label": "heads of the academies",
+    "notes": "",
+    "loi_id": "loi_keyword__612",
+    "passages": [
+      {
+        "id": 250,
+        "value": "Responsa Issued from the Heads of the Academies of Babylonia and of Jerusalem",
+        "order": "221.00000000000000000000"
+      }
+    ]
+  },
+  "613": {
+    "id": 613,
+    "order": "366.00000000000000000000",
+    "label": "era of the destruction",
+    "notes": "",
+    "loi_id": "loi_keyword__613",
+    "passages": [
+      {
+        "id": 250,
+        "value": "Responsa Issued from the Heads of the Academies of Babylonia and of Jerusalem",
+        "order": "221.00000000000000000000"
+      }
+    ]
+  },
+  "614": {
+    "id": 614,
+    "order": "367.00000000000000000000",
+    "label": "ḥazaqah",
+    "notes": "",
+    "loi_id": "loi_keyword__614",
+    "passages": [
+      {
+        "id": 251,
+        "value": "Standing on Her Ḥazaqah in Her Holiness: Shelomo ben Yehudah to the Community of Tiberias",
+        "order": "222.00000000000000000000"
+      }
+    ]
+  },
+  "615": {
+    "id": 615,
+    "order": "368.00000000000000000000",
+    "label": "holiness of Tiberias",
+    "notes": "",
+    "loi_id": "loi_keyword__615",
+    "passages": [
+      {
+        "id": 251,
+        "value": "Standing on Her Ḥazaqah in Her Holiness: Shelomo ben Yehudah to the Community of Tiberias",
+        "order": "222.00000000000000000000"
+      }
+    ]
+  },
+  "616": {
+    "id": 616,
+    "order": "369.00000000000000000000",
+    "label": "Palestinian gaon",
+    "notes": "",
+    "loi_id": "loi_keyword__616",
+    "passages": [
+      {
+        "id": 251,
+        "value": "Standing on Her Ḥazaqah in Her Holiness: Shelomo ben Yehudah to the Community of Tiberias",
+        "order": "222.00000000000000000000"
+      }
+    ]
+  },
+  "617": {
+    "id": 617,
+    "order": "370.00000000000000000000",
+    "label": "eleven spices",
+    "notes": "",
+    "loi_id": "loi_keyword__617",
+    "passages": [
+      {
+        "id": 253,
+        "value": "The Ḥaverim of Jerusalem Ask about the Eleven Spices of the Incense",
+        "order": "224.00000000000000000000"
+      }
+    ]
+  },
+  "618": {
+    "id": 618,
+    "order": "371.00000000000000000000",
+    "label": "Ḥaverim of Jerusale",
+    "notes": "",
+    "loi_id": "loi_keyword__618",
+    "passages": [
+      {
+        "id": 253,
+        "value": "The Ḥaverim of Jerusalem Ask about the Eleven Spices of the Incense",
+        "order": "224.00000000000000000000"
+      }
+    ]
+  },
+  "619": {
+    "id": 619,
+    "order": "372.00000000000000000000",
+    "label": "Daniel ben Azarya",
+    "notes": "",
+    "loi_id": "loi_keyword__619",
+    "passages": [
+      {
+        "id": 254,
+        "value": "A Question from Egypt to Daniel ben Azarya, Gaon and Nasi of the Land of Israel",
+        "order": "225.00000000000000000000"
+      }
+    ]
+  },
+  "620": {
+    "id": 620,
+    "order": "373.00000000000000000000",
+    "label": "Nasi",
+    "notes": "",
+    "loi_id": "loi_keyword__620",
+    "passages": [
+      {
+        "id": 254,
+        "value": "A Question from Egypt to Daniel ben Azarya, Gaon and Nasi of the Land of Israel",
+        "order": "225.00000000000000000000"
+      }
+    ]
+  },
+  "621": {
+    "id": 621,
+    "order": "374.00000000000000000000",
+    "label": "Palestinian gaonate",
+    "notes": "",
+    "loi_id": "loi_keyword__621",
+    "passages": [
+      {
+        "id": 254,
+        "value": "A Question from Egypt to Daniel ben Azarya, Gaon and Nasi of the Land of Israel",
+        "order": "225.00000000000000000000"
+      }
+    ]
+  },
+  "622": {
+    "id": 622,
+    "order": "375.00000000000000000000",
+    "label": "responsa collection",
+    "notes": "",
+    "loi_id": "loi_keyword__622",
+    "passages": [
+      {
+        "id": 255,
+        "value": "Teshuvot Ereẓ Yisra'el: The Land as a Rubric for a Body of Responsa",
+        "order": "226.00000000000000000000"
+      }
+    ]
+  },
+  "623": {
+    "id": 623,
+    "order": "376.00000000000000000000",
+    "label": "Palestinian corpus",
+    "notes": "",
+    "loi_id": "loi_keyword__623",
+    "passages": [
+      {
+        "id": 255,
+        "value": "Teshuvot Ereẓ Yisra'el: The Land as a Rubric for a Body of Responsa",
+        "order": "226.00000000000000000000"
+      }
+    ]
+  },
+  "624": {
+    "id": 624,
+    "order": "377.00000000000000000000",
+    "label": "ajal",
+    "notes": "",
+    "loi_id": "loi_keyword__624",
+    "passages": [
+      {
+        "id": 257,
+        "value": "God Knows What Will Be: Against the Ajal of the Mutakallimūn",
+        "order": "228.00000000000000000000"
+      }
+    ]
+  },
+  "625": {
+    "id": 625,
+    "order": "378.00000000000000000000",
+    "label": "divine foreknowledge",
+    "notes": "",
+    "loi_id": "loi_keyword__625",
+    "passages": [
+      {
+        "id": 257,
+        "value": "God Knows What Will Be: Against the Ajal of the Mutakallimūn",
+        "order": "228.00000000000000000000"
+      }
+    ]
+  },
+  "626": {
+    "id": 626,
+    "order": "379.00000000000000000000",
+    "label": "boundary of language and Torah",
+    "notes": "",
+    "loi_id": "loi_keyword__626",
+    "passages": [
+      {
+        "id": 257,
+        "value": "God Knows What Will Be: Against the Ajal of the Mutakallimūn",
+        "order": "228.00000000000000000000"
+      }
+    ]
+  },
+  "627": {
+    "id": 627,
+    "order": "380.00000000000000000000",
+    "label": "de-oraita and de-rabbanan",
+    "notes": "",
+    "loi_id": "loi_keyword__627",
+    "passages": [
+      {
+        "id": 258,
+        "value": "Ḥallah of the Land Is Rabbinic, Ḥallah outside It from the Torah",
+        "order": "229.00000000000000000000"
+      }
+    ]
+  },
+  "628": {
+    "id": 628,
+    "order": "381.00000000000000000000",
+    "label": "measures",
+    "notes": "",
+    "loi_id": "loi_keyword__628",
+    "passages": [
+      {
+        "id": 258,
+        "value": "Ḥallah of the Land Is Rabbinic, Ḥallah outside It from the Torah",
+        "order": "229.00000000000000000000"
+      },
+      {
+        "id": 437,
+        "value": "The Qista of Ṣippori and the Tamnita of Tiberias",
+        "order": "230.66666666666665719276"
+      }
+    ]
+  },
+  "629": {
+    "id": 629,
+    "order": "382.00000000000000000000",
+    "label": "ʿayin yafah",
+    "notes": "",
+    "loi_id": "loi_keyword__629",
+    "passages": [
+      {
+        "id": 258,
+        "value": "Ḥallah of the Land Is Rabbinic, Ḥallah outside It from the Torah",
+        "order": "229.00000000000000000000"
+      }
+    ]
+  },
+  "630": {
+    "id": 630,
+    "order": "383.00000000000000000000",
+    "label": "terumah outside the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__630",
+    "passages": [
+      {
+        "id": 259,
+        "value": "Lest the Law of Ḥallah Be Forgotten",
+        "order": "230.00000000000000000000"
+      }
+    ]
+  },
+  "631": {
+    "id": 631,
+    "order": "384.00000000000000000000",
+    "label": "purity",
+    "notes": "",
+    "loi_id": "loi_keyword__631",
+    "passages": [
+      {
+        "id": 259,
+        "value": "Lest the Law of Ḥallah Be Forgotten",
+        "order": "230.00000000000000000000"
+      }
+    ]
+  },
+  "632": {
+    "id": 632,
+    "order": "385.00000000000000000000",
+    "label": "terumah and tithes today",
+    "notes": "",
+    "loi_id": "loi_keyword__632",
+    "passages": [
+      {
+        "id": 436,
+        "value": "Terumah and Tithes Are Practised Today in the Land",
+        "order": "230.50000000000000000000"
+      }
+    ]
+  },
+  "633": {
+    "id": 633,
+    "order": "386.00000000000000000000",
+    "label": "burning the ḥallah",
+    "notes": "",
+    "loi_id": "loi_keyword__633",
+    "passages": [
+      {
+        "id": 436,
+        "value": "Terumah and Tithes Are Practised Today in the Land",
+        "order": "230.50000000000000000000"
+      }
+    ]
+  },
+  "634": {
+    "id": 634,
+    "order": "387.00000000000000000000",
+    "label": "log of the sanctuary",
+    "notes": "",
+    "loi_id": "loi_keyword__634",
+    "passages": [
+      {
+        "id": 437,
+        "value": "The Qista of Ṣippori and the Tamnita of Tiberias",
+        "order": "230.66666666666665719276"
+      }
+    ]
+  },
+  "635": {
+    "id": 635,
+    "order": "388.00000000000000000000",
+    "label": "metrological standard",
+    "notes": "",
+    "loi_id": "loi_keyword__635",
+    "passages": [
+      {
+        "id": 437,
+        "value": "The Qista of Ṣippori and the Tamnita of Tiberias",
+        "order": "230.66666666666665719276"
+      }
+    ]
+  },
+  "636": {
+    "id": 636,
+    "order": "389.00000000000000000000",
+    "label": "exemption of holy places",
+    "notes": "",
+    "loi_id": "loi_keyword__636",
+    "passages": [
+      {
+        "id": 260,
+        "value": "What Is Holy Is Exempt: The Temple Mount, the Synagogue and the Mezuzah",
+        "order": "231.00000000000000000000"
+      }
+    ]
+  },
+  "637": {
+    "id": 637,
+    "order": "390.00000000000000000000",
+    "label": "synagogue as miqdash",
+    "notes": "",
+    "loi_id": "loi_keyword__637",
+    "passages": [
+      {
+        "id": 260,
+        "value": "What Is Holy Is Exempt: The Temple Mount, the Synagogue and the Mezuzah",
+        "order": "231.00000000000000000000"
+      }
+    ]
+  },
+  "638": {
+    "id": 638,
+    "order": "391.00000000000000000000",
+    "label": "gates of provinces",
+    "notes": "",
+    "loi_id": "loi_keyword__638",
+    "passages": [
+      {
+        "id": 260,
+        "value": "What Is Holy Is Exempt: The Temple Mount, the Synagogue and the Mezuzah",
+        "order": "231.00000000000000000000"
+      }
+    ]
+  },
+  "639": {
+    "id": 639,
+    "order": "392.00000000000000000000",
+    "label": "Ṣippori",
+    "notes": "",
+    "loi_id": "loi_keyword__639",
+    "passages": [
+      {
+        "id": 438,
+        "value": "Artaban Inspecting Mezuzot in the Upper Market of Ṣippori",
+        "order": "231.50000000000000000000"
+      }
+    ]
+  },
+  "640": {
+    "id": 640,
+    "order": "393.00000000000000000000",
+    "label": "inspection of mezuzot",
+    "notes": "",
+    "loi_id": "loi_keyword__640",
+    "passages": [
+      {
+        "id": 438,
+        "value": "Artaban Inspecting Mezuzot in the Upper Market of Ṣippori",
+        "order": "231.50000000000000000000"
+      }
+    ]
+  },
+  "641": {
+    "id": 641,
+    "order": "394.00000000000000000000",
+    "label": "Artaban",
+    "notes": "",
+    "loi_id": "loi_keyword__641",
+    "passages": [
+      {
+        "id": 438,
+        "value": "Artaban Inspecting Mezuzot in the Upper Market of Ṣippori",
+        "order": "231.50000000000000000000"
       }
     ]
   }

@@ -15237,146 +15237,481 @@
   "248": {
     "id": 248,
     "order": "219.00000000000000000000",
-    "title": "R. Hillel from Eretz Israel",
+    "title": "I, Hillel, Saw the Graves of Eldad and Medad",
     "text": "ומצאתי שהובאו קונדריסין אל רב עמרם גאון הגולה מר' הלל שהיה מארץ\nישראל: ,,אני הלל ראיתי קברי אלדד ומידד אחי אהרן מאב ולא מן האם\".",
     "loi_id": "loi_passage__248",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 479,
+        "value": "Numbers 11:26",
+        "order": "262.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 428,
+        "value": "Notice on quires sent to Amram Gaon from the Land of Israel",
+        "order": "139.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und ich habe gefunden, dass Hefte (qundresin) zu Rav ʿAmram, dem Gaon der Golah, gebracht wurden von R. Hillel, der aus Ereẓ Israel war: „Ich, Hillel, habe die Gräber Eldads und Medads gesehen (vgl. Num 11,26–29), der Brüder Aharons vom Vater und nicht von der Mutter.“",
+    "page": "p. 127, no. 4",
+    "keywords": [
+      {
+        "id": 603,
+        "value": "qundresin",
+        "order": "356.00000000000000000000"
+      },
+      {
+        "id": 604,
+        "value": "written transmission from the Land",
+        "order": "357.00000000000000000000"
+      },
+      {
+        "id": 605,
+        "value": "eyewitness report",
+        "order": "358.00000000000000000000"
+      },
+      {
+        "id": 606,
+        "value": "graves of biblical figures",
+        "order": "359.00000000000000000000"
+      },
+      {
+        "id": 607,
+        "value": "Eldad and Medad",
+        "order": "360.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 43,
+        "value": "Ha-Golah",
+        "order": "11.00000000000000000000"
+      },
+      {
+        "id": 386,
+        "value": "Qivrei Eldad u-Medad",
+        "order": "100.00000000000000000000"
+      }
+    ]
   },
   "249": {
     "id": 249,
     "order": "220.00000000000000000000",
-    "title": "R. Zadok from Eretz Israel",
+    "title": "From Whom Torah Goes Forth to All Israel: A Question from the Land to Qairawan",
     "text": ".מרנו ורבנו חושיאל הרב הגדול המובהק... ומרנו ורבנו חננאל חמודו\nהרב המובהק מופת הדור אשר ממנו תורה יוצאה לכל ישראל. . . שאלהו בפתרונה מרנא\nורבנא צדוק האח היקר החביב לו עד לאחת השוכן בארץ ישראל.",
     "loi_id": "loi_passage__249",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 480,
+        "value": "Isaiah 2:3",
+        "order": "263.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 429,
+        "value": "Heading of a responsum of Ḥananel b. Ḥushiel",
+        "order": "140.00000000000000000000"
+      }
+    ],
+    "german_translation": "Unser Herr und unser Lehrer Ḥuschi'el, der große, ausgezeichnete Rav … und unser Herr und unser Lehrer Ḥananel, sein Teuerster, der ausgezeichnete Rav, das Vorbild (mofet) des Geschlechts, von dem Tora ausgeht zu ganz Israel (vgl. Jes 2,3) … ihn fragte nach ihrer Deutung unser Herr und unser Lehrer Ṣadoq, der teure Bruder, ihm über die Maßen lieb, der in Ereẓ Israel wohnt.",
+    "page": "p. 122",
+    "keywords": [
+      {
+        "id": 608,
+        "value": "Qairawan",
+        "order": "361.00000000000000000000"
+      },
+      {
+        "id": 609,
+        "value": "question from the Land",
+        "order": "362.00000000000000000000"
+      },
+      {
+        "id": 610,
+        "value": "Ḥananel; Ḥushiel",
+        "order": "363.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   },
   "250": {
     "id": 250,
     "order": "221.00000000000000000000",
-    "title": "Tschuvat der Geonim aus Eretz Israel und Babel",
+    "title": "Responsa Issued from the Heads of the Academies of Babylonia and of Jerusalem",
     "text": "אילו תשובות שאילות דנפקו מקמי ראשי ישיבות דבבל ומירושלים שנת חמס\"ר\nלחורבן בית הקב\"ה שישתכלל בעגלא, אמן.",
     "loi_id": "loi_passage__250",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
+    "work": [
+      {
+        "id": 430,
+        "value": "Heading of a collection of geonic responsa",
+        "order": "141.00000000000000000000"
+      }
+    ],
+    "german_translation": "Dies sind die Antworten auf Anfragen, die ergangen sind von den Häuptern der Jeschiwot von Bavel und von Jerusalem, im Jahre [חמס\"ר — Lesung unklar] nach der Zerstörung des Hauses des Heiligen, gepriesen sei er — es werde vollendet in Bälde, Amen.",
     "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 611,
+        "value": "collection of responsa",
+        "order": "364.00000000000000000000"
+      },
+      {
+        "id": 612,
+        "value": "heads of the academies",
+        "order": "365.00000000000000000000"
+      },
+      {
+        "id": 613,
+        "value": "era of the destruction",
+        "order": "366.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      }
+    ]
   },
   "251": {
     "id": 251,
     "order": "222.00000000000000000000",
-    "title": "Remains (fragments) of Responses from the Land of Israel",
+    "title": "Standing on Her Ḥazaqah in Her Holiness: Shelomo ben Yehudah to the Community of Tiberias",
     "text": "לכבוד גדולת הקהלה הקדושה שבטיבריה העומדת על חזקתה בקדושתה מימות\nנביאים הראשונים, ונצבת על אמונתה מימות הנש[יאים. .. נה כרחון לרפותה מבטחוניה\nבאלקיה ה.. . יגרשו כל מגור להסיג גבוליה המאושרים.. . ומהאלקים המשאל לחזק\nאנושיה ולתקף את צעדיה ולהאכילה משכורת אהבתה בתורותיו.. . ולא יקפח שכר מסירת\nנפשה לאובדן על שימור מצותיו. .. וכן יהי רצון מלפני הבורא שימהר להצמיח קרן\nאיומתו ממסלול מכוניה וינתץ ללורר נאולת פגולתו משרלול משכניה  .. ולגלות\nפשיון עפרות שקועיה כאשר הבטיח על ידי בן אמוץ החוזה: ,,התנערי מעפר קומי\"...\nוכתוב באותה אגרת שאילה בעסק ירושה שהניח נעמאן המלמד והזכיר שעמדו לו\nשני יורשים, האחד מימון בן חסאן אחיו של אם נצראניו שלנעמון זה, והשני חסאן בן\nמסכה בן אחות אמו של נעמאן זה, ושנים נתלין בקריבות אביו ובאין לירש... ואף הביא\nרב יהיי.\n[ועל שחטא] בכתיבה בחולו של מועד אין לענוש העובר [בעונש] מיתה אף כי\nעובר הוא על דברי חכמים ולא זה מן ה[עוברים על דברי חכמים החייבים] כי אותם\nמוסיפין וגורעין ובדבר הזה לא הוסיף ולא גרע, ואילו ידע שאסור לערב שמחה בשמחה\nשמא לא היה עושה המעשה הזה. והרי שנינו : ואלו מגלחין במועד ואלו מכבסין במועד\nוהרבה עוברין והלואי נעמד על הדבר הכתוב. הילכך אין על העושה זאת כי אם תרעומת\nבלבד. ואשר עשיתם עם בני, שכרכם מן השמים הוא...\nשלמה הצעיר ראש הישיבה ברבי יהודה נ''נ .",
     "loi_id": "loi_passage__251",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 481,
+        "value": "Isaiah 52:2",
+        "order": "264.00000000000000000000"
+      },
+      {
+        "id": 482,
+        "value": "Deuteronomy 19:14",
+        "order": "265.00000000000000000000"
+      },
+      {
+        "id": 483,
+        "value": "Proverbs 22:28",
+        "order": "266.00000000000000000000"
+      },
+      {
+        "id": 484,
+        "value": "mMoʿed Qaṭan 1:7",
+        "order": "267.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 431,
+        "value": "Letter of Shelomo ben Yehudah to the community of Tiberias",
+        "order": "142.00000000000000000000"
+      }
+    ],
+    "german_translation": "Zu Ehren der Größe der heiligen Gemeinde in Ṭeverja, die auf ihrer Ḥazaqah steht in ihrer Heiligkeit seit den Tagen der ersten Propheten und feststeht auf ihrem Glauben seit den Tagen der Nesi'[im] … [Crux] … sie zu schwächen in ihrem Vertrauen auf ihren Gott … Vertrieben werde jede Furcht, ihre gesegneten Grenzen zu verrücken (vgl. Dtn 19,14; Spr 22,28) … Und von Gott, den man bittet, ihre Menschen zu stärken und ihre Schritte fest zu machen und sie den Lohn ihrer Liebe zu seinen Lehren essen zu lassen … Und er schmälere nicht den Lohn der Hingabe ihres Lebens bis zum Untergang um der Bewahrung seiner Gebote willen …\n\nUnd so sei es der Wille vor dem Schöpfer, dass er eilends das Horn seiner Gefürchteten sprossen lasse aus der Bahn ihrer Stätten, und dass er niederreiße [Crux] … und den Staub ihrer Versunkenheit aufdecke, wie er verheißen hat durch den Sohn des Amoẓ, den Seher: „Schüttle dich vom Staube, steh auf!“ (Jes 52,2) …\n\nUnd es steht in demselben Anfrageschreiben in der Sache einer Erbschaft, die Naʿman der Lehrer hinterlassen hat, und es wurde erwähnt, dass ihm zwei Erben zustanden: der eine Maimon ben Ḥassan, der Bruder [Crux] dieses Naʿman, und der zweite Ḥassan ben Maska, der Sohn der Schwester der Mutter dieses Naʿman. Und beide hängen sich an die Verwandtschaft seines Vaters und kommen zu erben … Und auch führte Rav Jehai [?] an.\n\n[Und über das, worin er gefehlt hat] durch Schreiben am Zwischentag des Festes: Man darf den Übertreter nicht mit dem Tode strafen, wiewohl er die Worte der Weisen übertritt; und dieser gehört nicht zu den [Übertretern der Worte der Weisen, die haftbar sind], denn jene fügen hinzu und nehmen weg, und in dieser Sache hat er weder hinzugefügt noch weggenommen. Und hätte er gewusst, dass es verboten ist, Freude mit Freude zu vermengen (mMoʿed Qaṭan 1,7), so hätte er diese Handlung vielleicht nicht getan. Und wir haben doch gelernt (mMoʿed Qaṭan 3,1–2): „Diese scheren sich am Fest, und diese waschen am Fest“ — und viele übertreten, und wollten wir doch bei dem geschriebenen Wort stehen bleiben. Darum liegt auf dem, der dies tut, nichts als Missbilligung (tarʿomet) allein.\n\nUnd was ihr an meinem Sohn getan habt — euer Lohn ist vom Himmel …\n\nSchelomo der Geringe, Haupt der Jeschiwa, Sohn des R. Jehuda, seine Ruhe sei [Ehre].",
+    "page": "p. 93",
+    "keywords": [
+      {
+        "id": 614,
+        "value": "ḥazaqah",
+        "order": "367.00000000000000000000"
+      },
+      {
+        "id": 615,
+        "value": "holiness of Tiberias",
+        "order": "368.00000000000000000000"
+      },
+      {
+        "id": 616,
+        "value": "Palestinian gaon",
+        "order": "369.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 301,
+        "value": "Qehal Ṭeveryah",
+        "order": "46.00000000000000000000"
+      }
+    ]
   },
   "252": {
     "id": 252,
     "order": "223.00000000000000000000",
-    "title": "[historical] (untitled)",
+    "title": "A Reply of Joseph ha-Kohen he-Ḥaver on a Bill of Divorce",
     "text": "תשובה מן יוסף הכהן החבר ביר' שלמה ראש הישיבה מ\"כ בנדון גט.",
     "loi_id": "loi_passage__252",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 432,
+        "value": "Responsum of Joseph ha-Kohen he-Ḥaver on a bill of divorce",
+        "order": "143.00000000000000000000"
+      }
+    ],
+    "german_translation": "Antwort von Josef ha-Kohen, dem Ḥaver, Sohn des R. Schelomo, des Haupts der Jeschiwa — seine Ruhe sei Ehre —, in der Sache eines Get.",
+    "page": "p. 114, no. 22",
+    "keywords": [
+      {
+        "id": 280,
+        "value": "Palestinian geonim",
+        "order": "64.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
     "designations": []
   },
   "253": {
     "id": 253,
     "order": "224.00000000000000000000",
-    "title": "[historical] (untitled)",
+    "title": "The Ḥaverim of Jerusalem Ask about the Eleven Spices of the Incense",
     "text": "והא דאמר ר' יונתן: אחד עשר סממנים נאמרו לו למשה מסיני... ואנן מנינז\nבפיטום הקטורת ואשכחנן דטאפו על אחד עשר. ילמדנו אדונינו -- שאלה זו באה לפנינו\nמקץ ימים מועטים מהחכמים החברים שבירושלים ... וכה אמרו בשאלה. .. וכך פירשנו\nלהם בתשובה.",
     "loi_id": "loi_passage__253",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 485,
+        "value": "bKeritot 6a",
+        "order": "268.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 433,
+        "value": "Geonic responsum on the ingredients of the incense",
+        "order": "144.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und das, was R. Jonatan sagte: Elf Bestandteile (sammanim) wurden dem Mosche vom Sinai gesagt (vgl. bKeritot 6a) … und wir zählen im Piṭṭum ha-Qeṭoret und finden, dass sie über elf hinausgehen. Es lehre uns unser Herr. —\n\nDiese Frage kam vor wenigen Tagen zu uns von den Weisen, den Ḥaverim in Jerusalem … Und so sagten sie in der Anfrage … Und so haben wir es ihnen in der Antwort ausgelegt.",
+    "page": "no. 64",
+    "keywords": [
+      {
+        "id": 609,
+        "value": "question from the Land",
+        "order": "362.00000000000000000000"
+      },
+      {
+        "id": 617,
+        "value": "eleven spices",
+        "order": "370.00000000000000000000"
+      },
+      {
+        "id": 618,
+        "value": "Ḥaverim of Jerusale",
+        "order": "371.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      }
+    ]
   },
   "254": {
     "id": 254,
     "order": "225.00000000000000000000",
-    "title": "[historical] (untitled)",
+    "title": "A Question from Egypt to Daniel ben Azarya, Gaon and Nasi of the Land of Israel",
     "text": "שאלה שבאה לפני ר' דניאל בן עזריה גאון הישיבה והנשיא של ארץ ישראל. השאלה\nבאה אליו ממצרים.",
     "loi_id": "loi_passage__254",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 434,
+        "value": "Responsum of Daniel ben Azarya — Überschrift",
+        "order": "145.00000000000000000000"
+      }
+    ],
+    "german_translation": "Eine Anfrage, die vor R. Daniel ben ʿAzarja kam, den Gaon der Jeschiwa und den Nasi von Ereẓ Israel. Die Anfrage kam zu ihm aus Miẓrajim.",
+    "page": "no. 31 (pp. 125–127)",
+    "keywords": [
+      {
+        "id": 619,
+        "value": "Daniel ben Azarya",
+        "order": "372.00000000000000000000"
+      },
+      {
+        "id": 620,
+        "value": "Nasi",
+        "order": "373.00000000000000000000"
+      },
+      {
+        "id": 621,
+        "value": "Palestinian gaonate",
+        "order": "374.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 259,
+        "value": "Miẓrayim",
+        "order": "36.00000000000000000000"
+      }
+    ]
   },
   "255": {
     "id": 255,
     "order": "226.00000000000000000000",
-    "title": "[historical] (untitled)",
+    "title": "Teshuvot Ereẓ Yisra'el: The Land as a Rubric for a Body of Responsa",
     "text": ",,תשובות אנשי ארץ ישראל\"\n\"תשובות ארץ ישראל\"",
     "loi_id": "loi_passage__255",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 435,
+        "value": "Rubrics for collections of Palestinian responsa",
+        "order": "146.00000000000000000000"
+      }
+    ],
+    "german_translation": "„Responsen der Anshei Ereẓ Israel“\n\n„Responsen von Ereẓ Israel“",
+    "page": "p. 50",
+    "keywords": [
+      {
+        "id": 622,
+        "value": "responsa collection",
+        "order": "375.00000000000000000000"
+      },
+      {
+        "id": 623,
+        "value": "Palestinian corpus",
+        "order": "376.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   },
   "256": {
     "id": 256,
@@ -15399,74 +15734,438 @@
   "257": {
     "id": 257,
     "order": "228.00000000000000000000",
-    "title": "concept of ayal",
+    "title": "God Knows What Will Be: Against the Ajal of the Mutakallimūn",
     "text": "אבל ״הקץ״ (אלאגל) אשר זכרת\nבהשאלה אם יתוֹסף על הקץ או\nיגרע ממנו. אנחנו אין אנו יודעים\nהקץ הזה אשר זכרת מה עניינו. אם\nאתה חושב (את הקץ אשר זכרת, את\nהזמן) שה׳ יודע כי האיש הזה יחיה.\nוהיה הדבר אשר יהיה, הוא הדבר\nאשר ידעו ה׳. אך אין ידיעת ה׳ הסבה\nלהוית הדבר; הלא תראה כי הוא יודע\nכי הרשע יחטא. לכן יותר נכון המבטא\nלאמר ״ה׳ יודע מה שיהיה״ מאשר\nלומר ״יהיה מה שידע ה׳״. והקץ\nהזה נתפרסם רק אצל זולת ישראל,\nוהמדברים מהם אומרים שהקץ\n(אלאגל בשפת ערבית) הוא ״זמן״ ובכן\nבאיזה זמן שימות החי הוא זמן מותו,\nוהזמן שהוא חי בו הוא זמן חיותו.\nואין להענין הזה מהלכים בשפתנו\nובתורתנו.",
     "loi_id": "loi_passage__257",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
+    "work": [
+      {
+        "id": 436,
+        "value": "Geonic responsum on the ajal and divine foreknowledge",
+        "order": "147.00000000000000000000"
+      }
+    ],
+    "german_translation": "Aber „das Ende“ (al-ajal), das du in übertragenem Sinn [oder: in der Anfrage] erwähnt hast — ob zu dem Ende hinzugefügt oder davon vermindert werde: Wir wissen nicht, was dieses Ende, das du erwähnt hast, bedeutet.\n\nWenn du [damit] meinst, dass Gott weiß, dass dieser Mensch leben wird — so ist die Sache, die sein wird, eben die Sache, die Gott wusste. Aber Gottes Wissen ist nicht die Ursache des Zustandekommens der Sache. Siehst du nicht, dass er weiß, dass der Frevler sündigen wird? Darum ist der Ausdruck richtiger, zu sagen: „Gott weiß, was sein wird“, als zu sagen: „Es wird sein, was Gott wusste.“\n\nUnd dieses Ende ist nur bei anderen als Israel verbreitet, und die Medabberim (al-mutakallimūn) unter ihnen sagen, das Ende (al-ajal in arabischer Sprache) sei „Zeit“; und demnach ist die Zeit, in der der Lebende stirbt, die Zeit seines Todes, und die Zeit, in der er lebt, die Zeit seines Lebens. Und diese Sache hat keinen Gang in unserer Sprache und in unserer Tora.",
+    "page": "no. 288",
+    "keywords": [
+      {
+        "id": 624,
+        "value": "ajal",
+        "order": "377.00000000000000000000"
+      },
+      {
+        "id": 625,
+        "value": "divine foreknowledge",
+        "order": "378.00000000000000000000"
+      },
+      {
+        "id": 626,
+        "value": "boundary of language and Torah",
+        "order": "379.00000000000000000000"
+      }
+    ],
     "spatial_coding": [],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 387,
+        "value": "Zulat Yisra'el",
+        "order": "101.00000000000000000000"
+      }
+    ]
   },
   "258": {
     "id": 258,
     "order": "229.00000000000000000000",
-    "title": "Challah of the Land of Israel",
-    "text": "[עמוד קט] (חלה פ\"א) אילו דברים שחייבין בחלה החטין והשעורין והכוסמין ושיבולת שועל ושיפון. ושיעור עיסה דמיחייבא לאפרושי ממנה חלה קפיזא בדפירי דהאוי מקוק וארבע כולי בדבצרה דהאוי ארבעין ותלתא ביעי וחומשא דביעתא. והיכא דאפה פלגיה ופלגיה דקפיזא ונסחנון ורממן לחד סלא מיחייבי בחלה, דתנן (פסחים מח ב) רבי אליעזר אומר הרודה ונותן לסל הסל מצרפן לחלה ואמר רב יהודה אמר שמואל הלכה כרבי אליעזר. ועיסה מדאוריתא לא טבלה לחלה עד דהויא חמשת רבעים ועוד, בציר מהכי לא מיחייב בחלה. והיכא דלש עשרין קפיזי בחד אגנא לא מפריש אלא חדא חלה, ואתו רבנן תקינו עין יפה אחד מעשרים וארבעה ולמכור בשוק אחד מארבעים ושמונה, והני מילי בחלת ארץ ישראל דרבנן וכמאן דסבירא ליה דחלת ארץ ישראל בזמן הזה מדרבנן, אבל חלת חוצה לארץ מדאוריתא דהיכא דלש כמה גריוי בחדא עיסה לא מפריש אלא חדא חלה.",
+    "title": "Ḥallah of the Land Is Rabbinic, Ḥallah outside It from the Torah",
+    "text": "אילו דברים שחייבין בחלה החטין והשעורין והכוסמין ושיבולת שועל ושיפון. ושיעור עיסה דמיחייבא לאפרושי ממנה חלה קפיזא בדפירי דהאוי מקוק וארבע כולי בדבצרה דהאוי ארבעין ותלתא ביעי וחומשא דביעתא. והיכא דאפה פלגיה ופלגיה דקפיזא ונסחנון ורממן לחד סלא מיחייבי בחלה, דתנן (פסחים מח ב) רבי אליעזר אומר הרודה ונותן לסל הסל מצרפן לחלה ואמר רב יהודה אמר שמואל הלכה כרבי אליעזר. ועיסה מדאוריתא לא טבלה לחלה עד דהויא חמשת רבעים ועוד, בציר מהכי לא מיחייב בחלה. והיכא דלש עשרין קפיזי בחד אגנא לא מפריש אלא חדא חלה, ואתו רבנן תקינו עין יפה אחד מעשרים וארבעה ולמכור בשוק אחד מארבעים ושמונה, והני מילי בחלת ארץ ישראל דרבנן וכמאן דסבירא ליה דחלת ארץ ישראל בזמן הזה מדרבנן, אבל חלת חוצה לארץ מדאוריתא דהיכא דלש כמה גריוי בחדא עיסה לא מפריש אלא חדא חלה.",
     "loi_id": "loi_passage__258",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 486,
+        "value": "mḤallah 1,1",
+        "order": "269.00000000000000000000"
+      },
+      {
+        "id": 487,
+        "value": "bPesaḥim 48b",
+        "order": "270.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Dies sind die Dinge, die zur Ḥallah verpflichtet sind: der Weizen und die Gerste und der Dinkel und der Hafer und der Roggen (mḤallah 1,1).\n\nUnd das Maß eines Teiges, der verpflichtet ist, von ihm Ḥallah abzusondern, ist eine Qefiza nach [dem Maß von] Difiri, das ist ein Makkuk und vier Kuli nach [dem Maß von] Baẓrah, das sind dreiundvierzig Eier und ein Fünftel eines Eies.\n\nUnd wo er die Hälfte gebacken hat und die [andere] Hälfte einer Qefiza, und er nahm sie und legte sie in einen Korb, so sind sie zur Ḥallah verpflichtet; denn wir haben gelernt (bPesaḥim 48b): R. Eliʿezer sagt: Wer [aus dem Ofen] herausnimmt und in den Korb legt — der Korb verbindet sie zur Ḥallah. Und es sagte Rav Jehuda im Namen Schmuels: Die Halacha ist wie R. Eliʿezer.\n\nUnd ein Teig unterliegt von der Tora her nicht der Ḥallah, bis er fünf Viertel und mehr beträgt; weniger als dies ist nicht zur Ḥallah verpflichtet.\n\nUnd wo er zwanzig Qefiza in einem Trog knetet, sondert er nur eine einzige Ḥallah ab. Und es kamen die Rabbanan und setzten fest: mit gutem Auge (ʿayin yafah) ein Vierundzwanzigstel, und für den Verkauf auf dem Markt ein Achtundvierzigstel.\n\nUnd dies gilt bei der Ḥallah von Ereẓ Israel, die rabbinisch ist — und gemäß dem, der dafürhält, dass die Ḥallah von Ereẓ Israel in dieser Zeit von den Rabbanan ist. Aber die Ḥallah von Ḥuẓ la-Areẓ ist von der Tora her, denn wo er mehrere Griwa in einem Teig knetet, sondert er nur eine einzige Ḥallah ab.",
+    "page": "Hilkhot Ḥallah, siman 5",
+    "keywords": [
+      {
+        "id": 258,
+        "value": "mitzvot ha-teluyot ba-areẓ",
+        "order": "42.00000000000000000000"
+      },
+      {
+        "id": 264,
+        "value": "ḥallah",
+        "order": "48.00000000000000000000"
+      },
+      {
+        "id": 627,
+        "value": "de-oraita and de-rabbanan",
+        "order": "380.00000000000000000000"
+      },
+      {
+        "id": 628,
+        "value": "measures",
+        "order": "381.00000000000000000000"
+      },
+      {
+        "id": 629,
+        "value": "ʿayin yafah",
+        "order": "382.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 42,
+        "value": "Ḥuẓ la-Areẓ",
+        "order": "10.00000000000000000000"
+      },
+      {
+        "id": 388,
+        "value": "Baẓrah",
+        "order": "102.00000000000000000000"
+      }
+    ]
   },
   "259": {
     "id": 259,
     "order": "230.00000000000000000000",
-    "title": "Challah of the Land of Israel",
-    "text": "ספר הלכות גדולות סימן ה - הלכות חלה\nוכד שקלה איתתא מאגנא תרומה צריך לברוכי אשר קדשנו במצותיו וצונו להפריש חלה, ובתר דשדיא לה בתנורא תפריש אחריתי בלא ברכה. ומדאמרה הדא חלתא אסורה לזרים.\n \n[עמוד קי] והיכא דאפה ולא אפריש לא תרומה ולא חלה, אינמי אפריש חלה ולא אפריש תרומה, שקיל חדא ריפתא ואכיל לה כהן קטן, אפריש תרומה ולא אפריש חלה שקיל חדא ריפתא ואכיל לה אפילו כהן גדול, דאמר שמואל (בכורות כז א) אין תרומת חוצה לארץ אסורה אלא במי שטומאה יוצאה עליו מגופו, והני מילי באכילה אבל בנגיעה לא, מדקאמר אינה אסורה בנגיעה אמר רבינא הילכך נדה קוצה לה ואכיל לה כהן קטן או מאן דטביל לקיריו. והיכא דליכא קטן שקלה פורתא בריש מסא ושדיא בתנורא ומיפרשא אחריתי כדי שלא תשתכח תורת חלה, ואכיל לה אפילו כהן גדול.\n \n[עמוד קיא] ותרומה ומעשרות בזמן הזה נוהגין בארץ ישראל, וחלה בארץ ישראל אין מפרישין אלא אחת ושורפין אותה.\n \n(יבמות פז א) בת כהן שנישאת לישראל לא תאכל בתרומה, מת ולה הימנו בן לא תאכל בתרומה. נישאת ללוי תאכל במעשר, מת ולה ממנו בן תאכל במעשר. נישאת לכהן תאכל בתרומה, מת ולה ממנו בן תאכל בתרומה. מת בנה מכהן לא תאכל בתרומה, מת בנה מלוי לא תאכל במעשר, מת בנה מישראל חוזרת לבית אביה ועל זה נאמר (ויקרא כב, יג) ושבה אל בית אביה וגו'. בת ישראל שנישאת לכהן אוכלת בתרומה, מת בעלה אינה אוכלת בתרומה, יש לה זרע הימנו אוכלת בשביל בנה שנאמר (שם כב, יא) ויליד ביתו הם יאכלו בלחמו, מת בעלה והניחה מעוברת אינה אוכלת, יליד מאכיל, עובר אינו מאכיל. נשאת לישראל אף על גב דאית לה בן מכהן לא אכלה, מת בעלה ישראל ולה הימנו בן לא אכלה, ודאי מת בנה מישראל חוזרת ואוכלת בשביל בנה מכהן. אלמנת כהן שמת בעלה ואין לה בנים הימנו ויש לה בנות אף על פי שהלכו הבנות ונשאו לישראל כיון שהיא יושבת ברשותו אוכלת, בנותיה אין אוכלות משום דיתבן תותי ישראל, ואע\"ג דשכיבו להו גבריהו ואית להו זרע מינייהו לא אכלן, ואימייהו כמה דיתבה בשמא דבעלה אכלה.\n \n(יבמות צט א) כהנת שנתערבו ולדיה בולד שפחתה הרי אילו אוכלין בתרומה וחולקין חלק אחד על הגרן ואין מיטמאין למתים ואין נושאין נשים בין כשרות בין פסולות. הגדילו התעורובת ושחררו זה את זה, נושאין נשים הראויות לכהונה, ואין מיטמאין למתים ואם נטמאו אין סופגין את הארבעים, אין אוכלין בתרומה ואם אכלו אין משלמין קרן וחומש, אין חולקין על הגרן ואין מוכרין את התרומה ואם מכרו הדמים שלהן, אין חולקין בקדשי מקדש ואין נותנין להם קדש, ואין מוציאין שלהם מידם, ופטורין מן הזרוע ולחיים וקיבה, ובכוריהם יהיו רועים עד יסתאבו, ונותנין עליהם חומרי ישראל וחומרי כהנים. חלק אחד סלקא דעתך, אימא חלק כאחד. (שם ק א) הגדילו התערובות ושחררו זה את זה, שחררו דיעבד, אלא אמר רבא הכי קאמר הגדילו התערובות משחררין זה את זה דאם כן לישא שפחה אינו יכול בת חורין אינו יכול. ונותנין עליהם חומרי ישראל וחומרי כהנים, למאי הלכתא אמר רב פפא למנחתן שנקמצת כמנחת ישראל ואינה נאכלת כמנחת כהנים הא כיצד הקומץ קרב בעצמו ושירים קריבין בעצמן.\n \nוכהנים מיחייבי לאפרושי חלה ואכלי לה אינון.\n \nעומר הואי ארבעין ותלת ביעי וחומשא וכן לחלה וכן למצה. סאה הויא קמ\"ד ביעי. רביעית של תורה ביצה ומחצה, ולוג ארבע רביעיות שהן שש ביצים דתנן (מנחות פז ב) לוג וחצי לוג ורביעית אלמא רביעית חד [עמוד קיב] מן ארבע ללוג. (שם פט. הוריות יא ב) הין י\"ב לוג דכתב (שמות ל, לא) זה לי זה לי בגימטריא תריסרי לוגין נמצא הין שמונה וארבעים רביעיות שהן ע\"ב ביצה. קב ארבע לוגין שהן שש עשרה רביעיות שהן כ\"ד ביצים. ומנלן דקב ארבע לוגין, דתנן (עדיות פ\"א) הלל אומר מלא הין מים שאובין פוסלין את המקוה, (תוספתא שם) וכמה הין שנים עשר לוג, שמאי אומר תשעת קבין שהן ל\"ו לוג, אלמא קב ארבע לוגי הואי. ולוגא ממאי דארבע רביעתא הוי, דתניא הין וחצי הין ושלישית ההין ורביעית ההין ולוג וחצי לוג ורביעית. סאה, ששת קבין שהן שני הינין שהן כ\"ד לוגין שהן צ\"ו רביעיות שהן קמ\"ד ביצים. (מנחות עז א) איפה, שלש סאין שהן י\"ח קבין שהן שש עשרה הינין שהן ע\"ב לוגין שהן רפ\"ח רביעיות שהן תל\"ב ביצים. שיעור חלה עומר שהיא עשירית האיפה שהן מ\"ג ביצים וחומש ביצה וכן למצה.\n \nרביעית של תורה אצבעיים על אצבעיים וברום אצבעיים וחצי אצבע וחומש אצבע, דתניא (פסחים קט א) (ויקרא טו, ו וכ\"מ) ורחץ במים במי מקוה, כל בשרו מים שכל גופו עולה בהן, וכמה הן, אמה על אמה ברום שלש אמות ושערו חכמים מי מקוה ארבעים סאה, סאה ששה קבין קב ארבע לוגין לוג ארבע רביעיות, אמה ששה טפחים טפח ארבע אצבעות, בגודל אמה על אמה ברום שלש ארבעים סאה. חציין אמה על אמה ברום אמה ומחצה, עשרים סאה. חציין אמה על אמה ברום נכי רבע אמה שהן ארבעה טפחים ומחצה, עשר סאין. חציין חצי אמה על חצי אמה ברום ארבעה טפחים ומחצה, שתי סאין ומחצה, דהוו חמשה עשר קבין, ונמצאו שלשה טפחים על שלשה טפחים ברום ארבעה טפחים ומחצה שתי סאין ומחצה דהוו חמשה עשר קבין. נמצאו שלש טפחים על שלשה טפחים ברום שני טפחים ורבע שבעת קבין ומחצה. חציין שלשה טפחים על טפח ומחצה ברום שני טפחים ורובע, ארבע קבין נכי ריבעיה, דהוו חמשה עשר לוגין. חציין טפח ומחצה על טפח ומחצה ברום שני טפחים ורובע, שבעה לוגין ומחצה, שש אצבעות על שש אצבעות ברום תשע אצבעות, ז' לוגין ומחצה. חציין שש אצבעות על שלש ברום תשע אצבעות, ד' לוגין נכי ריבעיה דהוו חמש עשרה רביעיות. וכמה הן אצבעות, שש על שלש ברום תשע מאה וששים ושתים, נמצאו קס\"ב אצבעות לט\"ו רביעיות, חלק י\"א אצבעות חסר חומש לכל רביעית, נמצאת רביעית של תורה אצבעיים על אצבעיים ברום אצבעיים וחצי אצבע וחומש אצבע.\n \nאמר רבי יצחק (פסחים קט א) קסטא דמוריאסא דהות בציפורי היא הויא לוגא למקדשא ובה משערין רביעית של פסח. אמר רבי יוחנן תמניתא קמייתא דהות בטביריא, דהות יתירה על דא רביעית ובה משערין רביעית בפסח.\n \n(סוטה כג א) כהנת מתחללת ואין כהן מתחלל דאמר קרא (ויקרא כא, טו) ולא יחלל זרעו זרעו מתחלל והוא אין מתחלל. כהנת מטמאה למתים ואין כהן מיטמא למתים דאמר קרא (שם כא, א) אמור אל הכהנים בני אהרן בני אהרן ולא בנות אהרן. האיש מדיר את בנו בנזיר ואין האשה מדרת את בנה בנזיר, אמר רבי יוחנן הלכה היא בנזיר. האיש מגלח על נזירות אביו ואין האשה מגלחת על נזירות אביה, אמר ר' יוחנן הלכה היא בנזיר. האיש מוכר את בתו ואין האשה מוכרת את בתה שנאמר (שמות כא, ז) וכי ימכר איש את בתו לאמה. האיש מקדש את בתו ואין האשה מקדשת את בתה שנאמר (דברים כב, טז) את בתי נתתי לאיש הזה. האיש נסקל ערום ואין האשה נסקלת ערומה שנאמר (ויקרא כד, יד) ורגמו אותו אותו בלא כסותו הא אותה בכסותה. האיש נתלה ואין האשה נתלת שנאמר (דברים כא, כב) ותלית אותו ולא אותה. האיש נמכר בגניבתו ואין האשה נמכרת בגניבתה שנאמר (שמות כב, ב) ונמכר בגניבתו.\n \nסליקו להו הלכות חלה",
+    "title": "Lest the Law of Ḥallah Be Forgotten",
+    "text": "וכד שקלה איתתא מאגנא תרומה צריך לברוכי אשר קדשנו במצותיו וצונו להפריש חלה, ובתר דשדיא לה בתנורא תפריש אחריתי בלא ברכה. ומדאמרה הדא חלתא אסורה לזרים.\n\n\\[עמוד קי\\] והיכא דאפה ולא אפריש לא תרומה ולא חלה, אינמי אפריש חלה ולא אפריש תרומה, שקיל חדא ריפתא ואכיל לה כהן קטן, אפריש תרומה ולא אפריש חלה שקיל חדא ריפתא ואכיל לה אפילו כהן גדול, דאמר שמואל (בכורות כז א) אין תרומת חוצה לארץ אסורה אלא במי שטומאה יוצאה עליו מגופו, והני מילי באכילה אבל בנגיעה לא, מדקאמר אינה אסורה בנגיעה אמר רבינא הילכך נדה קוצה לה ואכיל לה כהן קטן או מאן דטביל לקיריו. והיכא דליכא קטן שקלה פורתא בריש מסא ושדיא בתנורא ומיפרשא אחריתי כדי שלא תשתכח תורת חלה, ואכיל לה אפילו כהן גדול.",
     "loi_id": "loi_passage__259",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 302,
+        "value": "bBekhorot 27a",
+        "order": "117.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und wenn eine Frau aus dem Trog [Teig] als Abgabe nimmt, muss sie segnen: „…der uns geheiligt hat durch seine Gebote und uns geboten hat, Ḥallah abzusondern“; und nachdem sie sie in den Ofen geworfen hat, sondert sie eine weitere ab ohne Segen. Und sobald sie gesagt hat „dies ist die Ḥallah“, ist sie Fremden (zarim) verboten.\n\n[S. 110] Und wo er gebacken und weder Terumah noch Ḥallah abgesondert hat, oder auch Ḥallah abgesondert hat und keine Terumah — nimmt er ein Brot, und es isst es ein minderjähriger Priester. Hat er Terumah abgesondert und keine Ḥallah, nimmt er ein Brot, und es isst es sogar ein Hoherpriester; denn Schmuel sagte (bBekhorot 27a): Die Terumah von Ḥuẓ la-Areẓ ist nur dem verboten, dessen Unreinheit aus seinem Leibe hervorgeht. Und dies gilt beim Essen, aber bei der Berührung nicht. Da gesagt wird, sie sei bei der Berührung nicht verboten, sagte Ravina: Darum sondert eine Niddah sie ab, und es isst sie ein minderjähriger Priester oder einer, der wegen seines Samenergusses untergetaucht ist. Und wo kein Minderjähriger da ist, nimmt sie ein wenig vom Anfang [der Teigmasse?] und wirft es in den Ofen und sondert eine andere ab, damit die Lehre der Ḥallah nicht vergessen werde; und diese isst sogar ein Hoherpriester.",
+    "page": "Hilkhot Ḥallah, siman 5",
+    "keywords": [
+      {
+        "id": 264,
+        "value": "ḥallah",
+        "order": "48.00000000000000000000"
+      },
+      {
+        "id": 630,
+        "value": "terumah outside the Land",
+        "order": "383.00000000000000000000"
+      },
+      {
+        "id": 631,
+        "value": "purity",
+        "order": "384.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": []
+  },
+  "436": {
+    "id": 436,
+    "order": "230.50000000000000000000",
+    "title": "Terumah and Tithes Are Practised Today in the Land",
+    "text": "ותרומה ומעשרות בזמן הזה נוהגין בארץ ישראל, וחלה בארץ ישראל אין מפרישין אלא אחת ושורפין אותה.",
+    "loi_id": "loi_passage__436",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und Terumah und Zehnten gelten in dieser Zeit in Ereẓ Israel. Und Ḥallah in Ereẓ Israel: Man sondert nur eine ab und verbrennt sie.",
+    "page": "Hilkhot Ḥallah, siman 5, p. 111",
+    "keywords": [
+      {
+        "id": 632,
+        "value": "terumah and tithes today",
+        "order": "385.00000000000000000000"
+      },
+      {
+        "id": 633,
+        "value": "burning the ḥallah",
+        "order": "386.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
+  },
+  "437": {
+    "id": 437,
+    "order": "230.66666666666665719276",
+    "title": "The Qista of Ṣippori and the Tamnita of Tiberias",
+    "text": "אמר רבי יצחק (פסחים קט א) קסטא דמוריאסא דהות בציפורי היא הויא לוגא למקדשא ובה משערין רביעית של פסח. אמר רבי יוחנן תמניתא קמייתא דהות בטביריא, דהות יתירה על דא רביעית ובה משערין רביעית בפסח.",
+    "loi_id": "loi_passage__437",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "",
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Es sagte R. Jiẓḥaq (bPesaḥim 109a): Die Qista von Morjasa, die in Ẓippori war — sie war der Log des Heiligtums, und mit ihr misst man das Reviʿit des Pessach. Es sagte R. Joḥanan: Die frühere Tamnita, die in Ṭeverja war, die größer war als dieses Reviʿit — und mit ihr misst man das Reviʿit am Pessach.",
+    "page": "Hilkhot Ḥallah, siman 5, p. 112",
+    "keywords": [
+      {
+        "id": 295,
+        "value": "Tiberias",
+        "order": "79.00000000000000000000"
+      },
+      {
+        "id": 628,
+        "value": "measures",
+        "order": "381.00000000000000000000"
+      },
+      {
+        "id": 634,
+        "value": "log of the sanctuary",
+        "order": "387.00000000000000000000"
+      },
+      {
+        "id": 635,
+        "value": "metrological standard",
+        "order": "388.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 380,
+        "value": "Ṣippori",
+        "order": "94.00000000000000000000"
+      }
+    ]
   },
   "260": {
     "id": 260,
     "order": "231.00000000000000000000",
-    "title": "Mezuzah",
-    "text": "ספר הלכות גדולות סימן כו - הלכות מזוזה\nעמוד רעב] מאן דקבע מזוזה מיחייב לברוכי ב\"א אלהינו מלך העולם אשר קדשנו במצותיו וציונו לקבוע מזוזה, וכד עביד מעקה מיחייב לברוכי וציונו על המעקה. אמר רב יהודה אמר שמואל (פסחים ז ב) כל המצות כולן מברך עליהם עובר לעשייתן, אמר רב חסדא חוץ מן הטבילה בלבד, משום דאכתי גברא לא חזי. תניא נמי הכי טבל ועלה בעלייתו אומר אשר קדשנו במצותיו וציונו על הטבילה. מאי משמע דהאי עובר לישנא דאקדומי הוא, דכתיב (מיכה ב, יג) ויעבר מלכם לפניהם וה' בראשם.\n \n(יומא יא א) (דברים ו, ט) בשערך אחד שערי בתים ואחד שערי עיירות ואחד שערי מדינות וחצירות ורפת ולולין ומתבן ואוצרות יין ואוצרות שמן כולן חייבין במזוזה, יכול שאני מרבה אף בית שער אכסדרא ומרפסת, תלמוד לומר ביתך, מה ביתך לדירה אף כל העשוי לדירה יצאו אילו שאין עשויין לדירה, יכול שאני מרבה אף בית הכסא ובית הבורסקי ובית המרחץ ובית הטבילה, תלמוד לומר ביתך מה ביתך העשוי לכבוד אף כל העשוי לכבוד יצאו אילו שאינן עשויין לכבוד, יכול שאני מרבה אף הר הבית והלשכות והעזרות, ת\"ל ביתך מה ביתך שהוא חול אף כל שהוא חול יצאו אילו שהן קודש. ובתי כנסיות ובתי מדרשות נמי איקרו מקדש, דכתיב (ויקרא כו, לא) והשימותי את מקדשיכם.\n \nאמר רב יהודה אמר שמואל (מנחות לג א) מזוזה מצוה להניחה בתחילת שליש העליון. ואמר רב יהודה אמר שמואל (שם לב ב) בתוך חללו של פתח. אמר רבה (שם לג ב) מצוה להניחה בטפח הסמוך לרשות הרבים, מאי טעמא, רבנן אמרי כדי שיפגע במצוה מיד, רב חנינא מסורא אמר כי היכי דתינטריה. (שם לד א) ומצוה להניחה בשקוף דימין כד עייל מיעל, שנאמר על מזוזות ביתך ביאתך מן הימין, וכתיב (תהלים קכא, ה) ה' שמרך ה' צילך על יד ימינך, והני מילי בפתחא ברא, אבל ביתא דאית ליה תרין באבי ומיכווני להדדי ולא ידיע סיפי גואי בהי גיסא מחתינן, (מנחות לג א) אזלינן בתר היכא דמחית צינורא. א\"ל ריש גלותא לרב נחמן קבע לי מזוזתא, א\"ל לוקמו להו דשי דאידע, דאמר רב יהודה אמר שמואל במזוזה הלך אחר היכר ציר.\n \n(שם לב ב) מזוזה שתלאה במקל פסולה.\n \n(שם) מזוזה שאינה משורטטת פסולה.\n \n(יומא יא ב) מזוזה נוהגת באנשים ובנשים בגדולים ובקטנים.\n \n(מנחות לג ב) חקק בכותל והרחיק טפח ונתנה הרי זו כשירה, יתר מכן פסולה. (שם לב ב) חקק במקל ונתנה פסולה, נתנה בשפופרת תלאה אחר הדלת והמזוזה, רבי מאיר מכשיר, ורבי יהודה פוסל.\n \n[עמוד רעג] בית חדש כיון שגמרו חייב במזוזה. וביתא דקביע בה מזוזתא הקב\"ה מנטר ליה, דא\"ר חנינא (שם לג ב) בוא וראה שלא כמידת הקב\"ה מידת בשר ודם, מידת בשר ודם מלך מבפנים ועבדיו משמרין אותו מבחוץ, אבל הקב\"ה אינו כן, ישראל מבפנים והקב\"ה משמרן מבחוץ, שנאמר (תהלים קכא, ה) ה' צילך על יד ימינך.\n \nתנו רבנן (ב\"מ קב א) המשכיר בית לחבירו על השוכר להביא מזוזה, וכשהוא יוצא לא יטלנה בידו ויצא, ובגוי נוטלה בידו ויוצא, ומעשה באחד שנטלה בידו ויצא וקבר אשתו ושני בניו, מעשה לסתור, אמר רב ששת ארישא.\n \n(מנחות לד א) וביתא דאית ליה כמה פיתחי, כל פיתחא ופיתחא מיחייב במזוזה ואף על גב דלא רגיל למיעל ומיפק אלא בחד מיניהו טפי.\n \n(ב\"מ קא ב) ומאן דאגר ביתא מחבריה ההוא דאגר מיחייב למקבע מזוזתא, דאמר רב משרשריא חובת הדר היא, וכי נפיק מההוא ביתא נישבקה למזוזה בדוכתה, והני מילי דאגר מישראל אבל אגר מגוי כי נפיק נשקלה בהדיה.\n \nתנו רבנן (מנחות מב א) טלית שאולה כל שלשים יום פטורה מן הציצית, והשוכר בית בחוצה לארץ והדר בפונדקי בארץ ישראל פטור מן המזוזה שלשים יום, אבל השוכר בית בארץ ישראל חייב במזוזה לאלתר, משום ישוב ארץ ישראל.\n \nתנו רבנן (יומא יא א) מזוזת יחיד נבדקת פעם אחת בשבוע, מזוזת רבים נבדקת פעם אחת ביובל, ואמרי לה פעמים ביובל, אמר רבי יהודה מעשה בארטבון שהיה בודק מזוזות בשוק העליון שבציפורי מצאו קסדור אחד ונטל הימנו אלף זוז. (ירושלמי פאה פ\"א ומדרש רבה פרשת נח ס\"פ לה) ארטבן שלח לרבינו הקדוש חדא מרגליתא אטימטון אמר ליה שלח לי מילא טבא דכוותא, שלח ליה חדא מזוזה, שלח ליה שדרית לך מילא דלית לה טימיון ואת שלחת לי מילתא דשויא חד פולס, שלח ליה חפציי וחפציך לא ישוון בה, לא עוד אלא דאת שלחת לי מילא דאנא צריך למינטר לה ואנא שלחית לך מילא דאת דמיך והיא מינטרא לך שנאמר (משלי ו, כב) בהתהלכך תנחה אותך בשכבך תשמר עליך, בהתהלכך תנחה אותך בעולם הזה, בשכבך תשמר עליך בשעת מיתה, והקיצות היא תשיחך לעתיד לבא.\n \nסליקו להו הלכות מזוזה",
+    "title": "What Is Holy Is Exempt: The Temple Mount, the Synagogue and the Mezuzah",
+    "text": "(יומא יא א) (דברים ו, ט) בשערך אחד שערי בתים ואחד שערי עיירות ואחד שערי מדינות וחצירות ורפת ולולין ומתבן ואוצרות יין ואוצרות שמן כולן חייבין במזוזה, יכול שאני מרבה אף בית שער אכסדרא ומרפסת, תלמוד לומר ביתך, מה ביתך לדירה אף כל העשוי לדירה יצאו אילו שאין עשויין לדירה, יכול שאני מרבה אף בית הכסא ובית הבורסקי ובית המרחץ ובית הטבילה, תלמוד לומר ביתך מה ביתך העשוי לכבוד אף כל העשוי לכבוד יצאו אילו שאינן עשויין לכבוד, יכול שאני מרבה אף הר הבית והלשכות והעזרות, ת\"ל ביתך מה ביתך שהוא חול אף כל שהוא חול יצאו אילו שהן קודש. ובתי כנסיות ובתי מדרשות נמי איקרו מקדש, דכתיב (ויקרא כו, לא) והשימותי את מקדשיכם.",
     "loi_id": "loi_passage__260",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 488,
+        "value": "Deuteronomy 6:9",
+        "order": "271.00000000000000000000"
+      },
+      {
+        "id": 489,
+        "value": "Leviticus 26:31",
+        "order": "272.00000000000000000000"
+      },
+      {
+        "id": 490,
+        "value": "bYoma 11a",
+        "order": "273.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "(bJoma 11a) „In deinen Toren“ (Dtn 6,9): sowohl Tore von Häusern als auch Tore von Ortschaften als auch Tore von Provinzen, und Höfe und Stall und Hühnerställe und Scheune und Weinlager und Öllager — alle sind zur Mezuzah verpflichtet.\n\nKönnte ich auch Torhaus, Säulenhalle und Söller einschließen? Die Schrift sagt: „dein Haus“ — wie dein Haus zum Wohnen ist, so alles, was zum Wohnen gemacht ist; ausgenommen diese, die nicht zum Wohnen gemacht sind.\n\nKönnte ich auch Abort und Gerberei und Badehaus und Tauchhaus einschließen? Die Schrift sagt: „dein Haus“ — wie dein Haus zur Ehre gemacht ist, so alles, was zur Ehre gemacht ist; ausgenommen diese, die nicht zur Ehre gemacht sind.\n\nKönnte ich auch den Tempelberg und die Kammern und die Vorhöfe einschließen? Die Schrift sagt: „dein Haus“ — wie dein Haus profan ist, so alles, was profan ist; ausgenommen diese, die heilig sind. Und auch Synagogen und Lehrhäuser werden „Heiligtum“ genannt, wie geschrieben steht: „und ich werde eure Heiligtümer verwüsten“ (Lev 26,31).",
+    "page": "Hilkhot Mezuzah, siman 26",
+    "keywords": [
+      {
+        "id": 370,
+        "value": "mezuzah",
+        "order": "154.00000000000000000000"
+      },
+      {
+        "id": 636,
+        "value": "exemption of holy places",
+        "order": "389.00000000000000000000"
+      },
+      {
+        "id": 637,
+        "value": "synagogue as miqdash",
+        "order": "390.00000000000000000000"
+      },
+      {
+        "id": 638,
+        "value": "gates of provinces",
+        "order": "391.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 389,
+        "value": "Shaʿarei Medinot",
+        "order": "103.00000000000000000000"
+      }
+    ]
+  },
+  "438": {
+    "id": 438,
+    "order": "231.50000000000000000000",
+    "title": "Artaban Inspecting Mezuzot in the Upper Market of Ṣippori",
+    "text": "תנו רבנן (יומא יא א) מזוזת יחיד נבדקת פעם אחת בשבוע, מזוזת רבים נבדקת פעם אחת ביובל, ואמרי לה פעמים ביובל, אמר רבי יהודה מעשה בארטבון שהיה בודק מזוזות בשוק העליון שבציפורי מצאו קסדור אחד ונטל הימנו אלף זוז.",
+    "loi_id": "loi_passage__438",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 490,
+        "value": "bYoma 11a",
+        "order": "273.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Unsere Lehrer lehrten (bJoma 11a): Die Mezuzah eines Einzelnen wird einmal im Siebenjahreszeitraum geprüft, die Mezuzah der Allgemeinheit einmal im Jobelzeitraum, und manche sagen: zweimal im Jobelzeitraum. Es sagte R. Jehuda: Es geschah mit Arṭabon, der Mezuzot auf dem oberen Markt in Ẓippori prüfte; da fand ihn ein Qasdor [römischer Beamter] und nahm von ihm tausend Zuz.",
+    "page": "Hilkhot Mezuzah, siman 26",
+    "keywords": [
+      {
+        "id": 639,
+        "value": "Ṣippori",
+        "order": "392.00000000000000000000"
+      },
+      {
+        "id": 640,
+        "value": "inspection of mezuzot",
+        "order": "393.00000000000000000000"
+      },
+      {
+        "id": 641,
+        "value": "Artaban",
+        "order": "394.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 380,
+        "value": "Ṣippori",
+        "order": "94.00000000000000000000"
+      }
+    ]
   },
   "261": {
     "id": 261,

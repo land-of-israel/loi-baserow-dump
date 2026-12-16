@@ -418,6 +418,16 @@
         "id": 246,
         "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
         "order": "217.00000000000000000000"
+      },
+      {
+        "id": 250,
+        "value": "Responsa Issued from the Heads of the Academies of Babylonia and of Jerusalem",
+        "order": "221.00000000000000000000"
+      },
+      {
+        "id": 253,
+        "value": "The Ḥaverim of Jerusalem Ask about the Eleven Spices of the Incense",
+        "order": "224.00000000000000000000"
       }
     ],
     "form_he": "ירושלים",
@@ -1212,6 +1222,31 @@
         "id": 247,
         "value": "A Question Saadia Put from the Land of Israel before He Came to Babylonia",
         "order": "218.00000000000000000000"
+      },
+      {
+        "id": 249,
+        "value": "From Whom Torah Goes Forth to All Israel: A Question from the Land to Qairawan",
+        "order": "220.00000000000000000000"
+      },
+      {
+        "id": 254,
+        "value": "A Question from Egypt to Daniel ben Azarya, Gaon and Nasi of the Land of Israel",
+        "order": "225.00000000000000000000"
+      },
+      {
+        "id": 255,
+        "value": "Teshuvot Ereẓ Yisra'el: The Land as a Rubric for a Body of Responsa",
+        "order": "226.00000000000000000000"
+      },
+      {
+        "id": 258,
+        "value": "Ḥallah of the Land Is Rabbinic, Ḥallah outside It from the Torah",
+        "order": "229.00000000000000000000"
+      },
+      {
+        "id": 436,
+        "value": "Terumah and Tithes Are Practised Today in the Land",
+        "order": "230.50000000000000000000"
       }
     ],
     "form_he": "ארץ ישראל",
@@ -1397,6 +1432,11 @@
         "id": 240,
         "value": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
         "order": "211.00000000000000000000"
+      },
+      {
+        "id": 258,
+        "value": "Ḥallah of the Land Is Rabbinic, Ḥallah outside It from the Torah",
+        "order": "229.00000000000000000000"
       }
     ],
     "form_he": "חוצה לארץ",
@@ -1450,6 +1490,11 @@
         "id": 246,
         "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
         "order": "217.00000000000000000000"
+      },
+      {
+        "id": 248,
+        "value": "I, Hillel, Saw the Graves of Eldad and Medad",
+        "order": "219.00000000000000000000"
       }
     ],
     "form_he": "הגולה",
@@ -1994,6 +2039,11 @@
         "id": 247,
         "value": "A Question Saadia Put from the Land of Israel before He Came to Babylonia",
         "order": "218.00000000000000000000"
+      },
+      {
+        "id": 250,
+        "value": "Responsa Issued from the Heads of the Academies of Babylonia and of Jerusalem",
+        "order": "221.00000000000000000000"
       }
     ],
     "form_he": "בבל",
@@ -2753,6 +2803,11 @@
         "id": 230,
         "value": "The Mesonai Who Came to Litigate over the Land of Israel",
         "order": "201.00000000000000000000"
+      },
+      {
+        "id": 254,
+        "value": "A Question from Egypt to Daniel ben Azarya, Gaon and Nasi of the Land of Israel",
+        "order": "225.00000000000000000000"
       }
     ],
     "form_he": "מצרים",
@@ -2999,6 +3054,11 @@
         "id": 118,
         "value": "A Release without a Torah Scroll: The Community of Tiberias",
         "order": "89.00000000000000000000"
+      },
+      {
+        "id": 251,
+        "value": "Standing on Her Ḥazaqah in Her Holiness: Shelomo ben Yehudah to the Community of Tiberias",
+        "order": "222.00000000000000000000"
       }
     ],
     "form_he": "קהל טבריה",
@@ -4305,6 +4365,16 @@
         "id": 244,
         "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
         "order": "215.00000000000000000000"
+      },
+      {
+        "id": 437,
+        "value": "The Qista of Ṣippori and the Tamnita of Tiberias",
+        "order": "230.66666666666665719276"
+      },
+      {
+        "id": 438,
+        "value": "Artaban Inspecting Mezuzot in the Upper Market of Ṣippori",
+        "order": "231.50000000000000000000"
       }
     ],
     "form_he": "צפורי",
@@ -4437,6 +4507,96 @@
         "order": "5.00000000000000000000"
       }
     ],
+    "commentary": ""
+  },
+  "386": {
+    "id": 386,
+    "order": "100.00000000000000000000",
+    "label": "Qivrei Eldad u-Medad",
+    "loi_id": "loi_parallel__386",
+    "passages": [
+      {
+        "id": 248,
+        "value": "I, Hillel, Saw the Graves of Eldad and Medad",
+        "order": "219.00000000000000000000"
+      }
+    ],
+    "form_he": "קברי אלדד ומידד",
+    "source": [
+      {
+        "id": 479,
+        "value": "Numbers 11:26",
+        "order": "262.00000000000000000000"
+      }
+    ],
+    "gloss_en": "the graves of Eldad and Medad",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "387": {
+    "id": 387,
+    "order": "101.00000000000000000000",
+    "label": "Zulat Yisra'el",
+    "loi_id": "loi_parallel__387",
+    "passages": [
+      {
+        "id": 257,
+        "value": "God Knows What Will Be: Against the Ajal of the Mutakallimūn",
+        "order": "228.00000000000000000000"
+      }
+    ],
+    "form_he": "זולת ישראל",
+    "source": [],
+    "gloss_en": "those other than Israel",
+    "referent": [],
+    "commentary": ""
+  },
+  "388": {
+    "id": 388,
+    "order": "102.00000000000000000000",
+    "label": "Baẓrah",
+    "loi_id": "loi_parallel__388",
+    "passages": [
+      {
+        "id": 258,
+        "value": "Ḥallah of the Land Is Rabbinic, Ḥallah outside It from the Torah",
+        "order": "229.00000000000000000000"
+      }
+    ],
+    "form_he": "בצרה",
+    "source": [],
+    "gloss_en": "Basra",
+    "referent": [
+      {
+        "id": 37,
+        "value": "Babylonia",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "389": {
+    "id": 389,
+    "order": "103.00000000000000000000",
+    "label": "Shaʿarei Medinot",
+    "loi_id": "loi_parallel__389",
+    "passages": [
+      {
+        "id": 260,
+        "value": "What Is Holy Is Exempt: The Temple Mount, the Synagogue and the Mezuzah",
+        "order": "231.00000000000000000000"
+      }
+    ],
+    "form_he": "שערי מדינות",
+    "source": [],
+    "gloss_en": "the gates of provinces",
+    "referent": [],
     "commentary": ""
   }
 }

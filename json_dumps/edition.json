@@ -646,6 +646,11 @@
         "id": 369,
         "value": "Geonic responsum on a reading in the Palestinian Mishnah copies",
         "order": "112.00000000000000000000"
+      },
+      {
+        "id": 434,
+        "value": "Responsum of Daniel ben Azarya — Überschrift",
+        "order": "145.00000000000000000000"
       }
     ],
     "publisher": "HaMedafis",
@@ -778,6 +783,11 @@
         "id": 426,
         "value": "Geonic responsum on the Targum of the Land of Israel",
         "order": "137.00000000000000000000"
+      },
+      {
+        "id": 433,
+        "value": "Geonic responsum on the ingredients of the incense",
+        "order": "144.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -1193,6 +1203,11 @@
         "id": 312,
         "value": "Letter of the people of the Land of Israel to the head of the academy of Shinar",
         "order": "55.00000000000000000000"
+      },
+      {
+        "id": 430,
+        "value": "Heading of a collection of geonic responsa",
+        "order": "141.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -1700,6 +1715,16 @@
         "id": 363,
         "value": "Notice on the eve of the Ninth of Av in the Land of Israel",
         "order": "106.00000000000000000000"
+      },
+      {
+        "id": 428,
+        "value": "Notice on quires sent to Amram Gaon from the Land of Israel",
+        "order": "139.00000000000000000000"
+      },
+      {
+        "id": 432,
+        "value": "Responsum of Joseph ha-Kohen he-Ḥaver on a bill of divorce",
+        "order": "143.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -1922,6 +1947,11 @@
         "id": 382,
         "value": "Geonic responsum on the followers of a false messiah",
         "order": "125.00000000000000000000"
+      },
+      {
+        "id": 436,
+        "value": "Geonic responsum on the ajal and divine foreknowledge",
+        "order": "147.00000000000000000000"
       }
     ],
     "publisher": "",
@@ -2304,6 +2334,57 @@
         "id": 424,
         "value": "Letter of Rav Hai Gaon to the rabbis of al-Andalus",
         "order": "135.00000000000000000000"
+      }
+    ],
+    "publisher": "",
+    "place": [],
+    "year": null
+  },
+  "335": {
+    "id": 335,
+    "order": "79.00000000000000000000",
+    "label": "Mi-Sifrut ha-Ge'onim",
+    "editor": [
+      {
+        "id": 210,
+        "value": "Simcha Assaf",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_parallel__335",
+    "works": [
+      {
+        "id": 429,
+        "value": "Heading of a responsum of Ḥananel b. Ḥushiel",
+        "order": "140.00000000000000000000"
+      },
+      {
+        "id": 431,
+        "value": "Letter of Shelomo ben Yehudah to the community of Tiberias",
+        "order": "142.00000000000000000000"
+      }
+    ],
+    "publisher": "Darom",
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "year": "1933"
+  },
+  "336": {
+    "id": 336,
+    "order": "80.00000000000000000000",
+    "label": "Ginzei Qedem IV",
+    "editor": [],
+    "loi_id": "loi_parallel__336",
+    "works": [
+      {
+        "id": 435,
+        "value": "Rubrics for collections of Palestinian responsa",
+        "order": "146.00000000000000000000"
       }
     ],
     "publisher": "",

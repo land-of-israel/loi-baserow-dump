@@ -144,6 +144,11 @@
         "id": 382,
         "value": "Yavneh",
         "order": "96.00000000000000000000"
+      },
+      {
+        "id": 386,
+        "value": "Qivrei Eldad u-Medad",
+        "order": "100.00000000000000000000"
       }
     ],
     "edition": []
@@ -283,6 +288,11 @@
         "id": 296,
         "value": "Tequfat ha-Geonim we-Sifrutah",
         "order": "72.00000000000000000000"
+      },
+      {
+        "id": 335,
+        "value": "Mi-Sifrut ha-Ge'onim",
+        "order": "79.00000000000000000000"
       }
     ]
   },
@@ -359,6 +369,11 @@
         "id": 385,
         "value": "Bagdad",
         "order": "99.00000000000000000000"
+      },
+      {
+        "id": 388,
+        "value": "Baẓrah",
+        "order": "102.00000000000000000000"
       }
     ],
     "edition": []

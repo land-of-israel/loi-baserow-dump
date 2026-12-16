@@ -471,6 +471,11 @@
         "id": 296,
         "value": "Tequfat ha-Geonim we-Sifrutah",
         "order": "72.00000000000000000000"
+      },
+      {
+        "id": 335,
+        "value": "Mi-Sifrut ha-Ge'onim",
+        "order": "79.00000000000000000000"
       }
     ]
   },
@@ -1146,6 +1151,61 @@
     "gnd": "",
     "wikidata": "",
     "loi_id": "loi_author__382",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "383": {
+    "id": 383,
+    "order": "74.00000000000000000000",
+    "name": "R. Hillel of the Land of Israel",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__383",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "384": {
+    "id": 384,
+    "order": "75.00000000000000000000",
+    "name": "Ḥananel b. Ḥushie",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__384",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "385": {
+    "id": 385,
+    "order": "76.00000000000000000000",
+    "name": "Shelomo ben Yehudah, Gaon of the Palestinian academy",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__385",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "386": {
+    "id": 386,
+    "order": "77.00000000000000000000",
+    "name": "Joseph ha-Kohen he-Ḥaver, son of R. Shelomo Rosh ha-Yeshivah",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__386",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "387": {
+    "id": 387,
+    "order": "78.00000000000000000000",
+    "name": "Daniel ben Azarya, Gaon and Nasi of the Palestinian academy (c. 1051–1062)",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__387",
     "birth_date": [],
     "death_date": [],
     "parallel_texts 2": []

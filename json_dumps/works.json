@@ -4330,5 +4330,242 @@
         "order": "4.00000000000000000000"
       }
     ]
+  },
+  "428": {
+    "id": 428,
+    "order": "139.00000000000000000000",
+    "title": "Notice on quires sent to Amram Gaon from the Land of Israel",
+    "reference": "",
+    "author": [
+      {
+        "id": 383,
+        "value": "R. Hillel of the Land of Israel",
+        "order": "74.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__428",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 278,
+        "value": "Sefer ha-Yishuv II",
+        "order": "54.00000000000000000000"
+      }
+    ]
+  },
+  "429": {
+    "id": 429,
+    "order": "140.00000000000000000000",
+    "title": "Heading of a responsum of Ḥananel b. Ḥushiel",
+    "reference": "",
+    "author": [
+      {
+        "id": 384,
+        "value": "Ḥananel b. Ḥushie",
+        "order": "75.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__429",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 335,
+        "value": "Mi-Sifrut ha-Ge'onim",
+        "order": "79.00000000000000000000"
+      }
+    ]
+  },
+  "430": {
+    "id": 430,
+    "order": "141.00000000000000000000",
+    "title": "Heading of a collection of geonic responsa",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__430",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 259,
+        "value": "Horev 12 (5717/1957)",
+        "order": "35.00000000000000000000"
+      }
+    ]
+  },
+  "431": {
+    "id": 431,
+    "order": "142.00000000000000000000",
+    "title": "Letter of Shelomo ben Yehudah to the community of Tiberias",
+    "reference": "",
+    "author": [
+      {
+        "id": 385,
+        "value": "Shelomo ben Yehudah, Gaon of the Palestinian academy",
+        "order": "76.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__431",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 335,
+        "value": "Mi-Sifrut ha-Ge'onim",
+        "order": "79.00000000000000000000"
+      }
+    ]
+  },
+  "432": {
+    "id": 432,
+    "order": "143.00000000000000000000",
+    "title": "Responsum of Joseph ha-Kohen he-Ḥaver on a bill of divorce",
+    "reference": "",
+    "author": [
+      {
+        "id": 386,
+        "value": "Joseph ha-Kohen he-Ḥaver, son of R. Shelomo Rosh ha-Yeshivah",
+        "order": "77.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__432",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 278,
+        "value": "Sefer ha-Yishuv II",
+        "order": "54.00000000000000000000"
+      }
+    ]
+  },
+  "433": {
+    "id": 433,
+    "order": "144.00000000000000000000",
+    "title": "Geonic responsum on the ingredients of the incense",
+    "reference": "",
+    "author": [
+      {
+        "id": 324,
+        "value": "anonymous (Palestinian)",
+        "order": "47.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__433",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 181,
+        "value": "Teshuvot ha-Geonim (Harkavy)",
+        "order": "21.00000000000000000000"
+      }
+    ]
+  },
+  "434": {
+    "id": 434,
+    "order": "145.00000000000000000000",
+    "title": "Responsum of Daniel ben Azarya — Überschrift",
+    "reference": "",
+    "author": [
+      {
+        "id": 387,
+        "value": "Daniel ben Azarya, Gaon and Nasi of the Palestinian academy (c. 1051–1062)",
+        "order": "78.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__434",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 146,
+        "value": "Teshuvot haGeonim",
+        "order": "18.00000000000000000000"
+      }
+    ]
+  },
+  "435": {
+    "id": 435,
+    "order": "146.00000000000000000000",
+    "title": "Rubrics for collections of Palestinian responsa",
+    "reference": "",
+    "author": [],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__435",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 336,
+        "value": "Ginzei Qedem IV",
+        "order": "80.00000000000000000000"
+      }
+    ]
+  },
+  "436": {
+    "id": 436,
+    "order": "147.00000000000000000000",
+    "title": "Geonic responsum on the ajal and divine foreknowledge",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__436",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 287,
+        "value": "Otzar ha-Geonim Yevamot",
+        "order": "63.00000000000000000000"
+      }
+    ]
   }
 }
