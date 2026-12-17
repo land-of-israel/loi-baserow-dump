@@ -1247,6 +1247,61 @@
         "id": 436,
         "value": "Terumah and Tithes Are Practised Today in the Land",
         "order": "230.50000000000000000000"
+      },
+      {
+        "id": 262,
+        "value": "Because of the Settlement of the Land, or Because of the Exhaustion of the Soil",
+        "order": "233.00000000000000000000"
+      },
+      {
+        "id": 263,
+        "value": "As in the Original Division of the Land: Inheritance by Lot",
+        "order": "234.00000000000000000000"
+      },
+      {
+        "id": 439,
+        "value": "The Judges of the Golah against the Judges of the Land of Israel",
+        "order": "234.50000000000000000000"
+      },
+      {
+        "id": 264,
+        "value": "A Document of Bavel, a Document of the Land: Which Currency the Debt Is Collected In",
+        "order": "235.00000000000000000000"
+      },
+      {
+        "id": 265,
+        "value": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
+        "order": "236.00000000000000000000"
+      },
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      },
+      {
+        "id": 269,
+        "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
+        "order": "240.00000000000000000000"
+      },
+      {
+        "id": 270,
+        "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+        "order": "241.00000000000000000000"
+      },
+      {
+        "id": 271,
+        "value": "Terumah of the Land, Terumah outside It: The Priest Who Assists at the Threshing Floor",
+        "order": "242.00000000000000000000"
+      },
+      {
+        "id": 272,
+        "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
+        "order": "243.00000000000000000000"
+      },
+      {
+        "id": 273,
+        "value": "Rav Mattityahu Gaon on the Priestly Blessing in East and Land",
+        "order": "244.00000000000000000000"
       }
     ],
     "form_he": "ארץ ישראל",
@@ -1437,6 +1492,16 @@
         "id": 258,
         "value": "Ḥallah of the Land Is Rabbinic, Ḥallah outside It from the Torah",
         "order": "229.00000000000000000000"
+      },
+      {
+        "id": 262,
+        "value": "Because of the Settlement of the Land, or Because of the Exhaustion of the Soil",
+        "order": "233.00000000000000000000"
+      },
+      {
+        "id": 271,
+        "value": "Terumah of the Land, Terumah outside It: The Priest Who Assists at the Threshing Floor",
+        "order": "242.00000000000000000000"
       }
     ],
     "form_he": "חוצה לארץ",
@@ -1495,6 +1560,11 @@
         "id": 248,
         "value": "I, Hillel, Saw the Graves of Eldad and Medad",
         "order": "219.00000000000000000000"
+      },
+      {
+        "id": 439,
+        "value": "The Judges of the Golah against the Judges of the Land of Israel",
+        "order": "234.50000000000000000000"
       }
     ],
     "form_he": "הגולה",
@@ -1610,6 +1680,11 @@
         "id": 240,
         "value": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
         "order": "211.00000000000000000000"
+      },
+      {
+        "id": 272,
+        "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
+        "order": "243.00000000000000000000"
       }
     ],
     "form_he": "הארץ",
@@ -2044,6 +2119,21 @@
         "id": 250,
         "value": "Responsa Issued from the Heads of the Academies of Babylonia and of Jerusalem",
         "order": "221.00000000000000000000"
+      },
+      {
+        "id": 264,
+        "value": "A Document of Bavel, a Document of the Land: Which Currency the Debt Is Collected In",
+        "order": "235.00000000000000000000"
+      },
+      {
+        "id": 269,
+        "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
+        "order": "240.00000000000000000000"
+      },
+      {
+        "id": 270,
+        "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+        "order": "241.00000000000000000000"
       }
     ],
     "form_he": "בבל",
@@ -2224,6 +2314,11 @@
         "id": 246,
         "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
         "order": "217.00000000000000000000"
+      },
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
       }
     ],
     "form_he": "יהודה",
@@ -3202,6 +3297,11 @@
         "id": 201,
         "value": "Twenty-Eight Pieces or Five Shekels: The Redemption of the Firstborn",
         "order": "172.00000000000000000000"
+      },
+      {
+        "id": 273,
+        "value": "Rav Mattityahu Gaon on the Priestly Blessing in East and Land",
+        "order": "244.00000000000000000000"
       }
     ],
     "form_he": "מזרח",
@@ -4597,6 +4697,172 @@
     "source": [],
     "gloss_en": "the gates of provinces",
     "referent": [],
+    "commentary": ""
+  },
+  "390": {
+    "id": 390,
+    "order": "104.00000000000000000000",
+    "label": "Beit ha-Miqdash Gavoha mi-kol Ereẓ Yisra'el",
+    "loi_id": "loi_parallel__390",
+    "passages": [
+      {
+        "id": 265,
+        "value": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
+        "order": "236.00000000000000000000"
+      },
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      }
+    ],
+    "form_he": "בית המקדש גבוה מכל ארץ ישראל וארץ ישראל גבוהה מכל ארצות",
+    "source": [
+      {
+        "id": 500,
+        "value": "bSanhedrin 87a",
+        "order": "283.00000000000000000000"
+      }
+    ],
+    "gloss_en": "the Temple is higher than all the Land, and the Land higher than all lands",
+    "referent": [],
+    "commentary": ""
+  },
+  "391": {
+    "id": 391,
+    "order": "105.00000000000000000000",
+    "label": "Biqʿat Beit Kerem",
+    "loi_id": "loi_parallel__391",
+    "passages": [
+      {
+        "id": 266,
+        "value": "Stones from the Valley of Beit Kerem",
+        "order": "237.00000000000000000000"
+      }
+    ],
+    "form_he": "בקעת בית כרם",
+    "source": [
+      {
+        "id": 501,
+        "value": "mMiddot 3:4",
+        "order": "284.00000000000000000000"
+      }
+    ],
+    "gloss_en": "the valley of Beit Kerem",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "392": {
+    "id": 392,
+    "order": "106.00000000000000000000",
+    "label": "Ḥelqo shel Binyamin",
+    "loi_id": "loi_parallel__392",
+    "passages": [
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      }
+    ],
+    "form_he": "חלקו של בנימין",
+    "source": [],
+    "gloss_en": "the portion of Benjamin",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "393": {
+    "id": 393,
+    "order": "107.00000000000000000000",
+    "label": "ʿEin ʿEitam",
+    "loi_id": "loi_parallel__393",
+    "passages": [
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      }
+    ],
+    "form_he": "עין עיטם",
+    "source": [],
+    "gloss_en": "ʿEin ʿEitam",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "394": {
+    "id": 394,
+    "order": "108.00000000000000000000",
+    "label": "Ramah",
+    "loi_id": "loi_parallel__394",
+    "passages": [
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      }
+    ],
+    "form_he": "רמה",
+    "source": [
+      {
+        "id": 509,
+        "value": "I Samuel 19:18",
+        "order": "292.00000000000000000000"
+      }
+    ],
+    "gloss_en": "Ramah",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "395": {
+    "id": 395,
+    "order": "109.00000000000000000000",
+    "label": "Sinai",
+    "loi_id": "loi_parallel__395",
+    "passages": [
+      {
+        "id": 269,
+        "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
+        "order": "240.00000000000000000000"
+      },
+      {
+        "id": 270,
+        "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+        "order": "241.00000000000000000000"
+      }
+    ],
+    "form_he": "סיני",
+    "source": [],
+    "gloss_en": "Sinai",
+    "referent": [
+      {
+        "id": 266,
+        "value": "Sinai",
+        "order": "43.00000000000000000000"
+      }
+    ],
     "commentary": ""
   }
 }

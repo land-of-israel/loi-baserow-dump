@@ -1788,6 +1788,11 @@
         "id": 115,
         "value": "In Bavel the Ketubbah Is Paid in Full",
         "order": "86.00000000000000000000"
+      },
+      {
+        "id": 265,
+        "value": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
+        "order": "236.00000000000000000000"
       }
     ]
   },
@@ -2786,6 +2791,11 @@
         "id": 146,
         "value": "Three Times or Four on the Day of Atonement",
         "order": "117.00000000000000000000"
+      },
+      {
+        "id": 273,
+        "value": "Rav Mattityahu Gaon on the Priestly Blessing in East and Land",
+        "order": "244.00000000000000000000"
       }
     ]
   },
@@ -2800,6 +2810,11 @@
         "id": 141,
         "value": "None but a Priest May Pronounce the Name",
         "order": "112.00000000000000000000"
+      },
+      {
+        "id": 273,
+        "value": "Rav Mattityahu Gaon on the Priestly Blessing in East and Land",
+        "order": "244.00000000000000000000"
       }
     ]
   },
@@ -2895,6 +2910,11 @@
         "id": 152,
         "value": "We Are in an Impure Land: Immersion and Its Abandonment",
         "order": "123.00000000000000000000"
+      },
+      {
+        "id": 273,
+        "value": "Rav Mattityahu Gaon on the Priestly Blessing in East and Land",
+        "order": "244.00000000000000000000"
       }
     ]
   },
@@ -6993,6 +7013,11 @@
         "id": 259,
         "value": "Lest the Law of Ḥallah Be Forgotten",
         "order": "230.00000000000000000000"
+      },
+      {
+        "id": 271,
+        "value": "Terumah of the Land, Terumah outside It: The Priest Who Assists at the Threshing Floor",
+        "order": "242.00000000000000000000"
       }
     ]
   },
@@ -7147,6 +7172,660 @@
         "id": 438,
         "value": "Artaban Inspecting Mezuzot in the Upper Market of Ṣippori",
         "order": "231.50000000000000000000"
+      }
+    ]
+  },
+  "642": {
+    "id": 642,
+    "order": "395.00000000000000000000",
+    "label": "yishuv Ereẓ Yisra'el",
+    "notes": "",
+    "loi_id": "loi_keyword__642",
+    "passages": [
+      {
+        "id": 262,
+        "value": "Because of the Settlement of the Land, or Because of the Exhaustion of the Soil",
+        "order": "233.00000000000000000000"
+      }
+    ]
+  },
+  "643": {
+    "id": 643,
+    "order": "396.00000000000000000000",
+    "label": "exhaustion of the soil",
+    "notes": "",
+    "loi_id": "loi_keyword__643",
+    "passages": [
+      {
+        "id": 262,
+        "value": "Because of the Settlement of the Land, or Because of the Exhaustion of the Soil",
+        "order": "233.00000000000000000000"
+      }
+    ]
+  },
+  "644": {
+    "id": 644,
+    "order": "397.00000000000000000000",
+    "label": "territorial scope",
+    "notes": "",
+    "loi_id": "loi_keyword__644",
+    "passages": [
+      {
+        "id": 262,
+        "value": "Because of the Settlement of the Land, or Because of the Exhaustion of the Soil",
+        "order": "233.00000000000000000000"
+      }
+    ]
+  },
+  "645": {
+    "id": 645,
+    "order": "398.00000000000000000000",
+    "label": "planting without permission",
+    "notes": "",
+    "loi_id": "loi_keyword__645",
+    "passages": [
+      {
+        "id": 262,
+        "value": "Because of the Settlement of the Land, or Because of the Exhaustion of the Soil",
+        "order": "233.00000000000000000000"
+      }
+    ]
+  },
+  "646": {
+    "id": 646,
+    "order": "399.00000000000000000000",
+    "label": "division by lot",
+    "notes": "",
+    "loi_id": "loi_keyword__646",
+    "passages": [
+      {
+        "id": 263,
+        "value": "As in the Original Division of the Land: Inheritance by Lot",
+        "order": "234.00000000000000000000"
+      },
+      {
+        "id": 272,
+        "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
+        "order": "243.00000000000000000000"
+      }
+    ]
+  },
+  "647": {
+    "id": 647,
+    "order": "400.00000000000000000000",
+    "label": "original apportionment of the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__647",
+    "passages": [
+      {
+        "id": 263,
+        "value": "As in the Original Division of the Land: Inheritance by Lot",
+        "order": "234.00000000000000000000"
+      }
+    ]
+  },
+  "648": {
+    "id": 648,
+    "order": "401.00000000000000000000",
+    "label": "inheritance",
+    "notes": "",
+    "loi_id": "loi_keyword__648",
+    "passages": [
+      {
+        "id": 263,
+        "value": "As in the Original Division of the Land: Inheritance by Lot",
+        "order": "234.00000000000000000000"
+      }
+    ]
+  },
+  "649": {
+    "id": 649,
+    "order": "402.00000000000000000000",
+    "label": "Urim we-Tummim",
+    "notes": "",
+    "loi_id": "loi_keyword__649",
+    "passages": [
+      {
+        "id": 263,
+        "value": "As in the Original Division of the Land: Inheritance by Lot",
+        "order": "234.00000000000000000000"
+      },
+      {
+        "id": 267,
+        "value": "Five Things the Second Temple Lacked",
+        "order": "238.00000000000000000000"
+      }
+    ]
+  },
+  "650": {
+    "id": 650,
+    "order": "403.00000000000000000000",
+    "label": "dayyanei golah",
+    "notes": "",
+    "loi_id": "loi_keyword__650",
+    "passages": [
+      {
+        "id": 439,
+        "value": "The Judges of the Golah against the Judges of the Land of Israel",
+        "order": "234.50000000000000000000"
+      }
+    ]
+  },
+  "651": {
+    "id": 651,
+    "order": "404.00000000000000000000",
+    "label": "dayyanei Ereẓ Yisra'el",
+    "notes": "",
+    "loi_id": "loi_keyword__651",
+    "passages": [
+      {
+        "id": 439,
+        "value": "The Judges of the Golah against the Judges of the Land of Israel",
+        "order": "234.50000000000000000000"
+      }
+    ]
+  },
+  "652": {
+    "id": 652,
+    "order": "405.00000000000000000000",
+    "label": "harmonisation toward the Palestinian ruling",
+    "notes": "",
+    "loi_id": "loi_keyword__652",
+    "passages": [
+      {
+        "id": 439,
+        "value": "The Judges of the Golah against the Judges of the Land of Israel",
+        "order": "234.50000000000000000000"
+      }
+    ]
+  },
+  "653": {
+    "id": 653,
+    "order": "406.00000000000000000000",
+    "label": "promissory note",
+    "notes": "",
+    "loi_id": "loi_keyword__653",
+    "passages": [
+      {
+        "id": 264,
+        "value": "A Document of Bavel, a Document of the Land: Which Currency the Debt Is Collected In",
+        "order": "235.00000000000000000000"
+      }
+    ]
+  },
+  "654": {
+    "id": 654,
+    "order": "407.00000000000000000000",
+    "label": "currency",
+    "notes": "",
+    "loi_id": "loi_keyword__654",
+    "passages": [
+      {
+        "id": 264,
+        "value": "A Document of Bavel, a Document of the Land: Which Currency the Debt Is Collected In",
+        "order": "235.00000000000000000000"
+      }
+    ]
+  },
+  "655": {
+    "id": 655,
+    "order": "408.00000000000000000000",
+    "label": "place of issue",
+    "notes": "",
+    "loi_id": "loi_keyword__655",
+    "passages": [
+      {
+        "id": 264,
+        "value": "A Document of Bavel, a Document of the Land: Which Currency the Debt Is Collected In",
+        "order": "235.00000000000000000000"
+      }
+    ]
+  },
+  "656": {
+    "id": 656,
+    "order": "409.00000000000000000000",
+    "label": "sheṭar Ereẓ Yisra'el",
+    "notes": "",
+    "loi_id": "loi_keyword__656",
+    "passages": [
+      {
+        "id": 264,
+        "value": "A Document of Bavel, a Document of the Land: Which Currency the Debt Is Collected In",
+        "order": "235.00000000000000000000"
+      }
+    ]
+  },
+  "657": {
+    "id": 657,
+    "order": "410.00000000000000000000",
+    "label": "conflict of local laws",
+    "notes": "",
+    "loi_id": "loi_keyword__657",
+    "passages": [
+      {
+        "id": 264,
+        "value": "A Document of Bavel, a Document of the Land: Which Currency the Debt Is Collected In",
+        "order": "235.00000000000000000000"
+      }
+    ]
+  },
+  "658": {
+    "id": 658,
+    "order": "411.00000000000000000000",
+    "label": "ha-maqom gorem",
+    "notes": "",
+    "loi_id": "loi_keyword__658",
+    "passages": [
+      {
+        "id": 265,
+        "value": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
+        "order": "236.00000000000000000000"
+      }
+    ]
+  },
+  "659": {
+    "id": 659,
+    "order": "412.00000000000000000000",
+    "label": "hierarchy of place",
+    "notes": "",
+    "loi_id": "loi_keyword__659",
+    "passages": [
+      {
+        "id": 265,
+        "value": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
+        "order": "236.00000000000000000000"
+      }
+    ]
+  },
+  "660": {
+    "id": 660,
+    "order": "413.00000000000000000000",
+    "label": "Temple above the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__660",
+    "passages": [
+      {
+        "id": 265,
+        "value": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
+        "order": "236.00000000000000000000"
+      }
+    ]
+  },
+  "661": {
+    "id": 661,
+    "order": "414.00000000000000000000",
+    "label": "high court",
+    "notes": "",
+    "loi_id": "loi_keyword__661",
+    "passages": [
+      {
+        "id": 265,
+        "value": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
+        "order": "236.00000000000000000000"
+      }
+    ]
+  },
+  "662": {
+    "id": 662,
+    "order": "415.00000000000000000000",
+    "label": "altar stones",
+    "notes": "",
+    "loi_id": "loi_keyword__662",
+    "passages": [
+      {
+        "id": 266,
+        "value": "Stones from the Valley of Beit Kerem",
+        "order": "237.00000000000000000000"
+      }
+    ]
+  },
+  "663": {
+    "id": 663,
+    "order": "416.00000000000000000000",
+    "label": "Beit Kerem",
+    "notes": "",
+    "loi_id": "loi_keyword__663",
+    "passages": [
+      {
+        "id": 266,
+        "value": "Stones from the Valley of Beit Kerem",
+        "order": "237.00000000000000000000"
+      }
+    ]
+  },
+  "664": {
+    "id": 664,
+    "order": "417.00000000000000000000",
+    "label": "material from the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__664",
+    "passages": [
+      {
+        "id": 266,
+        "value": "Stones from the Valley of Beit Kerem",
+        "order": "237.00000000000000000000"
+      }
+    ]
+  },
+  "665": {
+    "id": 665,
+    "order": "418.00000000000000000000",
+    "label": "elevation of the Temple",
+    "notes": "",
+    "loi_id": "loi_keyword__665",
+    "passages": [
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      }
+    ]
+  },
+  "666": {
+    "id": 666,
+    "order": "419.00000000000000000000",
+    "label": "borders of Joshua",
+    "notes": "",
+    "loi_id": "loi_keyword__666",
+    "passages": [
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      }
+    ]
+  },
+  "667": {
+    "id": 667,
+    "order": "420.00000000000000000000",
+    "label": "portion of Judah",
+    "notes": "",
+    "loi_id": "loi_keyword__667",
+    "passages": [
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      }
+    ]
+  },
+  "668": {
+    "id": 668,
+    "order": "421.00000000000000000000",
+    "label": "portion of Benjamin",
+    "notes": "",
+    "loi_id": "loi_keyword__668",
+    "passages": [
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      }
+    ]
+  },
+  "669": {
+    "id": 669,
+    "order": "422.00000000000000000000",
+    "label": "siting of the sanctuary",
+    "notes": "",
+    "loi_id": "loi_keyword__669",
+    "passages": [
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      }
+    ]
+  },
+  "670": {
+    "id": 670,
+    "order": "423.00000000000000000000",
+    "label": "First and Second Temple",
+    "notes": "",
+    "loi_id": "loi_keyword__670",
+    "passages": [
+      {
+        "id": 267,
+        "value": "Five Things the Second Temple Lacked",
+        "order": "238.00000000000000000000"
+      }
+    ]
+  },
+  "671": {
+    "id": 671,
+    "order": "424.00000000000000000000",
+    "label": "Shekhinah",
+    "notes": "",
+    "loi_id": "loi_keyword__671",
+    "passages": [
+      {
+        "id": 267,
+        "value": "Five Things the Second Temple Lacked",
+        "order": "238.00000000000000000000"
+      }
+    ]
+  },
+  "672": {
+    "id": 672,
+    "order": "425.00000000000000000000",
+    "label": "diminution of the sanctuary",
+    "notes": "",
+    "loi_id": "loi_keyword__672",
+    "passages": [
+      {
+        "id": 267,
+        "value": "Five Things the Second Temple Lacked",
+        "order": "238.00000000000000000000"
+      }
+    ]
+  },
+  "673": {
+    "id": 673,
+    "order": "426.00000000000000000000",
+    "label": "oath",
+    "notes": "",
+    "loi_id": "loi_keyword__673",
+    "passages": [
+      {
+        "id": 269,
+        "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
+        "order": "240.00000000000000000000"
+      }
+    ]
+  },
+  "674": {
+    "id": 674,
+    "order": "427.00000000000000000000",
+    "label": "two schools",
+    "notes": "",
+    "loi_id": "loi_keyword__674",
+    "passages": [
+      {
+        "id": 269,
+        "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
+        "order": "240.00000000000000000000"
+      }
+    ]
+  },
+  "675": {
+    "id": 675,
+    "order": "428.00000000000000000000",
+    "label": "returns to Sinai",
+    "notes": "",
+    "loi_id": "loi_keyword__675",
+    "passages": [
+      {
+        "id": 269,
+        "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
+        "order": "240.00000000000000000000"
+      }
+    ]
+  },
+  "676": {
+    "id": 676,
+    "order": "429.00000000000000000000",
+    "label": "mi-tokh she-eino yakhol le-hishavaʿ meshallem",
+    "notes": "",
+    "loi_id": "loi_keyword__676",
+    "passages": [
+      {
+        "id": 269,
+        "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
+        "order": "240.00000000000000000000"
+      }
+    ]
+  },
+  "677": {
+    "id": 677,
+    "order": "430.00000000000000000000",
+    "label": "derekh Benei Bavel",
+    "notes": "",
+    "loi_id": "loi_keyword__677",
+    "passages": [
+      {
+        "id": 269,
+        "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
+        "order": "240.00000000000000000000"
+      }
+    ]
+  },
+  "678": {
+    "id": 678,
+    "order": "431.00000000000000000000",
+    "label": "oath returns to Sinai",
+    "notes": "",
+    "loi_id": "loi_keyword__678",
+    "passages": [
+      {
+        "id": 270,
+        "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+        "order": "241.00000000000000000000"
+      }
+    ]
+  },
+  "679": {
+    "id": 679,
+    "order": "432.00000000000000000000",
+    "label": "divine jurisdiction",
+    "notes": "",
+    "loi_id": "loi_keyword__679",
+    "passages": [
+      {
+        "id": 270,
+        "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+        "order": "241.00000000000000000000"
+      }
+    ]
+  },
+  "680": {
+    "id": 680,
+    "order": "433.00000000000000000000",
+    "label": "ḥerem as substitute",
+    "notes": "",
+    "loi_id": "loi_keyword__680",
+    "passages": [
+      {
+        "id": 270,
+        "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+        "order": "241.00000000000000000000"
+      }
+    ]
+  },
+  "681": {
+    "id": 681,
+    "order": "434.00000000000000000000",
+    "label": "inheritance of an oath",
+    "notes": "",
+    "loi_id": "loi_keyword__681",
+    "passages": [
+      {
+        "id": 270,
+        "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+        "order": "241.00000000000000000000"
+      }
+    ]
+  },
+  "682": {
+    "id": 682,
+    "order": "435.00000000000000000000",
+    "label": "correspondence from Bavel to the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__682",
+    "passages": [
+      {
+        "id": 270,
+        "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+        "order": "241.00000000000000000000"
+      }
+    ]
+  },
+  "683": {
+    "id": 683,
+    "order": "436.00000000000000000000",
+    "label": "Terumat Ereẓ Yisra'e",
+    "notes": "",
+    "loi_id": "loi_keyword__683",
+    "passages": [
+      {
+        "id": 271,
+        "value": "Terumah of the Land, Terumah outside It: The Priest Who Assists at the Threshing Floor",
+        "order": "242.00000000000000000000"
+      }
+    ]
+  },
+  "684": {
+    "id": 684,
+    "order": "437.00000000000000000000",
+    "label": "priest assisting at the threshing floor",
+    "notes": "",
+    "loi_id": "loi_keyword__684",
+    "passages": [
+      {
+        "id": 271,
+        "value": "Terumah of the Land, Terumah outside It: The Priest Who Assists at the Threshing Floor",
+        "order": "242.00000000000000000000"
+      }
+    ]
+  },
+  "685": {
+    "id": 685,
+    "order": "438.00000000000000000000",
+    "label": "apportionment of the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__685",
+    "passages": [
+      {
+        "id": 272,
+        "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
+        "order": "243.00000000000000000000"
+      }
+    ]
+  },
+  "686": {
+    "id": 686,
+    "order": "439.00000000000000000000",
+    "label": "apotropos",
+    "notes": "",
+    "loi_id": "loi_keyword__686",
+    "passages": [
+      {
+        "id": 272,
+        "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
+        "order": "243.00000000000000000000"
+      }
+    ]
+  },
+  "687": {
+    "id": 687,
+    "order": "440.00000000000000000000",
+    "label": "orphans",
+    "notes": "",
+    "loi_id": "loi_keyword__687",
+    "passages": [
+      {
+        "id": 272,
+        "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
+        "order": "243.00000000000000000000"
       }
     ]
   }

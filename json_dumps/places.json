@@ -149,6 +149,26 @@
         "id": 386,
         "value": "Qivrei Eldad u-Medad",
         "order": "100.00000000000000000000"
+      },
+      {
+        "id": 391,
+        "value": "Biqʿat Beit Kerem",
+        "order": "105.00000000000000000000"
+      },
+      {
+        "id": 392,
+        "value": "Ḥelqo shel Binyamin",
+        "order": "106.00000000000000000000"
+      },
+      {
+        "id": 393,
+        "value": "ʿEin ʿEitam",
+        "order": "107.00000000000000000000"
+      },
+      {
+        "id": 394,
+        "value": "Ramah",
+        "order": "108.00000000000000000000"
       }
     ],
     "edition": []
@@ -1097,6 +1117,23 @@
         "id": 378,
         "value": "Beitar",
         "order": "92.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "266": {
+    "id": 266,
+    "order": "43.00000000000000000000",
+    "name": "Sinai",
+    "geonames": "",
+    "loi_id": "loi_place__266",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 395,
+        "value": "Sinai",
+        "order": "109.00000000000000000000"
       }
     ],
     "edition": []

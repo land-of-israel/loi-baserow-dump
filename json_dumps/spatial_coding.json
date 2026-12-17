@@ -775,6 +775,56 @@
         "id": 260,
         "value": "What Is Holy Is Exempt: The Temple Mount, the Synagogue and the Mezuzah",
         "order": "231.00000000000000000000"
+      },
+      {
+        "id": 262,
+        "value": "Because of the Settlement of the Land, or Because of the Exhaustion of the Soil",
+        "order": "233.00000000000000000000"
+      },
+      {
+        "id": 263,
+        "value": "As in the Original Division of the Land: Inheritance by Lot",
+        "order": "234.00000000000000000000"
+      },
+      {
+        "id": 439,
+        "value": "The Judges of the Golah against the Judges of the Land of Israel",
+        "order": "234.50000000000000000000"
+      },
+      {
+        "id": 264,
+        "value": "A Document of Bavel, a Document of the Land: Which Currency the Debt Is Collected In",
+        "order": "235.00000000000000000000"
+      },
+      {
+        "id": 265,
+        "value": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
+        "order": "236.00000000000000000000"
+      },
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      },
+      {
+        "id": 269,
+        "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
+        "order": "240.00000000000000000000"
+      },
+      {
+        "id": 270,
+        "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+        "order": "241.00000000000000000000"
+      },
+      {
+        "id": 271,
+        "value": "Terumah of the Land, Terumah outside It: The Priest Who Assists at the Threshing Floor",
+        "order": "242.00000000000000000000"
+      },
+      {
+        "id": 272,
+        "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
+        "order": "243.00000000000000000000"
       }
     ]
   },
@@ -1609,6 +1659,36 @@
         "id": 438,
         "value": "Artaban Inspecting Mezuzot in the Upper Market of Ṣippori",
         "order": "231.50000000000000000000"
+      },
+      {
+        "id": 262,
+        "value": "Because of the Settlement of the Land, or Because of the Exhaustion of the Soil",
+        "order": "233.00000000000000000000"
+      },
+      {
+        "id": 439,
+        "value": "The Judges of the Golah against the Judges of the Land of Israel",
+        "order": "234.50000000000000000000"
+      },
+      {
+        "id": 265,
+        "value": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
+        "order": "236.00000000000000000000"
+      },
+      {
+        "id": 266,
+        "value": "Stones from the Valley of Beit Kerem",
+        "order": "237.00000000000000000000"
+      },
+      {
+        "id": 269,
+        "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
+        "order": "240.00000000000000000000"
+      },
+      {
+        "id": 273,
+        "value": "Rav Mattityahu Gaon on the Priestly Blessing in East and Land",
+        "order": "244.00000000000000000000"
       }
     ]
   },
@@ -1873,6 +1953,41 @@
         "id": 260,
         "value": "What Is Holy Is Exempt: The Temple Mount, the Synagogue and the Mezuzah",
         "order": "231.00000000000000000000"
+      },
+      {
+        "id": 263,
+        "value": "As in the Original Division of the Land: Inheritance by Lot",
+        "order": "234.00000000000000000000"
+      },
+      {
+        "id": 265,
+        "value": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
+        "order": "236.00000000000000000000"
+      },
+      {
+        "id": 266,
+        "value": "Stones from the Valley of Beit Kerem",
+        "order": "237.00000000000000000000"
+      },
+      {
+        "id": 440,
+        "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+        "order": "237.50000000000000000000"
+      },
+      {
+        "id": 267,
+        "value": "Five Things the Second Temple Lacked",
+        "order": "238.00000000000000000000"
+      },
+      {
+        "id": 270,
+        "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+        "order": "241.00000000000000000000"
+      },
+      {
+        "id": 272,
+        "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
+        "order": "243.00000000000000000000"
       }
     ]
   }

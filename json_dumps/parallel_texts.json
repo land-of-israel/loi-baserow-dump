@@ -709,5 +709,23 @@
     "loi_id": "loi_parallel__175",
     "excerpt_he": "",
     "url": ""
+  },
+  "208": {
+    "id": 208,
+    "order": "80.00000000000000000000",
+    "label": "mKelim 1:6",
+    "excerpt": "There are ten grades of holiness: the land of Israel is holier than all other lands. And what is the nature of its holiness? That from it are brought the omer, the firstfruits and the two loaves, which cannot be brought from any of the other lands.",
+    "loi_id": "loi_parallel__208",
+    "excerpt_he": "עֶשֶׂר קְדֻשּׁוֹת הֵן: אֶרֶץ יִשְׂרָאֵל מְקֻדֶּשֶׁת מִכָּל הָאֲרָצוֹת. וּמַה הִיא קְדֻשָּׁתָהּ? שֶׁמְּבִיאִים מִמֶּנָּה הָעֹמֶר, וְהַבִּכּוּרִים, וּשְׁתֵּי הַלֶּחֶם, מַה שֶּׁאֵין מְבִיאִין כֵּן מִכָּל הָאֲרָצוֹת.",
+    "url": "https://www.sefaria.org/Mishnah_Kelim.1.6?lang=bi"
+  },
+  "209": {
+    "id": 209,
+    "order": "81.00000000000000000000",
+    "label": "Halakhot Pesuqot, Hilkhot Ḥallah",
+    "excerpt": "",
+    "loi_id": "loi_parallel__209",
+    "excerpt_he": "",
+    "url": ""
   }
 }

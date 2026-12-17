@@ -4567,5 +4567,53 @@
         "order": "63.00000000000000000000"
       }
     ]
+  },
+  "437": {
+    "id": 437,
+    "order": "148.00000000000000000000",
+    "title": "Mishpeṭei Shevuʿot",
+    "reference": "",
+    "author": [
+      {
+        "id": 40,
+        "value": "Hai Gaon",
+        "order": "9.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__437",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": []
+  },
+  "438": {
+    "id": 438,
+    "order": "149.00000000000000000000",
+    "title": "Responsum of Rav Mattityahu Gaon on the priestly blessing",
+    "reference": "",
+    "author": [
+      {
+        "id": 326,
+        "value": "Mattityahu Gaon",
+        "order": "49.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__438",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 337,
+        "value": "Teshuvot ha-Geonim: Ge'onei Mizraḥ u-Maʿarav",
+        "order": "81.00000000000000000000"
+      }
+    ]
   }
 }

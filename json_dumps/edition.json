@@ -2390,5 +2390,28 @@
     "publisher": "",
     "place": [],
     "year": null
+  },
+  "337": {
+    "id": 337,
+    "order": "81.00000000000000000000",
+    "label": "Teshuvot ha-Geonim: Ge'onei Mizraḥ u-Maʿarav",
+    "editor": [
+      {
+        "id": 331,
+        "value": "Joel Müller",
+        "order": "54.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_parallel__337",
+    "works": [
+      {
+        "id": 438,
+        "value": "Responsum of Rav Mattityahu Gaon on the priestly blessing",
+        "order": "149.00000000000000000000"
+      }
+    ],
+    "publisher": "",
+    "place": [],
+    "year": "1885"
   }
 }

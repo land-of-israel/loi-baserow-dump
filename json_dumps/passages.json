@@ -15784,7 +15784,13 @@
     "text": "אילו דברים שחייבין בחלה החטין והשעורין והכוסמין ושיבולת שועל ושיפון. ושיעור עיסה דמיחייבא לאפרושי ממנה חלה קפיזא בדפירי דהאוי מקוק וארבע כולי בדבצרה דהאוי ארבעין ותלתא ביעי וחומשא דביעתא. והיכא דאפה פלגיה ופלגיה דקפיזא ונסחנון ורממן לחד סלא מיחייבי בחלה, דתנן (פסחים מח ב) רבי אליעזר אומר הרודה ונותן לסל הסל מצרפן לחלה ואמר רב יהודה אמר שמואל הלכה כרבי אליעזר. ועיסה מדאוריתא לא טבלה לחלה עד דהויא חמשת רבעים ועוד, בציר מהכי לא מיחייב בחלה. והיכא דלש עשרין קפיזי בחד אגנא לא מפריש אלא חדא חלה, ואתו רבנן תקינו עין יפה אחד מעשרים וארבעה ולמכור בשוק אחד מארבעים ושמונה, והני מילי בחלת ארץ ישראל דרבנן וכמאן דסבירא ליה דחלת ארץ ישראל בזמן הזה מדרבנן, אבל חלת חוצה לארץ מדאוריתא דהיכא דלש כמה גריוי בחדא עיסה לא מפריש אלא חדא חלה.",
     "loi_id": "loi_passage__258",
     "translation": "",
-    "parallel_text": [],
+    "parallel_text": [
+      {
+        "id": 209,
+        "value": "Halakhot Pesuqot, Hilkhot Ḥallah",
+        "order": "81.00000000000000000000"
+      }
+    ],
     "bibl_quotes": [
       {
         "id": 486,
@@ -16167,239 +16173,1064 @@
       }
     ]
   },
-  "261": {
-    "id": 261,
-    "order": "232.00000000000000000000",
-    "title": "Mezuzah",
-    "text": "(ב\"מ קא ב) ומאן דאגר ביתא מחבריה ההוא דאגר מיחייב למקבע מזוזתא, דאמר רב משרשריא חובת הדר היא, וכי נפיק מההוא ביתא נישבקה למזוזה בדוכתה, והני מילי דאגר מישראל אבל אגר מגוי כי נפיק נשקלה בהדיה.\n \nתנו רבנן (מנחות מב א) טלית שאולה כל שלשים יום פטורה מן הציצית, והשוכר בית בחוצה לארץ והדר בפונדקי בארץ ישראל פטור מן המזוזה שלשים יום, אבל השוכר בית בארץ ישראל חייב במזוזה לאלתר, משום ישוב ארץ ישראל.\n \nתנו רבנן (יומא יא א) מזוזת יחיד נבדקת פעם אחת בשבוע, מזוזת רבים נבדקת פעם אחת ביובל, ואמרי לה פעמים ביובל, אמר רבי יהודה מעשה בארטבון שהיה בודק מזוזות בשוק העליון שבציפורי מצאו קסדור אחד ונטל הימנו אלף זוז.",
-    "loi_id": "loi_passage__261",
-    "translation": "",
-    "parallel_text": [],
-    "bibl_quotes": [],
-    "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
-    "diaspora_type_cohen": [],
-    "designations": []
-  },
   "262": {
     "id": 262,
     "order": "233.00000000000000000000",
-    "title": "Law of Interest",
+    "title": "Because of the Settlement of the Land, or Because of the Exhaustion of the Soil",
     "text": "איתמר (ב\"מ קא א) היורד לתוך שדה חבירו ונטעה שלא ברשות, אמר רב שמין לו וידו על התחתונה, ושמואל אמר אומדין כמה אדם רוצה ליתן בשדה זו לנוטעה. אמר רב פפא ולא פליגי כאן בשדה העשוייה ליטע וכאן בשדה שאין עשוייה ליטע. והא דרב לאו בפירוש איתמר אלא מכללא איתמר, דההוא גברא דנטעה לארעא דחבריה שלא ברשות אתא לקמיה דרב א\"ל זיל שום ליה וידו על התחתונה, א\"ל לא בעינא, וליעקור ולישקול, א\"ל רב שבקיה, א\"ל גלית אדעתך דשדה דניחא לך זיל שום ליה וידו על העליונה. איתמר היורד לתוך חורבתו של חבירו ובנאה שלא ברשות ואמר הלה עציי ואבניי אני נוטל שומעין לו או אין שומעין לו, רב נחמן אמר שומעין לו רב ששת אמר אין שומעין לו, ומותבינן ליה לרב נחמן ואמרינן, [עמוד תצו] מיתיבי אין שומעין לו, רבן שמעון בן גמליאל אומר ב\"ש אומרים שומעין לו ובית הילל אומרים אין שומעין לו, ומפרקינן הוא דאמר כי האי תנא, דתניא שומעין לו דברי רבי שמעון בן אלעזר, רבן שמעון בן גמליאל אומר בית שמאי אומרים אין שומעין לו ובית הילל אומרים שומעין לו, ואמרינן א\"ר יעקב בר אידי אמר ר' יוחנן (שם קא ב) בבית שומעין לו בשדה אין שומעין לו, בשדה מאי טעמא משום יישוב ארץ ישראל, ואיכא דאמרי משום כחשא דארעא, מאי בינייהו, איכא בינייהו חוצה לארץ.",
     "loi_id": "loi_passage__262",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 491,
+        "value": "bBava Meẓiʿa 101a–b",
+        "order": "274.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und wir sagen: Es sagte R. Jaʿaqov bar Idi im Namen des R. Joḥanan (bBava Meẓiʿa 101b): Bei einem Haus hört man auf ihn, bei einem Feld hört man nicht auf ihn. Beim Feld — was ist der Grund? Wegen der Besiedlung von Ereẓ Israel. Und manche sagen: wegen der Auszehrung des Bodens. Was ist der Unterschied zwischen ihnen? Der Unterschied zwischen ihnen ist Ḥuẓ la-Areẓ.",
+    "page": "Hilkhot Ribbit, siman 45",
+    "keywords": [
+      {
+        "id": 642,
+        "value": "yishuv Ereẓ Yisra'el",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 643,
+        "value": "exhaustion of the soil",
+        "order": "396.00000000000000000000"
+      },
+      {
+        "id": 644,
+        "value": "territorial scope",
+        "order": "397.00000000000000000000"
+      },
+      {
+        "id": 645,
+        "value": "planting without permission",
+        "order": "398.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 42,
+        "value": "Ḥuẓ la-Areẓ",
+        "order": "10.00000000000000000000"
+      }
+    ]
   },
   "263": {
     "id": 263,
     "order": "234.00000000000000000000",
-    "title": "Bava Batra Laws",
-    "text": "ספר הלכות גדולות סימן מו - הלכות בבא בתרא\n[עמוד תקכב] תניא (שם קו ב) רבי יוסי אומר האחין שחלקו כיון שעלה גורל לאחד מהן קנו כולן, מאי טעמא, אמר רבי אלעזר כתחילה של ארץ ישראל מה להלן בגורל אף כאן בגורל, אי מה להלן בקלפי ואורים ותומים וכל ישראל אף כאן בקלפי ואורים ותומים וכל ישראל, אמר רב אשי בההיא הנאה דקא צייתי להדדי גמרי ומקנו להדדי.\n \nאיתמר האחין שחלקו ובא להן אח ממדינת הים, רב אמר בטלה מחלוקת, ושמואל אמר מקמצין, א\"ל רבא לרב נחמן לרב דאמר בטלה מחלוקת אלמא הדר דינא אלא מעתה בתלתא דקיימין ונחות תרי מינייהו לנכסי ופלוג ולא הוה אידך למיפלג בהדיהו הכי נמי דבטלה מחלוקת, אמר ליה התם מעיקרא אדעתא דתלתא נחיתו הכא לאו אדעתא דבי תלתא נחיתו. אמר ליה רב פפא לאביי לשמואל דאמר מקמצין אלמא קם דינא, והא רב ושמואל דאמרי תרוייהו כור בשלשים אני מוכר לך יכול לחזור בו אפילו בסאה אחרונה, כור בשלשים סאה בסלע אני מוכר לך ראשון ראשון קנה, אמר ליה התם עבדו רבנן מילתא דניחא ליה למוכר וניחא ליה ללוקח.\n \nאיתמר (שם קז א) שלשה אחין שחלקו ובא בעל חוב של אביהם ונטל חלקו של אחד מהם, רב אמר בטלה מחלוקת, ושמואל אמר ויתר, רב אסי אמר נוטל רביע בקרקע ורביע במעות. רב אמר בטלה מחלוקת, קסבר האחין שחלקו לקוחות הן וכלוקח שלא באחריות דמו, ורב אסי מספקא ליה אי יורשין הוו אי לקוחות הוו הילכך נוטל רביע בקרקע ורביע במעות.\n \nאמר רב פפא הילכתא ככל הני שמעתתא מקמצין, אמימר אמר בטלה מחלוקת, והילכתא בטלה מחלוקת.\n \nאמר עולא אמר רבי אלעזר (ב\"ק יא ב) האחין שחלקו, מה שעליהם שמין מה שעל בניהם ובנותיהם אין שמין, אמר רבא פעמים שאף מה שעליהם אין שמין, משכחת לה בגדל אחי דניחא להו דלישתמען מיליה.\n \nתנו רבנן (ב\"ב קז א) שלשה שירדו לשום אחד אומר במנה ושנים אומרים במאתים, בטל יחיד במיעוט. אחד אומר במאתים ושנים אומרים במנה, בטל היחיד במיעוטו, אחד אומר במנה ואחד אומר בעשרים ואחד אומר בשלשים, תידון במנה, רבי אלעזר ברבי צדוק אומר נידון בתשעים, אחרים אומרים עושין שומא ביניהם ומשלשין. אמר רב הונא (שם קז ב) הלכה כאחרים, אמר רב אשי טעמא דאחרים לא ידעינן הלכה נימא כוותיהו. תניא דייני גולה אמרו עושין שומא ביניהן ומשלשין, אמר רב הונא הלכה כדיני גולה, אמר רב אשי טעמא דדייני גולה לא ידעינן הילכתא נימא כוותיהו.\n \nבעא מיניה רב עמרם מרב חסדא (שם ע א) המפקיד אצל חבירו בשטר ואמר לו החזרתיו לך מהו, מי אמרינן מיגו דיכול לומר לו נאנסו כי אמר לו החזרתים לך נאמן, או דילמא מצי אמר ליה שטרא בידי מאי בעי, אמר ליה וליטעמיך דאי אמר ליה נאנסו מי מצי למימר ליה שטרך בידי מאי בעי, אמר ליה וסוף סוף כי אמר ליה נאנסו לאו שבועה בעי, אלא מהימן בשבועה הכא נמי מאי מהימן מהימן בשבועה.\n \nאיתמר (שם ע ב) שטר כיס היוצא על היתומים דייני גולה אמרו נשבע וגובה כולו, דייני ארץ ישראל אמרי נשבע וגובה מחצה. סברוה דכולי עלמא אית להו דנהרדעי דאמרי נהרדעי האי עיסקא פלגא מלוה ופלגא פקדון, מאי לאו בהא קמיפלגי דמר סבר מצי אמר ליה שטרך בידי מאי בעי ומר סבר לא מצי אמר ליה שטרך בידי מאי בעי, לא דכולי עלמא לא מצי אמר ליה שטרך בידי מאי בעי והכא בהא קמיפלגי, דמר סבר אי איתה דפרעיה לעדים הוה אמר להו, ומר סבר אימר מלאך המות הוא דאנסיה. שלח רב הונא בר אבין המפקיד אצל חבירו בשטר ואמר לו החזרתי לך נאמן, ושטר כיס היוצא על היתומים נשבע וגובה כולו, תרתי, שאני התם אי איתה דפרעיה לעדים הוה אמר להו. אמר רבא הילכתא נשבע וגובה מחצה, אמר מר זוטרא הלכה כדייני גולה, אמר ליה רבינא למר זוטרא והאמר רבא נשבע וגובה מחצה, אמר ליה אנן כדייני גולה מחצה מתניתן לה.\n \nסליקו להו הלכות בבא בתרא",
+    "title": "As in the Original Division of the Land: Inheritance by Lot",
+    "text": "תניא (שם קו ב) רבי יוסי אומר האחין שחלקו כיון שעלה גורל לאחד מהן קנו כולן, מאי טעמא, אמר רבי אלעזר כתחילה של ארץ ישראל מה להלן בגורל אף כאן בגורל, אי מה להלן בקלפי ואורים ותומים וכל ישראל אף כאן בקלפי ואורים ותומים וכל ישראל, אמר רב אשי בההיא הנאה דקא צייתי להדדי גמרי ומקנו להדדי.",
     "loi_id": "loi_passage__263",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 492,
+        "value": "bBava Batra 106b",
+        "order": "275.00000000000000000000"
+      },
+      {
+        "id": 493,
+        "value": "Numbers 26:55",
+        "order": "276.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Es ist gelehrt (bBava Batra 106b): R. Jose sagt: Brüder, die geteilt haben — sobald das Los auf einen von ihnen gefallen ist, haben alle erworben. Was ist der Grund? Es sagte R. Elʿazar: Wie bei der ursprünglichen [Verteilung] von Ereẓ Israel — wie dort durch Los, so auch hier durch Los. Wenn [so], dann wie dort mit Urne und Urim und Tummim und ganz Israel, so auch hier mit Urne und Urim und Tummim und ganz Israel? Es sagte Rav Aschi: Durch jenen Vorteil, dass sie einander Folge leisten, entschließen sie sich und übereignen einander.",
+    "page": "Halakhot Gedolot, Hilkhot Bava Batra, siman 46",
+    "keywords": [
+      {
+        "id": 646,
+        "value": "division by lot",
+        "order": "399.00000000000000000000"
+      },
+      {
+        "id": 647,
+        "value": "original apportionment of the Land",
+        "order": "400.00000000000000000000"
+      },
+      {
+        "id": 648,
+        "value": "inheritance",
+        "order": "401.00000000000000000000"
+      },
+      {
+        "id": 649,
+        "value": "Urim we-Tummim",
+        "order": "402.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
+  },
+  "439": {
+    "id": 439,
+    "order": "234.50000000000000000000",
+    "title": "The Judges of the Golah against the Judges of the Land of Israel",
+    "text": "איתמר (שם ע ב) שטר כיס היוצא על היתומים דייני גולה אמרו נשבע וגובה כולו, דייני ארץ ישראל אמרי נשבע וגובה מחצה. סברוה דכולי עלמא אית להו דנהרדעי דאמרי נהרדעי האי עיסקא פלגא מלוה ופלגא פקדון, מאי לאו בהא קמיפלגי דמר סבר מצי אמר ליה שטרך בידי מאי בעי ומר סבר לא מצי אמר ליה שטרך בידי מאי בעי, לא דכולי עלמא לא מצי אמר ליה שטרך בידי מאי בעי והכא בהא קמיפלגי, דמר סבר אי איתה דפרעיה לעדים הוה אמר להו, ומר סבר אימר מלאך המות הוא דאנסיה. … אמר רבא הילכתא נשבע וגובה מחצה, אמר מר זוטרא הלכה כדייני גולה, אמר ליה רבינא למר זוטרא והאמר רבא נשבע וגובה מחצה, אמר ליה אנן כדייני גולה מחצה מתניתן לה.",
+    "loi_id": "loi_passage__439",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 494,
+        "value": "bBava Batra 70b",
+        "order": "277.00000000000000000000"
+      },
+      {
+        "id": 495,
+        "value": "bSanhedrin 17b",
+        "order": "278.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Es wurde gesagt (bBava Batra 70b): Eine Beutel-Urkunde (sheṭar kis), die gegen Waisen vorgelegt wird — die Richter der Golah sagten: Er schwört und treibt alles ein; die Richter von Ereẓ Israel sagen: Er schwört und treibt die Hälfte ein.\n\nMan meinte, alle seien der Ansicht der Nehardeʿenser, die sagen: Dieses ʿIsqa-Geschäft ist zur Hälfte Darlehen und zur Hälfte Hinterlegung. Streiten sie etwa darüber, dass der eine meint, man könne ihm sagen „was tut deine Urkunde in meiner Hand?“, und der andere meint, man könne es nicht sagen? Nein: Alle sind der Ansicht, man könne es nicht sagen; sondern hier streiten sie darüber, dass der eine meint, hätte er wirklich gezahlt, so hätte er es den Zeugen gesagt, und der andere meint: Vielleicht hat der Todesengel ihn überwältigt [bevor er es sagen konnte]. …\n\nEs sagte Rava: Die Halacha ist: Er schwört und treibt die Hälfte ein. Es sagte Mar Zuṭra: Die Halacha ist wie die Richter der Golah. Es sagte Ravina zu Mar Zuṭra: Hat nicht Rava gesagt, er schwöre und treibe die Hälfte ein? Er sagte ihm: Wir lehren „wie die Richter der Golah“ [so, dass es] die Hälfte [ergibt].",
+    "page": "Halakhot Gedolot, Hilkhot Bava Batra, siman 46",
+    "keywords": [
+      {
+        "id": 650,
+        "value": "dayyanei golah",
+        "order": "403.00000000000000000000"
+      },
+      {
+        "id": 651,
+        "value": "dayyanei Ereẓ Yisra'el",
+        "order": "404.00000000000000000000"
+      },
+      {
+        "id": 652,
+        "value": "harmonisation toward the Palestinian ruling",
+        "order": "405.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 43,
+        "value": "Ha-Golah",
+        "order": "11.00000000000000000000"
+      }
+    ]
   },
   "264": {
     "id": 264,
     "order": "235.00000000000000000000",
-    "title": "Laws of the Curse",
-    "text": "אמר רב יהודה אמר רב אסי אין נזקקין לנכסי יתומים אלא אם כן היתה ריבית אוכלת בהם, ורבי יוחנן אמר או לשטר שיש בו ריבית או לכתובת אשה משום דקא מפסדא מזוני. ורב אסי מאי טעמא לא אמר כתובת אשה, אמר לך הא תקינו רבנן מעשה ידיה תחת מזונותיה, ואידך, זימנין דלא ספקא.\n \n(כתובות קי ב) המוציא שטר חוב על חבירו כתוב בבבל גובה מעות בבל, שטר ארץ ישראל גובה עליו כסף ארץ ישראל, היה כתוב סתם והוציאו בבבל גובה מעות בבל, בארץ ישראל גובה עליו מעות ארץ ישראל, כתוב סתם מגבהו מה שירצה לווה, מה שאין כן בכתובת אשה.",
+    "title": "A Document of Bavel, a Document of the Land: Which Currency the Debt Is Collected In",
+    "text": "(כתובות קי ב) המוציא שטר חוב על חבירו כתוב בבבל גובה מעות בבל, שטר ארץ ישראל גובה עליו כסף ארץ ישראל, היה כתוב סתם והוציאו בבבל גובה מעות בבל, בארץ ישראל גובה עליו מעות ארץ ישראל, כתוב סתם מגבהו מה שירצה לווה, מה שאין כן בכתובת אשה.",
     "loi_id": "loi_passage__264",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 496,
+        "value": "bKetubbot 110b",
+        "order": "279.00000000000000000000"
+      },
+      {
+        "id": 497,
+        "value": "mKetubbot 13:11",
+        "order": "280.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "(bKetubbot 110b) Wer eine Schuldurkunde gegen seinen Nächsten vorlegt, die in Bavel geschrieben ist — er treibt Geld von Bavel ein; eine Urkunde von Ereẓ Israel — er treibt damit Silber von Ereẓ Israel ein. War sie ohne nähere Angabe geschrieben und er legte sie in Bavel vor, so treibt er Geld von Bavel ein; in Ereẓ Israel treibt er damit Geld von Ereẓ Israel ein. Ist sie ohne nähere Angabe geschrieben, so lässt er ihn eintreiben, was der Schuldner will — was bei der Ketubba einer Frau nicht so ist.",
+    "page": "Hilkhot Niddui, siman 47",
+    "keywords": [
+      {
+        "id": 653,
+        "value": "promissory note",
+        "order": "406.00000000000000000000"
+      },
+      {
+        "id": 654,
+        "value": "currency",
+        "order": "407.00000000000000000000"
+      },
+      {
+        "id": 655,
+        "value": "place of issue",
+        "order": "408.00000000000000000000"
+      },
+      {
+        "id": 656,
+        "value": "sheṭar Ereẓ Yisra'el",
+        "order": "409.00000000000000000000"
+      },
+      {
+        "id": 657,
+        "value": "conflict of local laws",
+        "order": "410.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      }
+    ]
   },
   "265": {
     "id": 265,
     "order": "236.00000000000000000000",
-    "title": "Laws of the Judges",
+    "title": "The Place Determines: The Temple Higher than the Land, the Land Higher than All Lands",
     "text": "תנו רבנן (סנהדרין פז א) (דברים יז, ח) כי יפלא במופלא שבבית דין הכתוב מדבר. ממך, זה יועץ וכן הוא אומר (נחום א, יא) ממך יצא חשב על ה' רעה יועץ בליעל. דבר, זו הלכה. למשפט, זה הדין. בין דם לדם, בין דם נידה לדם לידה לדם זבה. בין דין לדין, בין דיני ממונות לדיני נפשות. בין נגע לנגע, בין נגעי אדם לנגעי [עמוד תקסג] בתים לנגעי בגדים. דברי, אילו הערכין והחרמין וההקדשות. ריבות, זה השקאת סוטה ועגלה ערופה וטהרת מצורע. בשעריך, זה לקט שכחה ופיאה. וקמת, מיד בית דין. ועלית, מלמד שבית המקדש גבוה מכל ארץ ישראל וארץ ישראל גבוהה מכל ארצות. אל המקום, מלמד שהמקום גורם.",
     "loi_id": "loi_passage__265",
     "translation": "",
-    "parallel_text": [],
-    "bibl_quotes": [],
+    "parallel_text": [
+      {
+        "id": 208,
+        "value": "mKelim 1:6",
+        "order": "80.00000000000000000000"
+      }
+    ],
+    "bibl_quotes": [
+      {
+        "id": 498,
+        "value": "Deuteronomy 17:8",
+        "order": "281.00000000000000000000"
+      },
+      {
+        "id": 499,
+        "value": "Nahum 1:11",
+        "order": "282.00000000000000000000"
+      },
+      {
+        "id": 500,
+        "value": "bSanhedrin 87a",
+        "order": "283.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Unsere Lehrer lehrten (bSanhedrin 87a) zu „wenn dir eine Sache zu wunderbar ist“ (Dtn 17,8): Von dem Ausgezeichneten im Gericht redet die Schrift.\n\n„Von dir“ — das ist der Ratgeber, und so heißt es: „von dir ging aus, der Böses sann wider den Herrn, ein nichtswürdiger Ratgeber“ (Nah 1,11). „Eine Sache“ — das ist die Halacha. „Zum Rechtsspruch“ — das ist das Urteil. „Zwischen Blut und Blut“ — zwischen dem Blut der Niddah, dem Blut der Geburt und dem Blut der Zavah. „Zwischen Rechtssache und Rechtssache“ — zwischen Geldsachen und Kapitalsachen. „Zwischen Mal und Mal“ — zwischen Malen an Menschen, Malen an Häusern und Malen an Kleidern. „Worte“ — das sind die Schätzungen, die Bannweihen und die Weihungen. „Streitsachen“ — das ist das Tränken der Soṭah und das Genickbrechen der ʿEglah ʿArufah und die Reinigung des Meẓoraʿ. „In deinen Toren“ — das sind Nachlese, Vergessenes und Peʾah.\n\n„Und du sollst aufstehen“ — [sogleich / von Seiten] des Gerichts. „Und du sollst hinaufziehen“ — das lehrt, dass das Heiligtum höher ist als ganz Ereẓ Israel und Ereẓ Israel höher als alle Länder. „Zu dem Ort“ — das lehrt, dass der Ort es bewirkt.",
+    "page": "Hilkhot ha-Dayyanin, siman 50",
+    "keywords": [
+      {
+        "id": 284,
+        "value": "jurisdiction",
+        "order": "68.00000000000000000000"
+      },
+      {
+        "id": 658,
+        "value": "ha-maqom gorem",
+        "order": "411.00000000000000000000"
+      },
+      {
+        "id": 659,
+        "value": "hierarchy of place",
+        "order": "412.00000000000000000000"
+      },
+      {
+        "id": 660,
+        "value": "Temple above the Land",
+        "order": "413.00000000000000000000"
+      },
+      {
+        "id": 661,
+        "value": "high court",
+        "order": "414.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 390,
+        "value": "Beit ha-Miqdash Gavoha mi-kol Ereẓ Yisra'el",
+        "order": "104.00000000000000000000"
+      }
+    ]
   },
   "266": {
     "id": 266,
     "order": "237.00000000000000000000",
-    "title": "Laws of Sacrifice",
-    "text": "ספר הלכות גדולות סימן נט - הלכות זבחים\nאחד אבני הכבש ואחד אבני המזבח מבקעת בית כרם חופרין למטה מהבתולה, ומביאין משם אבנים שלימות שלא הונף עליהן ברזל, שהברזל פוסל בנגיעה ובפגימה לכל דבר, נפגמה אחת מהן היא פסולה [עמוד תרט] וכולן כשירות, ומלבנין אותן פעמים בשנה אחת בפסח ואחת בחג, וההיכל פעם אחת בפסח, רבי אומר כל ערב השבת מלבנין אותו במפה מפני הדמים. ולא היו סדין בכפיס של ברזל שמא יגע ויפסול, שהברזל נברא לקצר ימיו של אדם והמזבח להאריך ימיו של אדם אינו בדין שינוף המקצר על המאריך. תני לוי (זבחים נד א) כיצד בונין את המזבח מביאין מלבן שלשים ושתים על שלשים ושתים וגובהו אמה ומביא חלוקי אבנים מפולמות בין גדולות בין קטנות ומביא סיד וזפת וקוניא וממחה ושופך וזהו יסוד, וחוזר ומביא מלבן עשרים ושמונה על עשרים ושמונה וגובהו שלש אמות ומביא חלוקי אבנים מפולמות בין גדולות בין קטנות ומביא סיד וזפת וקוניא וממחה ושופך וזה הוא מקום המערכה, וחוזר ומביא מלבן אמה על אמה גובהו אמה ומביא חלוקי אבנים מפולמות בין גדולות בין קטנות וסיד וזפת וקוניא וממחה ושופך זה הוא מקום הקרנות וכן כל קרן וקרן.\n \nדרש רבא (שם נד ב) מאי דכתיב (ש\"א יט, יח) וילך דוד ושמואל וישבו בניות ברמה וכי מה עניין ניות אצל רמה, אלא שהיו יושבין ברמה ועוסקין בנויו של עולם, אמרו כתיב (דברים יז, ח) וקמת ועלית אל המקום מלמד שבית המקדש גבוה מכל ארץ ישראל וארץ ישראל גבוה מכל הארצות לחזי דוכתיה היכא ניהו, אייתי ספר יהושע בכולהו שבטים כתיב בהו (יהושע פי\"ח ופי\"ט) ועלה הגבול ותאר הגבול בשבט בנימין (שם יח, יב - כ) ועלה הגבול כתיב ותאר הגבול לא כתיב, אמרי ש\"מ הכא הוא. סבור למיבנייה בעין עיטם, אמרי מוטב ליתתי ביה פורתא דכתיב (דברים לג, יב) ובין כתיפיו שכן. ואיכא דאמרי גמירי דסנהדרין בחלקו של יהודה ושכינה בחלקו של בנימין, סברי אי בנינן ליה התם איתפלג ליה טובא, אמרו מוטב ליתתי ביה פורתא דכתיב ובין כתיפיו שכן, ועל דבר זה נתקנא דואג בדוד שנאמר (תהלים סט, י) כי קנאת ביתך אכלתני. (שם קלב, א - ו) שיר המעלות זכור ה' לדוד את כל ענותו אשר נשבע לה' נדר לאביר יעקב אם אבא באהל ביתי אם אעלה על ערש יצועי אם אתן שנת לעיני לעפעפי תנומה עד אמצא מקום לה' הנה שמענוה באפרתה מצאנוה בשדי יער, הנה שמעוה באפרתה זה יהושע דקאתי מאפרים, מצאנוה בשדי יער זה בנימין דכתיב (בראשית מט, כז) בנימין זאב יטרף. כתנאי (זבחים קיח ב) חופף עליו זה מקדש ראשון כל היום זה מקדש שני בין כתיפיו שכן אילו ימות המשיח, רבי אומר חופף עליו זה עולם הזה כל היום אילו ימות המשיח בין כתפיו שכן לעולם הבא.",
+    "title": "Stones from the Valley of Beit Kerem",
+    "text": "אחד אבני הכבש ואחד אבני המזבח מבקעת בית כרם חופרין למטה מהבתולה, ומביאין משם אבנים שלימות שלא הונף עליהן ברזל, שהברזל פוסל בנגיעה ובפגימה לכל דבר.",
     "loi_id": "loi_passage__266",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 501,
+        "value": "mMiddot 3:4",
+        "order": "284.00000000000000000000"
+      },
+      {
+        "id": 502,
+        "value": "Exodus 20:22",
+        "order": "285.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Sowohl die Steine der Rampe als auch die Steine des Altars [nimmt man] aus der Biqʿat Beit Kerem; man gräbt unterhalb des jungfräulichen [Bodens] und bringt von dort vollständige Steine, über die kein Eisen geschwungen wurde — denn das Eisen macht durch Berührung und durch Beschädigung alles untauglich (vgl. mMiddot 3,4; Ex 20,22).",
+    "page": "Hilkhot Zevaḥim, siman 59",
+    "keywords": [
+      {
+        "id": 662,
+        "value": "altar stones",
+        "order": "415.00000000000000000000"
+      },
+      {
+        "id": 663,
+        "value": "Beit Kerem",
+        "order": "416.00000000000000000000"
+      },
+      {
+        "id": 664,
+        "value": "material from the Land",
+        "order": "417.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 391,
+        "value": "Biqʿat Beit Kerem",
+        "order": "105.00000000000000000000"
+      }
+    ]
+  },
+  "440": {
+    "id": 440,
+    "order": "237.50000000000000000000",
+    "title": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
+    "text": "דרש רבא (שם נד ב) מאי דכתיב (ש\"א יט, יח) וילך דוד ושמואל וישבו בניות ברמה וכי מה עניין ניות אצל רמה, אלא שהיו יושבין ברמה ועוסקין בנויו של עולם, אמרו כתיב (דברים יז, ח) וקמת ועלית אל המקום מלמד שבית המקדש גבוה מכל ארץ ישראל וארץ ישראל גבוה מכל הארצות לחזי דוכתיה היכא ניהו, אייתי ספר יהושע בכולהו שבטים כתיב בהו ועלה הגבול ותאר הגבול בשבט בנימין ועלה הגבול כתיב ותאר הגבול לא כתיב, אמרי ש\"מ הכא הוא. סבור למיבנייה בעין עיטם, אמרי מוטב ליתתי ביה פורתא דכתיב (דברים לג, יב) ובין כתיפיו שכן. ואיכא דאמרי גמירי דסנהדרין בחלקו של יהודה ושכינה בחלקו של בנימין, סברי אי בנינן ליה התם איתפלג ליה טובא, אמרו מוטב ליתתי ביה פורתא דכתיב ובין כתיפיו שכן.",
+    "loi_id": "loi_passage__440",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 498,
+        "value": "Deuteronomy 17:8",
+        "order": "281.00000000000000000000"
+      },
+      {
+        "id": 503,
+        "value": "bZevaḥim 54b",
+        "order": "286.00000000000000000000"
+      },
+      {
+        "id": 504,
+        "value": "Joshua 18:12-20",
+        "order": "287.00000000000000000000"
+      },
+      {
+        "id": 505,
+        "value": "Deuteronomy 33:12",
+        "order": "288.00000000000000000000"
+      },
+      {
+        "id": 506,
+        "value": "Psalms 132:1-6",
+        "order": "289.00000000000000000000"
+      },
+      {
+        "id": 507,
+        "value": "Genesis 49:27",
+        "order": "290.00000000000000000000"
+      },
+      {
+        "id": 508,
+        "value": "bZevaḥim 118b",
+        "order": "291.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "Rava legte aus (bZevaḥim 54b): Was heißt, was geschrieben steht: „Und David ging und Schmuel, und sie wohnten in Najot in Rama“ (1 Sam 19,18)? Was hat Najot mit Rama zu tun? Vielmehr, dass sie in Rama saßen und sich mit der Schönheit (noy) der Welt befassten.\n\nSie sagten: Es steht geschrieben: „und du sollst aufstehen und hinaufziehen zu dem Ort“ (Dtn 17,8) — das lehrt, dass das Heiligtum höher ist als ganz Ereẓ Israel und Ereẓ Israel höher als alle Länder. So lass uns sehen, wo sein Ort ist.\n\nSie brachten das Buch Josua: Bei allen Stämmen steht geschrieben „und die Grenze stieg hinauf“ und „und die Grenze wandte sich“; beim Stamm Binjamin steht „und die Grenze stieg hinauf“ geschrieben, „und die Grenze wandte sich“ aber steht nicht geschrieben (Jos 18,12–20). Da sagten sie: Daraus folgt, hier ist es.\n\nSie dachten, es in ʿEin ʿEitam zu bauen; sie sagten: Besser, man senkt es ein wenig, denn es steht geschrieben: „und zwischen seinen Schultern wohnt er“ (Dtn 33,12).\n\nUnd manche sagen: Es ist überliefert, dass der Sanhedrin im Anteil Jehudas ist und die Schekhinah im Anteil Binjamins. Sie meinten: Bauen wir es dort, so wird es [von Jehuda] zu weit abgetrennt. Sie sagten: Besser, man senkt es ein wenig, denn es steht geschrieben: „und zwischen seinen Schultern wohnt er.“",
+    "page": "Hilkhot Zevaḥim, siman 59",
+    "keywords": [
+      {
+        "id": 665,
+        "value": "elevation of the Temple",
+        "order": "418.00000000000000000000"
+      },
+      {
+        "id": 666,
+        "value": "borders of Joshua",
+        "order": "419.00000000000000000000"
+      },
+      {
+        "id": 667,
+        "value": "portion of Judah",
+        "order": "420.00000000000000000000"
+      },
+      {
+        "id": 668,
+        "value": "portion of Benjamin",
+        "order": "421.00000000000000000000"
+      },
+      {
+        "id": 669,
+        "value": "siting of the sanctuary",
+        "order": "422.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 83,
+        "value": "Yehudah",
+        "order": "19.00000000000000000000"
+      },
+      {
+        "id": 390,
+        "value": "Beit ha-Miqdash Gavoha mi-kol Ereẓ Yisra'el",
+        "order": "104.00000000000000000000"
+      },
+      {
+        "id": 392,
+        "value": "Ḥelqo shel Binyamin",
+        "order": "106.00000000000000000000"
+      },
+      {
+        "id": 393,
+        "value": "ʿEin ʿEitam",
+        "order": "107.00000000000000000000"
+      },
+      {
+        "id": 394,
+        "value": "Ramah",
+        "order": "108.00000000000000000000"
+      }
+    ]
   },
   "267": {
     "id": 267,
     "order": "238.00000000000000000000",
-    "title": "Laws of the Scribe",
+    "title": "Five Things the Second Temple Lacked",
     "text": "ספר הלכות גדולות סימן עה - הלכות סופרים\n \n(יומא כא ב) חמשה דברים היו בין מקדש ראשון למקדש שיני ואילו הן כפרת וכרובים ואש ושכינה ורוח הקודש ואורים ותומים.\n \nתנו רבנן (ב\"ב יג ב) הרוצה לדבק תורה נביאים וכתובים כאחד מדבק ועושה לו כדי עמוד בתחילתו וכדי הקף בסופו, מתחיל מלמעלה ומסיים מלמטה ואם בא לחתוך חותך. מאי קאמר, הכי קאמר שאם בא לחתוך חותך.\n \nאמר רב יהודה אמר רב (מגילה טז: ומ\"ס פי\"ב ופי\"ג) שירת הים ושירת דבורה אריח על גבי לבינה ולבינה על גבי אריח, אבל בניו של המן ופרשת מלכים שביהושוע אריח על גבי אריח ולבינה על גבי לבינה, ואיזה אריח ואת ואת ואת, ואיזו היא לבינה פרשנדתא דלפון אספתא, מלך יריחו מלך העי הרי הלבנה, אחד אחד אריח. אמר ליה רבי זירא לרבי חנינא בן אחיו של ר' אושעיא (מ\"ס פי\"ג) זכור אתה כששלחתי אותך אצל ר' אבא בר זבדא לשאול אותו בניו של המן אם לא היו כתובין כך לעיכוב או לאו באתה ואמרת לי משמו איני יודע וכשבא רבי אבא בר זבדא אמר בשם רב לעיכוב אם לא היו כתובין במגלה אין אדם יוצא בה ידי חובתו.\n \n(ב\"ק פב א) עשר תקנות תיקן עזרא שיהו קורין במנחה בשבת ושהיו קורין בשיני ובחמישי, ומכבסין בחמישי בשבת, ואוכלין שום בערב שבת, ושתהא אשה משכמת ואופה, ושתהא חוגרת בסינר, ושתהא חופפת וטובלת, ושיהו רוכלין מחזירין בעיירות, ותיקן טבילה לבעלי קיריין. טבילה דאוריתא היא, דכתיב (ויקרא טו, טז) ואיש כי תצא ממנו ורחץ, דאוריתא לקדשים ותרומה אתא איהו תקין אפילו לדברי תורה. (פסחים נד א) עשרה דברים נבראו בערב שבת בין השמשות ואילו הן באר מן וקשת וכתב והמכתב והלוחות וקברו של משה ומערה שעמד בה משה ואליהו ופתיחת פי האתון לבלוע את הרשעים ויש אומרים אף מקלו של אהרן ובגדי אדם הראשון ומזיקין. (שם קיג ב) שמונה כמנודים לשמים מי שאין לו אשה ומי שיש לו אשה ואין לו בנים ומי שיש לו בנים ואינו מגדלן לתלמוד תורה ומי שאינו מניח תפילין בראשו וציצית בבגדו ומזוזה בפתחו והמונע מנעלין מרגליו ויש אומרים אף מי שאינו מיסיב בחבורת מצוה. (שם נד ב) שבעה דברים מכוסין מבני אדם יום המיתה ויום הנחמה ועומק הדין ואין יודע במה משתכר ואין אדם יודע מה שבלבו של חבירו מלכות בית דוד ומלכות חייבת. (שם) שלשה עלו במחשבה על המת שיסריח ועל המת שישכח מן הלב ועל התבואה שתרקב ויש אומרים על המטבע שיצא. (כלים פ\"א) עשר קדושות הן ארץ ישראל מקודשת מכל הארצות ומה היא קדושתה שמביאין ממנה בכורים והעומר ושתי הלחם מה שאין מביאין כן מכל הארצות, ועירות מוקפות חומה מקודשות ממנה, שמשלחין מתוכן מצורעין ומסבבין בתוכן את המת עד שירצו, יצא אין מחזירין אותו, לפנים מן החומה מקודש מהן, שאוכלין שם קדשים קלין ומעשר שיני, הר הבית מקודש ממנו, שאין זבין וזבות נדות ויולדות נכנסין לשם, החיל מקודש ממנו, שאין גוים וטמא מת נכנסין לשם, עזרת נשים מקודשת ממנו, שאין טבול יום נכנס לשם ואין חייבין עליה חטאת, עזרת ישראל  [עמוד תרפד] מקודשת ממנה, שאין מחוסר כיפורים נכנס לשם וחייבין עליה חטאת, עזרת הכהנים מקודשת ממנה, שאין ישראל נכנסין לשם אלא בשעת צרכיהן לסמיכה ולשחיטה ולתנופה, בין האולם ולמזבח מקודש ממנה, שאין בעלי מומין ופרועי ראש נכנסין לשם, ההיכל מקודש ממנו שאין נכנס לשם שלא רחוץ ידים ורגלים, בית קדש הקדשים מקודש מהן, שאין נכנס לשם אלא כהן גדול ביום הכיפורים בשעת העבודה. אמר רבי יוסי בחמשה דברים בין האולם ולמזבח שוה להיכל שאין בעלי מומין ופרועי ראש ושתויי יין ושלא רחוץ ידים ורגלים נכנסין לשם ופורשין מבין האולם ולמזבח בשעת ההקטרה.",
     "loi_id": "loi_passage__267",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 510,
+        "value": "bYoma 21b",
+        "order": "293.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
-    "diaspora_type_cohen": [],
-    "designations": []
-  },
-  "268": {
-    "id": 268,
-    "order": "239.00000000000000000000",
-    "title": "Halachot Pesukot – Laws of Challah",
-    "text": "והיכא דלש עסרין כביזי בחד אגאנא לא מפריש אילא חדא חלתא ואתו רבנן תקינו עין יפה אחת מעשרים וארבע ולמכור בשוק אחת מארבעים ושמונה, והני מלי בחלת ארץ ישראל דרבנן (בארץ ישראל) וכמאן דסבירא ליה דחלת ארץ ישראל בזמן הזה דרבנן, אבל חלת חוצה לארץ כדאוריתא דהיכא דלייש אפילו כמה גריוי בחדא עיסא לא מפריש אילא חדא חלה.\n \nואיתתא כד שקלא מאגנא תרומה צריכא לברוכי אשר קידשנו במצותיו וצונו להפריש חלה, ובתר דשדיא לה בתנורא תפריש אחריתי בלא ברכה ומיד אמרא דהדא חלתא אסורה לזרים.\n \nוהיכא דאפא ואישתלי ולא אפריש לא תרומה ולא חלה אי נמי אפריש חלה ולא אפריש תרומה שקיל חדא ריפתא ואכיל לה כהן קטן, אפריש תרומה ולא אפריש חלה שקיל חדא ריפתא ואכיל לה אפילו כהן גדול.\n \nאמר שמואל אין תרומת חוצה לארץ אסורה אילא במי שטמאה יוצאה עליו מגופו והני מילי באכילה אבל בנגיעה לא מדקא אמ' אסורה [צ\"ל: אינה אסורה בנגיעה] אמר ראבינא הולכך נידה קוצה לה חלה ואכיל לה כהן קטן או מן דטביל לקריו, והיכא דליכא קטן שקלא בראש מסא ושדיא בתנורא ומפרשא אחריתי כדי שלא תישתכח תורת חלה ואכיל לה אפילו כהן גדול.",
-    "loi_id": "loi_passage__268",
-    "translation": "",
-    "parallel_text": [],
-    "bibl_quotes": [],
-    "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 329,
+        "value": "Halakhot Gedolot",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "german_translation": "(bJoma 21b) Fünf Dinge waren [der Unterschied] zwischen dem ersten Heiligtum und dem zweiten Heiligtum, und dies sind sie: die Kapporet und die Keruvim und das Feuer und die Schekhinah und der heilige Geist und die Urim und Tummim.\n\n[Die Zählung geht nicht auf; im Babli steht am Anfang „die Lade und die Kapporet und die Keruvim“ als ein Posten.]",
+    "page": "Hilkhot Soferim, siman 75",
+    "keywords": [
+      {
+        "id": 649,
+        "value": "Urim we-Tummim",
+        "order": "402.00000000000000000000"
+      },
+      {
+        "id": 670,
+        "value": "First and Second Temple",
+        "order": "423.00000000000000000000"
+      },
+      {
+        "id": 671,
+        "value": "Shekhinah",
+        "order": "424.00000000000000000000"
+      },
+      {
+        "id": 672,
+        "value": "diminution of the sanctuary",
+        "order": "425.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
     "designations": []
   },
   "269": {
     "id": 269,
     "order": "240.00000000000000000000",
-    "title": "Mishpetei Shevuot, Rav Hai Gaon, Part 2, Sha'ar 4",
+    "title": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
     "text": "אבל אם היו שניהם חשודין ולא זה יכול להישבע ולהיפטר ולא זה לישבע וליטול וכבר אמרה המשנה שבועות (מ\"ה א') היו שניהם חשודין חזרה שבועה למקומה דברי ר' מאיר ר' יוסי אומר יחלוקו. ובא דבר זה בשני דרכים, לפי דרך בני בבל בטלה השבועה ופקע הממון, ולפי בני ארץ ישראל הממון יגבה ולא תבטל השבועה. וזהו דבריהם (שם מ\"ז א) חזרה שבועה, אמר ר' אמי רבותינו שבבבל אמרו חזרה שבועה לסיני, ושבארץ ישראל אמרו חזרה שבועה למחוייב לה ומתוך שאין יכול להשבע משלם. ואני עתיד לפרש זה (לקמן שער י\"א) בדין פריעת יורשין מן היורשין אם אין תיקון שבועה באחד מהם או לישבע וליטול או להישבע ולהינצל ומה הפרש ביניהם. ואני מסכים שהדין שאנו עושין בהם הדבר השלישי והם דברי ר' יוסי שתבטל השבועה ויטול חצי התביעה התובע. ודברים רבים מתבררים כלל מזה הדין ובינת כל דבר מה ראוי מן הדין ומה ישפט עליהם בדרך פשרה ומשפט שלום וראיה על כל שער ואלהינו יעזור בזה.",
     "loi_id": "loi_passage__269",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 511,
+        "value": "mShevuʿot 7:1",
+        "order": "294.00000000000000000000"
+      },
+      {
+        "id": 512,
+        "value": "bShevuʿot 45a",
+        "order": "295.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 437,
+        "value": "Mishpeṭei Shevuʿot",
+        "order": "148.00000000000000000000"
+      }
+    ],
+    "german_translation": "Aber wenn beide verdächtig waren, und weder dieser schwören und sich befreien noch jener schwören und nehmen kann — so hat die Mischna bereits gesagt (mSchevuʿot 7,1; bSchevuʿot 45a): Waren beide verdächtig, so kehrt der Eid an seinen Ort zurück — Worte des R. Meïr; R. Jose sagt: Sie teilen.\n\nUnd diese Sache ist auf zwei Wegen überliefert: Nach dem Weg der Benei Bavel entfällt der Eid und das Vermögen erlischt; und nach den Benei Ereẓ Israel wird das Vermögen eingetrieben und der Eid entfällt nicht. Und das sind ihre Worte (bSchevuʿot 47a): „Der Eid kehrt zurück“ — es sagte R. Ammi: Unsere Lehrer in Bavel sagten, der Eid kehre zum Sinai zurück; und [unsere Lehrer], die in Ereẓ Israel sind, sagten, der Eid kehre zu dem zurück, der ihm verpflichtet ist, und weil er nicht schwören kann, zahlt er.\n\nUnd ich werde dies später erklären (unten, Tor XI), beim Recht der Befriedigung von Erben aus Erben, wenn bei keinem von ihnen eine Eidregelung möglich ist — weder zu schwören und zu nehmen noch zu schwören und sich zu befreien — und worin der Unterschied zwischen ihnen besteht.\n\nUnd ich stimme zu, dass das Recht, das wir bei ihnen anwenden, das Dritte ist, und das sind die Worte des R. Jose: dass der Eid entfällt und der Kläger die Hälfte der Forderung nimmt.\n\nUnd viele Dinge klären sich im Ganzen aus diesem Recht, und die Einsicht in jede Sache, was nach dem Recht gebührt und was über sie im Wege des Vergleichs und des Friedensurteils zu richten ist, und ein Beleg für jedes Tor — und unser Gott möge darin helfen.",
+    "page": "II, Gate 4",
+    "keywords": [
+      {
+        "id": 673,
+        "value": "oath",
+        "order": "426.00000000000000000000"
+      },
+      {
+        "id": 674,
+        "value": "two schools",
+        "order": "427.00000000000000000000"
+      },
+      {
+        "id": 675,
+        "value": "returns to Sinai",
+        "order": "428.00000000000000000000"
+      },
+      {
+        "id": 676,
+        "value": "mi-tokh she-eino yakhol le-hishavaʿ meshallem",
+        "order": "429.00000000000000000000"
+      },
+      {
+        "id": 677,
+        "value": "derekh Benei Bavel",
+        "order": "430.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      },
+      {
+        "id": 395,
+        "value": "Sinai",
+        "order": "109.00000000000000000000"
+      }
+    ]
   },
   "270": {
     "id": 270,
     "order": "241.00000000000000000000",
-    "title": "seder rav amram",
-    "text": "משפטי שבועות לרב האי גאון חלק ב שער יא\nוהוא החילוק בין חכמי בבל לחכמי ארץ ישראל לענין היו שניהם חשודין והעמדנוהו כר' יוסי דאמר יחלוקו. וכן לענין הפוגם שטרו ומת יורשיו נשבעין שלא פקדנו אבא ולא ידענו מחייו ולא אמר לנו ולא מצאנו בין שטרותיו ששטר זה פרוע יותר ממה שהודה הוא מחייו ונפרעין. כמו שאמר (שם מ\"ח ב') אמר רב פפא הפוגם שטרו ומת יורשיו נשבעין שבועת יורשין ונוטלין, לפי שלא מנעו שבועת שהיה חייב האב שלא ישבע הבן ויטול זולתי כשמת לווה בחיי מלוה בלבד, אבל שאר שבועות שהיה חייב האב נשבע הבן שבועת יורש ודיו. ואפילו נולד הבן לאחר מיתת האב נשבע שלא מצאתי בין שטרות אבי ששטר זה פרוע, כדתנן (שם מ\"ה א) א\"ר יוחנן בן ברוקא אפילו נולד הבן לאחר מיתת האב הרי זה נשבע ונוטל. ואם יש עדים שמעידים שאמר האב בעת מותו כי שטר זה אינו פרוע גובה הבן בלא שבועה, כי שבועת הבן אינה אלא לגלות שמא אמר לו אביו כי פרוע הוא וכבר גילה אביו דעתו בעת מותו כמו שאמרו רשב\"ג אמר אם יש עדים שאמר האב בשעת מיתתו ששטר זה אינו פרוע גובין בלא שבועה.\n \n \nאבל אם נתחייב המלוה מחייו שבועה ליתמי הלוה ומת אין יכולין יורשיו לישבע וליטול, כי שבועה שלא אמר לנו אבא ששטר זה אינו פרוע אינה פוטרתן, שאפילו אם היה מורישם עומד ואומר לא נפרעתי אינו גובה עד שישבע, והיאך ישבעו יורשין שלא אמר לנו אבא ויגבו. וגם שבועה שלא נתפרע מורישם אבינו בשטר זה כלום אינן יכולין, כי מאין יודעין מעשי מורישם. מכל פנים אינם יכולין לישבע ולטול. וגם יורשי לווה אינן יכולין לישבע שמורישנו זה החוב פרעו, שגם הם אינם יודעים מעשי מורישם. ודומה זה הדין לדין היו שניהם חשודין, ודנין בהם בדין המשנה חזרה שבועה למקומה דברי ר' מאיר ור' יוסי אומר יחלוקו.\n \n \nוזה הדין הראשון חזרה שבועה למקומה פירשו על שני דרכים. הא' דברי בני בבל והוא חזרה שבועה לסיני. ופי' כי זה הדין חזר להקב\"ה שנגלה על הר סיני ואמר לא תגנוב והוא עתיד ליפרע מהעושק לחבירו, ואם חשודין שניהם בטל דינם מיד דין בני אדם ודינם מסור בידו של הקב\"ה. וכן עוד הדין יורשין מן היורשין שאין בית דין שלמטה יכול להגיעם בכלום דין, והוא דבריהם (שם מ\"ח א) אבל מת לוה בחיי מלוה כבר נתחייב מלוה לבני לוה שבועה ואין אדם מוריש שבועה לבניו. והב' דברי בני ארץ ישראל שאמרו חזרה שבועה למחויב לה. וטעמם כי אצלו הדין לישבע ולהינצל שבעל דינו אומר או השבע לי או שלם, והוא אינו יכול לישבע משלם, כמו שאמרו (שם מ\"ז א') אמר ר' אבא הרי זה מחוייב שבועה ואינו יכול לישבע, וכל המחוייב שבועה ואינו יכול לישבע משלם. ויחרימו בפני בעלי הדין מי שנוטל דבר שאינו שלו ועושק חבירו. וכן היורשין מן היורשין נשבעין ונפרעין שהשבועה אליהם חזרה, כמו שאמרו (שם מ\"ח א') שלחוה לקמיה דר' אלעזר מה טיבה של שבועה זו, אמר להם יורשין נשבעין שבועת יורשין וגובין ונוטלין. ולא עמד הדין הזה בין החכמים. שגם עוד נשאל זה הדין מבבל אל א\"י בזמן חכמים גדולים שהיו באותו הזמן ונסתפקו בתשובתה, כדברי הגמרא (שם) הדר שלחוה בימי ר' אמי, כל כי האי שלחו לי(ה) ואזלי אי אשכחן לה טעמא מי לא שלחינן להו. וגם חפץ רבא לפסוק הלכה כר' אבא ולא עלה בידו כמ\"ש (שם מ\"ז א') אמר רבא כוותיה דר' אבא מסתברא דתני אמי שבועת ה' תהיה בין שניהם, בין שניהם ולא בין היורשין, ונדחה זה מדבריהם (שם מ\"ז ב) ורב ושמואל האי שבועת ה' תהיה בין שניהם מאי דרשי ביה מיבעי ליה לכדתניא שמעון בן טרפון אמר שבועת ה' תהיה בין שניהם מלמד שהשבועה חלה שניהם.",
+    "title": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
+    "text": "והוא החילוק בין חכמי בבל לחכמי ארץ ישראל לענין היו שניהם חשודין והעמדנוהו כר' יוסי דאמר יחלוקו … ודומה זה הדין לדין היו שניהם חשודין, ודנין בהם בדין המשנה חזרה שבועה למקומה דברי ר' מאיר ור' יוסי אומר יחלוקו. וזה הדין הראשון חזרה שבועה למקומה פירשו על שני דרכים. הא' דברי בני בבל והוא חזרה שבועה לסיני. ופי' כי זה הדין חזר להקב\"ה שנגלה על הר סיני ואמר לא תגנוב והוא עתיד ליפרע מהעושק לחבירו, ואם חשודין שניהם בטל דינם מיד דין בני אדם ודינם מסור בידו של הקב\"ה. וכן עוד הדין יורשין מן היורשין שאין בית דין שלמטה יכול להגיעם בכלום דין, והוא דבריהם (שם מ\"ח א) אבל מת לוה בחיי מלוה כבר נתחייב מלוה לבני לוה שבועה ואין אדם מוריש שבועה לבניו. והב' דברי בני ארץ ישראל שאמרו חזרה שבועה למחויב לה. וטעמם כי אצלו הדין לישבע ולהינצל שבעל דינו אומר או השבע לי או שלם, והוא אינו יכול לישבע משלם, כמו שאמרו (שם מ\"ז א') אמר ר' אבא הרי זה מחוייב שבועה ואינו יכול לישבע, וכל המחוייב שבועה ואינו יכול לישבע משלם. ויחרימו בפני בעלי הדין מי שנוטל דבר שאינו שלו ועושק חבירו. וכן היורשין מן היורשין נשבעין ונפרעין שהשבועה אליהם חזרה, כמו שאמרו (שם מ\"ח א') שלחוה לקמיה דר' אלעזר מה טיבה של שבועה זו, אמר להם יורשין נשבעין שבועת יורשין וגובין ונוטלין. ולא עמד הדין הזה בין החכמים. שגם עוד נשאל זה הדין מבבל אל א\"י בזמן חכמים גדולים שהיו באותו הזמן ונסתפקו בתשובתה, כדברי הגמרא (שם) הדר שלחוה בימי ר' אמי, כל כי האי שלחו לי(ה) ואזלי אי אשכחן לה טעמא מי לא שלחינן להו. וגם חפץ רבא לפסוק הלכה כר' אבא ולא עלה בידו כמ\"ש (שם מ\"ז א') אמר רבא כוותיה דר' אבא מסתברא דתני אמי שבועת ה' תהיה בין שניהם, בין שניהם ולא בין היורשין, ונדחה זה מדבריהם (שם מ\"ז ב) ורב ושמואל האי שבועת ה' תהיה בין שניהם מאי דרשי ביה מיבעי ליה לכדתניא שמעון בן טרפון אמר שבועת ה' תהיה בין שניהם מלמד שהשבועה חלה שניהם.",
     "loi_id": "loi_passage__270",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 512,
+        "value": "bShevuʿot 45a",
+        "order": "295.00000000000000000000"
+      },
+      {
+        "id": 513,
+        "value": "Exodus 20:13",
+        "order": "296.00000000000000000000"
+      },
+      {
+        "id": 514,
+        "value": "Exodus 22:10",
+        "order": "297.00000000000000000000"
+      },
+      {
+        "id": 515,
+        "value": "bShevuʿot 47a–b",
+        "order": "298.00000000000000000000"
+      },
+      {
+        "id": 516,
+        "value": "bShevuʿot 48a–b",
+        "order": "299.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 437,
+        "value": "Mishpeṭei Shevuʿot",
+        "order": "148.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und dieses erste Recht, „der Eid kehrt an seinen Ort zurück“, hat man auf zwei Wegen erklärt.\n\nDer erste: die Worte der Benei Bavel, und das ist „der Eid kehrt zum Sinai zurück“. Und die Erklärung ist, dass dieser Rechtsfall zum Heiligen, gepriesen sei er, zurückkehrt, der sich auf dem Berge Sinai offenbarte und sprach „du sollst nicht stehlen“ (Ex 20,13), und der künftig von dem fordern wird, der seinen Nächsten bedrückt. Und wenn beide verdächtig sind, so ist ihr Rechtsfall erloschen aus der Hand des Rechts der Menschen, und ihr Recht ist in die Hand des Heiligen, gepriesen sei er, übergeben. Und ebenso ferner das Recht der Erben von den Erben, dass das Gericht hier unten sie mit keinerlei Urteil erreichen kann. Und das sind ihre Worte (bSchevuʿot 48a): Aber starb der Schuldner zu Lebzeiten des Gläubigers, so ist der Gläubiger den Söhnen des Schuldners bereits zum Eid verpflichtet worden, und niemand vererbt einen Eid an seine Söhne.\n\nUnd der zweite: die Worte der Benei Ereẓ Israel, die sagten, der Eid kehre zu dem zurück, der ihm verpflichtet ist. Und ihr Grund ist, dass bei ihm das Recht liegt, zu schwören und sich zu retten, denn sein Prozessgegner sagt: Entweder schwöre mir oder zahle — und da er nicht schwören kann, zahlt er; wie sie sagten (bSchevuʿot 47a): Es sagte R. Abba: Dieser ist zum Eid verpflichtet und kann nicht schwören, und jeder, der zum Eid verpflichtet ist und nicht schwören kann, zahlt. Und sie verhängen vor den Prozessparteien den Bann über den, der etwas nimmt, was nicht sein ist, und seinen Nächsten bedrückt. Und ebenso schwören die Erben von den Erben und werden befriedigt, weil der Eid zu ihnen zurückgekehrt ist, wie sie sagten (bSchevuʿot 48a): Man sandte es vor R. Elʿazar: Was hat es mit diesem Eid auf sich? Er sagte ihnen: Die Erben schwören den Erbeneid und treiben ein und nehmen.\n\nUnd dieses Recht hat unter den Weisen nicht Bestand gehabt. Denn man fragte dieses Recht noch weiter von Bavel nach Ereẓ Israel zur Zeit großer Weiser, die damals waren, und man war über die Antwort im Zweifel, nach den Worten der Gemara: Wiederum sandte man es in den Tagen des R. Ammi — „dergleichen senden sie mir und gehen; wenn wir einen Grund dafür fänden, würden wir ihnen nicht senden?“\n\nUnd auch Rava wollte die Halacha wie R. Abba entscheiden und es gelang ihm nicht, wie gesagt ist (bSchevuʿot 47a): Es sagte Rava: Wie R. Abba ist es einleuchtend, denn Ammi lehrte: „Ein Eid des Herrn sei zwischen beiden“ (Ex 22,10) — zwischen beiden und nicht zwischen den Erben. Und dies wurde zurückgewiesen durch ihre Worte (bSchevuʿot 47b): Und Rav und Schmuel, dieses „ein Eid des Herrn sei zwischen beiden“ — was legen sie darin aus? Sie brauchen es für das, was gelehrt ist: Schimʿon ben Ṭarfon sagte: „Ein Eid des Herrn sei zwischen beiden“ — das lehrt, dass der Eid auf beide fällt.",
+    "page": "II, Gate 11",
+    "keywords": [
+      {
+        "id": 678,
+        "value": "oath returns to Sinai",
+        "order": "431.00000000000000000000"
+      },
+      {
+        "id": 679,
+        "value": "divine jurisdiction",
+        "order": "432.00000000000000000000"
+      },
+      {
+        "id": 680,
+        "value": "ḥerem as substitute",
+        "order": "433.00000000000000000000"
+      },
+      {
+        "id": 681,
+        "value": "inheritance of an oath",
+        "order": "434.00000000000000000000"
+      },
+      {
+        "id": 682,
+        "value": "correspondence from Bavel to the Land",
+        "order": "435.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      },
+      {
+        "id": 395,
+        "value": "Sinai",
+        "order": "109.00000000000000000000"
+      }
+    ]
   },
   "271": {
     "id": 271,
     "order": "242.00000000000000000000",
-    "title": "Sheiltot 132",
-    "text": "ברם צריך למימ' אילו ישראל דירית מאבי אמו כהן פירי דגמר מלאכתן וטבלין ועדיין לא מיפרשא מינהון תרומה ומעשר ההוא תרומה דמפריש מההוא כריא דידיה הוי או דכהן הוי מי אמרינן כיון דהוא ירתינון ולא הוה מיפרש מינהון תרומה ומעשר והוא ניהו דקא מפרש מינהון תרומ' ומעשר הוי כי כריא דנפשיה ומאי דמפרש מינהון לכהנים בעי למיזל או דילמא כיון דאיחייב גבי אבי אמו כהן אמרינן מתנות שלא הורמו כמי שלא הורמו דמיין דכל שבידו לאו כמחוסר מעשר דמי ת\"ש דאמר רב נחמן אמר רבה בר אבוה ישראל שנפלו לו טבלים ממורחין מבית אבי אמו כהן מעשרן והן שלו אלמ' כשהורמו דמיין וזכה בהו כהן ואורתינהו לבן בתו ישראל אי נמי אסור לכהן לסיועי בבית הגרנות כי היכי דליתנון ליה תרומ' ומעשרות דת\"ר הכהנים והלוי' והעניים המסייעים בבית הרועים ובבית הטבחים ובבית הגרנו' אין נותנין להם מתנות תרומה ומעשרות בשכרן ואם עשו כן חיללו ועליהם הכתוב אומר שיחתם ברית הלוי ואומר ואת קדשי בני ישראל לא תחללו ולא תמותו והני מילי תרומת ארץ ישראל אבל תרומת חוצה לארץ לית לן בה דאמר שמואל תרומת חוצה לארץ אין בה משום כהן המסייע בבית הגרנות רב חמא יהיב לי לשמעיה. ובכולן יש בהן טובת הנאה לבעלים מאי טעמא נתינה כתיבה בהו כיצד ישראל שהפריש תרומה מכריו מצאו ישראל אחר ואמר לו הא לך סלע זו ותנה לבן בתי מותר ואם כהן לכהן אסור מאי טעמא הני גומלין נינהו.",
+    "title": "Terumah of the Land, Terumah outside It: The Priest Who Assists at the Threshing Floor",
+    "text": "אי נמי אסור לכהן לסיועי בבית הגרנות כי היכי דליתנון ליה תרומ' ומעשרות, דת\"ר: הכהנים והלוים והעניים המסייעים בבית הרועים ובבית הטבחים ובבית הגרנות אין נותנין להם מתנות תרומה ומעשרות בשכרן, ואם עשו כן חיללו, ועליהם הכתוב אומר שיחתם ברית הלוי, ואומר ואת קדשי בני ישראל לא תחללו ולא תמותו. והני מילי תרומת ארץ ישראל, אבל תרומת חוצה לארץ לית לן בה, דאמר שמואל תרומת חוצה לארץ אין בה משום כהן המסייע בבית הגרנות. רב חמא יהיב לי(ה) לשמעיה.",
     "loi_id": "loi_passage__271",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 302,
+        "value": "bBekhorot 27a",
+        "order": "117.00000000000000000000"
+      },
+      {
+        "id": 517,
+        "value": "Malachi 2:8",
+        "order": "300.00000000000000000000"
+      },
+      {
+        "id": 518,
+        "value": "Numbers 18:32",
+        "order": "301.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 5,
+        "value": "Sheiltot d'Rav Achai Gaon",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "german_translation": "Oder auch: Es ist dem Priester verboten, auf den Tennen zu helfen, damit man ihm Terumah und Zehnten gebe. Denn unsere Lehrer lehrten: Die Priester und die Leviten und die Armen, die im Haus der Hirten und im Haus der Schlächter und auf den Tennen helfen — man gibt ihnen die Gaben, Terumah und Zehnten, nicht als ihren Lohn; und wenn sie so taten, haben sie entweiht, und über sie sagt die Schrift: „Ihr habt den Bund Levis verdorben“ (Mal 2,8), und es heißt: „und die heiligen Gaben der Kinder Israel sollt ihr nicht entweihen, damit ihr nicht sterbet“ (Num 18,32).\n\nUnd dies gilt bei der Terumah von Ereẓ Israel; aber bei der Terumah von Ḥuẓ la-Areẓ haben wir nichts davon, denn Schmuel sagte: Bei der Terumah von Ḥuẓ la-Areẓ gibt es nichts wegen eines Priesters, der auf den Tennen hilft. Rav Ḥama gab sie seinem Diener.",
+    "page": "no. 132",
+    "keywords": [
+      {
+        "id": 630,
+        "value": "terumah outside the Land",
+        "order": "383.00000000000000000000"
+      },
+      {
+        "id": 683,
+        "value": "Terumat Ereẓ Yisra'e",
+        "order": "436.00000000000000000000"
+      },
+      {
+        "id": 684,
+        "value": "priest assisting at the threshing floor",
+        "order": "437.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 42,
+        "value": "Ḥuẓ la-Areẓ",
+        "order": "10.00000000000000000000"
+      }
+    ]
   },
   "272": {
     "id": 272,
     "order": "243.00000000000000000000",
-    "title": "Sheiltot 139",
-    "text": "שאילתות דרב אחאי פרשת מסעי שאילתא קלט\nשאילתא דאילו היכא דאיכא אחי מינהון קשישי ומינהון זוטי ואית להו נכסי ובעו למיפלג מוקמינן להו אפיטרופא להנך זוטי דאזיל פליג ושקיל להו מנתא בהדי אחי קשישי בין לזכות בין לחובה דאמר רבא בריה דרבה בר רב הונא אמ' רב גידל אמר רב מניין לבית דין שמעמידין אפיטרופא ליתומין לחובה ולזכות שנאמ' ונשיא אחד ונשיא אחד ממטה תקחו לנחל את הארץ אמ' רב נחמן אמ' שמואל יתומים שבאו לחלק היו ב\"ד מעמידין להן אפיטרופא ובורר להם חלק יפה ואם הגדילו יכולין למחות רב נחמן דידיה אמר אם הגדילו אין יכולין למחות דא\"כ מה כח ב\"ד יפה ומי אמ' רב נחמן הכי והא תנן שום הדיינין שפחתו שתות או הותיר שתות מכרן בטל רשב\"ג אומר מכרן קיים א\"כ מה כח ב\"ד יפה ואמר רב הונא בר חיננא אמ' רב נחמן הלכה כדברי חכמי' לא קשיא הא דטעו והא דלא טעו אי דלא טעו מאי יכולין למחות דקאמר שמואל יכולין למחות ברוחות אמר רבא אמ' רב נחמן האחין שחלקו הרי הן כלקוחות פחות משתו' נקנה מקח יתר על שתות בטל מקח שתות קנה ומחזיר אונאה אמ' רבא לא שנו אלא דטעו אינהו אבל שוו שליח וטעה לא דאמר ליה לתקוני שדרתיך ולא לעוותי שתות קנה ומחזיר אונאה הני מילי במטלטלי אבל במקרקעי לא אין אונאה לקרקעות הני מילי בעילויא אבל במדה אפילו פחות משתות ואפילו בקרקע בטל מקח כדרבא דאמר רבא כל דבר שבמדה ושבמנין ושבמשקל אפילו פחות מכדי אונאה חוזר מאי טעמא לאו אונאה הוא מיטעא הוא דטעא במניניא והיכא דפלגו וקנו מנהון הא מנתא דמר והא מנתא דמר לא מצו הדרי בהו אי נמי לא קנו ואזלו אחזיקו איניש איניש במנתיה לא מצו הדרי בהו דתנ' בד\"א במחזיק אבל בנותן מתנה והאחים שחלקו והמחזיק בנכסי הגר דלמיקנא בעלמא הוא דקבעי נעל גדר פרץ כל שהוא הרי זו חזקה ותני רב שרביא בקידושין דבי לוי תנא נעל גדר פרץ כל שהוא בפניו הרי זו חזקה בפניו אין שלא בפניו לא בפניו לא צריך למימרא ליה לך חזק וקנה שלא בפניו צריך למימר ליה לך חזק וקנה בעי רב במתנה מאי אמר שמואל מאי תיבעי ליה לאבא ומה מוכר דיהב ליה זוזי צריך למימר ליה לך חזק וקנה מתנה דלא יהיב זוזי לא כל שכן הוא סבר דילמא מתנה בעין יפה הוא נותן נעל גדר ופרץ כל שהוא למאי חזי כדשמואל דאמר שמואל גדר גדר והשלימו לעשרה פרץ פרצה כדי שיכנס ויצא בה הרי זו חזקה גדר דמעיקרא סלקין ליה ברווחא והשתא סלקין לה בדוחקא פרץ פירצה דמעיקרא עיילין ליה בדוחקא והשתא עיילין ליה ברווחא והיכא דפלגין בגורלות גורל קני להו ולא מצי הדרי בהו דתניא ר' יוסה אומ' אחים שחלקו בגורל כיון שנפל גורל לאחד מהן קנו כולם מאי טעמא אמר ר' אלעזר כתחלתה של ארץ ישראל מה תחלתה של ארץ ישראל בגורל אף כאן נמי בגורל אמר רבא אי מה להלן אורים ותומים אף כאן אורים ותומים אלא אמר רבא בההוא הנאה דקאמרי ליפלוג בגורל קא מקבלין מהדדי וקנו בגורל.",
+    "title": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
+    "text": "שאילתא דאילו היכא דאיכא אחי מינהון קשישי ומינהון זוטי ואית להו נכסי ובעו למיפלג, מוקמינן להו אפיטרופא להנך זוטי דאזיל פליג ושקיל להו מנתא בהדי אחי קשישי בין לזכות בין לחובה, דאמר רבא בריה דרבה בר רב הונא אמר רב גידל אמר רב: מניין לבית דין שמעמידין אפיטרופא ליתומין לחובה ולזכות? שנאמר: ונשיא אחד נשיא אחד ממטה תקחו לנחל את הארץ.\n\n\n\nוהיכא דפלגין בגורלות, גורל קני להו ולא מצו הדרי בהו, דתניא ר' יוסה אומר: אחים שחלקו בגורל, כיון שנפל גורל לאחד מהן קנו כולם. מאי טעמא? אמר ר' אלעזר: כתחלתה של ארץ ישראל — מה תחלתה של ארץ ישראל בגורל, אף כאן נמי בגורל. אמר רבא: אי מה להלן אורים ותומים, אף כאן אורים ותומים? אלא אמר רבא: בההוא הנאה דקאמרי ליפלוג בגורל, קא מקבלין מהדדי וקנו בגורל.",
     "loi_id": "loi_passage__272",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 519,
+        "value": "Numbers 34:18",
+        "order": "302.00000000000000000000"
+      },
+      {
+        "id": 520,
+        "value": "bBava Batra 106b",
+        "order": "303.00000000000000000000"
+      },
+      {
+        "id": 521,
+        "value": "bGiṭṭin 52a",
+        "order": "304.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 5,
+        "value": "Sheiltot d'Rav Achai Gaon",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "german_translation": "Eine She'ilta: Wo Brüder sind, von denen einige erwachsen und einige minderjährig sind, und sie haben Vermögen und wollen teilen — so bestellen wir ihnen einen Apotropos für jene Minderjährigen, der hingeht und teilt und für sie einen Anteil nimmt zusammen mit den erwachsenen Brüdern, sei es zum Vorteil, sei es zum Nachteil.\n\nDenn es sagte Rava, der Sohn des Rabbah bar Rav Huna, es sagte Rav Gidel im Namen Ravs: Woher, dass das Gericht den Waisen einen Apotropos bestellt, zum Nachteil wie zum Vorteil? Weil gesagt ist: „Und je einen Fürsten, je einen Fürsten vom Stamme sollt ihr nehmen, um das Land als Erbteil zuzuteilen“ (Num 34,18).\n\nUnd wo sie durch Lose teilen, erwirbt ihnen das Los, und sie können nicht zurücktreten. Denn es ist gelehrt: R. Jose sagt: Brüder, die durch Los geteilt haben — sobald das Los auf einen von ihnen gefallen ist, haben alle erworben. Was ist der Grund? Es sagte R. Elʿazar: Wie bei der ursprünglichen [Verteilung] von Ereẓ Israel — wie die ursprüngliche [Verteilung] von Ereẓ Israel durch Los, so auch hier durch Los.\n\nEs sagte Rava: Wenn [so] — wie dort Urim und Tummim, so auch hier Urim und Tummim? Vielmehr sagte Rava: Durch jenen Vorteil, dass sie sagen „lasst uns durch Los teilen“, nehmen sie voneinander an und erwerben durch das Los.",
+    "page": "no. 139",
+    "keywords": [
+      {
+        "id": 646,
+        "value": "division by lot",
+        "order": "399.00000000000000000000"
+      },
+      {
+        "id": 685,
+        "value": "apportionment of the Land",
+        "order": "438.00000000000000000000"
+      },
+      {
+        "id": 686,
+        "value": "apotropos",
+        "order": "439.00000000000000000000"
+      },
+      {
+        "id": 687,
+        "value": "orphans",
+        "order": "440.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 44,
+        "value": "Ha-Areẓ",
+        "order": "12.00000000000000000000"
+      }
+    ]
   },
   "273": {
     "id": 273,
     "order": "244.00000000000000000000",
-    "title": "Tshuvot haGeonim Gaonai Mizrach - Yom Kippur",
+    "title": "Rav Mattityahu Gaon on the Priestly Blessing in East and Land",
     "text": "והכי אמר רב מתתיה גאון והלכתא במקדש ביום הכפורים יש בה נשיאות כפים. אנשי מזרח שליח צבור מברך ברכת כהנים בקהל ובני ארץ ישראל ושמו את שמי על בני ישראל שאסור להזכיר את השם אא\"כ הי' כהן.",
     "loi_id": "loi_passage__273",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 522,
+        "value": "Numbers 6:27",
+        "order": "305.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 438,
+        "value": "Responsum of Rav Mattityahu Gaon on the priestly blessing",
+        "order": "149.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und so sagte Rav Mattitjahu Gaon: Und die Halacha ist, im Heiligtum am Versöhnungstag gibt es darin Händeerhebung (nesi'at kappayim). Die Anshei Mizraḥ: Der Vorbeter spricht den Priestersegen in der Gemeinde. Und die Benei Ereẓ Israel: „und sie sollen meinen Namen auf die Kinder Israel legen“ (Num 6,27) — denn es ist verboten, den Namen zu erwähnen, es sei denn, er wäre ein Priester.",
+    "page": "no. 46",
+    "keywords": [
+      {
+        "id": 326,
+        "value": "priestly blessing",
+        "order": "110.00000000000000000000"
+      },
+      {
+        "id": 327,
+        "value": "pronouncing the Name",
+        "order": "111.00000000000000000000"
+      },
+      {
+        "id": 332,
+        "value": "Day of Atonement",
+        "order": "116.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 303,
+        "value": "Mizraḥ",
+        "order": "48.00000000000000000000"
+      }
+    ]
   },
   "274": {
     "id": 274,
