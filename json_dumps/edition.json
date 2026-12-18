@@ -2408,10 +2408,62 @@
         "id": 438,
         "value": "Responsum of Rav Mattityahu Gaon on the priestly blessing",
         "order": "149.00000000000000000000"
+      },
+      {
+        "id": 439,
+        "value": "Geonic responsum on raʾui and muḥzaq in inherited land",
+        "order": "150.00000000000000000000"
+      },
+      {
+        "id": 440,
+        "value": "Responsum of Rav Sherira Gaon on praying behind the synagogue",
+        "order": "151.00000000000000000000"
       }
     ],
     "publisher": "",
     "place": [],
     "year": "1885"
+  },
+  "338": {
+    "id": 338,
+    "order": "82.00000000000000000000",
+    "label": "Teshuvot ha-Geonim ha-Ḥadashot (Ofek)",
+    "editor": [],
+    "loi_id": "loi_parallel__338",
+    "works": [
+      {
+        "id": 441,
+        "value": "Geonic responsum on bowing during Nishmat kol ḥai",
+        "order": "152.00000000000000000000"
+      },
+      {
+        "id": 442,
+        "value": "Geonic treatise on the secret of intercalation",
+        "order": "153.00000000000000000000"
+      },
+      {
+        "id": 443,
+        "value": "Question of Joseph b. Berakhyah to Hai Gaon on writing scriptural verses",
+        "order": "154.00000000000000000000"
+      },
+      {
+        "id": 444,
+        "value": "Responsum on the verses not rendered in Targum and the verses read with the congregation",
+        "order": "155.00000000000000000000"
+      },
+      {
+        "id": 445,
+        "value": "Question to Hai Gaon on the divine Names, qefiẓat ha-derekh, dream questions and sorcery",
+        "order": "156.00000000000000000000"
+      },
+      {
+        "id": 446,
+        "value": "Question of Nissim b. Jacob to Hai Gaon on the two festival days of the diaspora",
+        "order": "157.00000000000000000000"
+      }
+    ],
+    "publisher": "",
+    "place": [],
+    "year": null
   }
 }

@@ -4615,5 +4615,214 @@
         "order": "81.00000000000000000000"
       }
     ]
+  },
+  "439": {
+    "id": 439,
+    "order": "150.00000000000000000000",
+    "title": "Geonic responsum on raʾui and muḥzaq in inherited land",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__439",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 337,
+        "value": "Teshuvot ha-Geonim: Ge'onei Mizraḥ u-Maʿarav",
+        "order": "81.00000000000000000000"
+      }
+    ]
+  },
+  "440": {
+    "id": 440,
+    "order": "151.00000000000000000000",
+    "title": "Responsum of Rav Sherira Gaon on praying behind the synagogue",
+    "reference": "",
+    "author": [
+      {
+        "id": 43,
+        "value": "Sherira ben Ḥananyah Gaon",
+        "order": "12.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__440",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 337,
+        "value": "Teshuvot ha-Geonim: Ge'onei Mizraḥ u-Maʿarav",
+        "order": "81.00000000000000000000"
+      }
+    ]
+  },
+  "441": {
+    "id": 441,
+    "order": "152.00000000000000000000",
+    "title": "Geonic responsum on bowing during Nishmat kol ḥai",
+    "reference": "",
+    "author": [
+      {
+        "id": 3,
+        "value": "Saadya",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__441",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 338,
+        "value": "Teshuvot ha-Geonim ha-Ḥadashot (Ofek)",
+        "order": "82.00000000000000000000"
+      }
+    ]
+  },
+  "442": {
+    "id": 442,
+    "order": "153.00000000000000000000",
+    "title": "Geonic treatise on the secret of intercalation",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__442",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 338,
+        "value": "Teshuvot ha-Geonim ha-Ḥadashot (Ofek)",
+        "order": "82.00000000000000000000"
+      }
+    ]
+  },
+  "443": {
+    "id": 443,
+    "order": "154.00000000000000000000",
+    "title": "Question of Joseph b. Berakhyah to Hai Gaon on writing scriptural verses",
+    "reference": "",
+    "author": [
+      {
+        "id": 40,
+        "value": "Hai Gaon",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 388,
+        "value": "Joseph b. Berakhyah",
+        "order": "79.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__443",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 338,
+        "value": "Teshuvot ha-Geonim ha-Ḥadashot (Ofek)",
+        "order": "82.00000000000000000000"
+      }
+    ]
+  },
+  "444": {
+    "id": 444,
+    "order": "155.00000000000000000000",
+    "title": "Responsum on the verses not rendered in Targum and the verses read with the congregation",
+    "reference": "",
+    "author": [],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__444",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 338,
+        "value": "Teshuvot ha-Geonim ha-Ḥadashot (Ofek)",
+        "order": "82.00000000000000000000"
+      }
+    ]
+  },
+  "445": {
+    "id": 445,
+    "order": "156.00000000000000000000",
+    "title": "Question to Hai Gaon on the divine Names, qefiẓat ha-derekh, dream questions and sorcery",
+    "reference": "",
+    "author": [],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__445",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 338,
+        "value": "Teshuvot ha-Geonim ha-Ḥadashot (Ofek)",
+        "order": "82.00000000000000000000"
+      }
+    ]
+  },
+  "446": {
+    "id": 446,
+    "order": "157.00000000000000000000",
+    "title": "Question of Nissim b. Jacob to Hai Gaon on the two festival days of the diaspora",
+    "reference": "",
+    "author": [
+      {
+        "id": 389,
+        "value": "Nissim b. Jaʿaqov ibn Schahin",
+        "order": "80.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__446",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 338,
+        "value": "Teshuvot ha-Geonim ha-Ḥadashot (Ofek)",
+        "order": "82.00000000000000000000"
+      }
+    ]
   }
 }

@@ -3417,5 +3417,511 @@
     "loi_id": "loi_biblref__522",
     "text_he": "וְשָׂמוּ אֶת־שְׁמִי עַל־בְּנֵי יִשְׂרָאֵל וַאֲנִי אֲבָרְכֵם",
     "designations": []
+  },
+  "523": {
+    "id": 523,
+    "order": "306.00000000000000000000",
+    "bible": "bBava Batra 117a–119a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__523",
+    "text_he": "",
+    "designations": []
+  },
+  "524": {
+    "id": 524,
+    "order": "307.00000000000000000000",
+    "bible": "bBerakhot 6b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__524",
+    "text_he": "",
+    "designations": []
+  },
+  "525": {
+    "id": 525,
+    "order": "308.00000000000000000000",
+    "bible": "bBerakhot 8a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__525",
+    "text_he": "",
+    "designations": []
+  },
+  "526": {
+    "id": 526,
+    "order": "309.00000000000000000000",
+    "bible": "Song of Songs 4:4",
+    "text": "Your neck is like the Tower of David,\nBuilt to hold weapons, \nHung with a thousand shields—\nAll the quivers of warriors.",
+    "url": "https://www.sefaria.org/Song_of_Songs.4.4?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__526",
+    "text_he": "כְּמִגְדַּל דָּוִיד צַוָּארֵךְ בָּנוּי לְתַלְפִּיּוֹת אֶלֶף הַמָּגֵן תָּלוּי עָלָיו כֹּל שִׁלְטֵי הַגִּבֹּרִים",
+    "designations": []
+  },
+  "527": {
+    "id": 527,
+    "order": "310.00000000000000000000",
+    "bible": "yBerakhot 5:3",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__527",
+    "text_he": "",
+    "designations": []
+  },
+  "528": {
+    "id": 528,
+    "order": "311.00000000000000000000",
+    "bible": "bBerakhot 31a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__528",
+    "text_he": "",
+    "designations": []
+  },
+  "529": {
+    "id": 529,
+    "order": "312.00000000000000000000",
+    "bible": "bMegillah 18a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__529",
+    "text_he": "",
+    "designations": []
+  },
+  "530": {
+    "id": 530,
+    "order": "313.00000000000000000000",
+    "bible": "bPesaḥim 118a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__530",
+    "text_he": "",
+    "designations": []
+  },
+  "531": {
+    "id": 531,
+    "order": "314.00000000000000000000",
+    "bible": "bTaʿanit 25b–26a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__531",
+    "text_he": "",
+    "designations": []
+  },
+  "532": {
+    "id": 532,
+    "order": "315.00000000000000000000",
+    "bible": "Genesis 1:5",
+    "text": "God called the light Day—and called the darkness Night. And there was evening and there was morning, a first day.",
+    "url": "https://www.sefaria.org/Genesis.1.5?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__532",
+    "text_he": "וַיִּקְרָא אֱלֹהִים  לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד",
+    "designations": []
+  },
+  "533": {
+    "id": 533,
+    "order": "316.00000000000000000000",
+    "bible": "Psalms 87:1",
+    "text": "Of the Korahites. A psalm. A song.\nThe temple’s foundation on the holy mountains",
+    "url": "https://www.sefaria.org/Psalms.87.1?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__533",
+    "text_he": "לִבְנֵי־קֹרַח מִזְמוֹר שִׁיר יְסוּדָתוֹ בְּהַרְרֵי־קֹדֶשׁ",
+    "designations": []
+  },
+  "534": {
+    "id": 534,
+    "order": "317.00000000000000000000",
+    "bible": "Ezekiel 43:2",
+    "text": "And there, coming from the east with a roar like the roar of mighty waters, was the Presence of the God of Israel, and the earth was lit up by that Presence.",
+    "url": "https://www.sefaria.org/Ezekiel.43.2?lang=bi",
+    "loi_id": "loi_biblref__534",
+    "text_he": "וְהִנֵּה כְּבוֹד אֱלֹהֵי יִשְׂרָאֵל בָּא מִדֶּרֶךְ הַקָּדִים וְקוֹלוֹ כְּקוֹל מַיִם רַבִּים וְהָאָרֶץ הֵאִירָה מִכְּבֹדוֹ",
+    "designations": []
+  },
+  "535": {
+    "id": 535,
+    "order": "318.00000000000000000000",
+    "bible": "Ezekiel 38:12",
+    "text": "in order to take spoil and seize plunder”—to turn your hand against repopulated wastes, and against a people gathered from among nations, acquiring livestock and possessions, living at the center of the earth.",
+    "url": "https://www.sefaria.org/Ezekiel.38.12?lang=bi",
+    "loi_id": "loi_biblref__535",
+    "text_he": "לִשְׁלֹל שָׁלָל וְלָבֹז בַּז לְהָשִׁיב יָדְךָ עַל־חֳרָבוֹת נוֹשָׁבוֹת וְאֶל־עַם מְאֻסָּף מִגּוֹיִם עֹשֶׂה מִקְנֶה וְקִנְיָן יֹשְׁבֵי עַל־טַבּוּר הָאָרֶץ",
+    "designations": [
+      {
+        "id": 396,
+        "value": "Ṭabbur ha-Areẓ",
+        "order": "110.00000000000000000000"
+      }
+    ]
+  },
+  "536": {
+    "id": 536,
+    "order": "319.00000000000000000000",
+    "bible": "bGiṭṭin 7a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__536",
+    "text_he": "",
+    "designations": []
+  },
+  "537": {
+    "id": 537,
+    "order": "320.00000000000000000000",
+    "bible": "yMegillah 3:2",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__537",
+    "text_he": "",
+    "designations": []
+  },
+  "538": {
+    "id": 538,
+    "order": "321.00000000000000000000",
+    "bible": "Job 8:7",
+    "text": "Though your beginning be small,\nIn the end you will grow very great.",
+    "url": "https://www.sefaria.org/Job.8.7?lang=bi",
+    "loi_id": "loi_biblref__538",
+    "text_he": "וְהָיָה רֵאשִׁיתְךָ מִצְעָר וְאַחֲרִיתְךָ יִשְׂגֶּה מְאֹד",
+    "designations": []
+  },
+  "539": {
+    "id": 539,
+    "order": "322.00000000000000000000",
+    "bible": "Siddur Rav Saadia pp. 368",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__539",
+    "text_he": "",
+    "designations": []
+  },
+  "540": {
+    "id": 540,
+    "order": "323.00000000000000000000",
+    "bible": "bMegillah 25a–b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__540",
+    "text_he": "",
+    "designations": []
+  },
+  "541": {
+    "id": 541,
+    "order": "324.00000000000000000000",
+    "bible": "mMegillah 4:10",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__541",
+    "text_he": "",
+    "designations": []
+  },
+  "542": {
+    "id": 542,
+    "order": "325.00000000000000000000",
+    "bible": "yMegillah 4:11 (75c)",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__542",
+    "text_he": "",
+    "designations": []
+  },
+  "543": {
+    "id": 543,
+    "order": "326.00000000000000000000",
+    "bible": "Genesis 35:22",
+    "text": "וַיְהִי בִּשְׁכֹּן יִשְׂרָאֵל בָּאָרֶץ הַהִוא וַיֵּלֶךְ רְאוּבֵן וַיִּשְׁכַּב אֶת־בִּלְהָה פִּילֶגֶשׁ אָבִיו וַיִּשְׁמַע יִשְׂרָאֵ͏ל׃ {פ}\nוַיִּהְיוּ בְנֵי־יַעֲקֹב שְׁנֵים עָשָׂר",
+    "url": "https://www.sefaria.org/Genesis.35.22?lang=bi&aliyot=0&with=all&lang2=en",
+    "loi_id": "loi_biblref__543",
+    "text_he": "While Israel stayed in that land, Reuben went and lay with Bilhah, his father’s concubine; and Israel found out.\nNow the sons of Jacob were twelve in number.",
+    "designations": []
+  },
+  "544": {
+    "id": 544,
+    "order": "327.00000000000000000000",
+    "bible": "Genesis 49:4",
+    "text": "Unstable as water, you shall excel no longer;\nFor when you mounted your father’s bed,\nYou brought disgrace—my couch he mounted!",
+    "url": "https://www.sefaria.org/Genesis.49.4?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__544",
+    "text_he": "פַּחַז כַּמַּיִם אַל־תּוֹתַר כִּי עָלִיתָ מִשְׁכְּבֵי אָבִיךָ אָז חִלַּלְתָּ יְצוּעִי עָלָה",
+    "designations": []
+  },
+  "545": {
+    "id": 545,
+    "order": "328.00000000000000000000",
+    "bible": "Exodus 14:14",
+    "text": "GOD will battle for you; you hold your peace!",
+    "url": "https://www.sefaria.org/Exodus.14.14?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__545",
+    "text_he": "יְהֹוָה יִלָּחֵם לָכֶם וְאַתֶּם תַּחֲרִשׁוּן",
+    "designations": []
+  },
+  "546": {
+    "id": 546,
+    "order": "329.00000000000000000000",
+    "bible": "Exodus 14:31",
+    "text": "And when Israel saw the wondrous power that GOD had wielded against the Egyptians, the people feared GOD; they had faith in GOD and in Moses—God’s servant.",
+    "url": "https://www.sefaria.org/Exodus.14.31?lang=bi&aliyot=0&with=all&lang2=en",
+    "loi_id": "loi_biblref__546",
+    "text_he": "וַיַּרְא יִשְׂרָאֵל אֶת־הַיָּד הַגְּדֹלָה אֲשֶׁר עָשָׂה יְהֹוָה בְּמִצְרַיִם וַיִּירְאוּ הָעָם אֶת־יְהֹוָה וַיַּאֲמִינוּ בַּיהֹוָה וּבְמֹשֶׁה עַבְדּוֹ",
+    "designations": []
+  },
+  "547": {
+    "id": 547,
+    "order": "330.00000000000000000000",
+    "bible": "Exodus 15:3",
+    "text": "The ETERNAL One, the Warrior—\nWhose name is GOD",
+    "url": "https://www.sefaria.org/Exodus.15.3?lang=bi&aliyot=0&with=all&lang2=en",
+    "loi_id": "loi_biblref__547",
+    "text_he": "יְהֹוָה אִישׁ מִלְחָמָה יְהֹוָה שְׁמוֹ",
+    "designations": []
+  },
+  "548": {
+    "id": 548,
+    "order": "331.00000000000000000000",
+    "bible": "Exodus 15:11",
+    "text": "Who is like You, O ETERNAL One, among the celestials; \nWho is like You, majestic in holiness,\nAwesome in splendor, working wonders!",
+    "url": "https://www.sefaria.org/Exodus.15.11?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__548",
+    "text_he": "מִי־כָמֹכָה בָּאֵלִם יְהֹוָה        מִי כָּמֹכָה נֶאְדָּר בַּקֹּדֶשׁ        נוֹרָא תְהִלֹּת עֹשֵׂה פֶלֶא",
+    "designations": []
+  },
+  "549": {
+    "id": 549,
+    "order": "332.00000000000000000000",
+    "bible": "Exodus 15:17–18",
+    "text": "You will bring them and plant them in Your own mountain,\nThe place You made to dwell in, O ETERNAL One,\nThe sanctuary, O my Sovereign, that Your hands established.\nGOD will reign for ever and ever!",
+    "url": "https://www.sefaria.org/Exodus.15.17-18?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__549",
+    "text_he": "תְּבִאֵמוֹ וְתִטָּעֵמוֹ בְּהַר נַחֲלָתְךָ        מָכוֹן לְשִׁבְתְּךָ פָּעַלְתָּ יְהֹוָה        מִקְּדָשׁ אֲדֹנָי כּוֹנְנוּ יָדֶיךָ\nיְהֹוָה  יִמְלֹךְ לְעֹלָם וָעֶד",
+    "designations": []
+  },
+  "550": {
+    "id": 550,
+    "order": "333.00000000000000000000",
+    "bible": "Exodus 17:14",
+    "text": "Then GOD said to Moses, “Inscribe this in a document as a reminder, and read it aloud to Joshua: I will utterly blot out the memory of Amalek from under heaven!”",
+    "url": "https://www.sefaria.org/Exodus.17.14?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__550",
+    "text_he": "וַיֹּאמֶר יְהֹוָה אֶל־מֹשֶׁה כְּתֹב זֹאת זִכָּרוֹן בַּסֵּפֶר וְשִׂים בְּאׇזְנֵי יְהוֹשֻׁעַ כִּי־מָחֹה אֶמְחֶה אֶת־זֵכֶר עֲמָלֵק מִתַּחַת הַשָּׁמָיִם",
+    "designations": []
+  },
+  "551": {
+    "id": 551,
+    "order": "334.00000000000000000000",
+    "bible": "Exodus 32:12",
+    "text": "Let not the Egyptians say, ‘It was with evil intent that he delivered them, only to kill them off in the mountains and annihilate them from the face of the earth.’ Turn from Your blazing anger, and renounce the plan to punish Your people.",
+    "url": "https://www.sefaria.org/Exodus.32.12?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__551",
+    "text_he": "לָמָּה יֹאמְרוּ מִצְרַיִם לֵאמֹר בְּרָעָה הוֹצִיאָם לַהֲרֹג אֹתָם בֶּהָרִים וּלְכַלֹּתָם מֵעַל פְּנֵי הָאֲדָמָה שׁוּב מֵחֲרוֹן אַפֶּךָ וְהִנָּחֵם עַל־הָרָעָה לְעַמֶּךָ",
+    "designations": []
+  },
+  "552": {
+    "id": 552,
+    "order": "335.00000000000000000000",
+    "bible": "Exodus 32:19",
+    "text": "As soon as Moses came near the camp and saw the calf and the dancing, he became enraged; and he hurled the tablets from his hands and shattered them at the foot of the mountain.",
+    "url": "https://www.sefaria.org/Exodus.32.19?lang=bi&aliyot=0&with=all&lang2=en",
+    "loi_id": "loi_biblref__552",
+    "text_he": "וַיְהִי כַּאֲשֶׁר קָרַב אֶל־הַמַּחֲנֶה וַיַּרְא אֶת־הָעֵגֶל וּמְחֹלֹת וַיִּחַר־אַף מֹשֶׁה וַיַּשְׁלֵךְ מִיָּדָו אֶת־הַלֻּחֹת וַיְשַׁבֵּר אֹתָם תַּחַת הָהָר",
+    "designations": []
+  },
+  "553": {
+    "id": 553,
+    "order": "336.00000000000000000000",
+    "bible": "Exodus 32:27",
+    "text": "He said to them, “Thus says the ETERNAL, the God of Israel: Each of you put sword on thigh, go back and forth from gate to gate throughout the camp, and slay sibling, neighbor, and kin.",
+    "url": "https://www.sefaria.org/Exodus.32.27?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__553",
+    "text_he": "וַיֹּאמֶר לָהֶם כֹּה־אָמַר יְהֹוָה אֱלֹהֵי יִשְׂרָאֵל שִׂימוּ אִישׁ־חַרְבּוֹ עַל־יְרֵכוֹ עִבְרוּ וָשׁוּבוּ מִשַּׁעַר לָשַׁעַר בַּמַּחֲנֶה וְהִרְגוּ אִישׁ־אֶת־אָחִיו וְאִישׁ אֶת־רֵעֵהוּ וְאִישׁ אֶת־קְרֹבוֹ",
+    "designations": []
+  },
+  "554": {
+    "id": 554,
+    "order": "337.00000000000000000000",
+    "bible": "Numbers 6:24",
+    "text": "GOD bless you and protect you!",
+    "url": "https://www.sefaria.org/Numbers.6.24?lang=bi&aliyot=0&with=all&lang2=en",
+    "loi_id": "loi_biblref__554",
+    "text_he": "יְבָרֶכְךָ יְהֹוָה וְיִשְׁמְרֶךָ",
+    "designations": []
+  },
+  "555": {
+    "id": 555,
+    "order": "338.00000000000000000000",
+    "bible": "Deuteronomy 25:19",
+    "text": "Therefore, when the ETERNAL your God grants you safety from all your enemies around you, in the land that the ETERNAL your God is giving you as a hereditary portion, you shall blot out the memory of Amalek from under heaven. Do not forget!",
+    "url": "https://www.sefaria.org/Deuteronomy.25.19?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__555",
+    "text_he": "וְהָיָה בְּהָנִיחַ יְהֹוָה אֱלֹהֶיךָ  לְךָ מִכׇּל־אֹיְבֶיךָ מִסָּבִיב בָּאָרֶץ אֲשֶׁר יְהֹוָה־אֱלֹהֶיךָ נֹתֵן לְךָ נַחֲלָה לְרִשְׁתָּהּ תִּמְחֶה אֶת־זֵכֶר עֲמָלֵק מִתַּחַת הַשָּׁמָיִם לֹא תִּשְׁכָּח",
+    "designations": []
+  },
+  "556": {
+    "id": 556,
+    "order": "339.00000000000000000000",
+    "bible": "Isaiah 6:3",
+    "text": "And one would call to the other,\n“Holy, holy, holy!\n GOD  of Hosts—\nWhose presence fills all the earth!”",
+    "url": "https://www.sefaria.org/Isaiah.6.3?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__556",
+    "text_he": "וְקָרָא זֶה אֶל־זֶה וְאָמַר קָדוֹשׁ  קָדוֹשׁ קָדוֹשׁ יְהֹוָה צְבָאוֹת מְלֹא כׇל־הָאָרֶץ כְּבוֹדוֹ",
+    "designations": []
+  },
+  "557": {
+    "id": 557,
+    "order": "340.00000000000000000000",
+    "bible": "Ezekiel 3:12",
+    "text": "Then a spirit carried me away, and behind me I heard a great roaring sound: “Blessed is the Presence of GOD, in its place,”",
+    "url": "https://www.sefaria.org/Ezekiel.3.12?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__557",
+    "text_he": "וַתִּשָּׂאֵנִי רוּחַ וָאֶשְׁמַע אַחֲרַי קוֹל רַעַשׁ גָּדוֹל בָּרוּךְ כְּבוֹד־יְהֹוָה מִמְּקוֹמוֹ",
+    "designations": []
+  },
+  "558": {
+    "id": 558,
+    "order": "341.00000000000000000000",
+    "bible": "Esther 8:16",
+    "text": "The Jews enjoyed light and gladness, happiness and honor.",
+    "url": "https://www.sefaria.org/Esther.8.16?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__558",
+    "text_he": "לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה וְשָׂשֹׂן וִיקָר",
+    "designations": []
+  },
+  "559": {
+    "id": 559,
+    "order": "342.00000000000000000000",
+    "bible": "Esther 10:3",
+    "text": "For Mordecai the Jew ranked next to King Ahasuerus and was highly regarded by the Jews and popular with the multitude of his brethren; he sought the good of his people and interceded for the welfare of all his kindred.",
+    "url": "https://www.sefaria.org/Esther.10.3?lang=bi",
+    "loi_id": "loi_biblref__559",
+    "text_he": "כִּי  מׇרְדֳּכַי הַיְּהוּדִי מִשְׁנֶה לַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ וְגָדוֹל לַיְּהוּדִים וְרָצוּי לְרֹב אֶחָיו דֹּרֵשׁ טוֹב לְעַמּוֹ וְדֹבֵר שָׁלוֹם לְכׇל־זַרְעוֹ",
+    "designations": []
+  },
+  "560": {
+    "id": 560,
+    "order": "343.00000000000000000000",
+    "bible": "bGiṭṭin 68a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__560",
+    "text_he": "",
+    "designations": []
+  },
+  "561": {
+    "id": 561,
+    "order": "344.00000000000000000000",
+    "bible": "bGiṭṭin 68b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__561",
+    "text_he": "",
+    "designations": []
+  },
+  "562": {
+    "id": 562,
+    "order": "345.00000000000000000000",
+    "bible": "bSanhedrin 68a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__562",
+    "text_he": "",
+    "designations": []
+  },
+  "563": {
+    "id": 563,
+    "order": "346.00000000000000000000",
+    "bible": "bQiddushin 71a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__563",
+    "text_he": "",
+    "designations": []
+  },
+  "564": {
+    "id": 564,
+    "order": "347.00000000000000000000",
+    "bible": "bSanhedrin 65b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__564",
+    "text_he": "",
+    "designations": []
+  },
+  "565": {
+    "id": 565,
+    "order": "348.00000000000000000000",
+    "bible": "bBeẓa 4b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__565",
+    "text_he": "",
+    "designations": []
+  },
+  "566": {
+    "id": 566,
+    "order": "349.00000000000000000000",
+    "bible": "mRosh ha-Shanah 2:2",
+    "text": "Initially, after the court sanctified the new month they would light torches on the mountaintops, from one peak to another, to signal to the community in Babylonia that the month had been sanctified. After the Samaritans [Kutim] corrupted and ruined this method by lighting torches at the wrong times to confuse the Jews, the Sages instituted that messengers should go out to the Diaspora and inform them of the start of the month.",
+    "url": "https://www.sefaria.org/Mishnah_Rosh_Hashanah.2.2?lang=bi",
+    "loi_id": "loi_biblref__566",
+    "text_he": "בָּרִאשׁוֹנָה הָיוּ מַשִּׂיאִין מַשּׂוּאוֹת; מִשֶּׁקִּלְקְלוּ הַכּוּתִים, הִתְקִינוּ שֶׁיְּהוּ שְׁלוּחִין יוֹצְאִין.",
+    "designations": []
+  },
+  "567": {
+    "id": 567,
+    "order": "350.00000000000000000000",
+    "bible": "bRosh ha-Shanah 24a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__567",
+    "text_he": "",
+    "designations": []
+  },
+  "568": {
+    "id": 568,
+    "order": "351.00000000000000000000",
+    "bible": "Exodus 13:6",
+    "text": "“Seven days you shall eat unleavened bread, and on the seventh day there shall be a festival of GOD.",
+    "url": "https://www.sefaria.org/Exodus.13.6?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__568",
+    "text_he": "שִׁבְעַת יָמִים תֹּאכַל מַצֹּת וּבַיּוֹם הַשְּׁבִיעִי חַג לַיהֹוָה",
+    "designations": []
+  },
+  "569": {
+    "id": 569,
+    "order": "352.00000000000000000000",
+    "bible": "bRosh ha-Shanah 18a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__569",
+    "text_he": "",
+    "designations": []
+  },
+  "570": {
+    "id": 570,
+    "order": "353.00000000000000000000",
+    "bible": "bRosh ha-Shanah 19b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__570",
+    "text_he": "",
+    "designations": []
+  },
+  "571": {
+    "id": 571,
+    "order": "354.00000000000000000000",
+    "bible": "bRosh ha-Shanah 20b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__571",
+    "text_he": "",
+    "designations": []
+  },
+  "572": {
+    "id": 572,
+    "order": "355.00000000000000000000",
+    "bible": "bRosh ha-Shanah 21a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__572",
+    "text_he": "",
+    "designations": []
   }
 }

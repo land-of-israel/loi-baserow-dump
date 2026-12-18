@@ -825,6 +825,41 @@
         "id": 272,
         "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
         "order": "243.00000000000000000000"
+      },
+      {
+        "id": 274,
+        "value": "The Land of Israel Is Held Possession: Morashah as Inheritance from the Fathers",
+        "order": "245.00000000000000000000"
+      },
+      {
+        "id": 275,
+        "value": "Facing the Synagogue and Facing the Land: Sherira on Praying Behind the Synagogue",
+        "order": "246.00000000000000000000"
+      },
+      {
+        "id": 441,
+        "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+        "order": "248.50000000000000000000"
+      },
+      {
+        "id": 442,
+        "value": "Night and Day of the New Month: Somewhere in the Inhabited World",
+        "order": "248.66666666666665719276"
+      },
+      {
+        "id": 280,
+        "value": "Which Verses Are Not Rendered: A Gaon Collates Saadia's Siddur with Bavli, Halakhot Gedolot and the Talmud of Ereẓ Israel",
+        "order": "251.00000000000000000000"
+      },
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
+      },
+      {
+        "id": 446,
+        "value": "Not Further from the House of Assembly than a Sabbath Limit: Where One Day Is Kept and Why the Diaspora Is Presumed Not to Know",
+        "order": "253.50000000000000000000"
       }
     ]
   },
@@ -1689,6 +1724,61 @@
         "id": 273,
         "value": "Rav Mattityahu Gaon on the Priestly Blessing in East and Land",
         "order": "244.00000000000000000000"
+      },
+      {
+        "id": 275,
+        "value": "Facing the Synagogue and Facing the Land: Sherira on Praying Behind the Synagogue",
+        "order": "246.00000000000000000000"
+      },
+      {
+        "id": 276,
+        "value": "As They Said in the Talmud of the Land of Israel: Bowing in Public and in Private Prayer",
+        "order": "247.00000000000000000000"
+      },
+      {
+        "id": 277,
+        "value": "The Navel of the Earth: Jerusalem as the Datum of the Week",
+        "order": "248.00000000000000000000"
+      },
+      {
+        "id": 442,
+        "value": "Night and Day of the New Month: Somewhere in the Inhabited World",
+        "order": "248.66666666666665719276"
+      },
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
+      },
+      {
+        "id": 279,
+        "value": "On Which of Them Shall We Rely? A Qairawan Question to Hai on Bavli against Yerushalmi",
+        "order": "250.00000000000000000000"
+      },
+      {
+        "id": 280,
+        "value": "Which Verses Are Not Rendered: A Gaon Collates Saadia's Siddur with Bavli, Halakhot Gedolot and the Talmud of Ereẓ Israel",
+        "order": "251.00000000000000000000"
+      },
+      {
+        "id": 281,
+        "value": "They Saw It in Public: The Sages of Ereẓ Israel and Edom on the Names, and Natronai's Leap of the Road",
+        "order": "252.00000000000000000000"
+      },
+      {
+        "id": 443,
+        "value": "What Is This Knowing? The Name in Prayer and in the Dream Question, and Why We Dared Not Touch What the Bene Ereẓ Yisra'el Tell Us",
+        "order": "252.50000000000000000000"
+      },
+      {
+        "id": 445,
+        "value": "At Whom Were You Astonished, at Us or at Them? Hai Dismisses the Testimony of the Sages of Edom and Ereẓ Israel",
+        "order": "252.75000000000000000000"
+      },
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
       }
     ]
   },
@@ -1988,6 +2078,31 @@
         "id": 272,
         "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
         "order": "243.00000000000000000000"
+      },
+      {
+        "id": 274,
+        "value": "The Land of Israel Is Held Possession: Morashah as Inheritance from the Fathers",
+        "order": "245.00000000000000000000"
+      },
+      {
+        "id": 275,
+        "value": "Facing the Synagogue and Facing the Land: Sherira on Praying Behind the Synagogue",
+        "order": "246.00000000000000000000"
+      },
+      {
+        "id": 277,
+        "value": "The Navel of the Earth: Jerusalem as the Datum of the Week",
+        "order": "248.00000000000000000000"
+      },
+      {
+        "id": 441,
+        "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+        "order": "248.50000000000000000000"
+      },
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
       }
     ]
   }

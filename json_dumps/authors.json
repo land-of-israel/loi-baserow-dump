@@ -1214,5 +1214,27 @@
     "birth_date": [],
     "death_date": [],
     "parallel_texts 2": []
+  },
+  "388": {
+    "id": 388,
+    "order": "79.00000000000000000000",
+    "name": "Joseph b. Berakhyah",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__388",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "389": {
+    "id": 389,
+    "order": "80.00000000000000000000",
+    "name": "Nissim b. Jaʿaqov ibn Schahin",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__389",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
   }
 }

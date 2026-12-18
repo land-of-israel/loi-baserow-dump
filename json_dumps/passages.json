@@ -17235,164 +17235,1193 @@
   "274": {
     "id": 274,
     "order": "245.00000000000000000000",
-    "title": "Hereditary property Tschuvot hageonim",
+    "title": "The Land of Israel Is Held Possession: Morashah as Inheritance from the Fathers",
     "text": "עוד שאלת ויפרש לנו אדוננו גאון בשאלה הראשונה הקרקעות שירשו מאמם מפני שלא באו לידה בחיי בעלה ולא באו לידו בחיי אשתו אם יש בה ראוי ומוחזק אם לאו. תשובה כך ראינו שכל אלו הקרקעות מוחזקין הן לאשה משעה שמתו קרוביה וירשה בעלה אחרי מותה ואם יש לו בן בכור נוטל בהם פי שנים כי כל קרקע משעה שמת המוריש ה\"ז מוחזק ליורש אע\"פ שלא בא לידו דתנן בנות צלפחד נטלו ג' חלקים בתחלה חלק אביהם שהיה מיוצאי מצרים וחלקו עם אחיו בנכסי הפר ושהיה בכור ונטל ב' חלקים ואמאי ראוי הוא ואין הבכור נוטל בראוי כבמוחזק ומסקינן בה א' רבה א\"י מוחזקת היא שנא' ונתתי אותה לכם מורשה ירושה היא לכם מאבותיכם ומותבינן א\"ר חדקא שמעון השקמוני היה לו חבר מתלמידי ר' עקיבא וכך אמר שמעון השקמוני יודע היה משה רבינו שבנות צלפחד יורשות הן אבל לא היה יודע אם נוטלות חלק בכורה אם לאו ואי ס\"ד ארץ ישראל מוחזקת היא מאי קא מספקי ליה ומפרקינן הא גופא קא מספקא ליה ונתתי אותה לכם מורשה אני ה' ירושה היא לכם מאבותיכם פי' ונמצא מוחזקת או דלמא מורישין ואין יורשין גמרינן דקרקע שנופל בירושה מוחזק הוא אע\"פ שלא בא ליד היורש ולא ליד המוריש.",
     "loi_id": "loi_passage__274",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 260,
+        "value": "Exodus 6:8",
+        "order": "107.00000000000000000000"
+      },
+      {
+        "id": 261,
+        "value": "mBava Batra 8:3",
+        "order": "108.00000000000000000000"
+      },
+      {
+        "id": 523,
+        "value": "bBava Batra 117a–119a",
+        "order": "306.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 439,
+        "value": "Geonic responsum on raʾui and muḥzaq in inherited land",
+        "order": "150.00000000000000000000"
+      }
+    ],
+    "german_translation": "Ferner hast du gefragt, und unser Herr, der Gaon, möge es uns erläutern, in der ersten Frage: die Grundstücke, die sie von ihrer Mutter geerbt haben — weil sie weder zu Lebzeiten ihres Mannes in ihre Hand noch zu Lebzeiten seiner Frau in seine Hand gekommen sind —, ob darin Raʾui und Muḥzaq ist oder nicht.\n\nAntwort: So haben wir gesehen, dass alle diese Grundstücke der Frau muḥzaq sind von der Stunde an, da ihre Verwandten starben, und ihr Mann hat sie nach ihrem Tode geerbt. Und wenn er einen erstgeborenen Sohn hat, nimmt dieser darin den doppelten Anteil; denn jedes Grundstück ist von der Stunde an, da der Erblasser starb, dem Erben muḥzaq, auch wenn es nicht in seine Hand gekommen ist.\n\nDenn wir haben gelernt (mBava Batra 8,3): Die Töchter Ẓelofḥads nahmen drei Anteile — zuerst den Anteil ihres Vaters, der von den aus Ägypten Ausgezogenen war, und seinen Anteil mit seinen Brüdern am Vermögen Ḥefers, und weil er Erstgeborener war, nahm er zwei Anteile.\n\nUnd weshalb? Es ist doch raʾui, und der Erstgeborene nimmt beim Raʾui nicht wie beim Muḥzaq! Und wir schließen darin: Es sagte Rabbah: Ereẓ Israel ist muḥzeqet, denn es heißt „und ich werde es euch zum Besitz (morashah) geben“ (Ex 6,8) — ein Erbe ist es euch von euren Vätern her.\n\nUnd wir wenden ein: Es sagte R. Ḥidqa: Schimʿon ha-Schiqmoni hatte einen Gefährten unter den Schülern R. ʿAqivas, und so sagte Schimʿon ha-Schiqmoni: Mosche, unser Lehrer, wusste wohl, dass die Töchter Ẓelofḥads erben; aber er wusste nicht, ob sie den Anteil der Erstgeburt nehmen oder nicht. Und wenn du meinst, Ereẓ Israel sei muḥzeqet — worüber war er dann im Zweifel?\n\nUnd wir lösen auf: Eben darüber war er im Zweifel. „Und ich werde es euch zum Besitz geben, ich bin der Herr“ — ist es euch ein Erbe von euren Vätern her, und also findet es sich als muḥzeqet, oder etwa: sie vererben, aber sie erben nicht?\n\nWir lernen [daraus], dass ein Grundstück, das durch Erbschaft zufällt, muḥzaq ist, auch wenn es weder in die Hand des Erben noch in die Hand des Erblassers gekommen ist.",
+    "page": "no. 135",
+    "keywords": [
+      {
+        "id": 688,
+        "value": "muḥzaq and raʾui",
+        "order": "441.00000000000000000000"
+      },
+      {
+        "id": 689,
+        "value": "morashah",
+        "order": "442.00000000000000000000"
+      },
+      {
+        "id": 690,
+        "value": "firstborn's double portion",
+        "order": "443.00000000000000000000"
+      },
+      {
+        "id": 691,
+        "value": "title to the Land",
+        "order": "444.00000000000000000000"
+      },
+      {
+        "id": 692,
+        "value": "title to the Land",
+        "order": "445.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   },
   "275": {
     "id": 275,
     "order": "246.00000000000000000000",
-    "title": "Praying behind the synagogue",
+    "title": "Facing the Synagogue and Facing the Land: Sherira on Praying Behind the Synagogue",
     "text": "ר' שריר'. שאלה. כל המתפלל אחורי בית הכנסת נקרא רשע אמר אביי ולא אמרן אלא דלא מהדר אפי לבי כנישתא יפרש לנו אדוננו. תשובה. כך ראוי לכם כל מי שעומד אחורי ביהכ\"נ בסמוך לה אם במערב עומד שיכול לכוין את פניו כלפי ארץ ישראל וכלפי בית הכנסת שנמצא פונה אל בית הכנסת כדרך שפונה אל ארץ ישראל כענין שנאמר כמגדל דוד צוארך בנוי לתלפיות תל שהכל פונין בו רשאי להתפלל אחורי ביהכ\"נ ואע\"פ שמצוה להכנס ולהתפלל בפנים במקום שאפשר לו דלא ליהוי שכן רע כשמעתא דריש לקיש ואם אי אפשר לו להכנס שפיר דמי להתפלל אחורי ביהכ\"נ כשמיסב פניו אליה ונמצא מכוין את פניו כנגד ארץ ישראל ובזמן שהוא עומד במקום שהכנסת עומדת לאחוריו לא שרי לי' מן שמיא למיקם בדובר מן מריה כך אנו גורסין ודקדוקו בדובר ועיקרא מלשון ישמעאל שהרי מפורש דטייעא אמרה ופירושו בלשון ישמעאל מסתדבר לכאלקה לפי שהיה עומד אחורנית לבית הכנסת.",
     "loi_id": "loi_passage__275",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 524,
+        "value": "bBerakhot 6b",
+        "order": "307.00000000000000000000"
+      },
+      {
+        "id": 525,
+        "value": "bBerakhot 8a",
+        "order": "308.00000000000000000000"
+      },
+      {
+        "id": 526,
+        "value": "Song of Songs 4:4",
+        "order": "309.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 440,
+        "value": "Responsum of Rav Sherira Gaon on praying behind the synagogue",
+        "order": "151.00000000000000000000"
+      }
+    ],
+    "german_translation": "R. Scherira. Frage: Jeder, der hinter der Synagoge betet, heißt ein Frevler; es sagte Abbaje: Und wir haben dies nur gesagt, wenn er sein Angesicht nicht zur Synagoge wendet (bBerakhot 6b). Unser Herr möge es uns erklären.\n\nAntwort: So gebührt es euch [zu wissen]. Jeder, der hinter der Synagoge in ihrer Nähe steht — wenn [sie?] im Westen steht, sodass er sein Angesicht zugleich auf Ereẓ Israel und auf die Synagoge richten kann, sodass er sich der Synagoge zuwendet auf dieselbe Weise, wie er sich Ereẓ Israel zuwendet, nach dem, was gesagt ist: „wie der Turm Davids ist dein Hals, gebaut zu Talpijot“ (Hld 4,4) — ein Hügel, zu dem alle sich wenden (bBerakhot 30a) —, der darf hinter der Synagoge beten.\n\nUnd obgleich es Gebot ist, hineinzugehen und drinnen zu beten, wo es ihm möglich ist, damit er nicht ein schlechter Nachbar sei, gemäß der Lehre des Resch Laqisch (bBerakhot 8a). Und wenn es ihm nicht möglich ist hineinzugehen, so ist es recht, hinter der Synagoge zu beten, wenn er sein Angesicht ihr zuwendet, und so findet es sich, dass er sein Angesicht gegen Ereẓ Israel richtet.\n\nUnd wenn er an einem Ort steht, an dem die Synagoge hinter ihm steht, so ist es ihm vom Himmel nicht erlaubt, badober vor seinem Herrn zu stehen. So lesen wir, und die genaue Form ist badober, und ihr Ursprung ist aus der Sprache Jischmaʿels — denn es ist ausdrücklich [gesagt], dass eine ṭayyaʿa es sagte —, und ihre Bedeutung in der Sprache Jischmaʿels ist mustadbir li-khāliqihi, weil er mit dem Rücken zur Synagoge stand.",
+    "page": "no. 151",
+    "keywords": [
+      {
+        "id": 693,
+        "value": "orientation in prayer",
+        "order": "446.00000000000000000000"
+      },
+      {
+        "id": 694,
+        "value": "behind the synagogue",
+        "order": "447.00000000000000000000"
+      },
+      {
+        "id": 695,
+        "value": "Arabic etymology",
+        "order": "448.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   },
   "276": {
     "id": 276,
     "order": "247.00000000000000000000",
-    "title": "prayer",
-    "text": "יודע לך כי מיום שנתתי דעתי להבין שום שרש הלכה וקביעות דבר היתה דעתי לומ' שאילו הכריעות שכתבת לי אין להם שורש ועיקר כי דברי בורות הם והם בכלל מה שאמרו +ברכות לד, ב+ הכורע בהודאות הרי זה מגונה, כי מה נפשך, אם זה נשמת כל חי ואילו פינו מטבע ראשונים היה למה לא הזכירו כריעתם, ואם לא היה מטבע ראשונים מה היה (צריך) צורך לנו כריעה. כי אם אמרו עליו על ר' עקיבא שאדם מניחו בזוית זו ומצאו בזוית אחרת מרוב כריעות והשתחואות +ברכות לא, א+ ביחיד היה עושה, אבל בצבור אין לו לאדם להרבות כריעות, והוא דומה למה שאמרו בתלמוד ארץ ישראל +ירושלמי ברכות פ\"ה ה\"ג, דף ט, ג+ על האומרים מודים מודים משתקין אותו אבל ביחיד תחנונים, הרי נמצא שיחיד יש לו להרבות תחנונים וכריעות כמה שירצה. ומה שאמרו +מגילה יח, א+ על המספר שבחו של הקב\"ה יותר מדאי נעקר מן העולם, ותו אמרו מכאן ואילך אסור לספר בשבחו של הקב\"ה, לא אמרו אלא בצבור. ועל זה סמך רב סעדיה ז\"ל ושאר מחברי הבקשות וסדרום בכמה שבחים. או שמא ר' עקיבה היתה תפלת[ו] תחנונים בשם המפורש ונאמר עליו +מגילה יח, א+ למי נאה למלל גבורות יי' למי שיכול להשמיע כל תהלתו, כמה שירות ותושבחות הזכירו בפרק המרכבה +הכוונה כנראה למסכת היכלות רבתי, הנקראת אף פרקי מרכבה+. או שמא הכריעות שהיה ר' עקיבא עושה בקשות אחרות שהיו שלא מן החובה, בברכות של חובה אין לכרוע כי אם במה שנזכר.\n \n \nכל עקר נראה לי שנשמת כל חי ואילו פינו מטבע ראשונים חכמי התלמוד היו, כי בענין ברכת השיר שאלו +פסחים קיח, א+ מאי ברכת השיר ואפליגו בה דחד אמ' נשמת כל חי ואידך אמ' יהללוך, ואעפ\"י שהלכה כמאן דאמ' יהללוך מכל מקום נראה לנו שנשמת כל חי מסורת היה בידם. ואלו פינו הזכירוהו בהו[ר]דת הגשמים +ברכות נט, ב+ אך אינו ממטבע הראשונים כי אם עד זה הפרק, נמצא שכל קומה לפניך תוספת הפיוטין +הפיטין, הפייטנים+ הוא, ושם הפייט ההוא יצחק שמו כאשר סמן שם בפי ישרים ובדברי הצדיקים ובלשון כל חסידים ובקרב קדושים. ונראה לי שתקנו ראשונים לאמרו בשבת על מתנה טובה שנתן להם המקום +על - פי שבת י, ב+ כמו שתקנו לומ' הלל הגדול, ודומה למה שאמרו +תענית כה, ב - כו, א+ אין או' הלל הגדול אלא בכוס מלאה ובנפש שבעה, ותקנו לאומרו קודם אכילה כמו שאמרו בתענית +כו, א+ שאני בני מחוזא דשכיח בהו שכרות. ואני ראיתי מקומות שאומ' אותו בערב שבת בבית הכנסת בחבורת החתנים.",
+    "title": "As They Said in the Talmud of the Land of Israel: Bowing in Public and in Private Prayer",
+    "text": "כי אם אמרו עליו על ר' עקיבא שאדם מניחו בזוית זו ומצאו בזוית אחרת מרוב כריעות והשתחואות — ביחיד היה עושה, אבל בצבור אין לו לאדם להרבות כריעות. והוא דומה למה שאמרו בתלמוד ארץ ישראל על האומרים מודים מודים משתקין אותו, אבל ביחיד תחנונים. הרי נמצא שיחיד יש לו להרבות תחנונים וכריעות כמה שירצה.",
     "loi_id": "loi_passage__276",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 527,
+        "value": "yBerakhot 5:3",
+        "order": "310.00000000000000000000"
+      },
+      {
+        "id": 528,
+        "value": "bBerakhot 31a",
+        "order": "311.00000000000000000000"
+      },
+      {
+        "id": 529,
+        "value": "bMegillah 18a",
+        "order": "312.00000000000000000000"
+      },
+      {
+        "id": 530,
+        "value": "bPesaḥim 118a",
+        "order": "313.00000000000000000000"
+      },
+      {
+        "id": 531,
+        "value": "bTaʿanit 25b–26a",
+        "order": "314.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 441,
+        "value": "Geonic responsum on bowing during Nishmat kol ḥai",
+        "order": "152.00000000000000000000"
+      }
+    ],
+    "german_translation": "Denn wenn sie über R. ʿAqiva sagten, dass einer ihn in dieser Ecke ließ und ihn in einer anderen Ecke fand vor lauter Verbeugungen und Niederwerfungen (bBerakhot 31a) — so tat er es im Einzelgebet; in der Gemeinde aber hat ein Mensch die Verbeugungen nicht zu vermehren.\n\nUnd dies gleicht dem, was sie im Talmud von Ereẓ Israel sagten (yBerakhot 5,3 [9c]): Über die, welche „Modim, Modim“ sagen, bringt man sie zum Schweigen — aber im Einzelgebet sind es Bittgebete. So findet sich, dass der Einzelne Bittgebete und Verbeugungen vermehren darf, so viele er will.",
+    "page": "no. 36",
+    "keywords": [
+      {
+        "id": 696,
+        "value": "Talmud of the Land of Israel cited",
+        "order": "449.00000000000000000000"
+      },
+      {
+        "id": 697,
+        "value": "bowing",
+        "order": "450.00000000000000000000"
+      },
+      {
+        "id": 698,
+        "value": "public and private prayer",
+        "order": "451.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   },
   "277": {
     "id": 277,
     "order": "248.00000000000000000000",
-    "title": "[Bar Ilan Responsa - Eretz Israel] (untitled)",
-    "text": "שסא. כי סליק ר' זירא אמ' צריך שיהא לילה ויום מן החדש +ראש השנה כ, ב+. יש בכאן שלש שמועות עמוקות בסודותיהן (וקשה) [וקשות] בפרושיהן, והן סתומות ונעלמות מלב רוב החכמים עד שדנו בהן לפי דעתן שאינן כהלכה, וזה דבר של תמה איך יהיו כל הדברים האמורים בתלמוד בסוד העיבור שלא כהלכה ואיך נסמוך על הקונדרסים המחוברים בסוד העיבור ונניח התלמוד הערוך לפנינו. ועל כן אני אומר כי כל השמועות הללו כהלכה הן אמורות וכל דבריהם הם יסוד לסוד העבור המסור בידינו, אבל הפירוש רחוק מי ידענו ועמוק עמוק מי ימצאנו +על - פי קהלת ז, כד+. ואני אומ' כמי שאמר +משלי ל, ב - ג+ כי בער אנכי מאיש ולא (בינה) [בינת] אדם לי ולא למדתי חכמה ודעת קדושים אדע, וכמעט שהדיחוני בחכמתם חכמי ספרד זכורים לטוב, נשאני לבי לכתוב דעתי בפירוש השמועות הללו. וראיתי להקדים לך הקדמות שיהיו לך כיסודות וכעמודים לסמוך בהם הסודות הרמוזים מדרכי החכמה בשמועות הללו.\n \n \nדע לך שאין היום והלילה שוים בזמנם כאחת בכל מקומות הישוב ולא בכל הארץ כלה, כי כל עשרים וארבעה שעות מן היום ומן הלילה כל שעה מהן היא ערב במקום אחד ובקר במקום אחר עלי פני ארך הארץ כלה, והוא כפי הקפת הגלגל עליה המקיף ממזרח למערב. וזה הוא סוד הפי' בויהי ערב ויהי בקר +בראשית א, ה+ האמור בימי בראשית. והקו המקיף את הארץ על פני הפלך הרביעי משבעת הפלכים והוא האמצעי בישוב יש לו [ד'] נקודות כנגד ארבעת רביעי היום, שהם תחלת היום ותחלת הלילה וחצי היום וחצי הלילה. וגם אלה ארבעת רבעי יום הם כמזוג מן הלחה והיובש [ו]מן הקור והחום כנגד ארבע תקופות השנה. וארבע נקודות אשר בקו הסובב את דרך הארץ, הראשונה קצה המזרח ויושביה הם השוכנים על שפת ים אוקיאנוס במזרח, והנקדה השנית היא שכנגדה והיא קצה המערב ויושביה גם הם שוכנים על שפת ים אוקינוס במערב, והנקדה השלישית היא האמצעית בין שתי הנקודות האלה על פני הארץ והיא נקראת טבור הארץ ויושביה הם יושבי ירושלים וכל ארץ ישראל, והנקדה הרביעית היא שכנגדה מתחת לארץ וגם היא אמצעית בין שתי הנקודות הראשונות, והיא נקראת טבור הים או לב הים או (נקראת) [נקודת] התהום. ויש בין כל נקדה ונקדה מארבע נקודות אלה עד הנקדה שכנגדה מרחק מהלך שתים עשרה שעה בארך הארץ כפי הקפת הגלגל עליהן, ומכל נקדה אל הנקדה הסמוכה מרחק מהלך שש שעות בארך הארץ מהקפת הגלגל עליהן. והמשל על זה כי כשיהיה בקר לשוכני מזרח לא יהיה בקר לשוכני ירושלם עד שש שעות לאחר מכאן. ועל הדרך הזה אתה מחשב בכל שעה ושעה המרחק מכל נקדה מארבע הנקדות (אבל) [אל] הנקדה הסמוכה לה, וזה הוא מהלך החמה בהקפת הגלגל בעשרים וארבע שעות על ארבעת נקדות אלה.\n \n \nודע כי חשבון הימים הנמנים מימי השבוע תחלתו מן הנקדה השלישית שהיא טבור הארץ והיא ארץ ישראל. והמשל על זה כי כשמתחיל יום ראשון מימי השבוע לשוכני ירושלים וארץ ישראל, לא יתחיל לשוכני קצה המערב עד שש לאחר מכן, וטבור הים של מטה מן הארץ והיא נקדת תהום לא יתחיל עד שתים עשרה שעות לאחר מכן, ולשוכני קצה המזרח לא יתחיל עד שמנה עשרה שעות לאחר מכן. וכן בכל יום ויום מימי השבוע, וכן בכל שעה ושעה מן היום ומן הלילה כך הוא סדרן לעולם. ונתברר לך מזה כי יש הקדמה שמנה עשרה שעות במנין ימי השבוע ושעותיהם בין שוכני ירושלים לשוכני קצה המזרח ששוכני ירושלים מקדימין על שוכני קצה המזרח, אעפ\"י שאין המרחק ביניהם כפי מהלך הגלגל הגדול אלא שש שעות כשאתה מתחיל למנות מקצה המזרח, אבל במנין ימי השבוע ושעותיהם כך הוא הסדר שלהן והוא (והסדר שלהן והוא) הסדר שנסדר להן מימי בראשית וזה הוא המרחק ביניהן במהלך הגלגל הגדול כשאתה מתחיל למנות מארץ ישראל.\n \n \nודע כי סוד העיבור המסור בידינו יסודתו בהררי קודש והם שתי נקודות מן הארבע הנזכרות, האחת ארץ ישראל והיא אדמת הקדש אשר בה עיר הקדש והוא המקום אשר בחר השם לשום את שמו שם שנאמ' עליו +דברים יב, ה+ לשכנו תדרשו ובאת שמה, והשנית קצת +קצה וכן להלן+ המזרח שהוא תחלת הישוב וכנגד מה שאמ' הנביא +יחזקאל מג, ב+ והנה כבוד אלהי ישראל בא מדרך הקדים וקולו כקול מים רבים והארץ האירה מכבודו. ופרוש הענין הזה כי חשבון המולד שאנו אומ' שהוא ביום פלוני בכך וכך שעות מן היום או מן הלילה הוא כנגד ירושלם, ומה שאנו דנין על ראיית הלבנה מתוך חשבון המולד כפי מה שאמ' אבוה דר' שמלאי לפני רבינו שמואל על ראיית הלבנה בקצה המזרח. ועוד נוסיף לך ביאור בזה במקומו בתוך פירוש השמועה.\n \n \nודע שאין אור ללבנה מעצמה כי אם האור הנאצל על פניה מאור החמה, ומולד הוא דבוק הלבנה עם החמה בחלק אחד כנגד גלגליהם. והדבוק הוא כהרף עין, ולאלתר זו נפרדת מזו והלבנה הולכת ומתרחקת מן החמה לפאת מזרח ואור החמה הולך ופושט על הלבנה על פניה שכנגד הארץ כפי המרחק קו לקו קו לקו זעיר שם זעיר שם +על - פי ישעיה כח, י+ ואין כח העין שולט עליו עד שיגיע המרחק לשתים עשרה מעלות ממעלות הרקיע שהם שלש מאות וששים מעלות ברקיע כלו, וזה הוא יתרון מהלך הלבנה על החמה בכ\"ד שעות, ובכן האור פושט על פניה עד שכח העין שולט עליו לראות קודם שקיעת אור החמה, וזהו תחלת דקות הלבנה בחדושה והוא הנראה בפאת מערב. וכנגד זה (בלבנת) [בלבנה] הישנה הנראת בפאת מזרח בתכלית דקותה עם הנץ החמה, והוא כשיעור המרחק הנזכר שהוא שתים עשרה מעלות, ולאלתר היא הולכת ומתקרבת אל החמה ומסתתרת תחת אורה עד (שיהא) [שהיא] חוזרת להדבק בה בכתחלה. ועל הסדר הזה חוזרת חלילה.\n \n \nואחר שהקדמנו הקדמות הללו שהן כיסודות לפירוש שלשה השמועות הרצופות בכאן זו אחר זו נתחיל בפי' השמועה הראשונה בעזרת המלמד אדם דעת.\n \n \nכי סליק ר' זירא אמ' צריך שיהא לילה ויום מן החדש, כלומ' אין אנו קובעין היום ראש חדש אלא אם כן היה בו המולד מתחלת הלילה במקום אחד ממקומות הישוב. ואעפ\"י שאין המולד נקרא זקן עד (י\"ב) [י\"ח] שעות ואין לנו מן החדש אלא שש שעות, אנו מוצאים מקום אחר שיש בו לילה ויום מן החדש. ולבאר הענין הזה אני נותן לך משל ודמיון באחד מן הימים שאנו קובעים ראש השנה שהוא ראש חדש תשרי, כשאנו קובעים אותו ביום שבת אין אנו קובעים אותו עד שיהא המולד בירושלם יום שבת קודם חצות, ואותה שעה שהיא שעת המולד היא בקצה המזרח תחלת לילי שבת כמו שביארנו לך כי שוכני ארץ ישראל מקדימין בסדר מנין ימי השבוע ושעותיהן לפני שוכני קצת המזרח שמנה עשר שעות. ואחר שתלך הלבנה ברקיע עשרים וארבע שעות אחר המולד הוא תחלת דקותה והוא שיעור החידוש הנראה, נמצאת הלבנה נראת בחידושה ליושבי קצת המזרח בסוף יום שבת לפני שקיעת אור החמה, ולפיכך היה יום שבת יום ראוי לקבעו ראש חדש בכל מקום מפני הלבנה שנראת ביום שבת לערב בקצה המזרח קודם שקיעת אור החמה, ולא נמלט היום ההוא מראיית הלבנה במקום אחד ממקומות הארץ ושם היה להם הלילה והיום מן החדש, כלומ' אחר המולד. ואעפ\"י שלבני ארץ ישראל [לא נראתה הלבנה ביום שבת מפני שהיתה שעת תחלת דקות הלבנה והיא שיעור] לחידוש הנראה בחצי יום ראשון להם מימי השבוע ואור החמה התוקף עליה מכהה את האורה ומונעו מהראותו עד הערב שהוא סוף יום ראשון ותחלת יום שני. זה הוא פירוש צריך שיהא לילה ויום מן החדש.",
+    "title": "The Navel of the Earth: Jerusalem as the Datum of the Week",
+    "text": "דע לך שאין היום והלילה שוים בזמנם כאחת בכל מקומות הישוב … והקו המקיף את הארץ על פני הפלך הרביעי משבעת הפלכים והוא האמצעי בישוב יש לו ד' נקודות … הראשונה קצה המזרח ויושביה הם השוכנים על שפת ים אוקיאנוס במזרח, והנקדה השנית היא שכנגדה והיא קצה המערב … והנקדה השלישית היא האמצעית בין שתי הנקודות האלה על פני הארץ והיא נקראת טבור הארץ ויושביה הם יושבי ירושלים וכל ארץ ישראל, והנקדה הרביעית היא שכנגדה מתחת לארץ … והיא נקראת טבור הים או לב הים או נקודת התהום.\n\nודע כי חשבון הימים הנמנים מימי השבוע תחלתו מן הנקדה השלישית שהיא טבור הארץ והיא ארץ ישראל … ונתברר לך מזה כי יש הקדמה שמנה עשרה שעות במנין ימי השבוע ושעותיהם בין שוכני ירושלים לשוכני קצה המזרח, שיושבי ירושלים מקדימין על שוכני קצה המזרח, אעפ\"י שאין המרחק ביניהם כפי מהלך הגלגל הגדול אלא שש שעות כשאתה מתחיל למנות מקצה המזרח.",
     "loi_id": "loi_passage__277",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 532,
+        "value": "Genesis 1:5",
+        "order": "315.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 442,
+        "value": "Geonic treatise on the secret of intercalation",
+        "order": "153.00000000000000000000"
+      }
+    ],
+    "german_translation": "Wisse, dass Tag und Nacht nicht an allen Orten der bewohnten Welt zugleich gleich sind … Und die Linie, die die Erde auf dem vierten der sieben Klimata umläuft — und es ist das mittlere der bewohnten Welt —, hat vier Punkte: Der erste ist der äußerste Osten, und seine Bewohner sind die, welche am Ufer des Ozeanmeeres im Osten wohnen. Der zweite Punkt ist der ihm gegenüberliegende, der äußerste Westen … Der dritte Punkt ist der mittlere zwischen diesen beiden Punkten auf der Oberfläche der Erde, und er heißt Nabel der Erde, und seine Bewohner sind die Bewohner Jerusalems und ganz Ereẓ Israels. Und der vierte Punkt ist der ihm gegenüberliegende unterhalb der Erde … und er heißt Nabel des Meeres oder Herz des Meeres oder Punkt des Abgrunds.\n\nUnd wisse, dass die Zählung der Tage, die zu den Tagen der Woche gezählt werden, ihren Anfang vom dritten Punkt nimmt, welcher der Nabel der Erde ist, und das ist Ereẓ Israel … Und daraus ist dir klar geworden, dass in der Zählung der Wochentage und ihrer Stunden ein Vorlauf von achtzehn Stunden besteht zwischen den Bewohnern Jerusalems und denen des äußersten Ostens, dass die Bewohner Jerusalems denen des äußersten Ostens vorangehen — obgleich der Abstand zwischen ihnen nach dem Lauf der großen Sphäre nur sechs Stunden beträgt, wenn du vom äußersten Osten zu zählen beginnst.",
+    "page": "no. 37",
+    "keywords": [
+      {
+        "id": 699,
+        "value": "navel of the earth",
+        "order": "452.00000000000000000000"
+      },
+      {
+        "id": 700,
+        "value": "four cardinal points",
+        "order": "453.00000000000000000000"
+      },
+      {
+        "id": 701,
+        "value": "climes",
+        "order": "454.00000000000000000000"
+      },
+      {
+        "id": 702,
+        "value": "Jerusalem as datum",
+        "order": "455.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 396,
+        "value": "Ṭabbur ha-Areẓ",
+        "order": "110.00000000000000000000"
+      }
+    ]
+  },
+  "441": {
+    "id": 441,
+    "order": "248.50000000000000000000",
+    "title": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+    "text": "ודע כי סוד העיבור המסור בידינו יסודתו בהררי קודש, והם שתי נקודות מן הארבע הנזכרות: האחת ארץ ישראל והיא אדמת הקדש אשר בה עיר הקדש, והוא המקום אשר בחר השם לשום את שמו שם, שנאמר עליו לשכנו תדרשו ובאת שמה; והשנית קצה המזרח שהוא תחלת הישוב, וכנגד מה שאמר הנביא והנה כבוד אלהי ישראל בא מדרך הקדים וקולו כקול מים רבים והארץ האירה מכבודו. ופרוש הענין הזה כי חשבון המולד שאנו אומרים שהוא ביום פלוני בכך וכך שעות מן היום או מן הלילה הוא כנגד ירושלם, ומה שאנו דנין על ראיית הלבנה מתוך חשבון המולד … על ראיית הלבנה בקצה המזרח.",
+    "loi_id": "loi_passage__441",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 78,
+        "value": "Deuteronomy 12:5",
+        "order": "48.00000000000000000000"
+      },
+      {
+        "id": 533,
+        "value": "Psalms 87:1",
+        "order": "316.00000000000000000000"
+      },
+      {
+        "id": 534,
+        "value": "Ezekiel 43:2",
+        "order": "317.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 442,
+        "value": "Geonic treatise on the secret of intercalation",
+        "order": "153.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und wisse, dass das Geheimnis der Schaltung, das in unsere Hand gegeben ist, seine Gründung auf heiligen Bergen hat (Ps 87,1), und das sind zwei Punkte von den vier genannten.\n\nDer eine: Ereẓ Israel, und es ist der heilige Boden (admat ha-qodesh), in dem die heilige Stadt ist, und das ist der Ort, den der Herr erwählt hat, seinen Namen dorthin zu setzen, über den gesagt ist: „nach seiner Wohnstätte sollt ihr fragen und dorthin kommen“ (Dtn 12,5).\n\nUnd der zweite: der äußerste Osten, der der Anfang der bewohnten Welt ist, entsprechend dem, was der Prophet sagte: „und siehe, die Herrlichkeit des Gottes Israels kam vom Wege des Ostens, und ihre Stimme war wie die Stimme vieler Wasser, und die Erde leuchtete von seiner Herrlichkeit“ (Ez 43,2).\n\nUnd die Erklärung dieser Sache ist, dass die Berechnung des Molad, von der wir sagen, sie sei an jenem Tag zu so und so viel Stunden des Tages oder der Nacht, auf Jerusalem bezogen ist; und das, worüber wir hinsichtlich der Sichtbarkeit des Mondes aus der Molad-Berechnung urteilen … [bezieht sich] auf die Sichtbarkeit des Mondes am äußersten Osten.",
+    "page": "no. 37",
+    "keywords": [
+      {
+        "id": 703,
+        "value": "secret of intercalation",
+        "order": "456.00000000000000000000"
+      },
+      {
+        "id": 704,
+        "value": "molad relative to Jerusalem",
+        "order": "457.00000000000000000000"
+      },
+      {
+        "id": 705,
+        "value": "eastern extremity",
+        "order": "458.00000000000000000000"
+      },
+      {
+        "id": 706,
+        "value": "holy ground",
+        "order": "459.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 2,
+        "value": "Ir ha-Kodesh",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 303,
+        "value": "Mizraḥ",
+        "order": "48.00000000000000000000"
+      },
+      {
+        "id": 397,
+        "value": "Admat ha-Qodesh",
+        "order": "111.00000000000000000000"
+      }
+    ]
+  },
+  "442": {
+    "id": 442,
+    "order": "248.66666666666665719276",
+    "title": "Night and Day of the New Month: Somewhere in the Inhabited World",
+    "text": "כי סליק ר' זירא אמר צריך שיהא לילה ויום מן החדש, כלומר אין אנו קובעין היום ראש חדש אלא אם כן היה בו המולד מתחלת הלילה במקום אחד ממקומות הישוב … כשאנו קובעים אותו ביום שבת אין אנו קובעים אותו עד שיהא המולד בירושלם יום שבת קודם חצות, ואותה שעה שהיא שעת המולד היא בקצה המזרח תחלת לילי שבת, כמו שביארנו לך כי שוכני ארץ ישראל מקדימין בסדר מנין ימי השבוע ושעותיהן לפני שוכני קצה המזרח שמנה עשר שעות … ולא נמלט היום ההוא מראיית הלבנה במקום אחד ממקומות הארץ, ושם היה להם הלילה והיום מן החדש.",
+    "loi_id": "loi_passage__442",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 69,
+        "value": "bRosh ha-Shanah 20b",
+        "order": "39.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 442,
+        "value": "Geonic treatise on the secret of intercalation",
+        "order": "153.00000000000000000000"
+      }
+    ],
+    "german_translation": "„Als R. Zeira hinaufzog, sagte er: Es muss Nacht und Tag vom Neumond her sein“ (bRosch ha-Schana 20b) — das heißt: Wir setzen den Tag nur dann als Monatsanfang fest, wenn der Molad an einem der Orte der bewohnten Welt vom Anfang der Nacht an in ihm war …\n\nWenn wir ihn auf den Schabbat festsetzen, setzen wir ihn nur fest, wenn der Molad in Jerusalem am Schabbat vor Mittag eintritt; und dieselbe Stunde, die die Stunde des Molad ist, ist am äußersten Osten der Anfang der Schabbatnacht — wie wir dir erklärt haben, dass die Bewohner von Ereẓ Israel in der Ordnung der Zählung der Wochentage und ihrer Stunden den Bewohnern des äußersten Ostens achtzehn Stunden vorangehen …\n\nUnd jener Tag ist der Sichtbarkeit des Mondes an einem der Orte der Erde nicht entgangen, und dort hatten sie die Nacht und den Tag vom Neumond her.",
+    "page": "no. 37",
+    "keywords": [
+      {
+        "id": 707,
+        "value": "night and day of the new month",
+        "order": "460.00000000000000000000"
+      },
+      {
+        "id": 708,
+        "value": "first visibility",
+        "order": "461.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 303,
+        "value": "Mizraḥ",
+        "order": "48.00000000000000000000"
+      },
+      {
+        "id": 398,
+        "value": "Sefarad",
+        "order": "112.00000000000000000000"
+      }
+    ]
   },
   "278": {
     "id": 278,
     "order": "249.00000000000000000000",
-    "title": "[Bar Ilan Responsa - Eretz Israel] (untitled)",
-    "text": "תשובות הגאונים החדשות - עמנואל (אופק) סימן לז\n \nונשאר לנו לפרש השמועה השלישית והיא אמ' ר' זירא אמ' רב נחמן עשרים וארבע שעי מיכסי סיהרא וכו'. וגם בזו ראיתי להוסיף ולהקדים לך הקדמות שיפתחו לבך לפירושה. כבר ידעת כי כל לדידן האמור בתלמוד הוא לבני בבל וכל לדידהו הוא לבני ארץ ישראל, ואלה שבבבל מדינחאי ואלה שבארץ ישראל מערבאי. ובעלי המחקר חקרו על הארך הנמצא בין בבל ובין ירושלם ולא מצאו בו שתי שעות שלימות, ואי אפשר שימצא ביניהם ההפרש הגדול הנאמ' בשמועה זו בכל סיהרא חדתא ועתיקא, על כן הוצרכנו לומ' כי המקום הרמוז כאן על לשון לדידן הוא קצה המזרח שהגיעה שם מלכות בבל בימי שבור מלכא שהיה מלך גדול בבבל בימי רבותי' ז\"ל. ועוד הוצרכנו לומ' כי הסהר האמור כאן אינו משעת הדבוק עד שעת הדבוק אלא מתחלת הדקות בחדשה ועד תכלית הדקות בישנה, וזה הוא הזמן בכל סהר וסהר שכח עין שולט עליו לולא שהוא נמנע ומתכסה במקום אחר זולתי מקום אחר מפני המונע אותו והמכסה אותו כמו שאנו עתידים לפרש. והרי אנו מתחילים לך בפירוש השמועה. כבר נתברר לך במה שפירשנו לך למעלה כי כשנראית הלבנה בתחלת דקותה שהוא בחידושה לשוכני קצה המזרח בסוף יום שבת בפאת מערב עם שקיעת החמה, היא עומדת באותה שעה ברקיע על ראשי שוכני ארץ ישראל והוא להם חצות יום ראשון לפי שהם מקדימין שמנה עשרה שעות, ואין הלבנה נראית להם מחצות זה שהגיעה לשיעור המראה עד הערב שהוא ליל שני, ולא מפני מיעוט הלבנה ודקותה מן השיעור הנראה, שהרי נראתה כבר לשוכני קצה המזרח, אלא מפני אור החמה התוקף עליה. וזו היא הלבנה החדשה הנכסית לשוכני ארץ ישראל שש שעות אחר שהגיע לשיעור המראה הנראת בו בקצה המזרח והוא היה תחלת הדקות. ואם הגיעה הלבנה הישנה לתכלית הדקות לשוכני קצה המזרח שחרית יום שבת בפאת מזרח עם הנץ החמה והיא עומדת באותה שעה כנגד הנקדה הרביעית שהוא טבור (יום) [ים] אוקינוס, ואותה שעה היא לשוכני ארץ ישראל חצות לילה יום ראשון לפי שהם מקדימין שמנה עשרה שעות, [ו]הם לא ראו הלבנה מאחרי שחרית יום שבת מפני אור החמה התוקף עליה בכל יום השבת ומפני הסתרה תחת הארץ מתחלת מוצאי שבת עד חצות, ואעפ\"י שלא הגיע עד כאן לתכלית דקותה שהרי נראתה בשעה זו לשוכני קצה המזרח, ומכאן ואילך היא נכסית ונסתרת מכל העולם כולו כאחד. וזה היא הלבנה הישנה שנכסית משוכני ארץ ישראל שמנה עשרה שעות קודם שתגיע לתכלית דקותה, וזה הוא פירוש לדידהו (שתי) [שית] מחדתא ותמני סרי מעתיקא. וכנגד זה הוא פירוש לדידן (שתי) [שית] מעתיקא ותמני סרי מחדתא, שאם הגיע הלבנה הישנה לתכלית דקותה לשוכני ארץ ישראל שחרית יום שבת עם הנץ החמה, והיא עומדת באותה שעה ברקיע על ראשי שוכני קצה המזרח והוא להם חצות יום ששי לפי שהם מתאחרים שמנה עשר שעות והם לא (ראוה לבנה) [ראו הלבנה] מאחרי שחרית יום ששי, ולא מפני שהגיעה לתכלית דקותה אלא מפני אור החמה התוקף עליה מיום ששי שחרית עד חצי היום שהגיעה לתכלית דקותה ואז נכסתה מהם ומכל העולם כלו כאחת, וזו היא הלבנה הישנה הנכסית לשוכני קצה המזרח שש שעות קודם שהגיעה לתכלית דקותה. ואם תחלת הדקות שהוא בחדוש הלבנה היתה לשוכני ארץ ישראל בסוף יום שבת עם שקיעת החמה, והיא עומדת באותה שעה על ראשי שוכני קצה המערב והוא חצות ליל שבת לשוכני קצה המזרח לפי שהם מתאחרים משוכני ארץ ישראל שמנה עשר שעות והם אינם יכולים לראות הלבנה כל הלילה מפני שהיא מסתתרת תחת הארץ ואף בכל יום השבת אינם יכולים לראותה מפני שהולכת לאחר החמה ואור החמה תוקף עליה ומונעה מלהראות עד סוף יום שבת עם שקיעת החמה אעפ\"י שכבר עברו עליה מתחלת דקותה שמנה עשרה שעות, וזה היא הלבנה החדשה הנכסית לשוכני קצת המזרח שמנה עשרה שעות מאחר שהגיעה לשיעור המראה שנראיתה בו לשוכני ארץ ישראל והוא (היא) [היה] תחלת הדקות. זה הוא פי' לדידן (שתי) [שית] מעתיקא ותמני סרי מחדתא לדידהו שית מחדתא ותמני סרי מעתיקא. ובזה נשלם הפירוש של שלש שמועות הקשות בעזרת השם הנותן חכמה.",
+    "title": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+    "text": "כבר ידעת כי כל לדידן האמור בתלמוד הוא לבני בבל וכל לדידהו הוא לבני ארץ ישראל, ואלה שבבבל מדינחאי ואלה שבארץ ישראל מערבאי. ובעלי המחקר חקרו על הארך הנמצא בין בבל ובין ירושלם ולא מצאו בו שתי שעות שלימות, ואי אפשר שימצא ביניהם ההפרש הגדול הנאמר בשמועה זו בכל סיהרא חדתא ועתיקא. על כן הוצרכנו לומר כי המקום הרמוז כאן על לשון לדידן הוא קצה המזרח שהגיעה שם מלכות בבל בימי שבור מלכא שהיה מלך גדול בבבל בימי רבותינו ז\"ל.",
     "loi_id": "loi_passage__278",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 69,
+        "value": "bRosh ha-Shanah 20b",
+        "order": "39.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 442,
+        "value": "Geonic treatise on the secret of intercalation",
+        "order": "153.00000000000000000000"
+      }
+    ],
+    "german_translation": "Du weißt bereits, dass jedes „bei uns“ (le-didan), das im Talmud gesagt wird, sich auf die Benei Bavel bezieht, und jedes „bei ihnen“ (le-didhu) auf die Benei Ereẓ Israel; und jene in Bavel sind die Madinḥa'ei und jene in Ereẓ Israel die Maʿarava'ei.\n\nUnd die Forscher (baʿalei ha-meḥqar) haben die Länge erforscht, die sich zwischen Bavel und Jerusalem findet, und haben darin keine zwei vollen Stunden gefunden; und es ist unmöglich, dass sich zwischen ihnen der große Unterschied findet, der in dieser Überlieferung von jedem neuen und alten Mond gesagt wird.\n\nDarum mussten wir sagen, dass der Ort, der hier mit dem Ausdruck „bei uns“ angedeutet ist, der äußerste Osten ist, bis wohin das Königreich Bavel gelangte in den Tagen Schabors des Königs, der ein großer König in Bavel war in den Tagen unserer Lehrer seligen Andenkens.",
+    "page": "no. 37",
+    "keywords": [
+      {
+        "id": 705,
+        "value": "eastern extremity",
+        "order": "458.00000000000000000000"
+      },
+      {
+        "id": 709,
+        "value": "le-didan and le-didhu",
+        "order": "462.00000000000000000000"
+      },
+      {
+        "id": 710,
+        "value": "madinḥa'ei and maʿarava'ei",
+        "order": "463.00000000000000000000"
+      },
+      {
+        "id": 711,
+        "value": "longitude between Bavel and Jerusalem",
+        "order": "464.00000000000000000000"
+      },
+      {
+        "id": 712,
+        "value": "kingdom of Bavel",
+        "order": "465.00000000000000000000"
+      },
+      {
+        "id": 713,
+        "value": "Shapur",
+        "order": "466.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      },
+      {
+        "id": 303,
+        "value": "Mizraḥ",
+        "order": "48.00000000000000000000"
+      }
+    ]
   },
   "279": {
     "id": 279,
     "order": "250.00000000000000000000",
-    "title": "Niqqud",
-    "text": "שאלה מר' יוסף בן ר' ברכיה נ\"ע מקמי רבינו האיי ז\"ל. וששאלתם הא דגרסי' +גיטין ז, א+ שלחו ליה למר עוקבא זמרא מנא לן דאסור שרטיט וכתב להו אל תשמח ישראל אל גיל כעמים +הושע ט, א+ ובתלמוד ארץ ישראל מצינו +ירושלמי מגילה פ\"ג ה\"ב, דף עד, א+ דבעידנא דאיבעיא להו מהו לכתוב תרין תלת מילין מן פסוקא פשטו מן המעשה דמר עוקבא דכתב ושלח לריש גלותא ישראל אל גיל תשמח כעמים וגם ר' מונא משלח כתב לר' הושיעא בר' שמא ראשיתך מצער מאד תשגא אחריתך +על - פי איוב ח, ז+ על איזה מהן נסמוך. ואם נאמר כי אלו שמארץ ישראל שלא כתבו הפסוקים כמות שהן מפני שלא שרטוט, ולמה לא שרטוט וכתבו הפסוקים כתקנן אלא הפוכים. ועוד אנו רואין עתה דיש מן הגאונים מי שמנקד על הפסוקים ויש מי שאין מנקד כלל, וזה שמנקד מאין לו שהנוקד כשרטוט, ומי שאין מנקד טעות הוא או יש בו טעם.",
+    "title": "On Which of Them Shall We Rely? A Qairawan Question to Hai on Bavli against Yerushalmi",
+    "text": "שאלה מר' יוסף בן ר' ברכיה נ\"ע מקמי רבינו האיי ז\"ל. וששאלתם הא דגרסינן שלחו ליה למר עוקבא: זמרא מנא לן דאסור? שרטיט וכתב להו: אל תשמח ישראל אל גיל כעמים. ובתלמוד ארץ ישראל מצינו דבעידנא דאיבעיא להו מהו לכתוב תרין תלת מילין מן פסוקא, פשטו מן המעשה דמר עוקבא דכתב ושלח לריש גלותא: ישראל אל גיל תשמח כעמים. וגם ר' מונא משלח כתב לר' הושיעא בר' שמא: ראשיתך מצער מאד תשגא אחריתך. על איזה מהן נסמוך? ואם נאמר כי אלו שמארץ ישראל שלא כתבו הפסוקים כמות שהן מפני שלא שרטוט — ולמה לא שרטוט וכתבו הפסוקים כתקנן, אלא הפוכים? ועוד אנו רואין עתה דיש מן הגאונים מי שמנקד על הפסוקים ויש מי שאין מנקד כלל, וזה שמנקד מאין לו שהנוקד כשרטוט, ומי שאין מנקד — טעות הוא או יש בו טעם?",
     "loi_id": "loi_passage__279",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 249,
+        "value": "Hosea 9:1",
+        "order": "96.00000000000000000000"
+      },
+      {
+        "id": 536,
+        "value": "bGiṭṭin 7a",
+        "order": "319.00000000000000000000"
+      },
+      {
+        "id": 537,
+        "value": "yMegillah 3:2",
+        "order": "320.00000000000000000000"
+      },
+      {
+        "id": 538,
+        "value": "Job 8:7",
+        "order": "321.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 443,
+        "value": "Question of Joseph b. Berakhyah to Hai Gaon on writing scriptural verses",
+        "order": "154.00000000000000000000"
+      }
+    ],
+    "german_translation": "Frage von R. Josef ben R. Berakhja, seine Ruhe sei in Eden, vor unserem Lehrer Hai seligen Andenkens.\n\nUnd was ihr gefragt habt zu dem, was wir lesen (bGiṭṭin 7a): Man sandte zu Mar ʿUqba: Gesang — woher haben wir, dass er verboten ist? Er zog Linien (sirṭeṭ) und schrieb ihnen: „Freue dich nicht, Israel, bis zum Jubel wie die Völker“ (Hos 9,1).\n\nUnd im Talmud von Ereẓ Israel finden wir (yMegillah 3,2 [74a]), dass sie, als ihnen die Frage aufkam, wie es sei, zwei oder drei Wörter aus einem Vers zu schreiben, es aus der Begebenheit mit Mar ʿUqba auflösten, der an den Resch Galuta schrieb und sandte: „Israel, bis zum Jubel, freue dich, wie die Völker“ [Wortfolge gegenüber Hos 9,1 umgestellt]. Und auch R. Muna sandte ein Schreiben an R. Hoschaʿja be-R. Schamma: „Dein Anfang gering, sehr wird wachsen dein Ende“ [gegenüber Hi 8,7 umgestellt].\n\nAuf welche von beiden sollen wir uns stützen?\n\nUnd wenn wir sagen, dass jene aus Ereẓ Israel die Verse nicht geschrieben haben, wie sie sind, weil sie nicht liniert hatten — weshalb haben sie dann nicht liniert und die Verse in ihrer Ordnung geschrieben, sondern verdreht?\n\nUnd ferner sehen wir jetzt, dass es unter den Geonim solche gibt, die über die Verse punktieren, und solche, die überhaupt nicht punktieren. Und jener, der punktiert — woher hat er, dass das Punktieren wie das Linieren ist? Und wer nicht punktiert — ist das ein Irrtum, oder hat es einen Grund?",
+    "page": "no. 54",
+    "keywords": [
+      {
+        "id": 714,
+        "value": "Bavli against Yerushalmi",
+        "order": "467.00000000000000000000"
+      },
+      {
+        "id": 715,
+        "value": "on which shall we rely",
+        "order": "468.00000000000000000000"
+      },
+      {
+        "id": 716,
+        "value": "vocalisation in geonic letters",
+        "order": "469.00000000000000000000"
+      },
+      {
+        "id": 717,
+        "value": "quoting scripture in a letter",
+        "order": "470.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   },
   "280": {
     "id": 280,
     "order": "251.00000000000000000000",
-    "title": "Omission of verses",
-    "text": "תשובות הגאונים החדשות - עמנואל (אופק) סימן סה\nומה שכתב רב סעדיה גאון +סדור רב סעדיה גאון, עמ' שסח+ כ\"א פסוקים שאין מתרגמין אותם, והם שנים בבראשי' וששה עשר בואלה שמות ושלשה בוידבר וזה מספרם. א' ויהי בשכן ישראל +בראשית לה, כב+ פחז כמים ב' +בראשית מט, ד+ ויהי כאשר קרב ג', ויקח את העגל ד', ויאמר משה אל אהרן ה', ויאמר (משה אל) אהרן ו', ויאמרו לי עשה לנו ז', ו(י)אמר להם למי (ה)זהב ח', וירא משה את העם ט', ויאמר להם י', ויעשו בני לוי י\"א, ויאמר משה י\"ב, ויהי ממחרת י\"ג, וישב משה י\"ד, ועתה אם תשא ט\"ו, ויאמר יי' אל משה י\"ו, ועתה לך נחה י\"ז, ויגף השם את העם י\"ח +שמות לב, יט - כה, כז - לה+ יברכך יי' י\"ט, יאר יי' כ', ישא יי' כ\"א +במדבר ו, כד - כו+. וששאלתם מאי זה טעם אמ' שאין מתרגמין כל הפסוקים הללו.\n \n \nבודאי מה שמצינו בתלמוד +מגילה כה, ב+ הוא מן ויאמר משה עד וירא משה והם חמשה פסוקים אלא שעד בכלל במקום הזה, ובהלכות כתב +הלכות גדולות, ח\"א עמ' 474+ עד לשמצה בקמיהם. ומצינו בתלמוד ארץ ישראל +ירושלמי מגילה פ\"ד הי\"א, דף עה, ג+ על ויגף יי' שמתרגמין מקצתו ולא מקצתו ר' יחאה בשם ר' אבא ומחה יי' ית עמא על אשר עשו את העגל אשר עשה אהרן, וסבורים אנו שמתוך כך אמ' שאין מתרגמין עד ויגף יי'. אבל פחז כמים יש שאין מתרגמין ממה שאמרה המשנה +מגילה כה, א+ מעשה ראובן, ויש שאין נמנעין מלתרגמו.\n \n \nוהפסוקים שמעוררין את הצבור לקרותם ולתרגמם העשרה מהם שכתב רב סעדיה +סדור רב סעדיה גאון, עמ' שסט+ מנהג אצלנו לקרותם ולתרגמם, והם יי' ילחם לכם +שמות יד, יד+ ויאמנו ביי' ובמשה +שמות יד, לא+ יי' איש מלחמה +שמות טו, ג+ מי כמוכה באלים +שמות טו, יא+ מקדש יי' כוננו, יי' ימלוך +שמות טו, יז - יח+ כי מחה אמחה +שמות יז, יד+ שוב מחרון אפך +שמות לב, יב+ יי' יי' אל רחום +שמות לד, ו+ תמחה את זכר עמלק +דברים כה, יט+ ושנים בכתובים: ליהודים היתה אורה ושמחה, כי מרדכי היהודי +אסתר ח, טז, י, ג+ ושלשה בנביאים: קדוש +ישעיה ו, ג+ ברוך +יחזקאל ג, יב+ לא ימושו +ישעיה נט, כא+. אבל מה שכתבתם אם יש להם טעם, קבלה הוא ומנהג אבל אין להם עיקר בתלמוד, אלא שיש מהם בחיוב כגון קדוש וברוך, מי כמוכה, תמחה. ואם מוסיפין אצלכם וסלחת +שמות לד, ט+ יש לעשות כמנהג (והמנהג). והמקום יזכה ברחמיו אתכם לכל כתרי תורה. ישע רב.",
+    "title": "Which Verses Are Not Rendered: A Gaon Collates Saadia's Siddur with Bavli, Halakhot Gedolot and the Talmud of Ereẓ Israel",
+    "text": "ומה שכתב רב סעדיה גאון \\[סדור רב סעדיה גאון, עמ' שסח\\] כ\"א פסוקים שאין מתרגמין אותם, והם שנים בבראשי' וששה עשר בואלה שמות ושלשה בוידבר וזה מספרם. א' ויהי בשכן ישראל \\[בראשית לה, כב\\] פחז כמים ב' \\[בראשית מט, ד\\] ויהי כאשר קרב ג', ויקח את העגל ד', ויאמר משה אל אהרן ה', ויאמר (משה אל) אהרן ו', ויאמרו לי עשה לנו ז', ו(י)אמר להם למי (ה)זהב ח', וירא משה את העם ט', ויאמר להם י', ויעשו בני לוי י\"א, ויאמר משה י\"ב, ויהי ממחרת י\"ג, וישב משה י\"ד, ועתה אם תשא ט\"ו, ויאמר יי' אל משה י\"ו, ועתה לך נחה י\"ז, ויגף השם את העם י\"ח \\[שמות לב, יט - כה, כז - לה\\] יברכך יי' י\"ט, יאר יי' כ', ישא יי' כ\"א \\[במדבר ו, כד - כו\\]. וששאלתם מאי זה טעם אמ' שאין מתרגמין כל הפסוקים הללו.\n\nבודאי מה שמצינו בתלמוד \\[מגילה כה, ב\\] הוא מן ויאמר משה עד וירא משה והם חמשה פסוקים אלא שעד בכלל במקום הזה, ובהלכות כתב \\[הלכות גדולות, ח\"א עמ' 474\\] עד לשמצה בקמיהם. ומצינו בתלמוד ארץ ישראל \\[ירושלמי מגילה פ\"ד הי\"א, דף עה, ג\\] על ויגף יי' שמתרגמין מקצתו ולא מקצתו ר' יחאה בשם ר' אבא ומחה יי' ית עמא על אשר עשו את העגל אשר עשה אהרן, וסבורים אנו שמתוך כך אמ' שאין מתרגמין עד ויגף יי'. אבל פחז כמים יש שאין מתרגמין ממה שאמרה המשנה \\[מגילה כה, א\\] מעשה ראובן, ויש שאין נמנעין מלתרגמו.\n\nוהפסוקים שמעוררין את הצבור לקרותם ולתרגמם העשרה מהם שכתב רב סעדיה \\[סדור רב סעדיה גאון, עמ' שסט\\] מנהג אצלנו לקרותם ולתרגמם, והם יי' ילחם לכם \\[שמות יד, יד\\] ויאמנו ביי' ובמשה \\[שמות יד, לא\\] יי' איש מלחמה \\[שמות טו, ג\\] מי כמוכה באלים \\[שמות טו, יא\\] מקדש יי' כוננו, יי' ימלוך \\[שמות טו, יז - יח\\] כי מחה אמחה \\[שמות יז, יד\\] שוב מחרון אפך \\[שמות לב, יב\\] יי' יי' אל רחום \\[שמות לד, ו\\] תמחה את זכר עמלק \\[דברים כה, יט\\] ושנים בכתובים: ליהודים היתה אורה ושמחה, כי מרדכי היהודי \\[אסתר ח, טז; י, ג\\] ושלשה בנביאים: קדוש \\[ישעיה ו, ג\\] ברוך \\[יחזקאל ג, יב\\] לא ימושו \\[ישעיה נט, כא\\]. אבל מה שכתבתם אם יש להם טעם, קבלה הוא ומנהג אבל אין להם עיקר בתלמוד, אלא שיש מהם בחיוב כגון קדוש וברוך, מי כמוכה, תמחה. ואם מוסיפין אצלכם וסלחת \\[שמות לד, ט\\] יש לעשות כמנהג. והמקום יזכה ברחמיו אתכם לכל כתרי תורה. ישע רב.",
     "loi_id": "loi_passage__280",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 172,
+        "value": "Isaiah 59:21",
+        "order": "81.00000000000000000000"
+      },
+      {
+        "id": 323,
+        "value": "Exodus 34:6",
+        "order": "138.00000000000000000000"
+      },
+      {
+        "id": 539,
+        "value": "Siddur Rav Saadia pp. 368",
+        "order": "322.00000000000000000000"
+      },
+      {
+        "id": 540,
+        "value": "bMegillah 25a–b",
+        "order": "323.00000000000000000000"
+      },
+      {
+        "id": 541,
+        "value": "mMegillah 4:10",
+        "order": "324.00000000000000000000"
+      },
+      {
+        "id": 542,
+        "value": "yMegillah 4:11 (75c)",
+        "order": "325.00000000000000000000"
+      },
+      {
+        "id": 543,
+        "value": "Genesis 35:22",
+        "order": "326.00000000000000000000"
+      },
+      {
+        "id": 544,
+        "value": "Genesis 49:4",
+        "order": "327.00000000000000000000"
+      },
+      {
+        "id": 545,
+        "value": "Exodus 14:14",
+        "order": "328.00000000000000000000"
+      },
+      {
+        "id": 546,
+        "value": "Exodus 14:31",
+        "order": "329.00000000000000000000"
+      },
+      {
+        "id": 547,
+        "value": "Exodus 15:3",
+        "order": "330.00000000000000000000"
+      },
+      {
+        "id": 548,
+        "value": "Exodus 15:11",
+        "order": "331.00000000000000000000"
+      },
+      {
+        "id": 549,
+        "value": "Exodus 15:17–18",
+        "order": "332.00000000000000000000"
+      },
+      {
+        "id": 550,
+        "value": "Exodus 17:14",
+        "order": "333.00000000000000000000"
+      },
+      {
+        "id": 551,
+        "value": "Exodus 32:12",
+        "order": "334.00000000000000000000"
+      },
+      {
+        "id": 552,
+        "value": "Exodus 32:19",
+        "order": "335.00000000000000000000"
+      },
+      {
+        "id": 553,
+        "value": "Exodus 32:27",
+        "order": "336.00000000000000000000"
+      },
+      {
+        "id": 554,
+        "value": "Numbers 6:24",
+        "order": "337.00000000000000000000"
+      },
+      {
+        "id": 555,
+        "value": "Deuteronomy 25:19",
+        "order": "338.00000000000000000000"
+      },
+      {
+        "id": 556,
+        "value": "Isaiah 6:3",
+        "order": "339.00000000000000000000"
+      },
+      {
+        "id": 557,
+        "value": "Ezekiel 3:12",
+        "order": "340.00000000000000000000"
+      },
+      {
+        "id": 558,
+        "value": "Esther 8:16",
+        "order": "341.00000000000000000000"
+      },
+      {
+        "id": 559,
+        "value": "Esther 10:3",
+        "order": "342.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 444,
+        "value": "Responsum on the verses not rendered in Targum and the verses read with the congregation",
+        "order": "155.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und was Rav Saʿadja Gaon geschrieben hat [Siddur Rav Saʿadja Gaon, S. 368]: einundzwanzig Verse, die man nicht übersetzt, und zwar zwei in Bereschit, sechzehn in We-elle Schemot und drei in Wa-jedabber; und dies ist ihre Aufzählung:\n\n(1) „Und es geschah, als Israel wohnte“ [Gen 35,22]; (2) „Ungestüm wie Wasser“ [Gen 49,4]; (3) „Und es geschah, als er sich näherte“; (4) „Und er nahm das Kalb“; (5) „Und Mose sprach zu Aharon“; (6) „Und (Mose sprach zu) Aharon“; (7) „Und sie sprachen zu mir: Mache uns“; (8) „Und er sprach zu ihnen: Wer hat Gold“; (9) „Und Mose sah das Volk“; (10) „Und er sprach zu ihnen“; (11) „Und die Söhne Levis taten“; (12) „Und Mose sprach“; (13) „Und es geschah am folgenden Tage“; (14) „Und Mose kehrte zurück“; (15) „Und nun, wenn du vergibst“; (16) „Und der Ewige sprach zu Mose“; (17) „Und nun geh, führe“; (18) „Und ha-Schem schlug das Volk“ [Ex 32,19–25. 27–35]; (19) „Es segne dich der Ewige“; (20) „Es lasse leuchten der Ewige“; (21) „Es erhebe der Ewige“ [Num 6,24–26].\n\nUnd ihr habt gefragt, aus welchem Grund er gesagt hat, dass man alle diese Verse nicht übersetzt.\n\nGewiss: Was wir im Talmud finden [bMegilla 25b], das ist von „Und Mose sprach“ bis „Und Mose sah“, und das sind fünf Verse — nur dass „bis“ an dieser Stelle einschließlich zu verstehen ist. Und in den Halakhot steht geschrieben [Halakhot Gedolot, Bd. I, S. 474]: bis „zur Schmach unter ihren Widersachern“ [Ex 32,25].\n\nUnd wir finden im Talmud von Ereẓ Israel [yMegilla 4,11 (75c)] zu „Und der Ewige schlug“ [Ex 32,35], dass man einen Teil davon übersetzt und einen Teil nicht — R. Jeḥaʾa im Namen des R. Abba: „Und der Ewige tilgte das Volk“ [aramäisch] „wegen dessen, was sie mit dem Kalb getan hatten, das Aharon gemacht hatte“ [hebräisch belassen, also nicht übersetzt]. Und wir meinen, dass er [Saʿadja] aus diesem Grunde gesagt hat, man übersetze nicht bis „Und der Ewige schlug“.\n\nAber „Ungestüm wie Wasser“ [Gen 49,4] — es gibt solche, die es nicht übersetzen, aufgrund dessen, was die Mischna sagt [mMegilla 4,10; bMegilla 25a]: „die Tat Rubens“; und es gibt solche, die sich nicht davon zurückhalten, es zu übersetzen.\n\nUnd die Verse, die die Gemeinde (ṣibbur) aufrufen, sie zu lesen und zu übersetzen — die zehn von ihnen, die Rav Saʿadja aufgeschrieben hat [Siddur Rav Saʿadja Gaon, S. 369] —, bei uns ist es Brauch, sie zu lesen und zu übersetzen, und das sind: „Der Ewige wird für euch streiten“ [Ex 14,14]; „Und sie glaubten an den Ewigen und an Mose“ [Ex 14,31]; „Der Ewige ist ein Kriegsmann“ [Ex 15,3]; „Wer ist wie du unter den Göttern“ [Ex 15,11]; „Das Heiligtum, Ewiger, das deine Hände bereitet haben“, „Der Ewige wird König sein“ [Ex 15,17–18]; „Denn tilgen will ich tilgen“ [Ex 17,14]; „Kehre um von der Glut deines Zorns“ [Ex 32,12]; „Der Ewige, der Ewige, ein barmherziger Gott“ [Ex 34,6]; „Du sollst das Gedenken Amaleqs tilgen“ [Dtn 25,19]. Und zwei aus den Ketuvim: „Den Juden war Licht und Freude“, „Denn Mordechai, der Jude“ [Est 8,16; 10,3]. Und drei aus den Nevi'im: „Heilig“ [Jes 6,3], „Gepriesen“ [Ez 3,12], „Sie sollen nicht weichen“ [Jes 59,21].\n\nWas ihr aber geschrieben habt, ob sie einen Grund haben: Überlieferung (qabbala) ist es und Brauch, aber sie haben keine Grundlage (ʿiqqar) im Talmud — außer dass einige von ihnen auf einer Verpflichtung (ḥiyyuv) beruhen, wie „Heilig“ und „Gepriesen“, „Wer ist wie du“, „Du sollst tilgen“.\n\nUnd wenn man bei euch „Und du mögest vergeben“ [Ex 34,9] hinzufügt, so soll man nach dem Brauch verfahren.\n\nUnd ha-Maqom möge euch in seinem Erbarmen aller Kronen der Tora würdig machen. Jeschaʿ rav.",
+    "page": "no. 65",
+    "keywords": [
+      {
+        "id": 718,
+        "value": "congregational verses",
+        "order": "471.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   },
   "281": {
     "id": 281,
     "order": "252.00000000000000000000",
-    "title": "magical things",
-    "text": "שאלה ל[ר]בינו האיי ז\"ל. שאלנו מאדונינו לאודות +על אודות+ השם וכי [יש כמה] שמות יש מי שיעשה בהם מעשים גדולים שלא יתכן לאדם לעשותן אלא בדרך אות ומופת כגון המחביא את עצמו מן הלסטים והאוסר אותם, והשיב כי כל אלה וכיוצא בהם דברים בטלים, ואמ' כי אפי' הם צדיקים גמורים אין נעשה להם כזאת. ותמהנו מזה כי כמה מחכמי ארץ ישראל ומחכמי ארץ אדום אנשים חברים חכמים ונאמנים מגידים כי ראו זאת בפרהסיא מי שלוקח [עלים] של קנה ושל זית וכותב עליהם ומשליכם כנגד הליסטים ולא יוכלו לעבור, ויש מי שכותב אותו על חר[ש] חד[ש] ומשליכו על הים והוא נח מזעפו ומשליכו על אדם והוא מת לאלתר, וכמה וכמה דברים מגידים ממה שראו וממה ששמעו מאבותיהם ומקפיצת הדרך, וכמה וכמה ברורים וענוים העידו כי ראו פלוני אדם ידוע מבעלי השם בערב שבת במקום אחד ונראה במקום אחר מהלך כמה ימים באותו ערב שבת ונראה באותו השבת במקום הראשון. ודבר ברור ומפורסם לאנשי ספרד ומסורת בידם מאבותיהם כי מר נטרונאי גאון ז\"ל בקפיצת הדרך בא אליהם מבבל ורבץ תורה וחזר וכי לא הלך בשיירא ולא נראה בדרך. וכמה ספרים מצויין אצלינו כתוב בהם מהשמות וכמה שמות מלאכים וצורת חותמות ואומ' הרוצה לעשות כך והרוצה להגיע לכך יכתוב כך וכך כמו זה על כך וכך ויעשה כך ויתקיים לו המעשה. והיו הזקנים ואנשי היראה כשרואים אותן הספרים מתפחדים מהן ולא מגיעים אליהם ואומ' כי פלוני עשה מעשה כך וכך כמו זה הכתוב בספרים ונתקיים המעשה אבל נסתמו עיניו, ויש מי שלא הוציא שנתו (ויש מי שלא הוציא שנתו) ויש מי שלא הוציא שבתו לפי שלא היה בטהרה בעת שזכר את אותו השם, ואם על כל זה יאמר אדוננו דברים בטלים, אדוננו יודע באמת וחכמתו למעלה ממה שהגיע לנו. ועוד נראה בדברי רבותינו ממה שיש בו זכרון השם מפורש, כגון מעשה דאשמדאי שדר לבניהו בן יהוידע ויהב ליה שושילתא דחקיק עליה שם המפורש ועיזקתא דחקיק עלה שם וכו' +גיטין סח, א+ ועוד בסוף אתיוה לשלמה יהבו ליה עזקתא דחקיק עלה שם [ושושילתא דחקיק עלה שם] +גיטין סח, ב+ ובכמה מקומות מזכירין חכמים מעשיות שלשם +של שם+ ועוד במעשה דר' אליעזר עם חכמים +סנהדרין סח, א+ שאמ' להם שאני שונה שלש מאות הלכות ואמרי לה שלשת אלפים הלכות בנטיעת קישואין וכו' עד אמרתי דבר אחד ונתמלא כל השדה קישואין, מה היא הדבר שאמר.\n \n \nכ. ולענין השם שאמר אדונינו שפירש אותו לצדיק הזקן רבינו נ\"ע ואמ' +קידושין עא, א+ כי מי שיודעו וזהיר בו ומשמרו בטהרה יהיה אהוב למעלה וכו', זו הידיעה מה היא, ידיעת צירופו וחיבור האותיות עד שיזכור אותם כמה שפירש אדונינו, או יש ידיעה אחרת. ועוד מי שהיו בו המידות התמימות וזקן ושבור לב וכל מדות השבח שרוצה להתפלל בו ולהתחנן בו ולבקש מהקב\"ה בקשה, היאך אומרו, בתוך התפלה מחוברת כגון סליחות ורחמניות ומזכיר הצורך שיש לו והצרה שהוא בה ומזכיר אותו השם במקום שיאמר יי', או בשמנה עשרה זוכר אותו בברכה מה שראוי להזכיר בה הדומה לה, כגון תפלה על החולה בברכת חולים וכן כל ברכת וברכה מה שראוי להזכיר בה ובחתימות הברכה במקום שרוצה להזכיר יי' יזכור אותו השם. וכן בשאילת חלום יש כמה (היו) זקנים וחסידים אצלינו יודעים אותם ומתענים כמה ימים לא אוכלים בשר ולא שותים יין ולנין במקום טהרה ומתפללין וקוראים פסוקים ידועים ואותיות במספר ולנים ורואים חלומות מופלאות כמות נבואה, ויש מהן מי שהיו בימינו ונדעה אותם, היה לכל אחד צורה ידועה, לזה זקן ולזה בחור יתראה בו ויגיד לו ויקרא לו פסוקים שיש בהם אותו ענין ששאל עליו, יודיענו אדונינו ויבאר לנו כל זה בחכמתו. ואם יזכור אותו השם באותה התפלה של חלום על דרך בקשה והיאך יהיה והיאך יעשה. ואם יראה אדונינו שיכתוב לנו אחת או שתים ממה שאתו וממה ששמע מאיתני עולם אבותיו כי היו עושין אותה והיאך היו עושין אותה כדי שתהא לנו מסורת מפיו הקדוש והטהור, יעשה בחכמתו, כי כמה מצויות אצלנו ואומרין לנו בני ארץ ישראל ונתפחדנו מלהגיע אליהם אלא כדי שנסמוך על פי קדוש וטהור כמו אדונינו.\n \n \nכא. ולענין הכשוף שאמ' אדונינו אינו אלא בהקטרות וכיוצא בהם בשדים, זה שאמרו רבותינו ז\"ל +סנהדרין סה, ב+ בשאלה ששאל טרנוס רופוס הרשע את ר' עקיבא ובסופא אמרי קברו של אביו יוכיח שלא מעלה עשן בשבת. ואנו רואין אותו כי עושים כמה מעשיות בלא קיטור, מה פירוש המעשה הזה. והיאך תתחזק ידי עוברי עברה לעשות מעשים הללו שדומים לרואיהם כמעשה נביאות, ומה הפרש המוכיח בין מעשה נביאות למעשה כשפנות, ומה הוא אחיזת עינים, יבאר לנו אדונינו כל זה.\n \n \nכך ראינו כי יש בשאלה זו כמה ענינים, מהם ראוין לתשובה ומהם תואנות ותסקופין +ועלילות+ ודברים שאינן כדי, כגון מה שכתבנו אליכם בעבור דברי הבאי שכתבתם אלינו כבר, כי יש כמה שמות שיעשה בהם מעשים גדולים שלא יתכן לאדם לעשותן אלא בדרך אות ומופת. והשבנו כי אלו וכיוצא בהם [דברים] בטלים, ותמהתם עכשיו בשאלה זו כי כמה מחכמי ארץ אדום וארץ ישראל אנשים חכמים חבירים ונאמנים מגידים כי ראו זאת בפרהסיא. ולא ידענו ממי תמהתם, ממנו או מהם, אי מהם תמהתם, כך ראוי. ואם לאו, כי מאחר שעמד בלבכם כי נעשה [בשם] מעשים שלא יעשו אלא אות ומופת, במה תכירו אותות של נביאים ממה שהדיוטות עושין בשם ומה יהיה הפרש בין נביא ובין זולתו.",
+    "title": "They Saw It in Public: The Sages of Ereẓ Israel and Edom on the Names, and Natronai's Leap of the Road",
+    "text": "שאלה ל\\[ר\\]בינו האיי ז\"ל. שאלנו מאדונינו לאודות \\[על אודות\\] השם וכי \\[יש כמה\\] שמות יש מי שיעשה בהם מעשים גדולים שלא יתכן לאדם לעשותן אלא בדרך אות ומופת כגון המחביא את עצמו מן הלסטים והאוסר אותם, והשיב כי כל אלה וכיוצא בהם דברים בטלים, ואמ' כי אפי' הם צדיקים גמורים אין נעשה להם כזאת. ותמהנו מזה כי כמה מחכמי ארץ ישראל ומחכמי ארץ אדום אנשים חברים חכמים ונאמנים מגידים כי ראו זאת בפרהסיא מי שלוקח \\[עלים\\] של קנה ושל זית וכותב עליהם ומשליכם כנגד הליסטים ולא יוכלו לעבור, ויש מי שכותב אותו על חר\\[ש\\] חד\\[ש\\] ומשליכו על הים והוא נח מזעפו ומשליכו על אדם והוא מת לאלתר, וכמה וכמה דברים מגידים ממה שראו וממה ששמעו מאבותיהם ומקפיצת הדרך, וכמה וכמה ברורים וענוים העידו כי ראו פלוני אדם ידוע מבעלי השם בערב שבת במקום אחד ונראה במקום אחר מהלך כמה ימים באותו ערב שבת ונראה באותו השבת במקום הראשון. ודבר ברור ומפורסם לאנשי ספרד ומסורת בידם מאבותיהם כי מר נטרונאי גאון ז\"ל בקפיצת הדרך בא אליהם מבבל ורבץ תורה וחזר וכי לא הלך בשיירא ולא נראה בדרך. וכמה ספרים מצויין אצלינו כתוב בהם מהשמות וכמה שמות מלאכים וצורת חותמות ואומ' הרוצה לעשות כך והרוצה להגיע לכך יכתוב כך וכך כמו זה על כך וכך ויעשה כך ויתקיים לו המעשה. והיו הזקנים ואנשי היראה כשרואים אותן הספרים מתפחדים מהן ולא מגיעים אליהם ואומ' כי פלוני עשה מעשה כך וכך כמו זה הכתוב בספרים ונתקיים המעשה אבל נסתמו עיניו, ויש מי שלא הוציא שנתו ויש מי שלא הוציא שבתו לפי שלא היה בטהרה בעת שזכר את אותו השם, ואם על כל זה יאמר אדוננו דברים בטלים, אדוננו יודע באמת וחכמתו למעלה ממה שהגיע לנו. ועוד נראה בדברי רבותינו ממה שיש בו זכרון השם מפורש, כגון מעשה דאשמדאי שדר לבניהו בן יהוידע ויהב ליה שושילתא דחקיק עליה שם המפורש ועיזקתא דחקיק עלה שם וכו' \\[גיטין סח, א\\] ועוד בסוף אתיוה לשלמה יהבו ליה עזקתא דחקיק עלה שם \\[ושושילתא דחקיק עלה שם\\] \\[גיטין סח, ב\\] ובכמה מקומות מזכירין חכמים מעשיות שלשם \\[של שם\\] ועוד במעשה דר' אליעזר עם חכמים \\[סנהדרין סח, א\\] שאמ' להם שאני שונה שלש מאות הלכות ואמרי לה שלשת אלפים הלכות בנטיעת קישואין וכו' עד אמרתי דבר אחד ונתמלא כל השדה קישואין, מה היא הדבר שאמר.",
     "loi_id": "loi_passage__281",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 560,
+        "value": "bGiṭṭin 68a",
+        "order": "343.00000000000000000000"
+      },
+      {
+        "id": 561,
+        "value": "bGiṭṭin 68b",
+        "order": "344.00000000000000000000"
+      },
+      {
+        "id": 562,
+        "value": "bSanhedrin 68a",
+        "order": "345.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
+    "work": [
+      {
+        "id": 445,
+        "value": "Question to Hai Gaon on the divine Names, qefiẓat ha-derekh, dream questions and sorcery",
+        "order": "156.00000000000000000000"
+      }
+    ],
+    "german_translation": "Frage an unseren Lehrer Hai seligen Andenkens. Wir haben unseren Herrn befragt betreffs des Namens, und ob es mehrere Namen gebe, mit denen jemand große Taten vollbringt, die ein Mensch nur auf dem Wege von Zeichen und Wunder vollbringen kann — etwa wer sich vor den Räubern verbirgt oder sie bannt. Und er antwortete, dass all dies und dergleichen nichtige Dinge (devarim beṭelim) seien, und er sagte, dass selbst vollkommenen Gerechten so etwas nicht geschehe.\n\nUnd darüber haben wir uns gewundert. Denn viele von den Gelehrten des Landes Israel und von den Gelehrten des Landes Edom, Männer, die Ḥaverim sind, weise und vertrauenswürdig, berichten, dass sie dies öffentlich gesehen haben: wie einer Blätter von Rohr und von Olive nimmt, darauf schreibt und sie den Räubern entgegenwirft, sodass diese nicht hindurchkönnen; und es gibt einen, der ihn auf eine neue Tonscherbe schreibt und sie aufs Meer wirft, und es ruht von seinem Toben [vgl. Jona 1,15], und sie auf einen Menschen wirft, und der stirbt auf der Stelle. Und sehr vieles berichten sie von dem, was sie gesehen, und von dem, was sie von ihren Vätern gehört haben, und von der Qefiẓat ha-Derekh. Und sehr viele erprobte und demütige Männer haben bezeugt, dass sie einen gewissen bekannten Mann, einen von den Baʿalei ha-Schem, am Rüsttag des Schabbat an einem Ort gesehen haben, und er wurde an einem anderen Ort, mehrere Tagesreisen entfernt, an ebendiesem Rüsttag gesehen, und er wurde an ebendiesem Schabbat am ersten Ort gesehen.\n\nUnd es ist eine klare und bekannte Sache bei den Leuten von Sefarad, und eine Überlieferung in ihrer Hand von ihren Vätern, dass Mar Netronai Gaon seligen Andenkens durch Qefiẓat ha-Derekh aus Bavel zu ihnen kam, Tora ausbreitete und zurückkehrte, und dass er nicht mit einer Karawane reiste und unterwegs nicht gesehen wurde.\n\nUnd viele Bücher sind bei uns in Umlauf, in denen von den Namen geschrieben steht, und viele Engelnamen und Siegelgestalten, und es heißt darin: Wer dies und das tun will und wer dahin gelangen will, der schreibe dies und jenes, so und so, auf dies und das, und tue so, und die Sache wird ihm gelingen. Und die Alten und die Gottesfürchtigen pflegten, wenn sie jene Bücher sahen, sich vor ihnen zu fürchten und nicht an sie zu rühren, und sie sagten: Ein gewisser Mann hat eine Handlung so und so vollzogen, wie sie in den Büchern geschrieben steht, und die Sache gelang ihm — aber seine Augen wurden verschlossen; und es gibt einen, der sein Jahr nicht vollendete, und es gibt einen, der seine Woche nicht vollendete, weil er nicht in Reinheit war, als er jenen Namen aussprach.\n\nUnd wenn unser Herr trotz alldem sagt: nichtige Dinge — unser Herr weiß es in Wahrheit, und seine Weisheit ist höher als das, was zu uns gelangt ist.\n\nUnd ferner sehen wir in den Worten unserer Lehrer solches, worin der ausdrückliche Name erwähnt wird — etwa die Begebenheit mit Aschmedai, als er Benajahu ben Jehojadaʿ aussandte und ihm eine Kette gab, in die der ausdrückliche Name eingegraben war, und einen Ring, in den der Name eingegraben war usw. [bGiṭṭin 68a]; und ferner am Ende: Sie brachten ihn zu Salomo, sie gaben ihm den Ring, in den der Name eingegraben war, [und die Kette, in die der Name eingegraben war] [bGiṭṭin 68b]. Und an mehreren Stellen erwähnen die Weisen Begebenheiten mit dem Namen. Und ferner in der Begebenheit von R. Eliʿezer mit den Weisen [bSanhedrin 68a], da er zu ihnen sagte: Ich lehre dreihundert Halakhot — und manche sagen: dreitausend Halakhot — über das Pflanzen von Gurken usw., bis: Ich sprach ein einziges Wort, und das ganze Feld füllte sich mit Gurken. Was ist das Wort, das er gesprochen hat?",
+    "page": "no. 115",
+    "keywords": [
+      {
+        "id": 719,
+        "value": "Natronai Gaon legend",
+        "order": "472.00000000000000000000"
+      },
+      {
+        "id": 720,
+        "value": "books of Name",
+        "order": "473.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      },
+      {
+        "id": 157,
+        "value": "Edom",
+        "order": "30.00000000000000000000"
+      },
+      {
+        "id": 398,
+        "value": "Sefarad",
+        "order": "112.00000000000000000000"
+      }
+    ]
+  },
+  "443": {
+    "id": 443,
+    "order": "252.50000000000000000000",
+    "title": "What Is This Knowing? The Name in Prayer and in the Dream Question, and Why We Dared Not Touch What the Bene Ereẓ Yisra'el Tell Us",
+    "text": "כ. ולענין השם שאמר אדונינו שפירש אותו לצדיק הזקן רבינו נ\"ע ואמ' \\[קידושין עא, א\\] כי מי שיודעו וזהיר בו ומשמרו בטהרה יהיה אהוב למעלה וכו', זו הידיעה מה היא, ידיעת צירופו וחיבור האותיות עד שיזכור אותם כמה שפירש אדונינו, או יש ידיעה אחרת. ועוד מי שהיו בו המידות התמימות וזקן ושבור לב וכל מדות השבח שרוצה להתפלל בו ולהתחנן בו ולבקש מהקב\"ה בקשה, היאך אומרו, בתוך התפלה מחוברת כגון סליחות ורחמניות ומזכיר הצורך שיש לו והצרה שהוא בה ומזכיר אותו השם במקום שיאמר יי', או בשמנה עשרה זוכר אותו בברכה מה שראוי להזכיר בה הדומה לה, כגון תפלה על החולה בברכת חולים וכן כל ברכת וברכה מה שראוי להזכיר בה ובחתימות הברכה במקום שרוצה להזכיר יי' יזכור אותו השם. וכן בשאילת חלום יש כמה זקנים וחסידים אצלינו יודעים אותם ומתענים כמה ימים לא אוכלים בשר ולא שותים יין ולנין במקום טהרה ומתפללין וקוראים פסוקים ידועים ואותיות במספר ולנים ורואים חלומות מופלאות כמות נבואה, ויש מהן מי שהיו בימינו ונדעה אותם, היה לכל אחד צורה ידועה, לזה זקן ולזה בחור יתראה בו ויגיד לו ויקרא לו פסוקים שיש בהם אותו ענין ששאל עליו, יודיענו אדונינו ויבאר לנו כל זה בחכמתו. ואם יזכור אותו השם באותה התפלה של חלום על דרך בקשה והיאך יהיה והיאך יעשה. ואם יראה אדונינו שיכתוב לנו אחת או שתים ממה שאתו וממה ששמע מאיתני עולם אבותיו כי היו עושין אותה והיאך היו עושין אותה כדי שתהא לנו מסורת מפיו הקדוש והטהור, יעשה בחכמתו, כי כמה מצויות אצלנו ואומרין לנו בני ארץ ישראל ונתפחדנו מלהגיע אליהם אלא כדי שנסמוך על פי קדוש וטהור כמו אדונינו.",
+    "loi_id": "loi_passage__443",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 563,
+        "value": "bQiddushin 71a",
+        "order": "346.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 445,
+        "value": "Question to Hai Gaon on the divine Names, qefiẓat ha-derekh, dream questions and sorcery",
+        "order": "156.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und betreffs des Namens, von dem unser Herr sagte, dass er ihn dem gerechten Alten, unserem Lehrer, seine Ruhe sei in Eden, erklärt habe, und es heißt [bQidduschin 71a], dass derjenige, der ihn kennt und achtsam mit ihm ist und ihn in Reinheit bewahrt, oben geliebt sein wird usw. — was ist dieses Kennen? Ist es die Kenntnis seiner Zusammensetzung (ẓeruf) und der Verbindung der Buchstaben, bis er sie ausspricht, wie unser Herr erklärt hat, oder gibt es ein anderes Kennen?\n\nUnd ferner: Wer die vollkommenen Eigenschaften besitzt und betagt und gebrochenen Herzens ist und alle löblichen Eigenschaften hat, und mit ihm beten und flehen und vom Heiligen, gepriesen sei Er, eine Bitte erbitten will — wie spricht er ihn aus? Innerhalb eines zusammengesetzten Gebets, etwa Seliḥot und Raḥmaniyyot, indem er die Not nennt, die er hat, und die Bedrängnis, in der er ist, und jenen Namen an der Stelle nennt, an der er den Gottesnamen sagen würde? Oder nennt er ihn im Achtzehngebet in derjenigen Beracha, in der zu nennen angemessen ist, was ihm entspricht — etwa ein Gebet für einen Kranken in der Beracha der Kranken? Und ebenso bei jeder einzelnen Beracha, was in ihr zu nennen angemessen ist, und in den Schlussformeln der Beracha: An der Stelle, an der er den Gottesnamen nennen will, nennt er jenen Namen?\n\nUnd ebenso bei der Traumanfrage (sche'elat ḥalom): Es gibt mehrere Alte und Fromme bei uns, die sie kennen, und sie fasten mehrere Tage, essen kein Fleisch und trinken keinen Wein und nächtigen an einem reinen Ort und beten und lesen bekannte Verse und Buchstaben nach Zahl und nächtigen und sehen wunderbare Träume wie Prophetie. Und einige von ihnen lebten in unseren Tagen, und wir kannten sie. Ein jeder hatte eine bestimmte Gestalt: diesem ein Greis, jenem ein Jüngling, die ihm erschien und ihm Auskunft gab und ihm Verse vorlas, in denen eben die Sache stand, nach der er gefragt hatte.\n\nUnser Herr möge es uns kundtun und uns all dies in seiner Weisheit erklären. Und ob er jenen Namen in jenem Traumgebet nach Art einer Bitte nennen soll, und wie es sein soll und wie er verfahren soll. Und wenn es unserem Herrn gut scheint, uns eines oder zwei von dem zu schreiben, was er hat, und von dem, was er von den Starken der Welt, seinen Vätern, gehört hat, dass sie es taten, und wie sie es taten, damit wir eine Überlieferung (masoret) aus seinem heiligen und reinen Munde haben — so möge er in seiner Weisheit verfahren. Denn vieles davon ist bei uns in Umlauf, und die Bene Ereẓ Yisra'el sagen es uns, und wir haben uns gefürchtet, daran zu rühren — es sei denn, dass wir uns auf einen heiligen und reinen Mund wie den unseres Herrn stützen können.",
+    "page": "no. 115",
+    "keywords": [
+      {
+        "id": 721,
+        "value": "fasting and purity",
+        "order": "474.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
+  },
+  "444": {
+    "id": 444,
+    "order": "252.66666666666665719276",
+    "title": "Without Any Fumigation: Sorcery, Prophecy and the Deceiving of the Eyes",
+    "text": "כא. ולענין הכשוף שאמ' אדונינו אינו אלא בהקטרות וכיוצא בהם בשדים, זה שאמרו רבותינו ז\"ל \\[סנהדרין סה, ב\\] בשאלה ששאל טרנוס רופוס הרשע את ר' עקיבא ובסופא אמרי קברו של אביו יוכיח שלא מעלה עשן בשבת. ואנו רואין אותו כי עושים כמה מעשיות בלא קיטור, מה פירוש המעשה הזה. והיאך תתחזק ידי עוברי עברה לעשות מעשים הללו שדומים לרואיהם כמעשה נביאות, ומה הפרש המוכיח בין מעשה נביאות למעשה כשפנות, ומה הוא אחיזת עינים, יבאר לנו אדונינו כל זה.",
+    "loi_id": "loi_passage__444",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 564,
+        "value": "bSanhedrin 65b",
+        "order": "347.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 445,
+        "value": "Question to Hai Gaon on the divine Names, qefiẓat ha-derekh, dream questions and sorcery",
+        "order": "156.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und betreffs der Zauberei, von der unser Herr sagte, sie geschehe nur durch Räucherungen und dergleichen, durch Dämonen: jenes, was unsere Lehrer seligen Andenkens gesagt haben [bSanhedrin 65b] in der Frage, die Turnus Rufus der Frevler an R. ʿAqiva richtete, und am Ende sagen sie: Das Grab seines Vaters möge es beweisen, dass es am Schabbat keinen Rauch aufsteigen lässt. Wir aber sehen, dass sie mancherlei Handlungen ohne Räucherung vollziehen. Was ist die Erklärung dieser Stelle?\n\nUnd wie wird die Hand der Übertreter gestärkt, diese Handlungen zu vollziehen, die denen, die sie sehen, wie eine Prophetentat erscheinen? Und was ist der beweisende Unterschied zwischen einer Prophetentat und einer Zaubertat? Und was ist Aḥizat ʿEnayim? Unser Herr möge uns all dies erklären.",
+    "page": "no. 115",
+    "keywords": [
+      {
+        "id": 722,
+        "value": "Turnus Rufus",
+        "order": "475.00000000000000000000"
+      }
+    ],
     "spatial_coding": [],
     "diaspora_type_cohen": [],
     "designations": []
   },
-  "282": {
-    "id": 282,
-    "order": "253.00000000000000000000",
-    "title": "Eggs two days",
-    "text": "ועוד שאל מר ניסים לרבינו האיי ז\"ל. הא דאיתמר +ביצה ד, ב+ שני ימים טובים של גלויות נולדה בזה מותרת בזה ורב אסי אמ' נולדה בזה וכו', ואמרי בסופא רב אסי ספוקי מספקא ליה ועביד הכא לחומרא והכא לחומרא אמ' ר' זירא כותיה דרב אסי מסתברא דהאידנא דידעי' בקיבעא דירחא וכו' אמ' אביי כותיה דרב מסתברא דתנן בראשונה היו משיאין משואות וכו' ואילו בטלו כותיים עבדינן חד יומא והיכא דמטו שלוחים עבדינן חד יומא, והשתא מאי טעמ' עבדינן תרי יומי משום דשלחו מיתם וכו'. יפרש לנו אדונינו מה זה הספק שנסתפק לרב אסי וא\"ר זירא כותיה דרב אסי מסתברא, כי מאחר שסוד העיבור בידיהם אי זה ספק נשאר, כי כל אילו הספיקות שיאמר בכל מקום בשני ימים טובים הרבה מחזקין בהם עלינו המינין +הקראים+ דבריהם ונרצו מאדונינו שיסיר כל תואנה שתעמוד בהם כמו שהחריב בחכמתו (בשתובת) \\[בתשובת\\] התקיעות והוסרו התואנות בדבריו. כי רבינו סעדיה אמ' בפירושיו אין ספק מעיקרא אלא הקב\"ה צוה את משה עבדו והוא אמר לישראל כי כש\\[י\\]היו בארץ יהיה להם יום אחד ובחוצה לארץ שני ימים, וכן (י)היה מעולם כל ישראל עושין בלא ספק על העיבור ועל החשבון עד שיצאו המינין ובקשו החכמים להראות כי ראית הירח והחשבון אחד הוא והיו עושין כל אותן הדברים שעשה רבן גמליאל בט\\[ב\\]לה +ראש השנה כד, א+ ועשו השלוחים וכו' ולאחר כן עשו חזרו לעמוד על עיקרם כשאמר הקב\"ה למשה שיהיו בארץ יום ובחוצה לארץ שני ימים. ואמ' אדונינו בתשובותיו המפוארות לאנשי קאבס כי גזרה מימות הנביאים הראשונים וכן הנהיגו \\[הנביאים\\] הראשונים את ישראל מתחלת הגליות שעושין (שני) ימים טובים בחוצה לארץ שני ימים ויום הכיפורים יום אחד וסמך אותן על המנהג ואמר גזרה +עד כאן הציטוט מתשובת רב האי לאנשי קאבס+ והיאך יבא מנהג בתוספת על מה שכת' בתורה כדכתוב שבעת ימים תאכל מצות +שמות יג, ו+ בסוכות תשבו שבעת ימים +ויקרא כג, מב+ ויבא המנהג שמנה. ואנו מוצאין כי לא יהיה מנהג התוספת על כת' +כתוב+ אלא שיאמרו חכמים אותו על דרך חזוק ויאמרו גזרה מדרבנן, אבל במועדים שיבואו בכל שנה יאמר הכת' שבעה ויאמרו כי בא במנהג שמנה. וע\\[ו\\]ד יום אחד ראש השנה למה יעשה שנים והתורה אמרה אחד, וכשאתה מונה לכפור לא תמנה אלא מן הראשון, ועוד עשו לה רבותי' מעלה ואמרו שני(ם) ימים טובים של ראש השנה קדושה אחת. ואמ' אדונינו כי בני ארץ ישראל תופסין ראש השנה שני ימים, ואנו רואין עד עתה אין תופסין אלא אחד. יפרש לנו אדונינו ברוב חכמתו כל אילו הספיקות ואיך יהיה תוספת על הכתוב ויבאר היטב כל אילו הספיקות.\\\n \\\n \\\nכך ראינו כי זה שאמרתם שכתב רבינו סעדיה גאון פיומי ז\"ל, קנה הוא שדחה בו את אפיקורוס, ואמיתת הדבר כך הוא כי עיבור שנה ועיבור חדש החזירו הקב\"ה אל בית דין שאם עיברו את השנה מעוברת ואם עזבוה היא פשוטה ואם עיברו את החדש הרי הוא מעובר ואם חסרוה הרי הוא מחוסר, לפי מה שקובעין את השנה ואת החדש הוא רצונו של הקב\"ה והמועדים הנעשים בקביעותם הם מועדי יי', ולכך אמ' בתורה +ויקרא כג, ב+ אשר תקראו, לומ' כי אשר תקראו אתם אותם הם מועדי. וצום עיבור השנה לצורך, כי הכת' תלה את החגים בזמני השנה כדי שלא יקיפו המועדים מזמן לזמן כדרך שמקיפין (לשאר) \\[לאשר\\] +כוונתו ללוח המוסלמי+ חדשיהם חדשי הלבנה ואין להם עיבור, וכן שמור את חדש האביב +דברים טז, א+ וחג האסיף בצאת השנה +שמות כג, טז+ וחג האסיף תקופת השנה +שם לד, כב+ ושנו חכמים +סנהדרין יא, ב+ על שלש סימנין מעברין את השנה על האביב ועל התקופה ועל פירות האילן. \\[ואף על פי\\] כי מצוה לעבר שנה צריכה, אם עיברוה שלא לצורך מעוברת שכן שנו חכמים +ספרא, אמור, פרשה ט (דף צט, ד) ופ\"י (דף ק, א)+ אשר תקראו אותם מועדי אם קריאתם א\\[ת\\]ם מועדי ואם לאו אינן מועדי, ואם לא(ו) הייתה השנה צריכה לעבר ועיברוה אונסין או שוגגין או (מועטין) \\[מוטעין\\] מנין שהיא מעוברת ת\"ל אשר תקראו אותם, אם קראתם אותם מועדי ואם לאו אינן מועדי. אבל החדש אין בו צורך כדרך שיש צורך בשנים מפני אביב ומפני תקופת, אלא כמה שרואין עושין. וכן שנו חכמים +ספרא שם פ\"י (והשווה ראש השנה כ, א)+ יכול כשם שמעברין את השנה לצורך כך יקדשו את החדש לצורך ת\"ל החדש, אחר החדש הן הולכין. ואין להם להוסיף על החדש החסר אלא יום אחד ולא לפחות מן השלם אלא יום אחד, שנמצא אם כ\"ט יום ואם ל' לא חסר ולא יתר. ואחר שאמרו אחר החדש הן הולכין כך שנו +ספרא שם+ יכול אם היה צריך שני ימים נותנין לו שני ימים ת\"ל אותו, יום אחד בלבד.\\\n \\\n \\\nוהחשבון הזה שבידינו שהוא סוד העיבור היה בידיהם של ישראל מימות משה רבינו ומוזהרין לעשות לפיהו כשיראו בית דין והוא מדוקדק בכל מחזור י\"ט שנה ושבעה חדשים יתירים כדי שיצא המחזור ותעמוד שנת הלבנה נכח שנת החמה ואין ביניהם אלא שעה ותפ\"ה חלקים בלבד. (ואין) \\[ואם\\] רואין ב\"ד לעבר שלא כסדר הזה להקדים או לאחר מה שעשה עשוי ובלבד שיעשו כהלכות שהיו עמהן בקבלה שאמרו חכמים +סנהדרין יב, א+ אין מעברין את השנה לא בשביעית ולא במוצאי שביעית אימתי רגילין לעבר בערב שביעית ושאמרו +שם יא, ב - יב, א+ אין מעברין את השנה בשני רעבון, וזה אשר אמרו +שם יא, א+ כי משנים מדת סוד העיבור ומקדימין ומאחרין את העיבור בעבור מדות שמנו אותם חכמים כגון גליות ישראל שנעקרו ממקומן לחוג ועדיין לא הגיעו כדי כולן מועד אחד ומפני הדרכים ומפני הגשרים שיבואו עולי רגלים ומפני תנורי פסחים כגון שרבו גשמים באותה שנה ונימוקו כמה שאמ' חוני המעגל לעם צאו והכניסו תנורי פסחים בשביל שלא ימוקו +תענית יט, א+ כי צורך גדול הוא שצריכין אותן האלפים לצלותו ולאכול בלילה ההוא. ודברים שהן סעד לעיבור כמה שצוה רבן גמליאל לכתוב +סנהדרין יא, ב+ גוזליא רכיכין ואמריא דעדקין וזמן אביבא לא מטא. וכשנצרכין ומעברין שנים שלא כסדר סוד העיבור אשר בידינו יושבין אחרי כן כשיסור הצורך ופורעין מה שלוו מן השנים עד שמעמידין שנת הלבנה כנגד שנת החמה בסוף אותו המחזור או של אחריו שלא יהו ביניהם אלא שעה ותפ\"ה חלקים כמה שאמרו חכמים +שם יב, א+ א\"ר שמעון מעשה בר' עקיבא (שהיא) \\[שהיה\\] חבוש בבית האיסורין ועיבר שלש שנים זו אחר זו אמרו לו משם ראיה ב\"ד ישבו וקבעו כל אחת ואחת בזמנה.\\\n \\\n \\\nוגם כן בחדשים היה להם שלשה פנים. אחד, חשבון עיבור זה שהוא עמנו כי הפשוטה לעולם אין בה פחות מחמשה מעוברין ידועין ואין בה פחות מחמשה חסרין ידועין ומרחשון וכסליו כמשפטם ואדר ראשון מלא במעוברת כשרואין לקבוע כדת זאת היו קובעים והיא התפיסה לעולם. והשני, ראיית הירח כשרואין לקדש על ראייה מקדשין. והשלישי, לפי מה שרואין (לה) \\[לא\\] מזה ולא מזה מה שעשה עשוי, אלא כשחוזרין לדת מבלי צורך מצוה לקדש על הראייה. ואין להם מעיקרא לרחוק מזה הראיה יותר משנים ימים ולפי ההלכות המועתקות עמם עושין ששנינו +ערכין ח, ב+ אין פוחתין מארבעה חדשים המעוברין בשנה ולא נראה יותר על שמנה, וכל זאת שלא ירחקו מן הראייה. וכן אמרו +שם ט, ב - י, א+ מעשה ועשה ר' תשעה חסרין ונראה חדש בזמנו והיה ר' תמה אמ' עשינו תשעה חסרין ונראה חדש בזמנו אמ' לפניו ר' שמעון ברבי שמא שנה מעוברת היתה ועיבור שלה שלשים יום ואשתקד עשינו שניהם מלאים דל תלתה לבהדי תלתה והוה ליה בדוכתיה א\"ל נר ישראל כך היה. ובזמן שהחדש היוצא (חצר) \\[חסר\\] צריכין ב\"ד לקדש את החדש הבא, אבל בזמן שהוא מלא אין צריכין לקדש את החדש הבא שאי אפשר להיות יותר משלשים יום +ע' סנהדרין י, ב+.\\\n \\\n \\\nובמקום הועד אין עושין ראש השנה אלא יום אחד, אבל חוץ לתחום אותו מקום נוהגים שני ימים (קודם) \\[קודש\\] ושולחין שלוחים לכל מקום באיזה יום קדשו ב\"ד את החדש. וכל מקום ששלוחי תשרי מגיעין אין נוהגין את (אשר) \\[שאר\\] המועדות אלא יום אחד וזו היא ששנינו +ראש השנה יח, א+ על ששה חדשים שלוחין יוצאין. ואין השלוחין יוצאין להגיד אלא מה שעשו ב\"ד כי כיון ששנינו ועל אלול מפני ראש השנה ועל תשרי מפני תקנת המועדות אמרי' עלה +שם יט, ב+ כיון דנפקו להו על אלול למה לן על תשרי וכי תימ' דילמ' עברוה לאלול והאמ' רב חנא בר כהנא אמ' רב מימות עזרא ואילך לא מצינו אלול מעובר לא מצינו דלא אצטריך הא אצטריך מעברינן והא מיקלקלא ראש השנה מוטב תיקלקל ראש השנה ולא ניקלקלו כולהו מועדות דיקא \\[נמי\\] דקתני ועל תשרי מפני תקנת \\[המועדות\\] ש\"מ.\\\n \\\n \\\nל. וכל מקום שאין שלוחי תשרי מגיעים עושין שני ימים טובים של גליות ואעפ\"י שיודעין איך נקבעה שנה ויודעין ראש ניסן דאמרי' +שם כא, א+ מכריז ר' יוחנן כל היכא דמטו (שולחי) \\[שלוחי\\] ניסן ולא מטו שלוחי תשרי ליעבדו תרי יומי גזירה ניסן אטו תשרי, להודיע כי אעפ\"י שבאו להן שלוחין מתי ראש ניסן עושים פסח שני ימים ועצרת שני ימים. ושני הימים הללו ספיקא דהדדי הוו מעיקרה כי הדבר כמה שפירשנו לכם כי מימות נביאים הראשונים כך היו ישראל נוהגין כל מי שהוא בארץ ישראל בבית הועד עושין ראש השנה יום אחת ובכל העולם כולו אפי' מקום שאינו רחוק מבית הועד אלא תחום שבת עושין ראש השנה שני ימים. ואלתר שיוצא יום טוב של ראש השנה ב\"ד שולחין שלוחין בכל ארץ ישראל ומודיעין מה קבעו ב\"ד ראש חדש תשרי ולפיכך עושין את שאר המועדות, אבל מי שבחוצה לארץ מצוה עליהן לעשותן (שנו) שני ימים כי חזקתן חזקת מי שאינו יודע באי זו יום קבעו ב\"ד את החדש, וכיון שהוא אצלם ספק נגזר עליהם לעשות שני ימים, שאם זה הוא שעשאהו ב\"ד הרי עמהן היו ואם זה הוא שעשוהו ב\"ד הרי עמהן היו. ולפנים מטילין את הספק ולא לאחור כאשר אנו אומרין +שם כ, ב+ א\"ר זירא אמ' רב נחמן כל ספיקא (לי) לקמיה שדינן ליה למימ' דחמיסר ושיתסר עבדינן ארבסר לא עבדינן, ואעפ\"י שיש לחוש דילמ' חסרוהו ב\"ד לאב.",
-    "loi_id": "loi_passage__282",
+  "445": {
+    "id": 445,
+    "order": "252.75000000000000000000",
+    "title": "At Whom Were You Astonished, at Us or at Them? Hai Dismisses the Testimony of the Sages of Edom and Ereẓ Israel",
+    "text": "כך ראינו כי יש בשאלה זו כמה ענינים, מהם ראוין לתשובה ומהם תואנות ותסקופין \\[ועלילות\\] ודברים שאינן כדי, כגון מה שכתבנו אליכם בעבור דברי הבאי שכתבתם אלינו כבר, כי יש כמה שמות שיעשה בהם מעשים גדולים שלא יתכן לאדם לעשותן אלא בדרך אות ומופת. והשבנו כי אלו וכיוצא בהם \\[דברים\\] בטלים, ותמהתם עכשיו בשאלה זו כי כמה מחכמי ארץ אדום וארץ ישראל אנשים חכמים חבירים ונאמנים מגידים כי ראו זאת בפרהסיא. ולא ידענו ממי תמהתם, ממנו או מהם, אי מהם תמהתם, כך ראוי. ואם לאו, כי מאחר שעמד בלבכם כי נעשה \\[בשם\\] מעשים שלא יעשו אלא אות ומופת, במה תכירו אותות של נביאים ממה שהדיוטות עושין בשם ומה יהיה הפרש בין נביא ובין זולתו.",
+    "loi_id": "loi_passage__445",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 445,
+        "value": "Question to Hai Gaon on the divine Names, qefiẓat ha-derekh, dream questions and sorcery",
+        "order": "156.00000000000000000000"
+      }
+    ],
+    "german_translation": "So sehen wir es: In dieser Anfrage sind mancherlei Dinge, einige davon einer Antwort würdig, andere aber Vorwände und Spitzfindigkeiten (tesqufin) [und Rankünen] und Dinge, die sich nicht gehören — wie etwa das, was wir euch geschrieben haben wegen der nichtigen Worte (divrei havai), die ihr uns bereits geschrieben habt: dass es mehrere Namen gebe, mit denen man große Taten vollbringt, die ein Mensch nur auf dem Wege von Zeichen und Wunder vollbringen kann. Und wir haben geantwortet, dass diese und dergleichen nichtig (beṭelim) seien.\n\nUnd nun wundert ihr euch in dieser Anfrage, weil viele von den Gelehrten des Landes Edom und des Landes Israel, Männer, die weise sind, Ḥaverim und vertrauenswürdig, berichten, dass sie dies öffentlich gesehen haben. Und wir wissen nicht, worüber ihr euch gewundert habt — über uns oder über sie. Wenn ihr euch über sie gewundert habt, so ist das recht. Und wenn nicht: Da sich nun einmal in eurem Herzen festgesetzt hat, dass [mit dem Namen] Taten vollbracht werden, die nur als Zeichen und Wunder vollbracht werden können — woran wollt ihr dann die Zeichen der Propheten von dem unterscheiden, was Hedjoten mit dem Namen tun? Und worin wird der Unterschied bestehen zwischen einem Propheten und irgendwem sonst?",
+    "page": "no. 115",
+    "keywords": [
+      {
+        "id": 723,
+        "value": "refusal of Palestinian testimony",
+        "order": "476.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 157,
+        "value": "Edom",
+        "order": "30.00000000000000000000"
+      }
+    ]
+  },
+  "282": {
+    "id": 282,
+    "order": "253.00000000000000000000",
+    "title": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+    "text": "ועוד שאל מר ניסים לרבינו האיי ז\"ל. הא דאיתמר \\[ביצה ד, ב\\] שני ימים טובים של גלויות נולדה בזה מותרת בזה ורב אסי אמ' נולדה בזה וכו', ואמרי בסופא רב אסי ספוקי מספקא ליה ועביד הכא לחומרא והכא לחומרא, אמ' ר' זירא כותיה דרב אסי מסתברא דהאידנא דידעינן בקיבעא דירחא וכו', אמ' אביי כותיה דרב מסתברא דתנן בראשונה היו משיאין משואות וכו' ואילו בטלו כותיים עבדינן חד יומא והיכא דמטו שלוחים עבדינן חד יומא, והשתא מאי טעמא עבדינן תרי יומי משום דשלחו מיתם וכו'. יפרש לנו אדונינו מה זה הספק שנסתפק לרב אסי וא\"ר זירא כותיה דרב אסי מסתברא, כי מאחר שסוד העיבור בידיהם אי זה ספק נשאר, כי כל אילו הספיקות שיאמר בכל מקום בשני ימים טובים הרבה מחזקין בהם עלינו המינין \\[הקראים\\] דבריהם ונרצו מאדונינו שיסיר כל תואנה שתעמוד בהם כמו שהחריב בחכמתו בתשובת התקיעות והוסרו התואנות בדבריו. כי רבינו סעדיה אמ' בפירושיו אין ספק מעיקרא אלא הקב\"ה צוה את משה עבדו והוא אמר לישראל כי כשיהיו בארץ יהיה להם יום אחד ובחוצה לארץ שני ימים, וכן היה מעולם כל ישראל עושין בלא ספק על העיבור ועל החשבון עד שיצאו המינין ובקשו החכמים להראות כי ראית הירח והחשבון אחד הוא והיו עושין כל אותן הדברים שעשה רבן גמליאל בטבלה \\[ראש השנה כד, א\\] ועשו השלוחים וכו' ולאחר כן חזרו לעמוד על עיקרם כשאמר הקב\"ה למשה שיהיו בארץ יום ובחוצה לארץ שני ימים. ואמ' אדונינו בתשובותיו המפוארות לאנשי קאבס כי גזרה מימות הנביאים הראשונים וכן הנהיגו \\[הנביאים\\] הראשונים את ישראל מתחלת הגליות שעושין ימים טובים בחוצה לארץ שני ימים ויום הכיפורים יום אחד וסמך אותן על המנהג ואמר גזרה. והיאך יבא מנהג בתוספת על מה שכתוב בתורה כדכתוב שבעת ימים תאכל מצות \\[שמות יג, ו\\] בסוכות תשבו שבעת ימים \\[ויקרא כג, מב\\] ויבא המנהג שמנה. ואנו מוצאין כי לא יהיה מנהג התוספת על כתוב אלא שיאמרו חכמים אותו על דרך חזוק ויאמרו גזרה מדרבנן, אבל במועדים שיבואו בכל שנה יאמר הכתוב שבעה ויאמרו כי בא במנהג שמנה. ועוד יום אחד ראש השנה למה יעשה שנים והתורה אמרה אחד, וכשאתה מונה לכפור לא תמנה אלא מן הראשון, ועוד עשו לה רבותינו מעלה ואמרו שני ימים טובים של ראש השנה קדושה אחת. ואמ' אדונינו כי בני ארץ ישראל תופסין ראש השנה שני ימים, ואנו רואין עד עתה אין תופסין אלא אחד. יפרש לנו אדונינו ברוב חכמתו כל אילו הספיקות ואיך יהיה תוספת על הכתוב ויבאר היטב כל אילו הספיקות.",
+    "loi_id": "loi_passage__282",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 115,
+        "value": "Leviticus 23:42",
+        "order": "53.00000000000000000000"
+      },
+      {
+        "id": 565,
+        "value": "bBeẓa 4b",
+        "order": "348.00000000000000000000"
+      },
+      {
+        "id": 566,
+        "value": "mRosh ha-Shanah 2:2",
+        "order": "349.00000000000000000000"
+      },
+      {
+        "id": 567,
+        "value": "bRosh ha-Shanah 24a",
+        "order": "350.00000000000000000000"
+      },
+      {
+        "id": 568,
+        "value": "Exodus 13:6",
+        "order": "351.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 446,
+        "value": "Question of Nissim b. Jacob to Hai Gaon on the two festival days of the diaspora",
+        "order": "157.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und ferner fragte Mar Nissim unseren Lehrer Hai seligen Andenkens:\n\nJenes, was gesagt wurde [bBeẓa 4b], dass bei den zwei Festtagen der Exilsgemeinden (galuyyot) ein an diesem Tag gelegtes Ei an jenem erlaubt sei; und Rav Assi sagte: ein an diesem gelegtes usw. Und am Ende sagen sie: Rav Assi war im Zweifel und verfuhr hier erschwerend und dort erschwerend. Es sagte R. Zeʾira: Nach Rav Assi ist es einleuchtend, denn heutzutage kennen wir die Festsetzung des Monats usw. Es sagte Abbaje: Nach Rav ist es einleuchtend, denn wir haben gelernt: Zuerst entzündete man Fackeln usw.; und als die Kutim dies vereitelten [und dort], wohin die Boten gelangen, halten wir einen Tag — weshalb also halten wir jetzt zwei Tage? Weil sie von dort gesandt haben usw.\n\nUnser Herr möge uns erklären, worin dieser Zweifel bestand, in dem Rav Assi war, und weshalb R. Zeʾira sagte, nach Rav Assi sei es einleuchtend. Denn nachdem das Geheimnis der Schaltung (sod ha-ʿibbur) in ihren Händen war — welcher Zweifel bleibt da? Denn alle diese Zweifel, die man allenthalben bezüglich der zwei Festtage äußert, nehmen die Minin [Hg.: die Karäer] vielfach zum Anlass, ihre Worte gegen uns zu bekräftigen. Und man wünscht von unserem Herrn, dass er jeden Vorwand (toʾanah) beseitige, der ihnen bleibt, so wie er in seiner Weisheit in der Antwort über die Teqiʿot [die Vorwände] zerstört hat und sie durch seine Worte beseitigt wurden.\n\nDenn unser Lehrer Saʿadja sagte in seinen Kommentaren: Es gab von Anfang an keinen Zweifel, sondern der Heilige, gepriesen sei Er, befahl Mose seinem Knecht, und er sagte es Israel: dass sie, wenn sie im Lande sind, einen Tag haben sollen, und außerhalb des Landes zwei Tage. Und so hielt es ganz Israel von jeher, ohne Zweifel über die Schaltung und über die Berechnung, bis die Minin auftraten; und die Weisen wollten zeigen, dass die Sichtung des Mondes und die Berechnung eines sind, und taten all jene Dinge, die Rabban Gamliel mit der Tafel tat [bRosch ha-Schana 24a], und setzten die Boten ein usw.; und danach kehrten sie zurück, auf ihrer Grundlage zu stehen, als der Heilige, gepriesen sei Er, zu Mose sagte, dass sie im Lande einen Tag und außerhalb des Landes zwei Tage haben sollen.\n\nUnd unser Herr sagte in seinen gepriesenen Antworten an die Leute von Qābis [Gabès], dass es eine Gezera sei aus den Tagen der frühen Propheten, und dass die frühen [Propheten] Israel von Beginn der Exilierungen an so angeleitet hätten, dass man die Festtage außerhalb des Landes zwei Tage halte und den Versöhnungstag einen Tag; und er stützte sie auf den Minhag und nannte es eine Gezera. [Hg.: bis hierher das Zitat aus Hais Antwort an die Leute von Gabès.]\n\nWie aber soll ein Minhag als Hinzufügung zu dem kommen, was in der Tora geschrieben steht, wie geschrieben ist „Sieben Tage sollst du Maẓẓot essen“ [Ex 13,6], „In Hütten sollt ihr sieben Tage wohnen“ [Lev 23,42] — und der Minhag bringt acht? Und wir finden, dass ein Minhag keine Hinzufügung zum Geschriebenen sein kann, sondern dass die Weisen es zur Bekräftigung sagen und es eine rabbinische Gezera nennen. Aber bei den Festzeiten, die in jedem Jahr wiederkehren, sagt die Schrift sieben, und sie sagen, durch Minhag seien es acht geworden?\n\nUnd ferner: Rosch ha-Schana ist ein Tag — weshalb macht man zwei, da die Tora einen sagt? Und wenn du zum Versöhnungstag zählst, zählst du nur vom ersten an. Und ferner haben unsere Lehrer ihm einen Vorrang gegeben und gesagt, die zwei Festtage von Rosch ha-Schana seien eine einzige Heiligkeit (qedushah aḥat).\n\nUnd unser Herr sagte, dass die Bene Ereẓ Yisra'el Rosch ha-Schana zwei Tage halten — wir aber sehen, dass sie bis jetzt nur einen halten.\n\nUnser Herr möge uns in der Fülle seiner Weisheit alle diese Zweifel erklären, und wie es eine Hinzufügung zum Geschriebenen geben kann, und möge alle diese Zweifel gut auslegen.",
+    "page": "no. 116",
+    "keywords": [
+      {
+        "id": 724,
+        "value": "two festival days of the diaspora",
+        "order": "477.00000000000000000000"
+      },
+      {
+        "id": 725,
+        "value": "minhag adding to Scripture",
+        "order": "478.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 42,
+        "value": "Ḥuẓ la-Areẓ",
+        "order": "10.00000000000000000000"
+      },
+      {
+        "id": 86,
+        "value": "Galuyot",
+        "order": "22.00000000000000000000"
+      },
+      {
+        "id": 399,
+        "value": "Kutim",
+        "order": "113.00000000000000000000"
+      },
+      {
+        "id": 400,
+        "value": "Qābis",
+        "order": "114.00000000000000000000"
+      }
+    ]
+  },
+  "446": {
+    "id": 446,
+    "order": "253.50000000000000000000",
+    "title": "Not Further from the House of Assembly than a Sabbath Limit: Where One Day Is Kept and Why the Diaspora Is Presumed Not to Know",
+    "text": "ובמקום הועד אין עושין ראש השנה אלא יום אחד, אבל חוץ לתחום אותו מקום נוהגים שני ימים \\[קודש\\] ושולחין שלוחים לכל מקום באיזה יום קדשו ב\"ד את החדש. וכל מקום ששלוחי תשרי מגיעין אין נוהגין את \\[שאר\\] המועדות אלא יום אחד וזו היא ששנינו \\[ראש השנה יח, א\\] על ששה חדשים שלוחין יוצאין. ואין השלוחין יוצאין להגיד אלא מה שעשו ב\"ד, כי כיון ששנינו ועל אלול מפני ראש השנה ועל תשרי מפני תקנת המועדות אמרינן עלה \\[שם יט, ב\\] כיון דנפקו להו על אלול למה לן על תשרי, וכי תימא דילמא עברוה לאלול והאמר רב חנא בר כהנא אמר רב מימות עזרא ואילך לא מצינו אלול מעובר, לא מצינו דלא אצטריך הא אצטריך מעברינן, והא מיקלקלא ראש השנה, מוטב תיקלקל ראש השנה ולא ניקלקלו כולהו מועדות, דיקא \\[נמי\\] דקתני ועל תשרי מפני תקנת \\[המועדות\\], ש\"מ.\n\nל. וכל מקום שאין שלוחי תשרי מגיעים עושין שני ימים טובים של גליות ואעפ\"י שיודעין איך נקבעה שנה ויודעין ראש ניסן, דאמרינן \\[שם כא, א\\] מכריז ר' יוחנן כל היכא דמטו \\[שלוחי\\] ניסן ולא מטו שלוחי תשרי ליעבדו תרי יומי גזירה ניסן אטו תשרי, להודיע כי אעפ\"י שבאו להן שלוחין מתי ראש ניסן עושים פסח שני ימים ועצרת שני ימים. ושני הימים הללו ספיקא דהדדי הוו מעיקרה, כי הדבר כמה שפירשנו לכם כי מימות נביאים הראשונים כך היו ישראל נוהגין: כל מי שהוא בארץ ישראל בבית הועד עושין ראש השנה יום אחת, ובכל העולם כולו אפי' מקום שאינו רחוק מבית הועד אלא תחום שבת עושין ראש השנה שני ימים. ואלתר שיוצא יום טוב של ראש השנה ב\"ד שולחין שלוחין בכל ארץ ישראל ומודיעין מה קבעו ב\"ד ראש חדש תשרי ולפיכך עושין את שאר המועדות, אבל מי שבחוצה לארץ מצוה עליהן לעשותן שני ימים כי חזקתן חזקת מי שאינו יודע באי זו יום קבעו ב\"ד את החדש, וכיון שהוא אצלם ספק נגזר עליהם לעשות שני ימים, שאם זה הוא שעשאהו ב\"ד הרי עמהן היו ואם זה הוא שעשוהו ב\"ד הרי עמהן היו. ולפנים מטילין את הספק ולא לאחור, כאשר אנו אומרין \\[שם כ, ב\\] א\"ר זירא אמר רב נחמן כל ספיקא לקמיה שדינן ליה, למימר דחמיסר ושיתסר עבדינן ארבסר לא עבדינן, ואעפ\"י שיש לחוש דילמא חסרוהו ב\"ד לאב.",
+    "loi_id": "loi_passage__446",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 569,
+        "value": "bRosh ha-Shanah 18a",
+        "order": "352.00000000000000000000"
+      },
+      {
+        "id": 570,
+        "value": "bRosh ha-Shanah 19b",
+        "order": "353.00000000000000000000"
+      },
+      {
+        "id": 571,
+        "value": "bRosh ha-Shanah 20b",
+        "order": "354.00000000000000000000"
+      },
+      {
+        "id": 572,
+        "value": "bRosh ha-Shanah 21a",
+        "order": "355.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 446,
+        "value": "Question of Nissim b. Jacob to Hai Gaon on the two festival days of the diaspora",
+        "order": "157.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und am Ort der Versammlung (bi-meqom ha-waʿad) hält man Rosch ha-Schana nur einen Tag; außerhalb des Teḥum jenes Ortes aber hält man zwei heilige Tage, und man sendet Boten an jeden Ort [mit der Nachricht], an welchem Tag das Gericht den Monat geheiligt hat. Und jeder Ort, den die Boten des Tischri erreichen, hält die übrigen Festzeiten nur einen Tag, und das ist es, was wir gelernt haben [bRosch ha-Schana 18a]: Wegen sechs Monaten ziehen Boten aus. Und die Boten ziehen nur aus, um mitzuteilen, was das Gericht getan hat; denn da wir gelernt haben „und wegen Elul um Rosch ha-Schana willen und wegen Tischri um der Ordnung der Festzeiten willen“, sagen wir dazu [ebd. 19b]: Da sie wegen Elul ausgezogen sind, wozu brauchen wir sie wegen Tischri? Und wolltest du sagen, vielleicht habe man den Elul geschaltet — hat nicht Rav Ḥana bar Kahana im Namen Ravs gesagt: Von den Tagen Esras an haben wir keinen geschalteten Elul gefunden? Wir haben keinen gefunden, weil es nicht nötig war; wäre es nötig, so schalteten wir. Aber dann wird doch Rosch ha-Schana gestört! Besser, Rosch ha-Schana werde gestört, als dass alle Festzeiten gestört würden. Genau so ist auch gelehrt: „und wegen Tischri um der Ordnung [der Festzeiten] willen“ — daraus ist es zu entnehmen.\n\n30. Und jeder Ort, den die Boten des Tischri nicht erreichen, hält zwei Festtage der Exilsgemeinden — und zwar obgleich sie wissen, wie das Jahr festgesetzt wurde, und den Beginn des Nisan kennen; denn wir sagen [ebd. 21a]: R. Joḥanan ließ ausrufen: Überall, wohin die Boten des Nisan gelangen, die Boten des Tischri aber nicht, sollen sie zwei Tage halten — eine Gezera für den Nisan um des Tischri willen. Das heißt kundzutun, dass sie, obgleich zu ihnen Boten kamen, wann Rosch Nisan ist, Pessaḥ zwei Tage halten und ʿAẓeret zwei Tage.\n\nUnd diese zwei Tage waren ursprünglich einer der Zweifel des anderen. Denn die Sache verhält sich so, wie wir euch erklärt haben: Seit den Tagen der frühen Propheten hielt es Israel so — wer in Ereẓ Yisra'el im Bet ha-Waʿad ist, hält Rosch ha-Schana einen Tag; und in der ganzen Welt, selbst an einem Ort, der vom Bet ha-Waʿad nicht weiter entfernt ist als ein Schabbatbezirk, hält man Rosch ha-Schana zwei Tage.\n\nUnd sobald der Festtag von Rosch ha-Schana ausgegangen ist, sendet das Gericht Boten in ganz Ereẓ Yisra'el und teilt mit, was das Gericht als Neumond des Tischri festgesetzt hat, und demgemäß hält man die übrigen Festzeiten. Wer aber außerhalb des Landes ist, dem ist es Gebot, sie zwei Tage zu halten, denn ihre Ḥazaqah ist die Ḥazaqah dessen, der nicht weiß, an welchem Tag das Gericht den Monat festgesetzt hat; und da bei ihnen Zweifel besteht, ist über sie verhängt, zwei Tage zu halten — denn ist es dieser, den das Gericht gemacht hat, so waren sie mit ihnen, und ist es jener, den das Gericht gemacht hat, so waren sie mit ihnen.\n\nUnd den Zweifel wirft man nach vorn und nicht nach hinten, wie wir sagen [ebd. 20b]: Es sagte R. Zeʾira im Namen Rav Naḥmans: Jeden Zweifel werfen wir nach vorn — das heißt, dass wir den fünfzehnten und sechzehnten halten, den vierzehnten aber nicht halten; und zwar obgleich zu befürchten wäre, das Gericht habe den Av verkürzt.",
+    "page": "no. 116",
+    "keywords": [],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 42,
+        "value": "Ḥuẓ la-Areẓ",
+        "order": "10.00000000000000000000"
+      },
+      {
+        "id": 86,
+        "value": "Galuyot",
+        "order": "22.00000000000000000000"
+      }
+    ]
   },
   "283": {
     "id": 283,

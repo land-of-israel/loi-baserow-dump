@@ -49,6 +49,11 @@
         "id": 231,
         "value": "David and Solomon on One Side, Jerusalem the Holy City on the Other",
         "order": "202.00000000000000000000"
+      },
+      {
+        "id": 441,
+        "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+        "order": "248.50000000000000000000"
       }
     ],
     "form_he": "עיר הקודש",
@@ -428,6 +433,21 @@
         "id": 253,
         "value": "The Ḥaverim of Jerusalem Ask about the Eleven Spices of the Incense",
         "order": "224.00000000000000000000"
+      },
+      {
+        "id": 277,
+        "value": "The Navel of the Earth: Jerusalem as the Datum of the Week",
+        "order": "248.00000000000000000000"
+      },
+      {
+        "id": 442,
+        "value": "Night and Day of the New Month: Somewhere in the Inhabited World",
+        "order": "248.66666666666665719276"
+      },
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
       }
     ],
     "form_he": "ירושלים",
@@ -1302,6 +1322,76 @@
         "id": 273,
         "value": "Rav Mattityahu Gaon on the Priestly Blessing in East and Land",
         "order": "244.00000000000000000000"
+      },
+      {
+        "id": 274,
+        "value": "The Land of Israel Is Held Possession: Morashah as Inheritance from the Fathers",
+        "order": "245.00000000000000000000"
+      },
+      {
+        "id": 275,
+        "value": "Facing the Synagogue and Facing the Land: Sherira on Praying Behind the Synagogue",
+        "order": "246.00000000000000000000"
+      },
+      {
+        "id": 276,
+        "value": "As They Said in the Talmud of the Land of Israel: Bowing in Public and in Private Prayer",
+        "order": "247.00000000000000000000"
+      },
+      {
+        "id": 277,
+        "value": "The Navel of the Earth: Jerusalem as the Datum of the Week",
+        "order": "248.00000000000000000000"
+      },
+      {
+        "id": 441,
+        "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+        "order": "248.50000000000000000000"
+      },
+      {
+        "id": 442,
+        "value": "Night and Day of the New Month: Somewhere in the Inhabited World",
+        "order": "248.66666666666665719276"
+      },
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
+      },
+      {
+        "id": 279,
+        "value": "On Which of Them Shall We Rely? A Qairawan Question to Hai on Bavli against Yerushalmi",
+        "order": "250.00000000000000000000"
+      },
+      {
+        "id": 280,
+        "value": "Which Verses Are Not Rendered: A Gaon Collates Saadia's Siddur with Bavli, Halakhot Gedolot and the Talmud of Ereẓ Israel",
+        "order": "251.00000000000000000000"
+      },
+      {
+        "id": 281,
+        "value": "They Saw It in Public: The Sages of Ereẓ Israel and Edom on the Names, and Natronai's Leap of the Road",
+        "order": "252.00000000000000000000"
+      },
+      {
+        "id": 443,
+        "value": "What Is This Knowing? The Name in Prayer and in the Dream Question, and Why We Dared Not Touch What the Bene Ereẓ Yisra'el Tell Us",
+        "order": "252.50000000000000000000"
+      },
+      {
+        "id": 445,
+        "value": "At Whom Were You Astonished, at Us or at Them? Hai Dismisses the Testimony of the Sages of Edom and Ereẓ Israel",
+        "order": "252.75000000000000000000"
+      },
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
+      },
+      {
+        "id": 446,
+        "value": "Not Further from the House of Assembly than a Sabbath Limit: Where One Day Is Kept and Why the Diaspora Is Presumed Not to Know",
+        "order": "253.50000000000000000000"
       }
     ],
     "form_he": "ארץ ישראל",
@@ -1502,6 +1592,16 @@
         "id": 271,
         "value": "Terumah of the Land, Terumah outside It: The Priest Who Assists at the Threshing Floor",
         "order": "242.00000000000000000000"
+      },
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
+      },
+      {
+        "id": 446,
+        "value": "Not Further from the House of Assembly than a Sabbath Limit: Where One Day Is Kept and Why the Diaspora Is Presumed Not to Know",
+        "order": "253.50000000000000000000"
       }
     ],
     "form_he": "חוצה לארץ",
@@ -2134,6 +2234,16 @@
         "id": 270,
         "value": "When the Court Below Cannot Reach Them: The Oath Lapsing to Heaven or Compelled by Ban",
         "order": "241.00000000000000000000"
+      },
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
+      },
+      {
+        "id": 281,
+        "value": "They Saw It in Public: The Sages of Ereẓ Israel and Edom on the Names, and Natronai's Leap of the Road",
+        "order": "252.00000000000000000000"
       }
     ],
     "form_he": "בבל",
@@ -2447,6 +2557,16 @@
         "id": 225,
         "value": "A Deceiver Who Said, I Am the Messiah: Receiving Back His Followers",
         "order": "196.00000000000000000000"
+      },
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
+      },
+      {
+        "id": 446,
+        "value": "Not Further from the House of Assembly than a Sabbath Limit: Where One Day Is Kept and Why the Diaspora Is Presumed Not to Know",
+        "order": "253.50000000000000000000"
       }
     ],
     "form_he": "גליות",
@@ -2730,6 +2850,16 @@
         "id": 220,
         "value": "Through Hard Decrees to Repentance: A Compressed Account of the Redemption",
         "order": "191.00000000000000000000"
+      },
+      {
+        "id": 281,
+        "value": "They Saw It in Public: The Sages of Ereẓ Israel and Edom on the Names, and Natronai's Leap of the Road",
+        "order": "252.00000000000000000000"
+      },
+      {
+        "id": 445,
+        "value": "At Whom Were You Astonished, at Us or at Them? Hai Dismisses the Testimony of the Sages of Edom and Ereẓ Israel",
+        "order": "252.75000000000000000000"
       }
     ],
     "form_he": "אדום",
@@ -3302,6 +3432,21 @@
         "id": 273,
         "value": "Rav Mattityahu Gaon on the Priestly Blessing in East and Land",
         "order": "244.00000000000000000000"
+      },
+      {
+        "id": 441,
+        "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+        "order": "248.50000000000000000000"
+      },
+      {
+        "id": 442,
+        "value": "Night and Day of the New Month: Somewhere in the Inhabited World",
+        "order": "248.66666666666665719276"
+      },
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
       }
     ],
     "form_he": "מזרח",
@@ -4861,6 +5006,125 @@
         "id": 266,
         "value": "Sinai",
         "order": "43.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "396": {
+    "id": 396,
+    "order": "110.00000000000000000000",
+    "label": "Ṭabbur ha-Areẓ",
+    "loi_id": "loi_parallel__396",
+    "passages": [
+      {
+        "id": 277,
+        "value": "The Navel of the Earth: Jerusalem as the Datum of the Week",
+        "order": "248.00000000000000000000"
+      }
+    ],
+    "form_he": "טבור הארץ",
+    "source": [
+      {
+        "id": 535,
+        "value": "Ezekiel 38:12",
+        "order": "318.00000000000000000000"
+      }
+    ],
+    "gloss_en": "",
+    "referent": [],
+    "commentary": ""
+  },
+  "397": {
+    "id": 397,
+    "order": "111.00000000000000000000",
+    "label": "Admat ha-Qodesh",
+    "loi_id": "loi_parallel__397",
+    "passages": [
+      {
+        "id": 441,
+        "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+        "order": "248.50000000000000000000"
+      }
+    ],
+    "form_he": "אדמת הקדש",
+    "source": [],
+    "gloss_en": "the holy ground",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "398": {
+    "id": 398,
+    "order": "112.00000000000000000000",
+    "label": "Sefarad",
+    "loi_id": "loi_parallel__398",
+    "passages": [
+      {
+        "id": 442,
+        "value": "Night and Day of the New Month: Somewhere in the Inhabited World",
+        "order": "248.66666666666665719276"
+      },
+      {
+        "id": 281,
+        "value": "They Saw It in Public: The Sages of Ereẓ Israel and Edom on the Names, and Natronai's Leap of the Road",
+        "order": "252.00000000000000000000"
+      }
+    ],
+    "form_he": "חכמי ספרד",
+    "source": [],
+    "gloss_en": "Spain",
+    "referent": [
+      {
+        "id": 263,
+        "value": "Spain",
+        "order": "40.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "399": {
+    "id": 399,
+    "order": "113.00000000000000000000",
+    "label": "Kutim",
+    "loi_id": "loi_parallel__399",
+    "passages": [
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
+      }
+    ],
+    "form_he": "כותיים",
+    "source": [],
+    "gloss_en": "the Samaritans",
+    "referent": [],
+    "commentary": ""
+  },
+  "400": {
+    "id": 400,
+    "order": "114.00000000000000000000",
+    "label": "Qābis",
+    "loi_id": "loi_parallel__400",
+    "passages": [
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
+      }
+    ],
+    "form_he": "קאבס",
+    "source": [],
+    "gloss_en": "Gabès",
+    "referent": [
+      {
+        "id": 267,
+        "value": "Tunisia",
+        "order": "44.00000000000000000000"
       }
     ],
     "commentary": ""

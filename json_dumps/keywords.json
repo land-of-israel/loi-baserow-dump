@@ -7828,5 +7828,570 @@
         "order": "243.00000000000000000000"
       }
     ]
+  },
+  "688": {
+    "id": 688,
+    "order": "441.00000000000000000000",
+    "label": "muḥzaq and raʾui",
+    "notes": "",
+    "loi_id": "loi_keyword__688",
+    "passages": [
+      {
+        "id": 274,
+        "value": "The Land of Israel Is Held Possession: Morashah as Inheritance from the Fathers",
+        "order": "245.00000000000000000000"
+      }
+    ]
+  },
+  "689": {
+    "id": 689,
+    "order": "442.00000000000000000000",
+    "label": "morashah",
+    "notes": "",
+    "loi_id": "loi_keyword__689",
+    "passages": [
+      {
+        "id": 274,
+        "value": "The Land of Israel Is Held Possession: Morashah as Inheritance from the Fathers",
+        "order": "245.00000000000000000000"
+      }
+    ]
+  },
+  "690": {
+    "id": 690,
+    "order": "443.00000000000000000000",
+    "label": "firstborn's double portion",
+    "notes": "",
+    "loi_id": "loi_keyword__690",
+    "passages": [
+      {
+        "id": 274,
+        "value": "The Land of Israel Is Held Possession: Morashah as Inheritance from the Fathers",
+        "order": "245.00000000000000000000"
+      }
+    ]
+  },
+  "691": {
+    "id": 691,
+    "order": "444.00000000000000000000",
+    "label": "title to the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__691",
+    "passages": [
+      {
+        "id": 274,
+        "value": "The Land of Israel Is Held Possession: Morashah as Inheritance from the Fathers",
+        "order": "245.00000000000000000000"
+      }
+    ]
+  },
+  "692": {
+    "id": 692,
+    "order": "445.00000000000000000000",
+    "label": "title to the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__692",
+    "passages": [
+      {
+        "id": 274,
+        "value": "The Land of Israel Is Held Possession: Morashah as Inheritance from the Fathers",
+        "order": "245.00000000000000000000"
+      }
+    ]
+  },
+  "693": {
+    "id": 693,
+    "order": "446.00000000000000000000",
+    "label": "orientation in prayer",
+    "notes": "",
+    "loi_id": "loi_keyword__693",
+    "passages": [
+      {
+        "id": 275,
+        "value": "Facing the Synagogue and Facing the Land: Sherira on Praying Behind the Synagogue",
+        "order": "246.00000000000000000000"
+      }
+    ]
+  },
+  "694": {
+    "id": 694,
+    "order": "447.00000000000000000000",
+    "label": "behind the synagogue",
+    "notes": "",
+    "loi_id": "loi_keyword__694",
+    "passages": [
+      {
+        "id": 275,
+        "value": "Facing the Synagogue and Facing the Land: Sherira on Praying Behind the Synagogue",
+        "order": "246.00000000000000000000"
+      }
+    ]
+  },
+  "695": {
+    "id": 695,
+    "order": "448.00000000000000000000",
+    "label": "Arabic etymology",
+    "notes": "",
+    "loi_id": "loi_keyword__695",
+    "passages": [
+      {
+        "id": 275,
+        "value": "Facing the Synagogue and Facing the Land: Sherira on Praying Behind the Synagogue",
+        "order": "246.00000000000000000000"
+      }
+    ]
+  },
+  "696": {
+    "id": 696,
+    "order": "449.00000000000000000000",
+    "label": "Talmud of the Land of Israel cited",
+    "notes": "",
+    "loi_id": "loi_keyword__696",
+    "passages": [
+      {
+        "id": 276,
+        "value": "As They Said in the Talmud of the Land of Israel: Bowing in Public and in Private Prayer",
+        "order": "247.00000000000000000000"
+      }
+    ]
+  },
+  "697": {
+    "id": 697,
+    "order": "450.00000000000000000000",
+    "label": "bowing",
+    "notes": "",
+    "loi_id": "loi_keyword__697",
+    "passages": [
+      {
+        "id": 276,
+        "value": "As They Said in the Talmud of the Land of Israel: Bowing in Public and in Private Prayer",
+        "order": "247.00000000000000000000"
+      }
+    ]
+  },
+  "698": {
+    "id": 698,
+    "order": "451.00000000000000000000",
+    "label": "public and private prayer",
+    "notes": "",
+    "loi_id": "loi_keyword__698",
+    "passages": [
+      {
+        "id": 276,
+        "value": "As They Said in the Talmud of the Land of Israel: Bowing in Public and in Private Prayer",
+        "order": "247.00000000000000000000"
+      }
+    ]
+  },
+  "699": {
+    "id": 699,
+    "order": "452.00000000000000000000",
+    "label": "navel of the earth",
+    "notes": "",
+    "loi_id": "loi_keyword__699",
+    "passages": [
+      {
+        "id": 277,
+        "value": "The Navel of the Earth: Jerusalem as the Datum of the Week",
+        "order": "248.00000000000000000000"
+      }
+    ]
+  },
+  "700": {
+    "id": 700,
+    "order": "453.00000000000000000000",
+    "label": "four cardinal points",
+    "notes": "",
+    "loi_id": "loi_keyword__700",
+    "passages": [
+      {
+        "id": 277,
+        "value": "The Navel of the Earth: Jerusalem as the Datum of the Week",
+        "order": "248.00000000000000000000"
+      }
+    ]
+  },
+  "701": {
+    "id": 701,
+    "order": "454.00000000000000000000",
+    "label": "climes",
+    "notes": "",
+    "loi_id": "loi_keyword__701",
+    "passages": [
+      {
+        "id": 277,
+        "value": "The Navel of the Earth: Jerusalem as the Datum of the Week",
+        "order": "248.00000000000000000000"
+      }
+    ]
+  },
+  "702": {
+    "id": 702,
+    "order": "455.00000000000000000000",
+    "label": "Jerusalem as datum",
+    "notes": "",
+    "loi_id": "loi_keyword__702",
+    "passages": [
+      {
+        "id": 277,
+        "value": "The Navel of the Earth: Jerusalem as the Datum of the Week",
+        "order": "248.00000000000000000000"
+      }
+    ]
+  },
+  "703": {
+    "id": 703,
+    "order": "456.00000000000000000000",
+    "label": "secret of intercalation",
+    "notes": "",
+    "loi_id": "loi_keyword__703",
+    "passages": [
+      {
+        "id": 441,
+        "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+        "order": "248.50000000000000000000"
+      }
+    ]
+  },
+  "704": {
+    "id": 704,
+    "order": "457.00000000000000000000",
+    "label": "molad relative to Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__704",
+    "passages": [
+      {
+        "id": 441,
+        "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+        "order": "248.50000000000000000000"
+      }
+    ]
+  },
+  "705": {
+    "id": 705,
+    "order": "458.00000000000000000000",
+    "label": "eastern extremity",
+    "notes": "",
+    "loi_id": "loi_keyword__705",
+    "passages": [
+      {
+        "id": 441,
+        "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+        "order": "248.50000000000000000000"
+      },
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
+      }
+    ]
+  },
+  "706": {
+    "id": 706,
+    "order": "459.00000000000000000000",
+    "label": "holy ground",
+    "notes": "",
+    "loi_id": "loi_keyword__706",
+    "passages": [
+      {
+        "id": 441,
+        "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
+        "order": "248.50000000000000000000"
+      }
+    ]
+  },
+  "707": {
+    "id": 707,
+    "order": "460.00000000000000000000",
+    "label": "night and day of the new month",
+    "notes": "",
+    "loi_id": "loi_keyword__707",
+    "passages": [
+      {
+        "id": 442,
+        "value": "Night and Day of the New Month: Somewhere in the Inhabited World",
+        "order": "248.66666666666665719276"
+      }
+    ]
+  },
+  "708": {
+    "id": 708,
+    "order": "461.00000000000000000000",
+    "label": "first visibility",
+    "notes": "",
+    "loi_id": "loi_keyword__708",
+    "passages": [
+      {
+        "id": 442,
+        "value": "Night and Day of the New Month: Somewhere in the Inhabited World",
+        "order": "248.66666666666665719276"
+      }
+    ]
+  },
+  "709": {
+    "id": 709,
+    "order": "462.00000000000000000000",
+    "label": "le-didan and le-didhu",
+    "notes": "",
+    "loi_id": "loi_keyword__709",
+    "passages": [
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
+      }
+    ]
+  },
+  "710": {
+    "id": 710,
+    "order": "463.00000000000000000000",
+    "label": "madinḥa'ei and maʿarava'ei",
+    "notes": "",
+    "loi_id": "loi_keyword__710",
+    "passages": [
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
+      }
+    ]
+  },
+  "711": {
+    "id": 711,
+    "order": "464.00000000000000000000",
+    "label": "longitude between Bavel and Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__711",
+    "passages": [
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
+      }
+    ]
+  },
+  "712": {
+    "id": 712,
+    "order": "465.00000000000000000000",
+    "label": "kingdom of Bavel",
+    "notes": "",
+    "loi_id": "loi_keyword__712",
+    "passages": [
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
+      }
+    ]
+  },
+  "713": {
+    "id": 713,
+    "order": "466.00000000000000000000",
+    "label": "Shapur",
+    "notes": "",
+    "loi_id": "loi_keyword__713",
+    "passages": [
+      {
+        "id": 278,
+        "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
+        "order": "249.00000000000000000000"
+      }
+    ]
+  },
+  "714": {
+    "id": 714,
+    "order": "467.00000000000000000000",
+    "label": "Bavli against Yerushalmi",
+    "notes": "",
+    "loi_id": "loi_keyword__714",
+    "passages": [
+      {
+        "id": 279,
+        "value": "On Which of Them Shall We Rely? A Qairawan Question to Hai on Bavli against Yerushalmi",
+        "order": "250.00000000000000000000"
+      }
+    ]
+  },
+  "715": {
+    "id": 715,
+    "order": "468.00000000000000000000",
+    "label": "on which shall we rely",
+    "notes": "",
+    "loi_id": "loi_keyword__715",
+    "passages": [
+      {
+        "id": 279,
+        "value": "On Which of Them Shall We Rely? A Qairawan Question to Hai on Bavli against Yerushalmi",
+        "order": "250.00000000000000000000"
+      }
+    ]
+  },
+  "716": {
+    "id": 716,
+    "order": "469.00000000000000000000",
+    "label": "vocalisation in geonic letters",
+    "notes": "",
+    "loi_id": "loi_keyword__716",
+    "passages": [
+      {
+        "id": 279,
+        "value": "On Which of Them Shall We Rely? A Qairawan Question to Hai on Bavli against Yerushalmi",
+        "order": "250.00000000000000000000"
+      }
+    ]
+  },
+  "717": {
+    "id": 717,
+    "order": "470.00000000000000000000",
+    "label": "quoting scripture in a letter",
+    "notes": "",
+    "loi_id": "loi_keyword__717",
+    "passages": [
+      {
+        "id": 279,
+        "value": "On Which of Them Shall We Rely? A Qairawan Question to Hai on Bavli against Yerushalmi",
+        "order": "250.00000000000000000000"
+      }
+    ]
+  },
+  "718": {
+    "id": 718,
+    "order": "471.00000000000000000000",
+    "label": "congregational verses",
+    "notes": "",
+    "loi_id": "loi_keyword__718",
+    "passages": [
+      {
+        "id": 280,
+        "value": "Which Verses Are Not Rendered: A Gaon Collates Saadia's Siddur with Bavli, Halakhot Gedolot and the Talmud of Ereẓ Israel",
+        "order": "251.00000000000000000000"
+      }
+    ]
+  },
+  "719": {
+    "id": 719,
+    "order": "472.00000000000000000000",
+    "label": "Natronai Gaon legend",
+    "notes": "",
+    "loi_id": "loi_keyword__719",
+    "passages": [
+      {
+        "id": 281,
+        "value": "They Saw It in Public: The Sages of Ereẓ Israel and Edom on the Names, and Natronai's Leap of the Road",
+        "order": "252.00000000000000000000"
+      }
+    ]
+  },
+  "720": {
+    "id": 720,
+    "order": "473.00000000000000000000",
+    "label": "books of Name",
+    "notes": "",
+    "loi_id": "loi_keyword__720",
+    "passages": [
+      {
+        "id": 281,
+        "value": "They Saw It in Public: The Sages of Ereẓ Israel and Edom on the Names, and Natronai's Leap of the Road",
+        "order": "252.00000000000000000000"
+      }
+    ]
+  },
+  "721": {
+    "id": 721,
+    "order": "474.00000000000000000000",
+    "label": "fasting and purity",
+    "notes": "",
+    "loi_id": "loi_keyword__721",
+    "passages": [
+      {
+        "id": 443,
+        "value": "What Is This Knowing? The Name in Prayer and in the Dream Question, and Why We Dared Not Touch What the Bene Ereẓ Yisra'el Tell Us",
+        "order": "252.50000000000000000000"
+      }
+    ]
+  },
+  "722": {
+    "id": 722,
+    "order": "475.00000000000000000000",
+    "label": "Turnus Rufus",
+    "notes": "",
+    "loi_id": "loi_keyword__722",
+    "passages": [
+      {
+        "id": 444,
+        "value": "Without Any Fumigation: Sorcery, Prophecy and the Deceiving of the Eyes",
+        "order": "252.66666666666665719276"
+      }
+    ]
+  },
+  "723": {
+    "id": 723,
+    "order": "476.00000000000000000000",
+    "label": "refusal of Palestinian testimony",
+    "notes": "",
+    "loi_id": "loi_keyword__723",
+    "passages": [
+      {
+        "id": 445,
+        "value": "At Whom Were You Astonished, at Us or at Them? Hai Dismisses the Testimony of the Sages of Edom and Ereẓ Israel",
+        "order": "252.75000000000000000000"
+      }
+    ]
+  },
+  "724": {
+    "id": 724,
+    "order": "477.00000000000000000000",
+    "label": "two festival days of the diaspora",
+    "notes": "",
+    "loi_id": "loi_keyword__724",
+    "passages": [
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
+      }
+    ]
+  },
+  "725": {
+    "id": 725,
+    "order": "478.00000000000000000000",
+    "label": "minhag adding to Scripture",
+    "notes": "",
+    "loi_id": "loi_keyword__725",
+    "passages": [
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
+      }
+    ]
+  },
+  "726": {
+    "id": 726,
+    "order": "479.00000000000000000000",
+    "label": "Rosh ha-Shanah in the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__726",
+    "passages": [
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
+      }
+    ]
+  },
+  "727": {
+    "id": 727,
+    "order": "480.00000000000000000000",
+    "label": "Gabès responsum",
+    "notes": "",
+    "loi_id": "loi_keyword__727",
+    "passages": [
+      {
+        "id": 282,
+        "value": "Which Doubt Remains? Nissim Confronts Hai with Saadia, the Gabès Responsum, and What the Bene Ereẓ Yisra'el Actually Do",
+        "order": "253.00000000000000000000"
+      }
+    ]
   }
 }

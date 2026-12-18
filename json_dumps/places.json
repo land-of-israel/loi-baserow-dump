@@ -169,6 +169,11 @@
         "id": 394,
         "value": "Ramah",
         "order": "108.00000000000000000000"
+      },
+      {
+        "id": 397,
+        "value": "Admat ha-Qodesh",
+        "order": "111.00000000000000000000"
       }
     ],
     "edition": []
@@ -1083,6 +1088,11 @@
         "id": 373,
         "value": "Andalus",
         "order": "87.00000000000000000000"
+      },
+      {
+        "id": 398,
+        "value": "Sefarad",
+        "order": "112.00000000000000000000"
       }
     ],
     "edition": []
@@ -1134,6 +1144,23 @@
         "id": 395,
         "value": "Sinai",
         "order": "109.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "267": {
+    "id": 267,
+    "order": "44.00000000000000000000",
+    "name": "Tunisia",
+    "geonames": "",
+    "loi_id": "loi_place__267",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 400,
+        "value": "Qābis",
+        "order": "114.00000000000000000000"
       }
     ],
     "edition": []
