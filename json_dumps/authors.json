@@ -1236,5 +1236,27 @@
     "birth_date": [],
     "death_date": [],
     "parallel_texts 2": []
+  },
+  "390": {
+    "id": 390,
+    "order": "81.00000000000000000000",
+    "name": "Mar Rav Neḥemyah b. Mar Rav ʿOvadyah",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__390",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "391": {
+    "id": 391,
+    "order": "82.00000000000000000000",
+    "name": "Mar Rav Mosheh b. Mar Rav Shemuel",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__391",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
   }
 }

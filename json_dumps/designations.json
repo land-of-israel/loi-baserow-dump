@@ -448,6 +448,16 @@
         "id": 278,
         "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
         "order": "249.00000000000000000000"
+      },
+      {
+        "id": 295,
+        "value": "Babylonia and the Whole World Are like Judaea? The Widow's Maintenance and the Case of the Exilarch's Widow",
+        "order": "266.00000000000000000000"
+      },
+      {
+        "id": 456,
+        "value": "Caesarea like Judaea, All Other Lands like Jerusalem: Custom Decides, and Jerusalem Is the Default",
+        "order": "266.50000000000000000000"
       }
     ],
     "form_he": "ירושלים",
@@ -1392,6 +1402,116 @@
         "id": 446,
         "value": "Not Further from the House of Assembly than a Sabbath Limit: Where One Day Is Kept and Why the Diaspora Is Presumed Not to Know",
         "order": "253.50000000000000000000"
+      },
+      {
+        "id": 447,
+        "value": "He Must Direct His Face Toward Ereẓ Israel: Orientation Takes Precedence over the Synagogue",
+        "order": "254.50000000000000000000"
+      },
+      {
+        "id": 448,
+        "value": "It Too Is Reckoned Like Our Targum: The Standing of the Targum of Ereẓ Israel",
+        "order": "255.50000000000000000000"
+      },
+      {
+        "id": 286,
+        "value": "A Seʾah in Judaea Worth Five in Galilee: The Division of Ereẓ Israel as the Rule for Dividing the Courtyards",
+        "order": "257.00000000000000000000"
+      },
+      {
+        "id": 449,
+        "value": "The Land of Israel Is Held, Not Prospective: Property Inherited from the Mother",
+        "order": "257.50000000000000000000"
+      },
+      {
+        "id": 450,
+        "value": "From the Year the Greeks Ruled over Ereẓ Israel: The Epoch of the Era of Documents",
+        "order": "258.50000000000000000000"
+      },
+      {
+        "id": 288,
+        "value": "The Men of the East Forbid, the Men of Ereẓ Israel Permit: A Ḥilluq on the Bride Brought Before the Gaon",
+        "order": "259.00000000000000000000"
+      },
+      {
+        "id": 289,
+        "value": "A Foundation in the Talmud of Ereẓ Israel: A Practice the Bavli Does Not Mention, and the Siddur That Displaced the Custom of the Provinces",
+        "order": "260.00000000000000000000"
+      },
+      {
+        "id": 291,
+        "value": "And We Investigated Further in the Talmud of Ereẓ Israel: One Tradition, and It Concerns the Teqiʿot",
+        "order": "262.00000000000000000000"
+      },
+      {
+        "id": 292,
+        "value": "For the Place Produced Them: Why There Is No Public Fast outside the Land",
+        "order": "263.00000000000000000000"
+      },
+      {
+        "id": 455,
+        "value": "There the Sceptre and Here the Lawgiver: Your Rival Is in Babylonia",
+        "order": "264.50000000000000000000"
+      },
+      {
+        "id": 294,
+        "value": "The Sound of a Mill in Burni: Secret Signs of the Persecution, and the Custom That Outlived It",
+        "order": "265.00000000000000000000"
+      },
+      {
+        "id": 456,
+        "value": "Caesarea like Judaea, All Other Lands like Jerusalem: Custom Decides, and Jerusalem Is the Default",
+        "order": "266.50000000000000000000"
+      },
+      {
+        "id": 296,
+        "value": "Written in Bavel, Collected in the Coin of Bavel: Ereẓ Israel, Cappadocia, and the Ketubbah",
+        "order": "267.00000000000000000000"
+      },
+      {
+        "id": 297,
+        "value": "Only Where No Coin Was Named: The Currency of Ereẓ Israel as the Default Rule",
+        "order": "268.00000000000000000000"
+      },
+      {
+        "id": 299,
+        "value": "Where Did Rav Say It? A Dictum without a Locus, and a Search in the Talmud of Ereẓ Israel",
+        "order": "270.00000000000000000000"
+      },
+      {
+        "id": 458,
+        "value": "We Do Not Know What It Is: The Doubt Fixes the Sabbath, and the Palestinian Passage Disclaimed",
+        "order": "270.50000000000000000000"
+      },
+      {
+        "id": 302,
+        "value": "A Responsum of Ereẓ Israel: Five Rulings under a Palestinian Rubric",
+        "order": "273.00000000000000000000"
+      },
+      {
+        "id": 303,
+        "value": "We Made Ourselves in Bavel like Ereẓ Israel: The Borders, the Bridge of Maḥoza, and Two Legal Zones",
+        "order": "274.00000000000000000000"
+      },
+      {
+        "id": 307,
+        "value": "Water in the East, Earth in the Land: What Is Applied after the Circumcision",
+        "order": "278.00000000000000000000"
+      },
+      {
+        "id": 308,
+        "value": "The Fines Have No Reason: Why Removing a Cloak Costs Four Hundred Zuz",
+        "order": "279.00000000000000000000"
+      },
+      {
+        "id": 311,
+        "value": "Forty Lashes and the First Testimony Stands: The Witness Who Changes His Evidence",
+        "order": "282.00000000000000000000"
+      },
+      {
+        "id": 313,
+        "value": "Our Rabbis in Bavel, Our Rabbis in Ereẓ Israel: A Key to the Collective Designations",
+        "order": "284.00000000000000000000"
       }
     ],
     "form_he": "ארץ ישראל",
@@ -1665,6 +1785,11 @@
         "id": 439,
         "value": "The Judges of the Golah against the Judges of the Land of Israel",
         "order": "234.50000000000000000000"
+      },
+      {
+        "id": 313,
+        "value": "Our Rabbis in Bavel, Our Rabbis in Ereẓ Israel: A Key to the Collective Designations",
+        "order": "284.00000000000000000000"
       }
     ],
     "form_he": "הגולה",
@@ -1785,6 +1910,11 @@
         "id": 272,
         "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
         "order": "243.00000000000000000000"
+      },
+      {
+        "id": 287,
+        "value": "Eight Hundred and Fifty Years They Kept upon the Land: Computing the Sabbatical Year from Seder Olam",
+        "order": "258.00000000000000000000"
       }
     ],
     "form_he": "הארץ",
@@ -2244,6 +2374,51 @@
         "id": 281,
         "value": "They Saw It in Public: The Sages of Ereẓ Israel and Edom on the Names, and Natronai's Leap of the Road",
         "order": "252.00000000000000000000"
+      },
+      {
+        "id": 288,
+        "value": "The Men of the East Forbid, the Men of Ereẓ Israel Permit: A Ḥilluq on the Bride Brought Before the Gaon",
+        "order": "259.00000000000000000000"
+      },
+      {
+        "id": 292,
+        "value": "For the Place Produced Them: Why There Is No Public Fast outside the Land",
+        "order": "263.00000000000000000000"
+      },
+      {
+        "id": 293,
+        "value": "Our Talmud, upon Which All Israel Rely, Decides: Rabbi's Davidic Descent",
+        "order": "264.00000000000000000000"
+      },
+      {
+        "id": 455,
+        "value": "There the Sceptre and Here the Lawgiver: Your Rival Is in Babylonia",
+        "order": "264.50000000000000000000"
+      },
+      {
+        "id": 296,
+        "value": "Written in Bavel, Collected in the Coin of Bavel: Ereẓ Israel, Cappadocia, and the Ketubbah",
+        "order": "267.00000000000000000000"
+      },
+      {
+        "id": 298,
+        "value": "The Whole Quarter Is Designated: The Temple's South Is the World's South",
+        "order": "269.00000000000000000000"
+      },
+      {
+        "id": 303,
+        "value": "We Made Ourselves in Bavel like Ereẓ Israel: The Borders, the Bridge of Maḥoza, and Two Legal Zones",
+        "order": "274.00000000000000000000"
+      },
+      {
+        "id": 307,
+        "value": "Water in the East, Earth in the Land: What Is Applied after the Circumcision",
+        "order": "278.00000000000000000000"
+      },
+      {
+        "id": 313,
+        "value": "Our Rabbis in Bavel, Our Rabbis in Ereẓ Israel: A Key to the Collective Designations",
+        "order": "284.00000000000000000000"
       }
     ],
     "form_he": "בבל",
@@ -2356,6 +2531,16 @@
         "id": 361,
         "value": "The Babylonian Reply on Intercalation in the Land",
         "order": "10.80000000000000071054"
+      },
+      {
+        "id": 456,
+        "value": "Caesarea like Judaea, All Other Lands like Jerusalem: Custom Decides, and Jerusalem Is the Default",
+        "order": "266.50000000000000000000"
+      },
+      {
+        "id": 298,
+        "value": "The Whole Quarter Is Designated: The Temple's South Is the World's South",
+        "order": "269.00000000000000000000"
       }
     ],
     "form_he": "שאר ארצות",
@@ -2429,6 +2614,26 @@
         "id": 440,
         "value": "Where Is Its Place? Locating the Temple from the Borders of Joshua",
         "order": "237.50000000000000000000"
+      },
+      {
+        "id": 286,
+        "value": "A Seʾah in Judaea Worth Five in Galilee: The Division of Ereẓ Israel as the Rule for Dividing the Courtyards",
+        "order": "257.00000000000000000000"
+      },
+      {
+        "id": 294,
+        "value": "The Sound of a Mill in Burni: Secret Signs of the Persecution, and the Custom That Outlived It",
+        "order": "265.00000000000000000000"
+      },
+      {
+        "id": 295,
+        "value": "Babylonia and the Whole World Are like Judaea? The Widow's Maintenance and the Case of the Exilarch's Widow",
+        "order": "266.00000000000000000000"
+      },
+      {
+        "id": 456,
+        "value": "Caesarea like Judaea, All Other Lands like Jerusalem: Custom Decides, and Jerusalem Is the Default",
+        "order": "266.50000000000000000000"
       }
     ],
     "form_he": "יהודה",
@@ -2473,6 +2678,16 @@
         "id": 235,
         "value": "The Judith Narrative in the She'ilta for Hanukkah",
         "order": "206.00000000000000000000"
+      },
+      {
+        "id": 286,
+        "value": "A Seʾah in Judaea Worth Five in Galilee: The Division of Ereẓ Israel as the Rule for Dividing the Courtyards",
+        "order": "257.00000000000000000000"
+      },
+      {
+        "id": 295,
+        "value": "Babylonia and the Whole World Are like Judaea? The Widow's Maintenance and the Case of the Exilarch's Widow",
+        "order": "266.00000000000000000000"
       }
     ],
     "form_he": "גליל",
@@ -2567,6 +2782,11 @@
         "id": 446,
         "value": "Not Further from the House of Assembly than a Sabbath Limit: Where One Day Is Kept and Why the Diaspora Is Presumed Not to Know",
         "order": "253.50000000000000000000"
+      },
+      {
+        "id": 293,
+        "value": "Our Talmud, upon Which All Israel Rely, Decides: Rabbi's Davidic Descent",
+        "order": "264.00000000000000000000"
       }
     ],
     "form_he": "גליות",
@@ -2742,6 +2962,11 @@
         "id": 220,
         "value": "Through Hard Decrees to Repentance: A Compressed Account of the Redemption",
         "order": "191.00000000000000000000"
+      },
+      {
+        "id": 298,
+        "value": "The Whole Quarter Is Designated: The Temple's South Is the World's South",
+        "order": "269.00000000000000000000"
       }
     ],
     "form_he": "מקדש / במקדש",
@@ -2860,6 +3085,11 @@
         "id": 445,
         "value": "At Whom Were You Astonished, at Us or at Them? Hai Dismisses the Testimony of the Sages of Edom and Ereẓ Israel",
         "order": "252.75000000000000000000"
+      },
+      {
+        "id": 294,
+        "value": "The Sound of a Mill in Burni: Secret Signs of the Persecution, and the Custom That Outlived It",
+        "order": "265.00000000000000000000"
       }
     ],
     "form_he": "אדום",
@@ -2953,6 +3183,16 @@
         "id": 60,
         "value": "Land Cannot Be Stolen: Possession under Muslim Rule",
         "order": "31.00000000000000000000"
+      },
+      {
+        "id": 455,
+        "value": "There the Sceptre and Here the Lawgiver: Your Rival Is in Babylonia",
+        "order": "264.50000000000000000000"
+      },
+      {
+        "id": 295,
+        "value": "Babylonia and the Whole World Are like Judaea? The Widow's Maintenance and the Case of the Exilarch's Widow",
+        "order": "266.00000000000000000000"
       }
     ],
     "form_he": "גלות",
@@ -3005,6 +3245,11 @@
         "id": 182,
         "value": "Taken from Both, or Kept with Her Husband",
         "order": "153.00000000000000000000"
+      },
+      {
+        "id": 303,
+        "value": "We Made Ourselves in Bavel like Ereẓ Israel: The Borders, the Bridge of Maḥoza, and Two Legal Zones",
+        "order": "274.00000000000000000000"
       }
     ],
     "form_he": "מדינת הים",
@@ -3057,6 +3302,11 @@
         "id": 74,
         "value": "Everything That Is Not the Land Is Called Medinat ha-Yam",
         "order": "45.00000000000000000000"
+      },
+      {
+        "id": 303,
+        "value": "We Made Ourselves in Bavel like Ereẓ Israel: The Borders, the Bridge of Maḥoza, and Two Legal Zones",
+        "order": "274.00000000000000000000"
       }
     ],
     "form_he": "עכו",
@@ -3081,6 +3331,11 @@
         "id": 74,
         "value": "Everything That Is Not the Land Is Called Medinat ha-Yam",
         "order": "45.00000000000000000000"
+      },
+      {
+        "id": 303,
+        "value": "We Made Ourselves in Bavel like Ereẓ Israel: The Borders, the Bridge of Maḥoza, and Two Legal Zones",
+        "order": "274.00000000000000000000"
       }
     ],
     "form_he": "אשקלון",
@@ -3447,6 +3702,16 @@
         "id": 278,
         "value": "Le-Didan Is Bavel, Le-Didhu Is the Land: The Talmud's Deixis and the Eastern Frontier",
         "order": "249.00000000000000000000"
+      },
+      {
+        "id": 288,
+        "value": "The Men of the East Forbid, the Men of Ereẓ Israel Permit: A Ḥilluq on the Bride Brought Before the Gaon",
+        "order": "259.00000000000000000000"
+      },
+      {
+        "id": 298,
+        "value": "The Whole Quarter Is Designated: The Temple's South Is the World's South",
+        "order": "269.00000000000000000000"
       }
     ],
     "form_he": "מזרח",
@@ -3471,6 +3736,11 @@
         "id": 127,
         "value": "God Forbid There Should Be a Difference: The Palestinian Geonim to Mainz",
         "order": "98.00000000000000000000"
+      },
+      {
+        "id": 313,
+        "value": "Our Rabbis in Bavel, Our Rabbis in Ereẓ Israel: A Key to the Collective Designations",
+        "order": "284.00000000000000000000"
       }
     ],
     "form_he": "נהרדעא",
@@ -3697,6 +3967,11 @@
         "id": 192,
         "value": "Beans and Locusts Cooked by a Gentile",
         "order": "163.00000000000000000000"
+      },
+      {
+        "id": 298,
+        "value": "The Whole Quarter Is Designated: The Temple's South Is the World's South",
+        "order": "269.00000000000000000000"
       }
     ],
     "form_he": "מערב",
@@ -3749,6 +4024,11 @@
         "id": 213,
         "value": "From the Four Kingdoms to the Wilderness of the Peoples",
         "order": "184.00000000000000000000"
+      },
+      {
+        "id": 447,
+        "value": "He Must Direct His Face Toward Ereẓ Israel: Orientation Takes Precedence over the Synagogue",
+        "order": "254.50000000000000000000"
       }
     ],
     "form_he": "ארצנו",
@@ -4620,6 +4900,11 @@
         "id": 438,
         "value": "Artaban Inspecting Mezuzot in the Upper Market of Ṣippori",
         "order": "231.50000000000000000000"
+      },
+      {
+        "id": 291,
+        "value": "And We Investigated Further in the Talmud of Ereẓ Israel: One Tradition, and It Concerns the Teqiʿot",
+        "order": "262.00000000000000000000"
       }
     ],
     "form_he": "צפורי",
@@ -4692,6 +4977,16 @@
         "id": 244,
         "value": "From the Nesi'im of the Land to the Two Courts of Babylonia: The Chain of Generations",
         "order": "215.00000000000000000000"
+      },
+      {
+        "id": 454,
+        "value": "Metha Meḥasya Was Lenient, Our Yeshivah Was Stringent: The Outstanding Sage in Place of the Nasi",
+        "order": "263.50000000000000000000"
+      },
+      {
+        "id": 313,
+        "value": "Our Rabbis in Bavel, Our Rabbis in Ereẓ Israel: A Key to the Collective Designations",
+        "order": "284.00000000000000000000"
       }
     ],
     "form_he": "סורא",
@@ -5125,6 +5420,270 @@
         "id": 267,
         "value": "Tunisia",
         "order": "44.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "401": {
+    "id": 401,
+    "order": "115.00000000000000000000",
+    "label": "Burni",
+    "loi_id": "loi_parallel__401",
+    "passages": [
+      {
+        "id": 294,
+        "value": "The Sound of a Mill in Burni: Secret Signs of the Persecution, and the Custom That Outlived It",
+        "order": "265.00000000000000000000"
+      }
+    ],
+    "form_he": "בורני",
+    "source": [],
+    "gloss_en": "Burni",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "402": {
+    "id": 402,
+    "order": "116.00000000000000000000",
+    "label": "Beror Ḥayil",
+    "loi_id": "loi_parallel__402",
+    "passages": [
+      {
+        "id": 294,
+        "value": "The Sound of a Mill in Burni: Secret Signs of the Persecution, and the Custom That Outlived It",
+        "order": "265.00000000000000000000"
+      }
+    ],
+    "form_he": "ברור חיל",
+    "source": [],
+    "gloss_en": "Beror Ḥayil",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "403": {
+    "id": 403,
+    "order": "117.00000000000000000000",
+    "label": "Qisrin",
+    "loi_id": "loi_parallel__403",
+    "passages": [
+      {
+        "id": 456,
+        "value": "Caesarea like Judaea, All Other Lands like Jerusalem: Custom Decides, and Jerusalem Is the Default",
+        "order": "266.50000000000000000000"
+      }
+    ],
+    "form_he": "קיסרין",
+    "source": [],
+    "gloss_en": "Caesarea, the one city assigned to the Judaean practice while all other lands follow Jerusalem",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "404": {
+    "id": 404,
+    "order": "118.00000000000000000000",
+    "label": "Qapoṭqiya",
+    "loi_id": "loi_parallel__404",
+    "passages": [
+      {
+        "id": 296,
+        "value": "Written in Bavel, Collected in the Coin of Bavel: Ereẓ Israel, Cappadocia, and the Ketubbah",
+        "order": "267.00000000000000000000"
+      }
+    ],
+    "form_he": "קפוטקיא",
+    "source": [],
+    "gloss_en": "Cappadocia",
+    "referent": [
+      {
+        "id": 268,
+        "value": "Cappadocia",
+        "order": "45.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "405": {
+    "id": 405,
+    "order": "119.00000000000000000000",
+    "label": "ʿIrāq",
+    "loi_id": "loi_parallel__405",
+    "passages": [
+      {
+        "id": 457,
+        "value": "He Borrowed in Iraq and Was Sued in Oman: Named Dirhams and the Place of the Loan",
+        "order": "267.50000000000000000000"
+      }
+    ],
+    "form_he": "עראק",
+    "source": [],
+    "gloss_en": "Iraq, the contemporary Arabic name for the region the talmudic citations call Bavel",
+    "referent": [
+      {
+        "id": 37,
+        "value": "Babylonia",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "406": {
+    "id": 406,
+    "order": "120.00000000000000000000",
+    "label": "ʿUmān",
+    "loi_id": "loi_parallel__406",
+    "passages": [
+      {
+        "id": 457,
+        "value": "He Borrowed in Iraq and Was Sued in Oman: Named Dirhams and the Place of the Loan",
+        "order": "267.50000000000000000000"
+      }
+    ],
+    "form_he": "עמאן",
+    "source": [],
+    "gloss_en": "ʿUmān, place of a loan or of its repayment paired with ʿIrāq; identification as Oman probable, not certain",
+    "referent": [
+      {
+        "id": 269,
+        "value": "Oman",
+        "order": "46.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "407": {
+    "id": 407,
+    "order": "121.00000000000000000000",
+    "label": "Reqem",
+    "loi_id": "loi_parallel__407",
+    "passages": [
+      {
+        "id": 303,
+        "value": "We Made Ourselves in Bavel like Ereẓ Israel: The Borders, the Bridge of Maḥoza, and Two Legal Zones",
+        "order": "274.00000000000000000000"
+      }
+    ],
+    "form_he": "רקם",
+    "source": [],
+    "gloss_en": "Reqem, the eastern boundary marker of Ereẓ Israel in the get rule; the town itself counts as outside",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "408": {
+    "id": 408,
+    "order": "122.00000000000000000000",
+    "label": "Maḥoza",
+    "loi_id": "loi_parallel__408",
+    "passages": [
+      {
+        "id": 303,
+        "value": "We Made Ourselves in Bavel like Ereẓ Israel: The Borders, the Bridge of Maḥoza, and Two Legal Zones",
+        "order": "274.00000000000000000000"
+      }
+    ],
+    "form_he": "מחוזא",
+    "source": [],
+    "gloss_en": "Maḥoza, major Babylonian town on the Tigris; in 389 B the home region of a litigant, in SZ 30 the site of the bridge that fixes the limit of Bavel",
+    "referent": [
+      {
+        "id": 37,
+        "value": "Babylonia",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "409": {
+    "id": 409,
+    "order": "123.00000000000000000000",
+    "label": "Aspamya",
+    "loi_id": "loi_parallel__409",
+    "passages": [
+      {
+        "id": 306,
+        "value": "Aspamya and Franja Are Exempt: Where the Report Takes More than Twelve Months",
+        "order": "277.00000000000000000000"
+      }
+    ],
+    "form_he": "אספמיא",
+    "source": [],
+    "gloss_en": "Hispania",
+    "referent": [
+      {
+        "id": 263,
+        "value": "Spain",
+        "order": "40.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "410": {
+    "id": 410,
+    "order": "124.00000000000000000000",
+    "label": "Franja",
+    "loi_id": "loi_parallel__410",
+    "passages": [
+      {
+        "id": 306,
+        "value": "Aspamya and Franja Are Exempt: Where the Report Takes More than Twelve Months",
+        "order": "277.00000000000000000000"
+      }
+    ],
+    "form_he": "פרנג'ה",
+    "source": [],
+    "gloss_en": "the land of the Franks",
+    "referent": [
+      {
+        "id": 221,
+        "value": "France",
+        "order": "30.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "411": {
+    "id": 411,
+    "order": "125.00000000000000000000",
+    "label": "Pumbedita",
+    "loi_id": "loi_parallel__411",
+    "passages": [
+      {
+        "id": 313,
+        "value": "Our Rabbis in Bavel, Our Rabbis in Ereẓ Israel: A Key to the Collective Designations",
+        "order": "284.00000000000000000000"
+      }
+    ],
+    "form_he": "פומבדיתא",
+    "source": [],
+    "gloss_en": "Pumbedita",
+    "referent": [
+      {
+        "id": 37,
+        "value": "Babylonia",
+        "order": "5.00000000000000000000"
       }
     ],
     "commentary": ""
