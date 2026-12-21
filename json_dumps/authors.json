@@ -1258,5 +1258,16 @@
     "birth_date": [],
     "death_date": [],
     "parallel_texts 2": []
+  },
+  "392": {
+    "id": 392,
+    "order": "83.00000000000000000000",
+    "name": "Shmuel ha-Nagid",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__392",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
   }
 }

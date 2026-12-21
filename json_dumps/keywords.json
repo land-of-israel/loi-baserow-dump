@@ -9622,5 +9622,61 @@
         "order": "284.00000000000000000000"
       }
     ]
+  },
+  "809": {
+    "id": 809,
+    "order": "562.00000000000000000000",
+    "label": "spreading a cloth and reciting Havdalah",
+    "notes": "",
+    "loi_id": "loi_keyword__809",
+    "passages": [
+      {
+        "id": 314,
+        "value": "He Spreads a Cloth and Recites Havdalah: The Nagid on Eating into the Sabbath's Close",
+        "order": "285.00000000000000000000"
+      }
+    ]
+  },
+  "810": {
+    "id": 810,
+    "order": "563.00000000000000000000",
+    "label": "two loaves on the festival",
+    "notes": "",
+    "loi_id": "loi_keyword__810",
+    "passages": [
+      {
+        "id": 316,
+        "value": "Because the Manna Did Not Fall: Two Loaves on the Festival, and Drawing Water to the Edge of the Teḥum",
+        "order": "287.00000000000000000000"
+      }
+    ]
+  },
+  "811": {
+    "id": 811,
+    "order": "564.00000000000000000000",
+    "label": "obligation derived from the manna",
+    "notes": "",
+    "loi_id": "loi_keyword__811",
+    "passages": [
+      {
+        "id": 316,
+        "value": "Because the Manna Did Not Fall: Two Loaves on the Festival, and Drawing Water to the Edge of the Teḥum",
+        "order": "287.00000000000000000000"
+      }
+    ]
+  },
+  "812": {
+    "id": 812,
+    "order": "565.00000000000000000000",
+    "label": "the manna did not fall on the festival",
+    "notes": "",
+    "loi_id": "loi_keyword__812",
+    "passages": [
+      {
+        "id": 316,
+        "value": "Because the Manna Did Not Fall: Two Loaves on the Festival, and Drawing Water to the Edge of the Teḥum",
+        "order": "287.00000000000000000000"
+      }
+    ]
   }
 }
