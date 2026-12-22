@@ -194,6 +194,11 @@
         "id": 407,
         "value": "Reqem",
         "order": "121.00000000000000000000"
+      },
+      {
+        "id": 412,
+        "value": "Meqom Barad Gadol",
+        "order": "126.00000000000000000000"
       }
     ],
     "edition": []
@@ -338,6 +343,11 @@
         "id": 335,
         "value": "Mi-Sifrut ha-Ge'onim",
         "order": "79.00000000000000000000"
+      },
+      {
+        "id": 340,
+        "value": "Sefer ha-Areẓ",
+        "order": "84.00000000000000000000"
       }
     ]
   },
@@ -434,6 +444,11 @@
         "id": 411,
         "value": "Pumbedita",
         "order": "125.00000000000000000000"
+      },
+      {
+        "id": 413,
+        "value": "Bavel she-Ein Barad",
+        "order": "127.00000000000000000000"
       }
     ],
     "edition": []

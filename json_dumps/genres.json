@@ -87,5 +87,14 @@
     "reference": "",
     "loi_id": "loi_genre__73",
     "main_genre": null
+  },
+  "106": {
+    "id": 106,
+    "order": "10.00000000000000000000",
+    "name": "Historiographical prose",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__106",
+    "main_genre": null
   }
 }

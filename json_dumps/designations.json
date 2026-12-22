@@ -458,6 +458,11 @@
         "id": 456,
         "value": "Caesarea like Judaea, All Other Lands like Jerusalem: Custom Decides, and Jerusalem Is the Default",
         "order": "266.50000000000000000000"
+      },
+      {
+        "id": 322,
+        "value": "Come to Jerusalem, or Send Five from Every City: The Land's Claim on a Merchant Diaspora",
+        "order": "293.00000000000000000000"
       }
     ],
     "form_he": "ירושלים",
@@ -1512,6 +1517,16 @@
         "id": 313,
         "value": "Our Rabbis in Bavel, Our Rabbis in Ereẓ Israel: A Key to the Collective Designations",
         "order": "284.00000000000000000000"
+      },
+      {
+        "id": 318,
+        "value": "There Is No Commandment of Terumah outside the Land: The Early Rabbis Were Stringent upon Themselves",
+        "order": "289.00000000000000000000"
+      },
+      {
+        "id": 320,
+        "value": "These Halakhot Spread Throughout All of Ereẓ Israel: The Land as the Scene of the Mishnah's Reception",
+        "order": "291.00000000000000000000"
       }
     ],
     "form_he": "ארץ ישראל",
@@ -1722,6 +1737,11 @@
         "id": 446,
         "value": "Not Further from the House of Assembly than a Sabbath Limit: Where One Day Is Kept and Why the Diaspora Is Presumed Not to Know",
         "order": "253.50000000000000000000"
+      },
+      {
+        "id": 318,
+        "value": "There Is No Commandment of Terumah outside the Land: The Early Rabbis Were Stringent upon Themselves",
+        "order": "289.00000000000000000000"
       }
     ],
     "form_he": "חוצה לארץ",
@@ -2419,6 +2439,11 @@
         "id": 313,
         "value": "Our Rabbis in Bavel, Our Rabbis in Ereẓ Israel: A Key to the Collective Designations",
         "order": "284.00000000000000000000"
+      },
+      {
+        "id": 318,
+        "value": "There Is No Commandment of Terumah outside the Land: The Early Rabbis Were Stringent upon Themselves",
+        "order": "289.00000000000000000000"
       }
     ],
     "form_he": "בבל",
@@ -5679,6 +5704,54 @@
     "form_he": "פומבדיתא",
     "source": [],
     "gloss_en": "Pumbedita",
+    "referent": [
+      {
+        "id": 37,
+        "value": "Babylonia",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "412": {
+    "id": 412,
+    "order": "126.00000000000000000000",
+    "label": "Meqom Barad Gadol",
+    "loi_id": "loi_parallel__412",
+    "passages": [
+      {
+        "id": 319,
+        "value": "Not All the Lands Are Alike: Burial in the Niche in Ereẓ Israel, Under Earth in Bavel",
+        "order": "290.00000000000000000000"
+      }
+    ],
+    "form_he": "מקום ברד גדול",
+    "source": [],
+    "gloss_en": "„a place of great cold“ — Ereẓ Israel characterized by a dry cold that desiccates the corpse; barad here = Arabic bard, not hail",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "413": {
+    "id": 413,
+    "order": "127.00000000000000000000",
+    "label": "Bavel she-Ein Barad",
+    "loi_id": "loi_parallel__413",
+    "passages": [
+      {
+        "id": 319,
+        "value": "Not All the Lands Are Alike: Burial in the Niche in Ereẓ Israel, Under Earth in Bavel",
+        "order": "290.00000000000000000000"
+      }
+    ],
+    "form_he": "בבבל שאין ברד",
+    "source": [],
+    "gloss_en": "„Bavel, where there is no cold“ — the same quality stated privatively of Babylonia",
     "referent": [
       {
         "id": 37,

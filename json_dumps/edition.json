@@ -209,6 +209,11 @@
         "id": 4,
         "value": "Megillat Evyatar",
         "order": "4.00000000000000000000"
+      },
+      {
+        "id": 475,
+        "value": "Historiographical Fragment on the Sealing of Prophecy and the Redaction of the Oral Law",
+        "order": "186.00000000000000000000"
       }
     ],
     "publisher": null,
@@ -382,6 +387,16 @@
         "id": 311,
         "value": "Responsum of Rav Natronai Gaon on the redemption of fourth-year produce",
         "order": "54.00000000000000000000"
+      },
+      {
+        "id": 472,
+        "value": "Natronai Gaon on whether terumah applies at this time",
+        "order": "183.00000000000000000000"
+      },
+      {
+        "id": 473,
+        "value": "Natronai Gaon on the right manner of burial",
+        "order": "184.00000000000000000000"
       }
     ],
     "publisher": "Ofeq Institute",
@@ -2592,10 +2607,44 @@
         "id": 470,
         "value": "Two festival responsa: breaking bread over two loaves on yom ṭov, and retrieving a bucket from a pit",
         "order": "181.00000000000000000000"
+      },
+      {
+        "id": 471,
+        "value": "Sherira Gaon on breaking bread over two loaves, and the half loaf of the Passover night",
+        "order": "182.00000000000000000000"
       }
     ],
     "publisher": "",
     "place": [],
     "year": null
+  },
+  "340": {
+    "id": 340,
+    "order": "84.00000000000000000000",
+    "label": "Sefer ha-Areẓ",
+    "editor": [
+      {
+        "id": 394,
+        "value": "Jacob Fichman",
+        "order": "85.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_parallel__340",
+    "works": [
+      {
+        "id": 474,
+        "value": "Karaite Epistle to the Diaspora: An Appeal to Settle in Jerusalem",
+        "order": "185.00000000000000000000"
+      }
+    ],
+    "publisher": "Devir",
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "year": "1927"
   }
 }

@@ -5381,5 +5381,152 @@
         "order": "83.00000000000000000000"
       }
     ]
+  },
+  "471": {
+    "id": 471,
+    "order": "182.00000000000000000000",
+    "title": "Sherira Gaon on breaking bread over two loaves, and the half loaf of the Passover night",
+    "reference": "",
+    "author": [
+      {
+        "id": 43,
+        "value": "Sherira ben Ḥananyah Gaon",
+        "order": "12.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__471",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 339,
+        "value": "Teshuvot ha-Geonim, Shaʿarei Teshuvah",
+        "order": "83.00000000000000000000"
+      }
+    ]
+  },
+  "472": {
+    "id": 472,
+    "order": "183.00000000000000000000",
+    "title": "Natronai Gaon on whether terumah applies at this time",
+    "reference": "",
+    "author": [
+      {
+        "id": 41,
+        "value": "Natronai bar Hilai",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__472",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 74,
+        "value": "Teshuvot Rav Natronai bar Hilai Gaon",
+        "order": "10.00000000000000000000"
+      }
+    ]
+  },
+  "473": {
+    "id": 473,
+    "order": "184.00000000000000000000",
+    "title": "Natronai Gaon on the right manner of burial",
+    "reference": "",
+    "author": [
+      {
+        "id": 41,
+        "value": "Natronai bar Hilai",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__473",
+    "corpus": [],
+    "language": [],
+    "genre": [],
+    "edition": [
+      {
+        "id": 74,
+        "value": "Teshuvot Rav Natronai bar Hilai Gaon",
+        "order": "10.00000000000000000000"
+      }
+    ]
+  },
+  "474": {
+    "id": 474,
+    "order": "185.00000000000000000000",
+    "title": "Karaite Epistle to the Diaspora: An Appeal to Settle in Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 393,
+        "value": "Daniel al-Qumisi",
+        "order": "84.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__474",
+    "corpus": [],
+    "language": [],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 340,
+        "value": "Sefer ha-Areẓ",
+        "order": "84.00000000000000000000"
+      }
+    ]
+  },
+  "475": {
+    "id": 475,
+    "order": "186.00000000000000000000",
+    "title": "Historiographical Fragment on the Sealing of Prophecy and the Redaction of the Oral Law",
+    "reference": "",
+    "author": [
+      {
+        "id": 3,
+        "value": "Saadya",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__475",
+    "corpus": [],
+    "language": [],
+    "genre": [
+      {
+        "id": 106,
+        "value": "Historiographical prose",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 37,
+        "value": "Saadyana",
+        "order": "5.00000000000000000000"
+      }
+    ]
   }
 }

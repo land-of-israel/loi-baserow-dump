@@ -4563,5 +4563,55 @@
     "loi_id": "loi_biblref__636",
     "text_he": "וּבַיּוֹם הָרִאשׁוֹן מִקְרָא־קֹדֶשׁ וּבַיּוֹם הַשְּׁבִיעִי מִקְרָא־קֹדֶשׁ יִהְיֶה לָכֶם כׇּל־מְלָאכָה לֹא־יֵעָשֶׂה בָהֶם אַךְ אֲשֶׁר יֵאָכֵל לְכׇל־נֶפֶשׁ הוּא לְבַדּוֹ יֵעָשֶׂה לָכֶם",
     "designations": []
+  },
+  "637": {
+    "id": 637,
+    "order": "420.00000000000000000000",
+    "bible": "Deuteronomy 16:3",
+    "text": "You shall not eat anything leavened with it; for seven days thereafter you shall eat unleavened bread, bread of distress—for you departed from the land of Egypt hurriedly—so that you may remember the day of your departure from the land of Egypt as long as you live.",
+    "url": "https://www.sefaria.org/Deuteronomy.16.3?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__637",
+    "text_he": "לֹא־תֹאכַל עָלָיו חָמֵץ שִׁבְעַת יָמִים תֹּאכַל־עָלָיו מַצּוֹת לֶחֶם עֹנִי כִּי בְחִפָּזוֹן יָצָאתָ מֵאֶרֶץ מִצְרַיִם לְמַעַן תִּזְכֹּר אֶת־יוֹם צֵאתְךָ מֵאֶרֶץ מִצְרַיִם כֹּל יְמֵי חַיֶּיךָ",
+    "designations": []
+  },
+  "638": {
+    "id": 638,
+    "order": "421.00000000000000000000",
+    "bible": "bShabbat 117b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__638",
+    "text_he": "",
+    "designations": []
+  },
+  "639": {
+    "id": 639,
+    "order": "422.00000000000000000000",
+    "bible": "bBeiẓah 12b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__639",
+    "text_he": "",
+    "designations": []
+  },
+  "640": {
+    "id": 640,
+    "order": "423.00000000000000000000",
+    "bible": "mḤagigah 2:7",
+    "text": "The mishna continues: The garments of an am ha’aretz, one who is not careful with regard to the laws of ritual purity, are considered impure with the ritual impurity imparted by the treading of a zav. That is considered a primary level of impurity for individuals who are scrupulous with regard to impurity [perushin]. The garments of perushin are considered impure by the treading of a zav for priests who eat teruma; the garments of those who eat teruma are considered impure by the treading of a zav for those who eat sacrificial food; and likewise the garments of those who eat sacrificial food are considered impure by the treading of a zav for those dealing with the preparation of the purification waters. The mishna relates: Yosef ben Yo’ezer was the most pious member of the priesthood and was extremely careful to eat teruma in a state of ritual purity, and yet his cloth was considered impure by the treading of a zav for those who ate sacrificial food. Yoḥanan ben Gudgeda would eat non-sacred food while following the laws of ritual purity for sacrificial food all his days, and nevertheless his cloth was considered impure by the treading of a zav for those preparing the purification waters.",
+    "url": "https://www.sefaria.org/Mishnah_Chagigah.2.7?lang=bi",
+    "loi_id": "loi_biblref__640",
+    "text_he": "בִּגְדֵי עַם הָאָרֶץ מִדְרָס לַפְּרוּשִׁין. בִּגְדֵי פְרוּשִׁין מִדְרָס לְאוֹכְלֵי תְרוּמָה. בִּגְדֵי אוֹכְלֵי תְרוּמָה מִדְרָס לַקֹּדֶשׁ. בִּגְדֵי קֹדֶשׁ מִדְרָס לַחַטָּאת. יוֹסֵי בֶּן יוֹעֶזֶר הָיָה חָסִיד שֶׁבַּכְּהֻנָּה, וְהָיְתָה מִטְפַּחְתּוֹ מִדְרָס לַקֹּדֶשׁ. יוֹחָנָן בֶּן גֻּדְגְּדָא הָיָה אוֹכֵל עַל טַהֲרַת הַקֹּדֶשׁ כָּל יָמָיו, וְהָיְתָה מִטְפַּחְתּוֹ מִדְרָס לַחַטָּאת.",
+    "designations": []
+  },
+  "641": {
+    "id": 641,
+    "order": "424.00000000000000000000",
+    "bible": "Genesis 3:19",
+    "text": "By the sweat of your brow\nShall you get bread to eat,\nUntil you return to the ground—\nFor from it you were taken.\nFor dust you are,\nAnd to dust you shall return.”",
+    "url": "https://www.sefaria.org/Genesis.3.19?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__641",
+    "text_he": "בְּזֵעַת אַפֶּיךָ תֹּאכַל לֶחֶם עַד שׁוּבְךָ אֶל־הָאֲדָמָה כִּי מִמֶּנָּה לֻקָּחְתָּ כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב",
+    "designations": []
   }
 }

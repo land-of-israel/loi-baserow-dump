@@ -21015,17 +21015,55 @@
   "317": {
     "id": 317,
     "order": "288.00000000000000000000",
-    "title": "[Bar Ilan Responsa - Eretz Israel] (untitled)",
-    "text": "רב שרירא ז\"ל: אנשי מזרח בוצעין על שתי ככרות בשבת משום לחם משנה אנשי א\"י אין בוצעין אלא על אחת שלא להכניס כבוד ע\"ש בשבת והלכ' רווחת היא בכל מקום שאין בוצעין בשבת ובימים טובים אלא על שתי ככרות ובליל פסח על אחת וחצי והן כמו שתי ככרות משום לחם עוני שהיא החצית וביום אסור דקי\"ל ההוא לחם עוני בזמן אכילת הפסח ופסח אינו נאכל אלא בלילה וכתיב תאכל עליו מצות לחם עוני על הפסח לחם עוני והוא בלילה שאני ביום דלא צריך פסח ולא צריך לחם עוני:\n \nאנשי מזרח טוענין כספים בכל מקום בשבת ובני ארץ ישראל אפי' ליגע בו אסור למה שכל המלכות משתמשת בו והלכת שומטין מנעל מעל גבי האמום בשבת:",
+    "title": "One and a Half on the Night of Passover: Why the Bread of Affliction Belongs to the Night",
+    "text": "והלכה רווחת היא בכל מקום שאין בוצעין בשבת ובימים טובים אלא על שתי ככרות, ובליל פסח על אחת וחצי — והן כמו שתי ככרות — משום לחם עוני שהיא החצית. וביום אסור, דקיימא לן ההוא לחם עוני בזמן אכילת הפסח, ופסח אינו נאכל אלא בלילה, וכתיב תאכל עליו מצות לחם עוני: על הפסח לחם עוני, והוא בלילה. שאני ביום דלא צריך פסח ולא צריך לחם עוני.",
     "loi_id": "loi_passage__317",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 637,
+        "value": "Deuteronomy 16:3",
+        "order": "420.00000000000000000000"
+      },
+      {
+        "id": 638,
+        "value": "bShabbat 117b",
+        "order": "421.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
+    "work": [
+      {
+        "id": 471,
+        "value": "Sherira Gaon on breaking bread over two loaves, and the half loaf of the Passover night",
+        "order": "182.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und es ist eine überall verbreitete Halakha, dass man am Schabbat und an Festtagen nur über zwei Broten bricht; und in der Pessachnacht über anderthalb — und sie gelten wie zwei Brote —, wegen des Brotes der Armut (leḥem ʿoni), welches das halbe ist.\n\nUnd am Tage ist es verboten, denn uns steht fest, dass jenes Brot der Armut zur Zeit des Essens des Pessach gehört, und das Pessach wird nur in der Nacht gegessen; und es steht geschrieben: „Du sollst dazu Maẓẓot essen, Brot der Armut\" [Dtn 16,3] — zum Pessach [gehört] das Brot der Armut, und das ist in der Nacht. Am Tage ist es anders, denn da ist weder ein Pessach erfordert noch ein Brot der Armut.",
+    "page": "siman 222",
+    "keywords": [
+      {
+        "id": 337,
+        "value": "Passover",
+        "order": "121.00000000000000000000"
+      },
+      {
+        "id": 813,
+        "value": "two loaves on Sabbath and festivals",
+        "order": "566.00000000000000000000"
+      },
+      {
+        "id": 814,
+        "value": "one and a half on the night of Passover",
+        "order": "567.00000000000000000000"
+      },
+      {
+        "id": 815,
+        "value": "Shabbat",
+        "order": "568.00000000000000000000"
+      }
+    ],
     "spatial_coding": [],
     "diaspora_type_cohen": [],
     "designations": []
@@ -21033,106 +21071,272 @@
   "318": {
     "id": 318,
     "order": "289.00000000000000000000",
-    "title": "[Bar Ilan Responsa - Eretz Israel] (untitled)",
-    "text": "ודרב טובי בר רב מתנה דהוה ליה גרבא דחמרא דתרומה (ביצה יב סע\"ב), והא דאמר ראבא תרומת חוצה לארץ מבטלה ברוב, וראבינא כי הוה מיתרמי ליה חמרא דתרומה הוה ראמי תרין נטלי דחולי וחד דתרומה (בכורות כז ע\"א), ששאלתם: תרומה בזמן הזה נהגא אילא.\n \n}כך ראינו{ שא בודאי לא נהגא תרומה בזמן הזה, וליכא מצו[ת] הפרשת תרומה בחוצה לארץ, אילא רבנן ראשונים שאנו אומרין הלכה מפיהן היו מחמירין על עצמן בכל דבריהם. ומצאנו (בכל) [בכמה] מקומות שהיו מחמירין על עצמן לעינין טמאה וטהרה, ואף על פי שהיו שרויין בבבל במקום טמאה, היו נוהגין טהרה וקדושה }בעצמן{ והיו אוכלין חוליהן בטהרה, יש שאוכל [כחולין] שנעשו בטהרת הקדש ויש שאוכל כחולין שנעשו בטהרת (הקדש) [תרומה] והשאר כטהרת מעשר. ואף פירותיהן היו מפרישין מיהן תרומה ומעשרות, (בישראל) [כישראל] ששרויין על אדמתן בישיבה של ארץ ישראל. ואין להביא ראיה מחכמים שהיו רוצין להחמיר על עצמן ולא הי[ו] מתערבין עם עמי הארץ, כמו שאשנינו (חגיגה פ\"ב מ\"ז) בגדי עם הארץ מדרס [לפרושי]ן ובגדי פרושין מ[דרס וכו']. וכין מצאנו לעינין מתנות עניים (חולין קלד רע\"ב) לוי זרע בבישר, לא ה[יו ע]ניים למשקל לקט וא[תא ל]קמיה דרב ששת וכולה, ובישר כלום חיבת בלקט בשכחה [ובפ]אה, הא מעשים בכל השנים וכל הדורות הללו שאין מתנות עניים לא בבבל ולא בשאר ארצות, אילא לוי רצה להחמיר על עצמו. לפיכך אין לנו ללמוד מרבותינו הראשונים כמות דברים אילו.",
+    "title": "There Is No Commandment of Terumah outside the Land: The Early Rabbis Were Stringent upon Themselves",
+    "text": "}כך ראינו{ שאין בודאי לא נהגא תרומה בזמן הזה, וליכא מצו\\[ת\\] הפרשת תרומה בחוצה לארץ, אילא רבנן ראשונים שאנו אומרין הלכה מפיהן היו מחמירין על עצמן בכל דבריהם. ומצאנו \\[בכמה\\] מקומות שהיו מחמירין על עצמן לעינין טמאה וטהרה, ואף על פי שהיו שרויין בבבל במקום טמאה, היו נוהגין טהרה וקדושה }בעצמן{, והיו אוכלין חוליהן בטהרה: יש שאוכל \\[כחולין\\] שנעשו בטהרת הקדש, ויש שאוכל כחולין שנעשו בטהרת \\[תרומה\\], והשאר כטהרת מעשר. ואף פירותיהן היו מפרישין מהן תרומה ומעשרות, \\[כישראל\\] ששרויין על אדמתן בישיבה של ארץ ישראל.",
     "loi_id": "loi_passage__318",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 302,
+        "value": "bBekhorot 27a",
+        "order": "117.00000000000000000000"
+      },
+      {
+        "id": 639,
+        "value": "bBeiẓah 12b",
+        "order": "422.00000000000000000000"
+      },
+      {
+        "id": 640,
+        "value": "mḤagigah 2:7",
+        "order": "423.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 472,
+        "value": "Natronai Gaon on whether terumah applies at this time",
+        "order": "183.00000000000000000000"
+      }
+    ],
+    "german_translation": "}So sehen wir es:{ Dass gewiss die Teruma in dieser Zeit nicht in Geltung steht, und dass es außerhalb des Landes kein Gebo[t] der Teruma-Absonderung gibt.\n\nVielmehr pflegten die frühen Rabbinen, aus deren Munde wir die Halakha aussprechen, sich in allen ihren Angelegenheiten selbst zu erschweren (maḥmirin ʿal ʿaẓman). Und wir haben [an mehreren] Stellen gefunden, dass sie sich hinsichtlich Unreinheit und Reinheit selbst erschwerten: Und obgleich sie in Bavel, an einem Ort der Unreinheit, wohnten, übten sie Reinheit und Heiligkeit }an sich selbst{ und aßen ihre unheiligen Speisen in Reinheit — mancher aß sie [wie Ḥullin], die in der Reinheit des Heiligen bereitet sind, mancher wie Ḥullin, die in der Reinheit der Teruma bereitet sind, und die übrigen wie in der Reinheit des Zehnten.\n\nUnd sogar von ihren Früchten sonderten sie Teruma und Zehnte ab — [wie Israeliten, die auf ihrem eigenen Boden in der Ansiedlung von Ereẓ Israel wohnen.]",
+    "page": "Yoreh Deʿah siman 281",
+    "keywords": [
+      {
+        "id": 816,
+        "value": "terumah is not in force at this time",
+        "order": "569.00000000000000000000"
+      },
+      {
+        "id": 817,
+        "value": "no commandment of separating terumah outside the Land",
+        "order": "570.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 42,
+        "value": "Ḥuẓ la-Areẓ",
+        "order": "10.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      }
+    ]
   },
   "319": {
     "id": 319,
     "order": "290.00000000000000000000",
-    "title": "[Bar Ilan Responsa - Eretz Israel] (untitled)",
-    "text": "ועל עסקי קבורה, (אין זה) [איזו] דרך ישרה למת, שאלו ראשונינו למר רב נטרונאי - אם להטילױוװ בכוך ולהניח לוח מלמעלה מן הכוך, שלא יגע בפניו עפר וטיט, או כשם שעושין שנותנין עפר על כולו.\n \nוהשיב: המת ױהװעני מה חושש ומה איכפת ליה, אלא אף על פי כן להטיל טיט בפניו יש ביזיון בדבר, ואין ראוי לעשות כן. ולא כל הארצות שוות: מקום ברד גדול כמות ארץ ישראל, מכניסין אותו לכוך ואין נותנין עליו עפר כל עױיװקר, שסומכין שיש ברד שם ומתיבש המת ואינו מתליע. אבל בבבל שאין ברד, שקוברין אותו בארון ונותנים עפר על פניו ועל עיניו - ואם יש גשמים מביאין עפר יבש ונותנין על פניו - ומכסין את פניו בבגדו ונותנין עפר על בגדיו שהוא על כלו, וכיון שנותנין בגובה טפח, נותנין לוח שהוא כסוי שעל ארון על העפר, וחוזרין ונותנים עפר הרבה עד שנעשה גל כגובה אמה או יותר מכן. וזה שנותנין עליו עפר טוב הוא, שרפואתו עפר הוא, שנאמר (בר' ג, יט) כי עפר אתה ואל עפר תשוב.",
+    "title": "Not All the Lands Are Alike: Burial in the Niche in Ereẓ Israel, Under Earth in Bavel",
+    "text": "ועל עסקי קבורה, \\[איזו\\] דרך ישרה למת, שאלו ראשונינו למר רב נטרונאי: אם להטילו בכוך ולהניח לוח מלמעלה מן הכוך, שלא יגע בפניו עפר וטיט, או כשם שעושין שנותנין עפר על כולו.\n\nוהשיב: המת \\[ה\\]עני — מה חושש ומה איכפת ליה? אלא אף על פי כן להטיל טיט בפניו יש ביזיון בדבר, ואין ראוי לעשות כן. ולא כל הארצות שוות: מקום ברד גדול כמות ארץ ישראל, מכניסין אותו לכוך ואין נותנין עליו עפר כל עיקר, שסומכין שיש ברד שם ומתיבש המת ואינו מתליע. אבל בבבל שאין ברד, שקוברין אותו בארון ונותנים עפר על פניו ועל עיניו — ואם יש גשמים מביאין עפר יבש ונותנין על פניו — ומכסין את פניו בבגדו ונותנין עפר על בגדיו שהוא על כלו; וכיון שנותנין בגובה טפח, נותנין לוח שהוא כסוי שעל ארון על העפר, וחוזרין ונותנים עפר הרבה עד שנעשה גל כגובה אמה או יותר מכן. וזה שנותנין עליו עפר טוב הוא, שרפואתו עפר הוא, שנאמר כי עפר אתה ואל עפר תשוב.",
     "loi_id": "loi_passage__319",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 641,
+        "value": "Genesis 3:19",
+        "order": "424.00000000000000000000"
+      }
+    ],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 473,
+        "value": "Natronai Gaon on the right manner of burial",
+        "order": "184.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und in Sachen der Bestattung: [welches] der rechte Weg für den Toten sei — das fragten unsere Früheren bei Mar Rav Netronai an: ob man ihn in die Grabnische (kokh) legen und oberhalb der Nische ein Brett anbringen solle, damit Erde und Lehm sein Gesicht nicht berühren, oder so, wie man es [sonst] tut, dass man Erde über ihn ganz gibt.\n\nUnd er antwortete: Der Tote, der Arme — was kümmert es ihn, und was macht es ihm aus? Dennoch liegt darin, ihm Lehm ins Gesicht zu werfen, eine Schmach (bizzayon), und es ziemt sich nicht, so zu tun.\n\nUnd nicht alle Länder sind gleich. Ein Ort großer Kälte (barad, arab. bard) wie Ereẓ Israel — dort bringt man ihn in die Grabnische und gibt überhaupt keine Erde auf ihn, denn man verlässt sich darauf, dass dort Kälte ist und der Tote austrocknet und nicht wurmig wird.\n\nIn Bavel aber, wo keine Kälte ist, begräbt man ihn in einem Sarg (aron) und gibt Erde auf sein Gesicht und auf seine Augen — und wenn Regen ist, bringt man trockene Erde und gibt sie auf sein Gesicht —, und man bedeckt sein Gesicht mit seinem Gewand und gibt Erde auf seine Gewänder, die über ihm ganz liegen. Und sobald man sie eine Handbreit hoch aufgebracht hat, legt man das Brett, welches der Sargdeckel ist, auf die Erde, und gibt wieder viel Erde darauf, bis ein Hügel von einer Elle Höhe oder mehr entsteht.\n\nUnd dass man Erde auf ihn gibt, ist gut, denn seine Heilung ist Erde — wie es heißt: „Denn Staub bist du, und zum Staube kehrst du zurück“ [Gen 3,19].",
+    "page": "Yoreh Deʿah siman 286",
+    "keywords": [
+      {
+        "id": 439,
+        "value": "burial",
+        "order": "223.00000000000000000000"
+      },
+      {
+        "id": 818,
+        "value": "burial in a rock-cut niche",
+        "order": "571.00000000000000000000"
+      },
+      {
+        "id": 819,
+        "value": "not all the lands are alike",
+        "order": "572.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 412,
+        "value": "Meqom Barad Gadol",
+        "order": "126.00000000000000000000"
+      },
+      {
+        "id": 413,
+        "value": "Bavel she-Ein Barad",
+        "order": "127.00000000000000000000"
+      }
+    ]
   },
   "320": {
     "id": 320,
     "order": "291.00000000000000000000",
-    "title": "",
-    "text": "כט. וכך חזו כולי עלמא צורתא דתרצתא דמתניתין ואמתת הדברים ודוק' דמלות, שבקו הנך תניני דהוה תני, ופשטין אלין הלכתא בכל ארץ ישראל והוויין שאר הלכתא כלהו אשתביקו, והוויין כגון ברייתא, ומאן דמעיין בהו כמאן דמעיין בפירושי או בלישני רויחי. אבל סמכא דישראל על אלין הלכתא הוה וקבלינהו ישראל כד חזינון באמונה וליכא אינש דאפליג בהון.",
+    "title": "These Halakhot Spread Throughout All of Ereẓ Israel: The Land as the Scene of the Mishnah's Reception",
+    "text": "וכך חזו כולי עלמא צורתא דתרצתא דמתניתין ואמתת הדברים ודיוקא דמלות, שבקו הנך תניני דהוה תני, ופשטין אלין הלכתא בכל ארץ ישראל והוויין שאר הלכתא כלהו אשתביקו, והוויין כגון ברייתא, ומאן דמעיין בהו כמאן דמעיין בפירושי או בלישני רויחי. אבל סמכא דישראל על אלין הלכתא הוה, וקבלינהו ישראל כד חזינון באמונה, וליכא אינש דאפליג בהון.",
     "loi_id": "loi_passage__320",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 263,
+        "value": "Iggeret Rav Sherira Gaon",
+        "order": "38.00000000000000000000"
+      }
+    ],
+    "german_translation": "Und so sah alle Welt die Gestalt der Zurechtordnung (tarṣeta) der Mischna und die Wahrheit der Sachverhalte und die Genauigkeit der Worte; [da] ließen jene Tannaiten ab von dem, was [ein jeder] gelehrt hatte, und diese Halakhot verbreiteten sich in ganz Ereẓ Israel, und alle übrigen Halakhot wurden aufgegeben und wurden wie Barajta, und wer in ihnen forscht, ist wie einer, der in Kommentaren oder in weitläufigen Formulierungen (lishanei reviḥei) forscht. Die Stütze Israels aber war auf diesen Halakhot, und Israel nahm sie an, als es sie sah, in Treue, und es gibt niemanden, der über sie streitet. [Iggeret Rav Scherira Gaon § 29]",
+    "page": "§ 29",
+    "keywords": [
+      {
+        "id": 820,
+        "value": "redaction of the Mishnah",
+        "order": "573.00000000000000000000"
+      },
+      {
+        "id": 821,
+        "value": "diffusion throughout Ereẓ Israel as a warrant of authority",
+        "order": "574.00000000000000000000"
+      },
+      {
+        "id": 822,
+        "value": "tannaim abandon their own teaching",
+        "order": "575.00000000000000000000"
+      },
+      {
+        "id": 823,
+        "value": "competing halakhot become like baraita",
+        "order": "576.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
-  },
-  "321": {
-    "id": 321,
-    "order": "292.00000000000000000000",
-    "title": "",
-    "text": "כט. וכשראו כל העולם צורת סדור המשנה [של רבי] ואמתת הדברים ודיוק המלים, עזבו אותן המשניות שהיו שונין. ונתפשטו אלו ההלכות [המשניות] בכל ארץ ישראל, ואלו שאר ההלכות כלן נעזבו והיו כמו [ברייתות] חיצונות. ומי שמעיין [בהן כמי שמעיין] בפירושים או בלשונות מרווחים. אבל ישראל סמכו על אלו ההלכות וקבלום ישראל כשראום באמונה, ואין איש שחולק עליהן.",
-    "loi_id": "loi_passage__321",
-    "translation": "",
-    "parallel_text": [],
-    "bibl_quotes": [],
-    "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
-    "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   },
   "322": {
     "id": 322,
     "order": "293.00000000000000000000",
-    "title": "Letter to the Diaspora",
+    "title": "Come to Jerusalem, or Send Five from Every City: The Land's Claim on a Merchant Diaspora",
     "text": "שמעו אל ה', קומו ובואו אל ירושלים ונשובה אל ה', ואם לא תבואו, כי אתם הומים ואצים אחר סחורותיכם, שלחו מכל עיר חמישה אנשים ומחייתם עמם למען נהיה לאגודה אחת, ולהתחנן אל אלוהינו תמיד על הרי ירושלים",
     "loi_id": "loi_passage__322",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
-    "german_translation": "",
-    "page": "",
-    "keywords": [],
-    "spatial_coding": [],
+    "work": [
+      {
+        "id": 474,
+        "value": "Karaite Epistle to the Diaspora: An Appeal to Settle in Jerusalem",
+        "order": "185.00000000000000000000"
+      }
+    ],
+    "german_translation": "Hört auf den Herrn: erhebt euch und kommt nach Jerusalem, und lasst uns zum Herrn zurückkehren. Wenn ihr aber nicht kommt, weil ihr lärmt und euren Waren nachhetzt, so sendet aus jeder Stadt fünf Männer und ihren Unterhalt mit ihnen — damit wir zu einem Bund werden und beständig zu unserem Gott flehen auf den Bergen Jerusalems.",
+    "page": "p. 103",
+    "keywords": [
+      {
+        "id": 824,
+        "value": "Karaite",
+        "order": "577.00000000000000000000"
+      },
+      {
+        "id": 825,
+        "value": "Mourners of Zion (Avelei Zion)",
+        "order": "578.00000000000000000000"
+      },
+      {
+        "id": 826,
+        "value": "settlement in Jerusalem as religious duty",
+        "order": "579.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      }
+    ]
   },
   "323": {
     "id": 323,
     "order": "294.00000000000000000000",
-    "title": "[Saadya - Schechter edition] (untitled)",
+    "title": "While They Dwelt in the Land: Oral Preservation, Exile, and the Writing of the Talmud",
     "text": "ויהי כי מלאו למתנה אלף שנים מימי משה איש האלהים לתם יתר הנביאים\nבמלכות מדי ונחתום חזון בשנת הארבעים לבנות הבירה שנית במעט עם: בראות\nהורינו את ההמון כי נכם בכל הארץ ויגרו על ההנא לבלתי השבת ויאספו כל מלה\nאשר העתיקו מני קדם למצוה ולחוק ליהו\nולעדות וימלאום במדע מלאות תכן: ויקראו את שמם משנה: וישארו דברים אשר\nקוו כי ישמרו בשבתם בארץ כי יעו מענפי החקות הנה: יספנו סור גם נטה וגלינו\nעוד ותהי הנפצת נפוץ העוללת או פזר\nהנוקף: וייראו מהנשותם ויקבצום גם המה\nותלמוד קראום לשנים חמש מאות\nמן הקץ הראשון: כי כה אמרו אבותינו\nכל מליץ וכל אציל ורב חמלה על העם\nאנחנו מפקדים ממלכות אלהים ללמד\nעם עמו בלבב שלם את התורה ואת",
     "loi_id": "loi_passage__323",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "",
-    "work": [],
+    "work": [
+      {
+        "id": 475,
+        "value": "Historiographical Fragment on the Sealing of Prophecy and the Redaction of the Oral Law",
+        "order": "186.00000000000000000000"
+      }
+    ],
     "german_translation": "",
-    "page": "",
+    "page": "p. 5",
     "keywords": [],
     "spatial_coding": [],
     "diaspora_type_cohen": [],

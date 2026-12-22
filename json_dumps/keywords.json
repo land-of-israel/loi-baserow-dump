@@ -3015,6 +3015,11 @@
         "id": 157,
         "value": "Three Recensions on One Difference: Lowering into the Oven",
         "order": "128.00000000000000000000"
+      },
+      {
+        "id": 317,
+        "value": "One and a Half on the Night of Passover: Why the Bread of Affliction Belongs to the Night",
+        "order": "288.00000000000000000000"
       }
     ]
   },
@@ -4673,6 +4678,11 @@
         "id": 199,
         "value": "Not All Lands Are Alike: Natronai Gaon on Burial Practice",
         "order": "170.00000000000000000000"
+      },
+      {
+        "id": 319,
+        "value": "Not All the Lands Are Alike: Burial in the Niche in Ereẓ Israel, Under Earth in Bavel",
+        "order": "290.00000000000000000000"
       }
     ]
   },
@@ -9676,6 +9686,202 @@
         "id": 316,
         "value": "Because the Manna Did Not Fall: Two Loaves on the Festival, and Drawing Water to the Edge of the Teḥum",
         "order": "287.00000000000000000000"
+      }
+    ]
+  },
+  "813": {
+    "id": 813,
+    "order": "566.00000000000000000000",
+    "label": "two loaves on Sabbath and festivals",
+    "notes": "",
+    "loi_id": "loi_keyword__813",
+    "passages": [
+      {
+        "id": 317,
+        "value": "One and a Half on the Night of Passover: Why the Bread of Affliction Belongs to the Night",
+        "order": "288.00000000000000000000"
+      }
+    ]
+  },
+  "814": {
+    "id": 814,
+    "order": "567.00000000000000000000",
+    "label": "one and a half on the night of Passover",
+    "notes": "",
+    "loi_id": "loi_keyword__814",
+    "passages": [
+      {
+        "id": 317,
+        "value": "One and a Half on the Night of Passover: Why the Bread of Affliction Belongs to the Night",
+        "order": "288.00000000000000000000"
+      }
+    ]
+  },
+  "815": {
+    "id": 815,
+    "order": "568.00000000000000000000",
+    "label": "Shabbat",
+    "notes": "",
+    "loi_id": "loi_keyword__815",
+    "passages": [
+      {
+        "id": 317,
+        "value": "One and a Half on the Night of Passover: Why the Bread of Affliction Belongs to the Night",
+        "order": "288.00000000000000000000"
+      }
+    ]
+  },
+  "816": {
+    "id": 816,
+    "order": "569.00000000000000000000",
+    "label": "terumah is not in force at this time",
+    "notes": "",
+    "loi_id": "loi_keyword__816",
+    "passages": [
+      {
+        "id": 318,
+        "value": "There Is No Commandment of Terumah outside the Land: The Early Rabbis Were Stringent upon Themselves",
+        "order": "289.00000000000000000000"
+      }
+    ]
+  },
+  "817": {
+    "id": 817,
+    "order": "570.00000000000000000000",
+    "label": "no commandment of separating terumah outside the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__817",
+    "passages": [
+      {
+        "id": 318,
+        "value": "There Is No Commandment of Terumah outside the Land: The Early Rabbis Were Stringent upon Themselves",
+        "order": "289.00000000000000000000"
+      }
+    ]
+  },
+  "818": {
+    "id": 818,
+    "order": "571.00000000000000000000",
+    "label": "burial in a rock-cut niche",
+    "notes": "",
+    "loi_id": "loi_keyword__818",
+    "passages": [
+      {
+        "id": 319,
+        "value": "Not All the Lands Are Alike: Burial in the Niche in Ereẓ Israel, Under Earth in Bavel",
+        "order": "290.00000000000000000000"
+      }
+    ]
+  },
+  "819": {
+    "id": 819,
+    "order": "572.00000000000000000000",
+    "label": "not all the lands are alike",
+    "notes": "",
+    "loi_id": "loi_keyword__819",
+    "passages": [
+      {
+        "id": 319,
+        "value": "Not All the Lands Are Alike: Burial in the Niche in Ereẓ Israel, Under Earth in Bavel",
+        "order": "290.00000000000000000000"
+      }
+    ]
+  },
+  "820": {
+    "id": 820,
+    "order": "573.00000000000000000000",
+    "label": "redaction of the Mishnah",
+    "notes": "",
+    "loi_id": "loi_keyword__820",
+    "passages": [
+      {
+        "id": 320,
+        "value": "These Halakhot Spread Throughout All of Ereẓ Israel: The Land as the Scene of the Mishnah's Reception",
+        "order": "291.00000000000000000000"
+      }
+    ]
+  },
+  "821": {
+    "id": 821,
+    "order": "574.00000000000000000000",
+    "label": "diffusion throughout Ereẓ Israel as a warrant of authority",
+    "notes": "",
+    "loi_id": "loi_keyword__821",
+    "passages": [
+      {
+        "id": 320,
+        "value": "These Halakhot Spread Throughout All of Ereẓ Israel: The Land as the Scene of the Mishnah's Reception",
+        "order": "291.00000000000000000000"
+      }
+    ]
+  },
+  "822": {
+    "id": 822,
+    "order": "575.00000000000000000000",
+    "label": "tannaim abandon their own teaching",
+    "notes": "",
+    "loi_id": "loi_keyword__822",
+    "passages": [
+      {
+        "id": 320,
+        "value": "These Halakhot Spread Throughout All of Ereẓ Israel: The Land as the Scene of the Mishnah's Reception",
+        "order": "291.00000000000000000000"
+      }
+    ]
+  },
+  "823": {
+    "id": 823,
+    "order": "576.00000000000000000000",
+    "label": "competing halakhot become like baraita",
+    "notes": "",
+    "loi_id": "loi_keyword__823",
+    "passages": [
+      {
+        "id": 320,
+        "value": "These Halakhot Spread Throughout All of Ereẓ Israel: The Land as the Scene of the Mishnah's Reception",
+        "order": "291.00000000000000000000"
+      }
+    ]
+  },
+  "824": {
+    "id": 824,
+    "order": "577.00000000000000000000",
+    "label": "Karaite",
+    "notes": "",
+    "loi_id": "loi_keyword__824",
+    "passages": [
+      {
+        "id": 322,
+        "value": "Come to Jerusalem, or Send Five from Every City: The Land's Claim on a Merchant Diaspora",
+        "order": "293.00000000000000000000"
+      }
+    ]
+  },
+  "825": {
+    "id": 825,
+    "order": "578.00000000000000000000",
+    "label": "Mourners of Zion (Avelei Zion)",
+    "notes": "",
+    "loi_id": "loi_keyword__825",
+    "passages": [
+      {
+        "id": 322,
+        "value": "Come to Jerusalem, or Send Five from Every City: The Land's Claim on a Merchant Diaspora",
+        "order": "293.00000000000000000000"
+      }
+    ]
+  },
+  "826": {
+    "id": 826,
+    "order": "579.00000000000000000000",
+    "label": "settlement in Jerusalem as religious duty",
+    "notes": "",
+    "loi_id": "loi_keyword__826",
+    "passages": [
+      {
+        "id": 322,
+        "value": "Come to Jerusalem, or Send Five from Every City: The Land's Claim on a Merchant Diaspora",
+        "order": "293.00000000000000000000"
       }
     ]
   }

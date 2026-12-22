@@ -1269,5 +1269,33 @@
     "birth_date": [],
     "death_date": [],
     "parallel_texts 2": []
+  },
+  "393": {
+    "id": 393,
+    "order": "84.00000000000000000000",
+    "name": "Daniel al-Qumisi",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__393",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "394": {
+    "id": 394,
+    "order": "85.00000000000000000000",
+    "name": "Jacob Fichman",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__394",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": [
+      {
+        "id": 340,
+        "value": "Sefer ha-Areẓ",
+        "order": "84.00000000000000000000"
+      }
+    ]
   }
 }
