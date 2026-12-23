@@ -96,5 +96,41 @@
     "reference": "",
     "loi_id": "loi_genre__106",
     "main_genre": null
+  },
+  "107": {
+    "id": 107,
+    "order": "11.00000000000000000000",
+    "name": "Chronicle",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__107",
+    "main_genre": null
+  },
+  "108": {
+    "id": 108,
+    "order": "12.00000000000000000000",
+    "name": "Pilgrim guide",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__108",
+    "main_genre": null
+  },
+  "109": {
+    "id": 109,
+    "order": "13.00000000000000000000",
+    "name": "Genealogical list",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__109",
+    "main_genre": null
+  },
+  "110": {
+    "id": 110,
+    "order": "14.00000000000000000000",
+    "name": "Legal deed (power of attorney)",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__110",
+    "main_genre": null
   }
 }

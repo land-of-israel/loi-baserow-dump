@@ -153,6 +153,11 @@
         "id": 19,
         "value": "One Sanctity, Not a Diaspora Doubling: The Two Days of Rosh ha-Shanah",
         "order": "19.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+        "order": "302.00000000000000000000"
       }
     ]
   },
@@ -222,6 +227,11 @@
         "id": 20,
         "value": "Bavel Counts, Ifriqiya Does Not: Ranking Places by Their Academies",
         "order": "20.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+        "order": "302.00000000000000000000"
       }
     ]
   },
@@ -265,6 +275,11 @@
         "id": 295,
         "value": "Babylonia and the Whole World Are like Judaea? The Widow's Maintenance and the Case of the Exilarch's Widow",
         "order": "266.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+        "order": "302.00000000000000000000"
       }
     ]
   },
@@ -615,6 +630,11 @@
         "id": 63,
         "value": "Relied upon since the Early Days: The Four Cubits Tradition from Hilai Gaon",
         "order": "34.00000000000000000000"
+      },
+      {
+        "id": 465,
+        "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
+        "order": "301.00000000000000000000"
       }
     ]
   },
@@ -664,6 +684,11 @@
         "id": 71,
         "value": "Only Where He Actually Holds Land — and a Grave Is Not Acquired in Life",
         "order": "42.00000000000000000000"
+      },
+      {
+        "id": 465,
+        "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
+        "order": "301.00000000000000000000"
       }
     ]
   },
@@ -1465,6 +1490,11 @@
         "id": 164,
         "value": "Hai Gaon on Tefillin and the Fear of Ostentation",
         "order": "135.00000000000000000000"
+      },
+      {
+        "id": 460,
+        "value": "Five Hundred Years of Persecution: The Customs of Ereẓ Israel as Residue of Shemad",
+        "order": "295.66666666666668561447"
       }
     ]
   },
@@ -1987,6 +2017,11 @@
         "id": 437,
         "value": "The Qista of Ṣippori and the Tamnita of Tiberias",
         "order": "230.66666666666665719276"
+      },
+      {
+        "id": 466,
+        "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+        "order": "302.00000000000000000000"
       }
     ]
   },
@@ -3500,6 +3535,11 @@
         "id": 164,
         "value": "Hai Gaon on Tefillin and the Fear of Ostentation",
         "order": "135.00000000000000000000"
+      },
+      {
+        "id": 460,
+        "value": "Five Hundred Years of Persecution: The Customs of Ereẓ Israel as Residue of Shemad",
+        "order": "295.66666666666668561447"
       }
     ]
   },
@@ -4401,6 +4441,16 @@
         "id": 190,
         "value": "We Ban Whoever Eats It: A Later Reversal on Gentile Butter",
         "order": "161.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+        "order": "302.00000000000000000000"
+      },
+      {
+        "id": 468,
+        "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
+        "order": "304.00000000000000000000"
       }
     ]
   },
@@ -5280,6 +5330,11 @@
         "id": 214,
         "value": "Armilos, the Slain Messiah, and the Coming of Gog",
         "order": "185.00000000000000000000"
+      },
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
       }
     ]
   },
@@ -6044,6 +6099,16 @@
         "id": 233,
         "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
         "order": "204.00000000000000000000"
+      },
+      {
+        "id": 462,
+        "value": "Three and a Half Years on the Mount of Olives: A Pilgrim's Guide to the Gates and the Mount",
+        "order": "298.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+        "order": "302.00000000000000000000"
       }
     ]
   },
@@ -6568,6 +6633,11 @@
         "id": 246,
         "value": "Our Talmud Decides: Rabbi's Descent from the House of David",
         "order": "217.00000000000000000000"
+      },
+      {
+        "id": 469,
+        "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
+        "order": "305.00000000000000000000"
       }
     ]
   },
@@ -9882,6 +9952,524 @@
         "id": 322,
         "value": "Come to Jerusalem, or Send Five from Every City: The Land's Claim on a Merchant Diaspora",
         "order": "293.00000000000000000000"
+      }
+    ]
+  },
+  "827": {
+    "id": 827,
+    "order": "580.00000000000000000000",
+    "label": "sealing of prophecy",
+    "notes": "",
+    "loi_id": "loi_keyword__827",
+    "passages": [
+      {
+        "id": 323,
+        "value": "While They Dwelt in the Land: Oral Preservation, Exile, and the Writing of the Talmud",
+        "order": "294.00000000000000000000"
+      }
+    ]
+  },
+  "828": {
+    "id": 828,
+    "order": "581.00000000000000000000",
+    "label": "dwelling in the Land as the medium of oral preservation",
+    "notes": "",
+    "loi_id": "loi_keyword__828",
+    "passages": [
+      {
+        "id": 323,
+        "value": "While They Dwelt in the Land: Oral Preservation, Exile, and the Writing of the Talmud",
+        "order": "294.00000000000000000000"
+      }
+    ]
+  },
+  "829": {
+    "id": 829,
+    "order": "582.00000000000000000000",
+    "label": "Zion identified with the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__829",
+    "passages": [
+      {
+        "id": 354,
+        "value": "Zion Is Nothing but the Academy: Redemption Comes First to the Yeshivah of Babylonia",
+        "order": "295.00000000000000000000"
+      }
+    ]
+  },
+  "830": {
+    "id": 830,
+    "order": "583.00000000000000000000",
+    "label": "houses of study established in the West",
+    "notes": "",
+    "loi_id": "loi_keyword__830",
+    "passages": [
+      {
+        "id": 459,
+        "value": "Houses of Study in Every Province of Ifriqiya and Every Place of Sefarad",
+        "order": "295.50000000000000000000"
+      }
+    ]
+  },
+  "831": {
+    "id": 831,
+    "order": "584.00000000000000000000",
+    "label": "Ifriqiya and Sefarad as addressees",
+    "notes": "",
+    "loi_id": "loi_keyword__831",
+    "passages": [
+      {
+        "id": 459,
+        "value": "Houses of Study in Every Province of Ifriqiya and Every Place of Sefarad",
+        "order": "295.50000000000000000000"
+      }
+    ]
+  },
+  "832": {
+    "id": 832,
+    "order": "585.00000000000000000000",
+    "label": "custom of Ereẓ Israel as custom of persecution",
+    "notes": "",
+    "loi_id": "loi_keyword__832",
+    "passages": [
+      {
+        "id": 460,
+        "value": "Five Hundred Years of Persecution: The Customs of Ereẓ Israel as Residue of Shemad",
+        "order": "295.66666666666668561447"
+      }
+    ]
+  },
+  "833": {
+    "id": 833,
+    "order": "586.00000000000000000000",
+    "label": "splitting the staff (shaqqa al-ʿaṣā) as rebellion",
+    "notes": "",
+    "loi_id": "loi_keyword__833",
+    "passages": [
+      {
+        "id": 355,
+        "value": "Whoever Splits the Staff Against the Head of the Academy: Obedience to the Gaonate and the Rulings of a Deposed Appointee",
+        "order": "296.00000000000000000000"
+      }
+    ]
+  },
+  "834": {
+    "id": 834,
+    "order": "587.00000000000000000000",
+    "label": "obedience to the head of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__834",
+    "passages": [
+      {
+        "id": 355,
+        "value": "Whoever Splits the Staff Against the Head of the Academy: Obedience to the Gaonate and the Rulings of a Deposed Appointee",
+        "order": "296.00000000000000000000"
+      }
+    ]
+  },
+  "835": {
+    "id": 835,
+    "order": "588.00000000000000000000",
+    "label": "ʿUmar b. al-Khaṭṭāb",
+    "notes": "",
+    "loi_id": "loi_keyword__835",
+    "passages": [
+      {
+        "id": 461,
+        "value": "Seventy Families to the South of the City: ʿUmar, the Patriarch and the Return to Jerusalem",
+        "order": "297.00000000000000000000"
+      }
+    ]
+  },
+  "836": {
+    "id": 836,
+    "order": "589.00000000000000000000",
+    "label": "Patriarch of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__836",
+    "passages": [
+      {
+        "id": 461,
+        "value": "Seventy Families to the South of the City: ʿUmar, the Patriarch and the Return to Jerusalem",
+        "order": "297.00000000000000000000"
+      }
+    ]
+  },
+  "837": {
+    "id": 837,
+    "order": "590.00000000000000000000",
+    "label": "return to Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__837",
+    "passages": [
+      {
+        "id": 461,
+        "value": "Seventy Families to the South of the City: ʿUmar, the Patriarch and the Return to Jerusalem",
+        "order": "297.00000000000000000000"
+      }
+    ]
+  },
+  "838": {
+    "id": 838,
+    "order": "591.00000000000000000000",
+    "label": "pilgrim guide",
+    "notes": "",
+    "loi_id": "loi_keyword__838",
+    "passages": [
+      {
+        "id": 462,
+        "value": "Three and a Half Years on the Mount of Olives: A Pilgrim's Guide to the Gates and the Mount",
+        "order": "298.00000000000000000000"
+      }
+    ]
+  },
+  "839": {
+    "id": 839,
+    "order": "592.00000000000000000000",
+    "label": "biblical topography",
+    "notes": "",
+    "loi_id": "loi_keyword__839",
+    "passages": [
+      {
+        "id": 462,
+        "value": "Three and a Half Years on the Mount of Olives: A Pilgrim's Guide to the Gates and the Mount",
+        "order": "298.00000000000000000000"
+      }
+    ]
+  },
+  "840": {
+    "id": 840,
+    "order": "593.00000000000000000000",
+    "label": "memorial list",
+    "notes": "",
+    "loi_id": "loi_keyword__840",
+    "passages": [
+      {
+        "id": 463,
+        "value": "From Geʾon Yaʿaqov to She-la-Golah: Two Titles for One Academy",
+        "order": "299.00000000000000000000"
+      }
+    ]
+  },
+  "841": {
+    "id": 841,
+    "order": "594.00000000000000000000",
+    "label": "heads of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__841",
+    "passages": [
+      {
+        "id": 463,
+        "value": "From Geʾon Yaʿaqov to She-la-Golah: Two Titles for One Academy",
+        "order": "299.00000000000000000000"
+      }
+    ]
+  },
+  "842": {
+    "id": 842,
+    "order": "595.00000000000000000000",
+    "label": "priestly gaonic family",
+    "notes": "",
+    "loi_id": "loi_keyword__842",
+    "passages": [
+      {
+        "id": 463,
+        "value": "From Geʾon Yaʿaqov to She-la-Golah: Two Titles for One Academy",
+        "order": "299.00000000000000000000"
+      }
+    ]
+  },
+  "843": {
+    "id": 843,
+    "order": "596.00000000000000000000",
+    "label": "ransom of captives",
+    "notes": "",
+    "loi_id": "loi_keyword__843",
+    "passages": [
+      {
+        "id": 464,
+        "value": "Evil Has Come Down to the Gate of the Land of the Gazelle: Ransoming the Captives",
+        "order": "300.00000000000000000000"
+      }
+    ]
+  },
+  "844": {
+    "id": 844,
+    "order": "597.00000000000000000000",
+    "label": "destruction of communities",
+    "notes": "",
+    "loi_id": "loi_keyword__844",
+    "passages": [
+      {
+        "id": 464,
+        "value": "Evil Has Come Down to the Gate of the Land of the Gazelle: Ransoming the Captives",
+        "order": "300.00000000000000000000"
+      }
+    ]
+  },
+  "845": {
+    "id": 845,
+    "order": "598.00000000000000000000",
+    "label": "diaspora solidarity",
+    "notes": "",
+    "loi_id": "loi_keyword__845",
+    "passages": [
+      {
+        "id": 464,
+        "value": "Evil Has Come Down to the Gate of the Land of the Gazelle: Ransoming the Captives",
+        "order": "300.00000000000000000000"
+      }
+    ]
+  },
+  "846": {
+    "id": 846,
+    "order": "599.00000000000000000000",
+    "label": "land as legal basis",
+    "notes": "",
+    "loi_id": "loi_keyword__846",
+    "passages": [
+      {
+        "id": 465,
+        "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
+        "order": "301.00000000000000000000"
+      }
+    ]
+  },
+  "847": {
+    "id": 847,
+    "order": "600.00000000000000000000",
+    "label": "golah in the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__847",
+    "passages": [
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
+      }
+    ]
+  },
+  "848": {
+    "id": 848,
+    "order": "601.00000000000000000000",
+    "label": "Urim and Tummim",
+    "notes": "",
+    "loi_id": "loi_keyword__848",
+    "passages": [
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
+      }
+    ]
+  },
+  "849": {
+    "id": 849,
+    "order": "602.00000000000000000000",
+    "label": "priestly lineage by tradition",
+    "notes": "",
+    "loi_id": "loi_keyword__849",
+    "passages": [
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
+      }
+    ]
+  },
+  "850": {
+    "id": 850,
+    "order": "603.00000000000000000000",
+    "label": "Aleppo",
+    "notes": "",
+    "loi_id": "loi_keyword__850",
+    "passages": [
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
+      }
+    ]
+  },
+  "851": {
+    "id": 851,
+    "order": "604.00000000000000000000",
+    "label": "judicial appointment",
+    "notes": "",
+    "loi_id": "loi_keyword__851",
+    "passages": [
+      {
+        "id": 468,
+        "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
+        "order": "304.00000000000000000000"
+      }
+    ]
+  },
+  "852": {
+    "id": 852,
+    "order": "605.00000000000000000000",
+    "label": "exclusive jurisdiction",
+    "notes": "",
+    "loi_id": "loi_keyword__852",
+    "passages": [
+      {
+        "id": 468,
+        "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
+        "order": "304.00000000000000000000"
+      }
+    ]
+  },
+  "853": {
+    "id": 853,
+    "order": "606.00000000000000000000",
+    "label": "all the Land of Israel and Syria",
+    "notes": "",
+    "loi_id": "loi_keyword__853",
+    "passages": [
+      {
+        "id": 468,
+        "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
+        "order": "304.00000000000000000000"
+      }
+    ]
+  },
+  "854": {
+    "id": 854,
+    "order": "607.00000000000000000000",
+    "label": "gaʾon ẓevi",
+    "notes": "",
+    "loi_id": "loi_keyword__854",
+    "passages": [
+      {
+        "id": 469,
+        "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
+        "order": "305.00000000000000000000"
+      }
+    ]
+  },
+  "855": {
+    "id": 855,
+    "order": "608.00000000000000000000",
+    "label": "minhag ha-yeshivah",
+    "notes": "",
+    "loi_id": "loi_keyword__855",
+    "passages": [
+      {
+        "id": 469,
+        "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
+        "order": "305.00000000000000000000"
+      }
+    ]
+  },
+  "856": {
+    "id": 856,
+    "order": "609.00000000000000000000",
+    "label": "Babylonian view of other lands",
+    "notes": "",
+    "loi_id": "loi_keyword__856",
+    "passages": [
+      {
+        "id": 469,
+        "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
+        "order": "305.00000000000000000000"
+      }
+    ]
+  },
+  "857": {
+    "id": 857,
+    "order": "610.00000000000000000000",
+    "label": "Fustat",
+    "notes": "",
+    "loi_id": "loi_keyword__857",
+    "passages": [
+      {
+        "id": 469,
+        "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
+        "order": "305.00000000000000000000"
+      }
+    ]
+  },
+  "858": {
+    "id": 858,
+    "order": "611.00000000000000000000",
+    "label": "intercession",
+    "notes": "",
+    "loi_id": "loi_keyword__858",
+    "passages": [
+      {
+        "id": 470,
+        "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
+        "order": "306.00000000000000000000"
+      }
+    ]
+  },
+  "859": {
+    "id": 859,
+    "order": "612.00000000000000000000",
+    "label": "prayer on the Mount of Olives",
+    "notes": "",
+    "loi_id": "loi_keyword__859",
+    "passages": [
+      {
+        "id": 470,
+        "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
+        "order": "306.00000000000000000000"
+      }
+    ]
+  },
+  "860": {
+    "id": 860,
+    "order": "613.00000000000000000000",
+    "label": "pilgrimage festivals",
+    "notes": "",
+    "loi_id": "loi_keyword__860",
+    "passages": [
+      {
+        "id": 470,
+        "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
+        "order": "306.00000000000000000000"
+      }
+    ]
+  },
+  "861": {
+    "id": 861,
+    "order": "614.00000000000000000000",
+    "label": "donations",
+    "notes": "",
+    "loi_id": "loi_keyword__861",
+    "passages": [
+      {
+        "id": 471,
+        "value": "Like a Basket of First Fruits: Gifts to the Academy of the Land",
+        "order": "307.00000000000000000000"
+      }
+    ]
+  },
+  "862": {
+    "id": 862,
+    "order": "615.00000000000000000000",
+    "label": "minhag of the early geonim",
+    "notes": "",
+    "loi_id": "loi_keyword__862",
+    "passages": [
+      {
+        "id": 471,
+        "value": "Like a Basket of First Fruits: Gifts to the Academy of the Land",
+        "order": "307.00000000000000000000"
+      }
+    ]
+  },
+  "863": {
+    "id": 863,
+    "order": "616.00000000000000000000",
+    "label": "established custom of support",
+    "notes": "",
+    "loi_id": "loi_keyword__863",
+    "passages": [
+      {
+        "id": 471,
+        "value": "Like a Basket of First Fruits: Gifts to the Academy of the Land",
+        "order": "307.00000000000000000000"
       }
     ]
   }

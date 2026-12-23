@@ -30,5 +30,45 @@
     "tpq": "858",
     "taq": "875",
     "loi_id": "loi_date__4"
+  },
+  "37": {
+    "id": 37,
+    "order": "5.00000000000000000000",
+    "label": "11th CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__37"
+  },
+  "38": {
+    "id": 38,
+    "order": "6.00000000000000000000",
+    "label": "29 April 1015",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__38"
+  },
+  "39": {
+    "id": 39,
+    "order": "7.00000000000000000000",
+    "label": "c. 1020 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__39"
+  },
+  "40": {
+    "id": 40,
+    "order": "8.00000000000000000000",
+    "label": "February 1021",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__40"
+  },
+  "41": {
+    "id": 41,
+    "order": "9.00000000000000000000",
+    "label": "c. 1015 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__41"
   }
 }

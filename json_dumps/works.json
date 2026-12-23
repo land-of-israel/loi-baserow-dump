@@ -403,13 +403,13 @@
   "10": {
     "id": 10,
     "order": "10.00000000000000000000",
-    "title": "Mi-Seridey ha-geniza",
+    "title": "Pirqoy ben Baboi, Epistle to the Communities of Ifriqiya and Sefarad",
     "reference": "",
     "author": [
       {
-        "id": 4,
-        "value": "Benjamin Manasseh Lewin",
-        "order": "4.00000000000000000000"
+        "id": 42,
+        "value": "Pirqoi ben Baboi",
+        "order": "11.00000000000000000000"
       }
     ],
     "manuscript": [],
@@ -418,8 +418,20 @@
     "loi_id": "loi_work__10",
     "corpus": [],
     "language": [],
-    "genre": [],
-    "edition": []
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 341,
+        "value": "Mi-Seridei ha-Genizah",
+        "order": "85.00000000000000000000"
+      }
+    ]
   },
   "11": {
     "id": 11,
@@ -5526,6 +5538,591 @@
         "id": 37,
         "value": "Saadyana",
         "order": "5.00000000000000000000"
+      }
+    ]
+  },
+  "476": {
+    "id": 476,
+    "order": "187.00000000000000000000",
+    "title": "Leaf from a Judaeo-Arabic chronicle on ʿUmar and the Jews of Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 36,
+        "value": "CUL-TS, TS Arabic Box 6 (1), f. 1",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__476",
+    "corpus": [],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 107,
+        "value": "Chronicle",
+        "order": "11.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "477": {
+    "id": 477,
+    "order": "188.00000000000000000000",
+    "title": "Fragments of a guide for pilgrims to Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 37,
+        "value": "CUL-TS, TS Arabic Box 53, f. 2",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 37,
+        "value": "11th CE",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__477",
+    "corpus": [],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 108,
+        "value": "Pilgrim guide",
+        "order": "12.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "478": {
+    "id": 478,
+    "order": "189.00000000000000000000",
+    "title": "Memorial list of the priestly heads of the Palestinian academy",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 38,
+        "value": "BM, BM Or 5549, f. 1",
+        "order": "6.00000000000000000000"
+      }
+    ],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__478",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 109,
+        "value": "Genealogical list",
+        "order": "13.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "479": {
+    "id": 479,
+    "order": "190.00000000000000000000",
+    "title": "Letter on the destruction of the communities in the Land of Israel",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 39,
+        "value": "CUL-TS, TS Loan 28",
+        "order": "7.00000000000000000000"
+      }
+    ],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__479",
+    "corpus": [],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "480": {
+    "id": 480,
+    "order": "191.00000000000000000000",
+    "title": "Power of attorney of Malka bat Rawḥ, Ramla",
+    "reference": "",
+    "author": [
+      {
+        "id": 396,
+        "value": "court at Ramla",
+        "order": "87.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 40,
+        "value": "CUL-TS, TS 13 J 1, f. 2",
+        "order": "8.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 38,
+        "value": "29 April 1015",
+        "order": "6.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__480",
+    "corpus": [],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 110,
+        "value": "Legal deed (power of attorney)",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "481": {
+    "id": 481,
+    "order": "192.00000000000000000000",
+    "title": "Letter of Ḥananiah ha-Kohen on the dispute with Tiberias (copy)",
+    "reference": "",
+    "author": [
+      {
+        "id": 397,
+        "value": "Ḥananiah ha-Kohen",
+        "order": "88.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 41,
+        "value": "CUL-TS, TS 20.97",
+        "order": "9.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 39,
+        "value": "c. 1020 CE",
+        "order": "7.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__481",
+    "corpus": [],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "482": {
+    "id": 482,
+    "order": "193.00000000000000000000",
+    "title": "Letter from Tiberias to the communities of Aleppo on a false Nasi",
+    "reference": "",
+    "author": [
+      {
+        "id": 398,
+        "value": "Joshua ha-Kohen b. Yaʾir",
+        "order": "89.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 3,
+        "value": "CUL-TS, TS 13 J 35, f. 1 + TS 20.94r",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 39,
+        "value": "c. 1020 CE",
+        "order": "7.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 217,
+        "value": "Tiberias",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__482",
+    "corpus": [],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "483": {
+    "id": 483,
+    "order": "194.00000000000000000000",
+    "title": "Letter from Tiberias on the appointment of Rabbana Mosheh the cantor",
+    "reference": "",
+    "author": [
+      {
+        "id": 399,
+        "value": "Joshua ha-Kohen b. Yaʾir (attributed by handwriting)",
+        "order": "90.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 42,
+        "value": "CUL-TS, TS 12.239",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 39,
+        "value": "c. 1020 CE",
+        "order": "7.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 217,
+        "value": "Tiberias",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__483",
+    "corpus": [],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "484": {
+    "id": 484,
+    "order": "195.00000000000000000000",
+    "title": "Letter of the Exilarch Hezekiah to Judah, Rosh ha-Seder, on Elḥanan b. Shemariah",
+    "reference": "",
+    "author": [
+      {
+        "id": 400,
+        "value": "Hezekiah the Exilarch",
+        "order": "91.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 43,
+        "value": "MS Heidelberg, MS Heidelberg Heb. 10r",
+        "order": "11.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 40,
+        "value": "February 1021",
+        "order": "8.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__484",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "485": {
+    "id": 485,
+    "order": "196.00000000000000000000",
+    "title": "Letter of Josiah Gaon to Nathaniel the banker",
+    "reference": "",
+    "author": [
+      {
+        "id": 401,
+        "value": "Josiah b. Aaron, Gaon",
+        "order": "92.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 44,
+        "value": "JTS, ENA 4020, f. 23",
+        "order": "12.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 39,
+        "value": "c. 1020 CE",
+        "order": "7.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__485",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "486": {
+    "id": 486,
+    "order": "197.00000000000000000000",
+    "title": "Letter of Josiah Gaon to the community of Damietta",
+    "reference": "",
+    "author": [
+      {
+        "id": 401,
+        "value": "Josiah b. Aaron, Gaon",
+        "order": "92.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 45,
+        "value": "CUL-TS, TS 13 J 26, f. 16",
+        "order": "13.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 41,
+        "value": "c. 1015 CE",
+        "order": "9.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__486",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
       }
     ]
   }

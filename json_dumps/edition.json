@@ -2646,5 +2646,107 @@
       }
     ],
     "year": "1927"
+  },
+  "341": {
+    "id": 341,
+    "order": "85.00000000000000000000",
+    "label": "Mi-Seridei ha-Genizah",
+    "editor": [
+      {
+        "id": 4,
+        "value": "Benjamin Manasseh Lewin",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_parallel__341",
+    "works": [
+      {
+        "id": 10,
+        "value": "Pirqoy ben Baboi, Epistle to the Communities of Ifriqiya and Sefarad",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "publisher": "Tarbiz",
+    "place": [],
+    "year": "1931"
+  },
+  "342": {
+    "id": 342,
+    "order": "86.00000000000000000000",
+    "label": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+    "editor": [
+      {
+        "id": 395,
+        "value": "Moshe Gil",
+        "order": "86.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_parallel__342",
+    "works": [
+      {
+        "id": 476,
+        "value": "Leaf from a Judaeo-Arabic chronicle on ʿUmar and the Jews of Jerusalem",
+        "order": "187.00000000000000000000"
+      },
+      {
+        "id": 477,
+        "value": "Fragments of a guide for pilgrims to Jerusalem",
+        "order": "188.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "Memorial list of the priestly heads of the Palestinian academy",
+        "order": "189.00000000000000000000"
+      },
+      {
+        "id": 479,
+        "value": "Letter on the destruction of the communities in the Land of Israel",
+        "order": "190.00000000000000000000"
+      },
+      {
+        "id": 480,
+        "value": "Power of attorney of Malka bat Rawḥ, Ramla",
+        "order": "191.00000000000000000000"
+      },
+      {
+        "id": 481,
+        "value": "Letter of Ḥananiah ha-Kohen on the dispute with Tiberias (copy)",
+        "order": "192.00000000000000000000"
+      },
+      {
+        "id": 482,
+        "value": "Letter from Tiberias to the communities of Aleppo on a false Nasi",
+        "order": "193.00000000000000000000"
+      },
+      {
+        "id": 483,
+        "value": "Letter from Tiberias on the appointment of Rabbana Mosheh the cantor",
+        "order": "194.00000000000000000000"
+      },
+      {
+        "id": 484,
+        "value": "Letter of the Exilarch Hezekiah to Judah, Rosh ha-Seder, on Elḥanan b. Shemariah",
+        "order": "195.00000000000000000000"
+      },
+      {
+        "id": 485,
+        "value": "Letter of Josiah Gaon to Nathaniel the banker",
+        "order": "196.00000000000000000000"
+      },
+      {
+        "id": 486,
+        "value": "Letter of Josiah Gaon to the community of Damietta",
+        "order": "197.00000000000000000000"
+      }
+    ],
+    "publisher": "Tel Aviv Univ.",
+    "place": [
+      {
+        "id": 271,
+        "value": "Tel Aviv",
+        "order": "48.00000000000000000000"
+      }
+    ],
+    "year": "1983"
   }
 }

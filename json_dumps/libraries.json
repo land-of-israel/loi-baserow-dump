@@ -20,5 +20,29 @@
     "place": [],
     "full_label": "Cambridge University Library Taylor-Schechter",
     "loi_id": "loi_library__2"
+  },
+  "3": {
+    "id": 3,
+    "order": "3.00000000000000000000",
+    "label": "BM",
+    "place": [],
+    "full_label": "British Library",
+    "loi_id": "loi_library__3"
+  },
+  "4": {
+    "id": 4,
+    "order": "4.00000000000000000000",
+    "label": "MS Heidelberg",
+    "place": [],
+    "full_label": "Heidelberg University Library",
+    "loi_id": "loi_library__4"
+  },
+  "5": {
+    "id": 5,
+    "order": "5.00000000000000000000",
+    "label": "JTS",
+    "place": [],
+    "full_label": "The Library of the Jewish Theological Seminary",
+    "loi_id": "loi_library__5"
   }
 }

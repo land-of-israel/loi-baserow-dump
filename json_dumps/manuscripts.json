@@ -42,10 +42,221 @@
   "3": {
     "id": 3,
     "order": "3.00000000000000000000",
-    "shelfmark": [],
-    "library": [],
-    "idno": "",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 35, f. 1 + TS 20.94r"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 35, f. 1 + TS 20.94r",
     "loi_id": "loi_ms__3",
+    "facsimile": ""
+  },
+  "36": {
+    "id": 36,
+    "order": "4.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS Arabic Box 6 (1), f. 1"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS Arabic Box 6 (1), f. 1",
+    "loi_id": "loi_ms__36",
+    "facsimile": ""
+  },
+  "37": {
+    "id": 37,
+    "order": "5.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS Arabic Box 53, f. 2"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS Arabic Box 53, f. 2",
+    "loi_id": "loi_ms__37",
+    "facsimile": ""
+  },
+  "38": {
+    "id": 38,
+    "order": "6.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 3,
+        "value": "BM, BM Or 5549, f. 1"
+      }
+    ],
+    "library": [
+      {
+        "id": 3,
+        "value": "BM",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "idno": "BM Or 5549, f. 1",
+    "loi_id": "loi_ms__38",
+    "facsimile": ""
+  },
+  "39": {
+    "id": 39,
+    "order": "7.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS Loan 28"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS Loan 28",
+    "loi_id": "loi_ms__39",
+    "facsimile": ""
+  },
+  "40": {
+    "id": 40,
+    "order": "8.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 1, f. 2"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 1, f. 2",
+    "loi_id": "loi_ms__40",
+    "facsimile": ""
+  },
+  "41": {
+    "id": 41,
+    "order": "9.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 20.97"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 20.97",
+    "loi_id": "loi_ms__41",
+    "facsimile": ""
+  },
+  "42": {
+    "id": 42,
+    "order": "10.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 12.239"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 12.239",
+    "loi_id": "loi_ms__42",
+    "facsimile": ""
+  },
+  "43": {
+    "id": 43,
+    "order": "11.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 4,
+        "value": "MS Heidelberg, MS Heidelberg Heb. 10r"
+      }
+    ],
+    "library": [
+      {
+        "id": 4,
+        "value": "MS Heidelberg",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "idno": "MS Heidelberg Heb. 10r",
+    "loi_id": "loi_ms__43",
+    "facsimile": ""
+  },
+  "44": {
+    "id": 44,
+    "order": "12.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 5,
+        "value": "JTS, ENA 4020, f. 23"
+      }
+    ],
+    "library": [
+      {
+        "id": 5,
+        "value": "JTS",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "idno": "ENA 4020, f. 23",
+    "loi_id": "loi_ms__44",
+    "facsimile": ""
+  },
+  "45": {
+    "id": 45,
+    "order": "13.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 26, f. 16"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 26, f. 16",
+    "loi_id": "loi_ms__45",
     "facsimile": ""
   }
 }

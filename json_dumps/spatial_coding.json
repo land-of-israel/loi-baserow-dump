@@ -975,6 +975,41 @@
         "id": 318,
         "value": "There Is No Commandment of Terumah outside the Land: The Early Rabbis Were Stringent upon Themselves",
         "order": "289.00000000000000000000"
+      },
+      {
+        "id": 460,
+        "value": "Five Hundred Years of Persecution: The Customs of Ereẓ Israel as Residue of Shemad",
+        "order": "295.66666666666668561447"
+      },
+      {
+        "id": 355,
+        "value": "Whoever Splits the Staff Against the Head of the Academy: Obedience to the Gaonate and the Rulings of a Deposed Appointee",
+        "order": "296.00000000000000000000"
+      },
+      {
+        "id": 465,
+        "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
+        "order": "301.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+        "order": "302.00000000000000000000"
+      },
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
+      },
+      {
+        "id": 468,
+        "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
+        "order": "304.00000000000000000000"
+      },
+      {
+        "id": 469,
+        "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
+        "order": "305.00000000000000000000"
       }
     ]
   },
@@ -1994,6 +2029,41 @@
         "id": 320,
         "value": "These Halakhot Spread Throughout All of Ereẓ Israel: The Land as the Scene of the Mishnah's Reception",
         "order": "291.00000000000000000000"
+      },
+      {
+        "id": 323,
+        "value": "While They Dwelt in the Land: Oral Preservation, Exile, and the Writing of the Talmud",
+        "order": "294.00000000000000000000"
+      },
+      {
+        "id": 459,
+        "value": "Houses of Study in Every Province of Ifriqiya and Every Place of Sefarad",
+        "order": "295.50000000000000000000"
+      },
+      {
+        "id": 461,
+        "value": "Seventy Families to the South of the City: ʿUmar, the Patriarch and the Return to Jerusalem",
+        "order": "297.00000000000000000000"
+      },
+      {
+        "id": 462,
+        "value": "Three and a Half Years on the Mount of Olives: A Pilgrim's Guide to the Gates and the Mount",
+        "order": "298.00000000000000000000"
+      },
+      {
+        "id": 464,
+        "value": "Evil Has Come Down to the Gate of the Land of the Gazelle: Ransoming the Captives",
+        "order": "300.00000000000000000000"
+      },
+      {
+        "id": 469,
+        "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
+        "order": "305.00000000000000000000"
+      },
+      {
+        "id": 470,
+        "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
+        "order": "306.00000000000000000000"
       }
     ]
   },
@@ -2358,6 +2428,41 @@
         "id": 322,
         "value": "Come to Jerusalem, or Send Five from Every City: The Land's Claim on a Merchant Diaspora",
         "order": "293.00000000000000000000"
+      },
+      {
+        "id": 354,
+        "value": "Zion Is Nothing but the Academy: Redemption Comes First to the Yeshivah of Babylonia",
+        "order": "295.00000000000000000000"
+      },
+      {
+        "id": 461,
+        "value": "Seventy Families to the South of the City: ʿUmar, the Patriarch and the Return to Jerusalem",
+        "order": "297.00000000000000000000"
+      },
+      {
+        "id": 462,
+        "value": "Three and a Half Years on the Mount of Olives: A Pilgrim's Guide to the Gates and the Mount",
+        "order": "298.00000000000000000000"
+      },
+      {
+        "id": 463,
+        "value": "From Geʾon Yaʿaqov to She-la-Golah: Two Titles for One Academy",
+        "order": "299.00000000000000000000"
+      },
+      {
+        "id": 464,
+        "value": "Evil Has Come Down to the Gate of the Land of the Gazelle: Ransoming the Captives",
+        "order": "300.00000000000000000000"
+      },
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
+      },
+      {
+        "id": 471,
+        "value": "Like a Basket of First Fruits: Gifts to the Academy of the Land",
+        "order": "307.00000000000000000000"
       }
     ]
   }

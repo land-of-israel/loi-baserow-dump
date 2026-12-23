@@ -122,6 +122,11 @@
         "id": 298,
         "value": "Otzar Ha-Geonim Megillah",
         "order": "74.00000000000000000000"
+      },
+      {
+        "id": 341,
+        "value": "Mi-Seridei ha-Genizah",
+        "order": "85.00000000000000000000"
       }
     ]
   },
@@ -1297,5 +1302,88 @@
         "order": "84.00000000000000000000"
       }
     ]
+  },
+  "395": {
+    "id": 395,
+    "order": "86.00000000000000000000",
+    "name": "Moshe Gil",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__395",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "396": {
+    "id": 396,
+    "order": "87.00000000000000000000",
+    "name": "court at Ramla",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__396",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "397": {
+    "id": 397,
+    "order": "88.00000000000000000000",
+    "name": "Ḥananiah ha-Kohen",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__397",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "398": {
+    "id": 398,
+    "order": "89.00000000000000000000",
+    "name": "Joshua ha-Kohen b. Yaʾir",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__398",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "399": {
+    "id": 399,
+    "order": "90.00000000000000000000",
+    "name": "Joshua ha-Kohen b. Yaʾir (attributed by handwriting)",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__399",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "400": {
+    "id": 400,
+    "order": "91.00000000000000000000",
+    "name": "Hezekiah the Exilarch",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__400",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "401": {
+    "id": 401,
+    "order": "92.00000000000000000000",
+    "name": "Josiah b. Aaron, Gaon",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__401",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
   }
 }

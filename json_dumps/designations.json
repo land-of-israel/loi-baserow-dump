@@ -54,6 +54,11 @@
         "id": 441,
         "value": "Founded upon the Holy Mountains: The Two Reference Points of Intercalation",
         "order": "248.50000000000000000000"
+      },
+      {
+        "id": 468,
+        "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
+        "order": "304.00000000000000000000"
       }
     ],
     "form_he": "עיר הקודש",
@@ -104,6 +109,16 @@
         "id": 216,
         "value": "The Temple Revealed, the Nations Converted, and the Pillar of Fire over Jerusalem",
         "order": "187.00000000000000000000"
+      },
+      {
+        "id": 354,
+        "value": "Zion Is Nothing but the Academy: Redemption Comes First to the Yeshivah of Babylonia",
+        "order": "295.00000000000000000000"
+      },
+      {
+        "id": 462,
+        "value": "Three and a Half Years on the Mount of Olives: A Pilgrim's Guide to the Gates and the Mount",
+        "order": "298.00000000000000000000"
       }
     ],
     "form_he": "ציון",
@@ -129,7 +144,18 @@
     "order": "4.00000000000000000000",
     "label": "Ereẓ ha-Ẓevi",
     "loi_id": "loi_parallel__36",
-    "passages": [],
+    "passages": [
+      {
+        "id": 464,
+        "value": "Evil Has Come Down to the Gate of the Land of the Gazelle: Ransoming the Captives",
+        "order": "300.00000000000000000000"
+      },
+      {
+        "id": 469,
+        "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
+        "order": "305.00000000000000000000"
+      }
+    ],
     "form_he": "ארץ הצבי",
     "source": [
       {
@@ -198,6 +224,21 @@
         "id": 233,
         "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
         "order": "204.00000000000000000000"
+      },
+      {
+        "id": 462,
+        "value": "Three and a Half Years on the Mount of Olives: A Pilgrim's Guide to the Gates and the Mount",
+        "order": "298.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+        "order": "302.00000000000000000000"
+      },
+      {
+        "id": 470,
+        "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
+        "order": "306.00000000000000000000"
       }
     ],
     "form_he": "הר הזתים",
@@ -463,6 +504,16 @@
         "id": 322,
         "value": "Come to Jerusalem, or Send Five from Every City: The Land's Claim on a Merchant Diaspora",
         "order": "293.00000000000000000000"
+      },
+      {
+        "id": 468,
+        "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
+        "order": "304.00000000000000000000"
+      },
+      {
+        "id": 470,
+        "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
+        "order": "306.00000000000000000000"
       }
     ],
     "form_he": "ירושלים",
@@ -1527,6 +1578,36 @@
         "id": 320,
         "value": "These Halakhot Spread Throughout All of Ereẓ Israel: The Land as the Scene of the Mishnah's Reception",
         "order": "291.00000000000000000000"
+      },
+      {
+        "id": 460,
+        "value": "Five Hundred Years of Persecution: The Customs of Ereẓ Israel as Residue of Shemad",
+        "order": "295.66666666666668561447"
+      },
+      {
+        "id": 465,
+        "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
+        "order": "301.00000000000000000000"
+      },
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
+      },
+      {
+        "id": 468,
+        "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
+        "order": "304.00000000000000000000"
+      },
+      {
+        "id": 470,
+        "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
+        "order": "306.00000000000000000000"
+      },
+      {
+        "id": 471,
+        "value": "Like a Basket of First Fruits: Gifts to the Academy of the Land",
+        "order": "307.00000000000000000000"
       }
     ],
     "form_he": "ארץ ישראל",
@@ -1810,6 +1891,21 @@
         "id": 313,
         "value": "Our Rabbis in Bavel, Our Rabbis in Ereẓ Israel: A Key to the Collective Designations",
         "order": "284.00000000000000000000"
+      },
+      {
+        "id": 463,
+        "value": "From Geʾon Yaʿaqov to She-la-Golah: Two Titles for One Academy",
+        "order": "299.00000000000000000000"
+      },
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
+      },
+      {
+        "id": 469,
+        "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
+        "order": "305.00000000000000000000"
       }
     ],
     "form_he": "הגולה",
@@ -1935,6 +2031,11 @@
         "id": 287,
         "value": "Eight Hundred and Fifty Years They Kept upon the Land: Computing the Sabbatical Year from Seder Olam",
         "order": "258.00000000000000000000"
+      },
+      {
+        "id": 323,
+        "value": "While They Dwelt in the Land: Oral Preservation, Exile, and the Writing of the Talmud",
+        "order": "294.00000000000000000000"
       }
     ],
     "form_he": "הארץ",
@@ -2444,6 +2545,11 @@
         "id": 318,
         "value": "There Is No Commandment of Terumah outside the Land: The Early Rabbis Were Stringent upon Themselves",
         "order": "289.00000000000000000000"
+      },
+      {
+        "id": 354,
+        "value": "Zion Is Nothing but the Academy: Redemption Comes First to the Yeshivah of Babylonia",
+        "order": "295.00000000000000000000"
       }
     ],
     "form_he": "בבל",
@@ -2659,6 +2765,11 @@
         "id": 456,
         "value": "Caesarea like Judaea, All Other Lands like Jerusalem: Custom Decides, and Jerusalem Is the Default",
         "order": "266.50000000000000000000"
+      },
+      {
+        "id": 465,
+        "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
+        "order": "301.00000000000000000000"
       }
     ],
     "form_he": "יהודה",
@@ -3021,6 +3132,11 @@
         "id": 190,
         "value": "We Ban Whoever Eats It: A Later Reversal on Gentile Butter",
         "order": "161.00000000000000000000"
+      },
+      {
+        "id": 459,
+        "value": "Houses of Study in Every Province of Ifriqiya and Every Place of Sefarad",
+        "order": "295.50000000000000000000"
       }
     ],
     "form_he": "אפריקא",
@@ -3045,6 +3161,11 @@
         "id": 52,
         "value": "Two Academies Never Conquered: Babylonia as the Seat of Oral Torah",
         "order": "23.00000000000000000000"
+      },
+      {
+        "id": 354,
+        "value": "Zion Is Nothing but the Academy: Redemption Comes First to the Yeshivah of Babylonia",
+        "order": "295.00000000000000000000"
       }
     ],
     "form_he": "בת בבל",
@@ -3115,6 +3236,16 @@
         "id": 294,
         "value": "The Sound of a Mill in Burni: Secret Signs of the Persecution, and the Custom That Outlived It",
         "order": "265.00000000000000000000"
+      },
+      {
+        "id": 354,
+        "value": "Zion Is Nothing but the Academy: Redemption Comes First to the Yeshivah of Babylonia",
+        "order": "295.00000000000000000000"
+      },
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
       }
     ],
     "form_he": "אדום",
@@ -3303,6 +3434,11 @@
         "id": 254,
         "value": "A Question from Egypt to Daniel ben Azarya, Gaon and Nasi of the Land of Israel",
         "order": "225.00000000000000000000"
+      },
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
       }
     ],
     "form_he": "מצרים",
@@ -3463,6 +3599,11 @@
         "id": 97,
         "value": "Forbidden in the Land, Permitted in Syria, Bought outside: Doubtful Orlah",
         "order": "68.00000000000000000000"
+      },
+      {
+        "id": 468,
+        "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
+        "order": "304.00000000000000000000"
       }
     ],
     "form_he": "סוריא",
@@ -3564,6 +3705,16 @@
         "id": 251,
         "value": "Standing on Her Ḥazaqah in Her Holiness: Shelomo ben Yehudah to the Community of Tiberias",
         "order": "222.00000000000000000000"
+      },
+      {
+        "id": 461,
+        "value": "Seventy Families to the South of the City: ʿUmar, the Patriarch and the Return to Jerusalem",
+        "order": "297.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+        "order": "302.00000000000000000000"
       }
     ],
     "form_he": "קהל טבריה",
@@ -5393,6 +5544,11 @@
         "id": 281,
         "value": "They Saw It in Public: The Sages of Ereẓ Israel and Edom on the Names, and Natronai's Leap of the Road",
         "order": "252.00000000000000000000"
+      },
+      {
+        "id": 459,
+        "value": "Houses of Study in Every Province of Ifriqiya and Every Place of Sefarad",
+        "order": "295.50000000000000000000"
       }
     ],
     "form_he": "חכמי ספרד",
@@ -5757,6 +5913,179 @@
         "id": 37,
         "value": "Babylonia",
         "order": "5.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "414": {
+    "id": 414,
+    "order": "128.00000000000000000000",
+    "label": "ha-Birah",
+    "loi_id": "loi_parallel__414",
+    "passages": [
+      {
+        "id": 323,
+        "value": "While They Dwelt in the Land: Oral Preservation, Exile, and the Writing of the Talmud",
+        "order": "294.00000000000000000000"
+      }
+    ],
+    "form_he": "הבירה",
+    "source": [],
+    "gloss_en": "„the citadel“ — here the Temple, in the phrase „the building of the Birah a second time“; biblical usage for the Temple complex (1 Chr 29:1, 19) rather than the fortress of Neh 2:8",
+    "referent": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "415": {
+    "id": 415,
+    "order": "129.00000000000000000000",
+    "label": "Malkhut Madai",
+    "loi_id": "loi_parallel__415",
+    "passages": [
+      {
+        "id": 323,
+        "value": "While They Dwelt in the Land: Oral Preservation, Exile, and the Writing of the Talmud",
+        "order": "294.00000000000000000000"
+      }
+    ],
+    "form_he": "מלכות מדי",
+    "source": [],
+    "gloss_en": "„the kingdom of Media“ — the imperial era in which the last prophets came to an end; standard rabbinic designation for the Persian period",
+    "referent": [
+      {
+        "id": 270,
+        "value": "Persia",
+        "order": "47.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "416": {
+    "id": 416,
+    "order": "130.00000000000000000000",
+    "label": "Sūq al-Yahūd",
+    "loi_id": "loi_parallel__416",
+    "passages": [
+      {
+        "id": 461,
+        "value": "Seventy Families to the South of the City: ʿUmar, the Patriarch and the Return to Jerusalem",
+        "order": "297.00000000000000000000"
+      }
+    ],
+    "form_he": "סוק אליהוד",
+    "source": [],
+    "gloss_en": "Market of the Jews",
+    "referent": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "417": {
+    "id": 417,
+    "order": "131.00000000000000000000",
+    "label": "al-Quds",
+    "loi_id": "loi_parallel__417",
+    "passages": [
+      {
+        "id": 461,
+        "value": "Seventy Families to the South of the City: ʿUmar, the Patriarch and the Return to Jerusalem",
+        "order": "297.00000000000000000000"
+      },
+      {
+        "id": 466,
+        "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+        "order": "302.00000000000000000000"
+      }
+    ],
+    "form_he": "אלקודס",
+    "source": [],
+    "gloss_en": "al-Quds",
+    "referent": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "418": {
+    "id": 418,
+    "order": "132.00000000000000000000",
+    "label": "Ramla",
+    "loi_id": "loi_parallel__418",
+    "passages": [
+      {
+        "id": 465,
+        "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
+        "order": "301.00000000000000000000"
+      }
+    ],
+    "form_he": "רמלה",
+    "source": [],
+    "gloss_en": "Ramla",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "419": {
+    "id": 419,
+    "order": "133.00000000000000000000",
+    "label": "Medinatkhem",
+    "loi_id": "loi_parallel__419",
+    "passages": [
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
+      }
+    ],
+    "form_he": "מדינתכם",
+    "source": [],
+    "gloss_en": "\"your city\": the addressees' city, seat of a Sanhedrin, ḥaverim, sages and pupils; identified by Gil as Aleppo, not named in the preserved text",
+    "referent": [
+      {
+        "id": 272,
+        "value": "Aleppo",
+        "order": "49.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "420": {
+    "id": 420,
+    "order": "134.00000000000000000000",
+    "label": "Kalneh",
+    "loi_id": "loi_parallel__420",
+    "passages": [
+      {
+        "id": 467,
+        "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+        "order": "303.00000000000000000000"
+      }
+    ],
+    "form_he": "כלנה",
+    "source": [],
+    "gloss_en": "biblical city name used for a contemporary place; identified by Gil as al-Raqqa on the Euphrates",
+    "referent": [
+      {
+        "id": 215,
+        "value": "Syria",
+        "order": "24.00000000000000000000"
       }
     ],
     "commentary": ""

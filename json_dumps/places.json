@@ -199,6 +199,11 @@
         "id": 412,
         "value": "Meqom Barad Gadol",
         "order": "126.00000000000000000000"
+      },
+      {
+        "id": 418,
+        "value": "Ramla",
+        "order": "132.00000000000000000000"
       }
     ],
     "edition": []
@@ -256,6 +261,21 @@
         "id": 333,
         "value": "Qehala Qaddisha di-Yrushalayim",
         "order": "78.00000000000000000000"
+      },
+      {
+        "id": 414,
+        "value": "ha-Birah",
+        "order": "128.00000000000000000000"
+      },
+      {
+        "id": 416,
+        "value": "Sūq al-Yahūd",
+        "order": "130.00000000000000000000"
+      },
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
       }
     ],
     "edition": [
@@ -856,6 +876,11 @@
         "id": 297,
         "value": "Surya",
         "order": "42.00000000000000000000"
+      },
+      {
+        "id": 420,
+        "value": "Kalneh",
+        "order": "134.00000000000000000000"
       }
     ],
     "edition": []
@@ -1255,6 +1280,57 @@
         "id": 406,
         "value": "ʿUmān",
         "order": "120.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "270": {
+    "id": 270,
+    "order": "47.00000000000000000000",
+    "name": "Persia",
+    "geonames": "",
+    "loi_id": "loi_place__270",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 415,
+        "value": "Malkhut Madai",
+        "order": "129.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "271": {
+    "id": 271,
+    "order": "48.00000000000000000000",
+    "name": "Tel Aviv",
+    "geonames": "",
+    "loi_id": "loi_place__271",
+    "wikidata": "",
+    "note": "",
+    "designations": [],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "272": {
+    "id": 272,
+    "order": "49.00000000000000000000",
+    "name": "Aleppo",
+    "geonames": "",
+    "loi_id": "loi_place__272",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 419,
+        "value": "Medinatkhem",
+        "order": "133.00000000000000000000"
       }
     ],
     "edition": []

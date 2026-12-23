@@ -12,5 +12,12 @@
     "language": "Aramaic",
     "notes": "",
     "loi_id": "loi_lang__2"
+  },
+  "3": {
+    "id": 3,
+    "order": "3.00000000000000000000",
+    "language": "Judaeo-Arabic",
+    "notes": "",
+    "loi_id": "loi_lang__3"
   }
 }

@@ -21322,11 +21322,22 @@
     "id": 323,
     "order": "294.00000000000000000000",
     "title": "While They Dwelt in the Land: Oral Preservation, Exile, and the Writing of the Talmud",
-    "text": "ויהי כי מלאו למתנה אלף שנים מימי משה איש האלהים לתם יתר הנביאים\nבמלכות מדי ונחתום חזון בשנת הארבעים לבנות הבירה שנית במעט עם: בראות\nהורינו את ההמון כי נכם בכל הארץ ויגרו על ההנא לבלתי השבת ויאספו כל מלה\nאשר העתיקו מני קדם למצוה ולחוק ליהו\nולעדות וימלאום במדע מלאות תכן: ויקראו את שמם משנה: וישארו דברים אשר\nקוו כי ישמרו בשבתם בארץ כי יעו מענפי החקות הנה: יספנו סור גם נטה וגלינו\nעוד ותהי הנפצת נפוץ העוללת או פזר\nהנוקף: וייראו מהנשותם ויקבצום גם המה\nותלמוד קראום לשנים חמש מאות\nמן הקץ הראשון: כי כה אמרו אבותינו\nכל מליץ וכל אציל ורב חמלה על העם\nאנחנו מפקדים ממלכות אלהים ללמד\nעם עמו בלבב שלם את התורה ואת",
+    "text": "ויהי כי מלאו למתנה אלף שנים מימי משה איש האלהים לתם יתר הנביאים במלכות מדי, ונחתום חזון בשנת הארבעים לבנות הבירה שנית במעט עם. בראות הורינו את ההמון כי ⟨נכם⟩ בכל הארץ, ויגרו על ⟨ההנא⟩ לבלתי השבת, ויאספו כל מלה אשר העתיקו מני קדם למצוה ולחוק ⟨ליהו⟩ ולעדות, וימלאום במדע מלאות תכן, ויקראו את שמם משנה. וישארו דברים אשר קוו כי ישמרו בשבתם בארץ, כי ⟨יעו⟩ מענפי החקות. הנה יספנו סור גם נטה וגלינו עוד, ותהי הנפצת נפוץ העוללת או פזר הנוקף, וייראו מהנשותם ויקבצום גם המה, ותלמוד קראום, לשנים חמש מאות מן הקץ הראשון. כי כה אמרו אבותינו: כל מליץ וכל אציל ורב חמלה על העם אנחנו מפקדים ממלכות אלהים ללמד עם עמו בלבב שלם את התורה ואת…",
     "loi_id": "loi_passage__323",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 642,
+        "value": "Daniel 9:24",
+        "order": "425.00000000000000000000"
+      },
+      {
+        "id": 643,
+        "value": "Isaiah 24:13",
+        "order": "426.00000000000000000000"
+      }
+    ],
     "commentary": "",
     "work": [
       {
@@ -21335,19 +21346,120 @@
         "order": "186.00000000000000000000"
       }
     ],
-    "german_translation": "",
+    "german_translation": "Und es geschah, als tausend Jahre seit der Gabe [der Tora], von den Tagen Mosches, des Gottesmannes, bis zum Ende der letzten Propheten unter der Herrschaft Mediens erfüllt waren, da wurde die Vision versiegelt [vgl. Dan 9,24] im vierzigsten Jahr des zweiten Baus des Tempels durch ein geringes Volk.\n\nAls unsere Lehrer die Menge sahen, dass sie ⟨unklar⟩ im ganzen Lande war, fürchteten sie ⟨unklar⟩, damit es nicht unwiederbringlich sei, und sammelten jedes Wort, das sie von alters her überliefert hatten (heʿetiqu) — zu Gebot und zu Satzung, ⟨unklar⟩ und zu Zeugnis —, und füllten sie mit Wissen in vollem Maße, und nannten ihren Namen Mischna.\n\nUnd es blieben Dinge übrig, von denen sie hofften, sie würden bewahrt, solange sie im Lande wohnten, denn man ⟨war abgewichen⟩ von den Zweigen der Satzungen. Siehe, wir fuhren fort abzuweichen und auch zu wanken, und wir wurden abermals verbannt, und die Zerstreuung wurde wie das Nachlesen der letzten Trauben oder das Abschütteln beim Ölbaumschlagen [Jes 24,13]. Da fürchteten sie, dass sie vergessen würden, und sammelten auch diese, und nannten sie Talmud — fünfhundert Jahre nach dem ersten Ende.\n\nDenn so sprachen unsere Väter: Jeder Ausleger und jeder Edle und jeder, der sich über das Volk erbarmt — wir sind von der Königsherrschaft Gottes eingesetzt, mit seinem Volk von ganzem Herzen die Tora zu lehren und …",
     "page": "p. 5",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 827,
+        "value": "sealing of prophecy",
+        "order": "580.00000000000000000000"
+      },
+      {
+        "id": 828,
+        "value": "dwelling in the Land as the medium of oral preservation",
+        "order": "581.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 44,
+        "value": "Ha-Areẓ",
+        "order": "12.00000000000000000000"
+      },
+      {
+        "id": 414,
+        "value": "ha-Birah",
+        "order": "128.00000000000000000000"
+      },
+      {
+        "id": 415,
+        "value": "Malkhut Madai",
+        "order": "129.00000000000000000000"
+      }
+    ]
   },
   "354": {
     "id": 354,
     "order": "295.00000000000000000000",
-    "title": "Pirkoy ben Baboi (Lewin)",
-    "text": "שבעל פה מישראל) והלכה למעשה שבפיהם שלמדו מרבותם ורבותם מרבותם עד משה רבינו הלכה למשה מסיני. אף לימות המשיח אין רואין) חבלו של משיח שכך כת') הוי ציון המלטי יושבת בת בבל המלטי מאדום) הרשעה ומג\\[לותה?\\] ואין ציון אלא ישיבה שמצוינין בתורה ובמצות שכך כת') חולי וגוחי בת ציון כיולדה וג') ואין גאולה באה תחלה אלא לישיבה דבבל שכשם שישראל נגאלין ב\\[מ'\\] לפיכך גאולה באה להם תחלה שכך כת') שם תנצלי וג'. ושמענו שזיכה ה\\[מק'\\] אתכם וקבע בתי מדרשות בכל מדינות אפריקיא ובכל מקומות שבספרד וזיכה הקב'הו אתכם להגות ולע\\[סוק בת\\]ורה ביום ובלילה שמחנו שמחה גדולה ונתננו שבח והודאה \\[להקב'הו\\] שזיכה אתכם יהי רצון מלפני המקום שיזכה אתכם ללמ\\[ד וללמד ל\\]שמר ולעשות כל תלמוד תורתו לשמה אתם וזרעכם זרע \\[זרעכם ע\\[ד עולם שמענו שבאו אצלכם\n\nתלמידים מישיבה ומהן שה\\[י\\]ו קודם באר\\[ץ\\] ישראל ולמדו מנהג ארץ ישראל \\[ונהגו מן\\]הגי השמד \\[ש\\]נהגו בהן בני אר\\[ץ\\] ישראל ועכשו חמש מאות שנה \\[שגזרו\\] שמד עליהם שלא יתעסקו \\[בתורה ונהגו\\] מנהג השמד ולא הניחו מנהג \\[השמד\\] עד היום.. ומקצתן \\[יש בידם פירושים\\] שלמשנה ושלמקצת תלמוד נשים וכל אחד \\[ואחד מן החכמים\\] פירש לדעתו מה שעלה על לבו מפני שלא השיגו מ\\[ן החכמים\\] הראשנים שילמדו אותם הלכה למעשה ואינם מתא\\[מצים\\] ומתחזקים שי\\[שאו ויתנו במלחמתה שלתורה\\] כדי שיעמידו דבר על \\[בוריו ועל פי\\] מנהג לאיסור ולהתר ושלא לעבר על דברי תורה ושלא \\[לבטל מדברי חכמים אפילו\\] דבר אחד בא וראה שאין לך בכל התורה \\[כולה גדול יותר\\] מקיום נפשות שכל המקיים נפש אחת כאילו \\[קיים עולם מלא ו\\]אין לך דבר שהוא עומד בפני פיקוח נפ\\[ש חוץ מע\"ז גלוי עריות\\] ושפיכות דמים וא\\[מ'\\] חכמ' מחללין ש\\[בת על ספק\\] נפשות \\[וכן על מי\\] שנפלה עליו מפולת",
+    "title": "Zion Is Nothing but the Academy: Redemption Comes First to the Yeshivah of Babylonia",
+    "text": "שבעל פה מישראל, והלכה למעשה שבפיהם שלמדו מרבותם ורבותם מרבותם עד משה רבינו הלכה למשה מסיני. אף לימות המשיח אין רואין חבלו של משיח, שכך כתי' הוי ציון המלטי יושבת בת בבל — המלטי מאדום הרשעה ומג\\[לותה?\\]. ואין ציון אלא ישיבה שמצוינין בתורה ובמצות, שכך כתי' חולי וגוחי בת ציון כיולדה וגו'. ואין גאולה באה תחלה אלא לישיבה דבבל, שכשם שישראל נגאלין ב\\[מ'\\], לפיכך גאולה באה להם תחלה, שכך כתי' שם תנצלי וגו",
     "loi_id": "loi_passage__354",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 174,
+        "value": "Zechariah 2:11",
+        "order": "83.00000000000000000000"
+      },
+      {
+        "id": 176,
+        "value": "Micah 4:10",
+        "order": "85.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 10,
+        "value": "Pirqoy ben Baboi, Epistle to the Communities of Ifriqiya and Sefarad",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "german_translation": "[die Tora,] die mündlich ist, von Israel, und die praktische Halakha in ihrem Munde, die sie von ihren Lehrern lernten und ihre Lehrer von ihren Lehrern, bis zu Mosche unserem Lehrer — eine Halakha an Mosche vom Sinai. Auch für die Tage des Messias sehen sie die Wehen des Messias nicht, denn so steht geschrieben: „Ho Zion, entrinne, die du bei der Tochter Babel wohnst“ [Sach 2,11] — entrinne dem frevelhaften Edom und ⟨seinem Exil?⟩. Und „Zion“ meint nichts anderes als die Jeschiwa, die in Tora und Geboten ausgezeichnet (meẓuyyanin) sind, denn so steht geschrieben: „Winde dich und stöhne, Tochter Zion, wie eine Gebärende“ usw. [Mi 4,10]. Und die Erlösung kommt zuerst zu keiner anderen als zur Jeschiwa Babyloniens, denn so wie Israel in ⟨Ägypten?⟩ erlöst wird, darum kommt die Erlösung zuerst zu ihnen, denn so steht geschrieben: „dort wirst du gerettet werden“ usw. [Mi 4,10].",
+    "page": "396ff",
+    "keywords": [
+      {
+        "id": 829,
+        "value": "Zion identified with the academy",
+        "order": "582.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 3,
+        "value": "Ẓiyyon",
+        "order": "3.00000000000000000000"
+      },
+      {
+        "id": 45,
+        "value": "Bavel",
+        "order": "13.00000000000000000000"
+      },
+      {
+        "id": 124,
+        "value": "Bat Bavel",
+        "order": "29.00000000000000000000"
+      },
+      {
+        "id": 157,
+        "value": "Edom",
+        "order": "30.00000000000000000000"
+      }
+    ]
+  },
+  "459": {
+    "id": 459,
+    "order": "295.50000000000000000000",
+    "title": "Houses of Study in Every Province of Ifriqiya and Every Place of Sefarad",
+    "text": "ושמענו שזיכה ה\\[מקום\\] אתכם וקבע בתי מדרשות בכל מדינות אפריקיא ובכל מקומות שבספרד, וזיכה הקב\"ה אתכם להגות ולע\\[סוק בת\\]ורה ביום ובלילה. שמחנו שמחה גדולה ונתננו שבח והודאה \\[להקב\"ה\\] שזיכה אתכם. יהי רצון מלפני המקום שיזכה אתכם ללמ\\[ד וללמד ל\\]שמר ולעשות כל תלמוד תורתו לשמה, אתם וזרעכם וזרע \\[זרעכם עד עולם\\]",
+    "loi_id": "loi_passage__459",
     "translation": "",
     "parallel_text": [],
     "bibl_quotes": [],
@@ -21355,21 +21467,107 @@
     "work": [
       {
         "id": 10,
-        "value": "Mi-Seridey ha-geniza",
+        "value": "Pirqoy ben Baboi, Epistle to the Communities of Ifriqiya and Sefarad",
         "order": "10.00000000000000000000"
       }
     ],
-    "german_translation": "",
+    "german_translation": "Und wir haben gehört, dass der ⟨Allgegenwärtige⟩ euch gewürdigt und Lehrhäuser eingerichtet hat in allen Provinzen Ifriqiyas und an allen Orten in Sefarad, und dass der Heilige, gelobt sei Er, euch gewürdigt hat, ⟨über der Tora zu sinnen und euch mit ihr zu befassen⟩ bei Tag und bei Nacht [vgl. Jos 1,8]. Wir freuten uns mit großer Freude und gaben Lob und Dank ⟨dem Heiligen, gelobt sei Er⟩, der euch gewürdigt hat. Es sei der Wille des Allgegenwärtigen, dass er euch würdige, ⟨zu lernen und zu lehren, zu⟩ bewahren und zu tun all das Studium seiner Tora um ihrer selbst willen — ihr und euer Same und der Same ⟨eures Samens in Ewigkeit⟩.",
     "page": "396ff",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 830,
+        "value": "houses of study established in the West",
+        "order": "583.00000000000000000000"
+      },
+      {
+        "id": 831,
+        "value": "Ifriqiya and Sefarad as addressees",
+        "order": "584.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 123,
+        "value": "Afriqa",
+        "order": "28.00000000000000000000"
+      },
+      {
+        "id": 398,
+        "value": "Sefarad",
+        "order": "112.00000000000000000000"
+      }
+    ]
+  },
+  "460": {
+    "id": 460,
+    "order": "295.66666666666668561447",
+    "title": "Five Hundred Years of Persecution: The Customs of Ereẓ Israel as Residue of Shemad",
+    "text": "שמענו שבאו אצלכם תלמידים מישיבה, ומהן שה\\[י\\]ו קודם באר\\[ץ\\] ישראל ולמדו מנהג ארץ ישראל \\[ונהגו מנ\\]הגי השמד \\[ש\\]נהגו בהן בני אר\\[ץ\\] ישראל. ועכשו חמש מאות שנה \\[שגזרו\\] שמד עליהם שלא יתעסקו \\[בתורה ונהגו\\] מנהג השמד, ולא הניחו מנהג \\[השמד\\] עד היום. ומקצתן \\[יש בידם פירושים\\] שלמשנה ושלמקצת תלמוד נשים, וכל אחד \\[ואחד מן החכמים\\] פירש לדעתו מה שעלה על לבו, מפני שלא השיגו מ\\[ן החכמים\\] הראשנים שילמדו אותם הלכה למעשה. ואינם מתא\\[מצים\\] ומתחזקים שי\\[שאו ויתנו במלחמתה שלתורה\\] כדי שיעמידו דבר על \\[בוריו ועל פי\\] מנהג לאיסור ולהתר, ושלא לעבר על דברי תורה ושלא \\[לבטל מדברי חכמים אפילו\\] דבר אחד. בא וראה שאין לך בכל התורה \\[כולה גדול יותר\\] מקיום נפשות, שכל המקיים נפש אחת כאילו \\[קיים עולם מלא\\]. ו\\[א\\]ין לך דבר שהוא עומד בפני פיקוח נפ\\[ש חוץ מע\"ז וגלוי עריות\\] ושפיכות דמים. וא\\[מרו\\] חכמ' מחללין ש\\[בת על ספק\\] נפשות, \\[וכן על מי\\] שנפלה עליו מפולת",
+    "loi_id": "loi_passage__460",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 644,
+        "value": "mSanhedrin 4:5",
+        "order": "427.00000000000000000000"
+      }
+    ],
+    "commentary": "",
+    "work": [
+      {
+        "id": 10,
+        "value": "Pirqoy ben Baboi, Epistle to the Communities of Ifriqiya and Sefarad",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "german_translation": "Wir haben gehört, dass Schüler aus der Jeschiwa zu euch gekommen sind, und unter ihnen solche, die zuvor in Ereẓ Israel waren und den Brauch von Ereẓ Israel gelernt haben ⟨und die Bräuche⟩ der Verfolgung (shemad) ⟨übten⟩, welche die Leute von Ereẓ Israel übten. Und nun sind es fünfhundert Jahre, ⟨seit man⟩ Verfolgung über sie ⟨verhängte⟩, dass sie sich nicht ⟨mit der Tora befassen sollten, und sie übten⟩ den Brauch der Verfolgung — und sie haben den Brauch ⟨der Verfolgung⟩ bis auf den heutigen Tag nicht abgelegt.\n\nUnd ein Teil von ihnen ⟨hat Kommentare in Händen⟩ zur Mischna und zu einem Teil des Talmud [der Ordnung] Naschim, und ein jeder ⟨von den Gelehrten⟩ legte nach eigenem Dafürhalten aus, was ihm in den Sinn kam, weil sie von ⟨den⟩ früheren ⟨Gelehrten⟩ nichts erlangt haben, die sie praktische Halakha gelehrt hätten. Und sie mühen sich nicht und stärken sich nicht, ⟨im Streit der Tora Rede und Gegenrede zu führen⟩, um eine Sache ⟨in ihrer Lauterkeit und nach⟩ dem Brauch festzustellen, zu Verbot und Erlaubnis, und um nicht gegen Worte der Tora zu verstoßen und ⟨von den Worten der Weisen auch nicht⟩ ein Einziges ⟨aufzuheben⟩.\n\nKomm und sieh: Du hast in der ganzen Tora ⟨nichts Größeres⟩ als die Erhaltung von Leben, denn wer eine einzige Seele erhält, ist, als hätte er ⟨eine ganze Welt erhalten⟩ [mSan 4,5]. Und du hast nichts, was der Lebensrettung entgegensteht, ⟨außer Götzendienst und Unzucht⟩ und Blutvergießen [bSan 74a; bYoma 82a]. Und es ⟨sagten⟩ die Weisen: Man entweiht den ⟨Schabbat bei zweifelhafter⟩ Lebensgefahr, ⟨und ebenso bei dem,⟩ auf den ein Einsturz gefallen ist [mYoma 8,6–7].",
+    "page": "396ff",
+    "keywords": [
+      {
+        "id": 272,
+        "value": "minhagei ha-shemad",
+        "order": "56.00000000000000000000"
+      },
+      {
+        "id": 367,
+        "value": "persecution",
+        "order": "151.00000000000000000000"
+      },
+      {
+        "id": 832,
+        "value": "custom of Ereẓ Israel as custom of persecution",
+        "order": "585.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   },
   "355": {
     "id": 355,
     "order": "296.00000000000000000000",
-    "title": "Samuel ben Hofni",
+    "title": "Whoever Splits the Staff Against the Head of the Academy: Obedience to the Gaonate and the Rulings of a Deposed Appointee",
     "text": "ומן שק אלעצא עלי ראס מתיבה אלעצר אלתאבת אלריאסה פאמצא אחכאם מן עזלה הו פורץ גדירן של ישראל",
     "loi_id": "loi_passage__355",
     "translation": "One who rebels against the head of the yeshiva . . . and carries out the rulings of\\\nsomeone whom he has dismissed breaks down the fences of Israel.",
@@ -21383,11 +21581,826 @@
         "order": "11.00000000000000000000"
       }
     ],
-    "german_translation": "",
+    "german_translation": "Und wer sich gegen das Haupt der Akademie des Zeitalters auflehnt, dessen Vorsteheramt feststeht, und die Urteile dessen vollstreckt, den jener abgesetzt hat — der ist ein Durchbrecher der Zäune Israels.",
     "page": "81–85, 97",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 833,
+        "value": "splitting the staff (shaqqa al-ʿaṣā) as rebellion",
+        "order": "586.00000000000000000000"
+      },
+      {
+        "id": 834,
+        "value": "obedience to the head of the academy",
+        "order": "587.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
     "designations": []
+  },
+  "461": {
+    "id": 461,
+    "order": "297.00000000000000000000",
+    "title": "Seventy Families to the South of the City: ʿUmar, the Patriarch and the Return to Jerusalem",
+    "text": "\\[p. 2, v. 11–18\\]\n\nובעד הדא ארסלו (12) אליהוד אלי סאיר אלשאם יערפוהם (13) מא ואקפהם עומר פארסלו אליהום (14) יקולו וכם יכון עדה אלקום אלנאקלין (15) אלי אלקודס פדכלו אלי עומר קאלו לה (16) ובכם יאמור אמיר אלמומנין באן (17) ינתקלו אלי הדא אלבלד מן טאיפת (18) אליהוד\n\n\n\n\\[p. 3, v. 10–17\\]\n\nתם אנה קאל (11) אין תחבו תסכנו פי אלבלד פקאלו (12) גנובי אלבלד והו סוק אליהוד וכאן מן (13) טלבהם קרב אלקודס ואבואבה (14) וכדאלך מא סילואן ללטבילה פאנעם (15) אמיר אלמומנין עליהם בדאלך תום (16) אן אנתקל מן טבריה וחולהא אלסבעין (17) ביתה בנסאהם ואולאדהם ועמרו",
+    "loi_id": "loi_passage__461",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Rückkehrerzählung: Die Juden wählen den Süden der Stadt, um dem Heiligtum, seinen Toren und dem Wasser des Schiloach nahe zu sein. Ansiedlung wird ausgehandelt (70 Haushalte aus Tiberias).",
+    "work": [
+      {
+        "id": 476,
+        "value": "Leaf from a Judaeo-Arabic chronicle on ʿUmar and the Jews of Jerusalem",
+        "order": "187.00000000000000000000"
+      }
+    ],
+    "german_translation": "\"[S. 2, Z. 11–18]\nDanach sandten die Juden in das ganze al-Schaʾm, um ihnen mitzuteilen, was ʿUmar ihnen zugestanden hatte. Da sandten jene zu ihnen und sagten: „Wie groß soll die Zahl der Leute sein, die nach Jerusalem übersiedeln?“ Sie traten also bei ʿUmar ein und sagten zu ihm: „Wie viele von der Gemeinschaft der Juden sollen auf Befehl des Fürsten der Gläubigen in diese Stadt übersiedeln?“\n\n[S. 3, Z. 10–17]\nDann sagte er: „Wo in der Stadt wollt ihr wohnen?“ Sie sagten: „Im Süden der Stadt“, das ist der Markt der Juden. Denn ihr Wunsch war die Nähe des Heiligtums und seiner Tore, ebenso das Wasser des Schiloach zum Tauchbad. Der Fürst der Gläubigen gewährte ihnen das. Dann zogen aus Tiberias und seiner Umgebung die siebzig Haushalte mit ihren Frauen und Kindern um und bauten (…).\"",
+    "page": "p. 2, recto v. 10 – verso 7; p. 3, v. 8–19",
+    "keywords": [
+      {
+        "id": 835,
+        "value": "ʿUmar b. al-Khaṭṭāb",
+        "order": "588.00000000000000000000"
+      },
+      {
+        "id": 836,
+        "value": "Patriarch of Jerusalem",
+        "order": "589.00000000000000000000"
+      },
+      {
+        "id": 837,
+        "value": "return to Jerusalem",
+        "order": "590.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 301,
+        "value": "Qehal Ṭeveryah",
+        "order": "46.00000000000000000000"
+      },
+      {
+        "id": 416,
+        "value": "Sūq al-Yahūd",
+        "order": "130.00000000000000000000"
+      },
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "462": {
+    "id": 462,
+    "order": "298.00000000000000000000",
+    "title": "Three and a Half Years on the Mount of Olives: A Pilgrim's Guide to the Gates and the Mount",
+    "text": "אלמוצע אן וקף אלכבוד ג סנין ונצף \\[עלי\\] הר הזיתים אלי (11) \\[אן\\] כרבת ירושלם עלי מא קאל ויעל כבוד יי מעל תוך (12) העיר ויעמד על ההר אשר מקדם לעיר ואלי תם יעוד (13) אלכבוד כק ועמדו רגליו ביום ההוא על הר הזיתים וג",
+    "loi_id": "loi_passage__462",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 59,
+        "value": "Zechariah 14:4",
+        "order": "29.00000000000000000000"
+      },
+      {
+        "id": 645,
+        "value": "Ezekiel 11,23",
+        "order": "428.00000000000000000000"
+      }
+    ],
+    "commentary": "Tempeltore und Ölberg als begehbarer Bibeltext. Die Präsenz (al-kavod) stand dreieinhalb Jahre auf dem Ölberg, dort steht jetzt der Sitz der Chasanim; Beleg Ez 11,23 und Sach 14,4.",
+    "work": [
+      {
+        "id": 477,
+        "value": "Fragments of a guide for pilgrims to Jerusalem",
+        "order": "188.00000000000000000000"
+      }
+    ],
+    "german_translation": "(…) der Ort, an dem die Präsenz (al-kavod) dreieinhalb Jahre auf dem Ölberg stand, bis Jerusalem zerstört wurde, wie es heißt: „Und die Herrlichkeit des Herrn stieg auf aus der Mitte der Stadt und stand auf dem Berg, der östlich der Stadt liegt“ (Ez 11,23). Und dorthin wird die Präsenz zurückkehren, wie es heißt: „Und seine Füße werden an jenem Tag auf dem Ölberg stehen“ usw. (Sach 14,4).",
+    "page": "p. 4, a recto v. 1–11; p. 5, a recto v. 12 – verso 8; p. 6, verso v. 9–20",
+    "keywords": [
+      {
+        "id": 528,
+        "value": "Mount of Olives",
+        "order": "312.00000000000000000000"
+      },
+      {
+        "id": 838,
+        "value": "pilgrim guide",
+        "order": "591.00000000000000000000"
+      },
+      {
+        "id": 839,
+        "value": "biblical topography",
+        "order": "592.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 3,
+        "value": "Ẓiyyon",
+        "order": "3.00000000000000000000"
+      },
+      {
+        "id": 38,
+        "value": "Har ha-Zeitim",
+        "order": "6.00000000000000000000"
+      }
+    ]
+  },
+  "463": {
+    "id": 463,
+    "order": "299.00000000000000000000",
+    "title": "From Geʾon Yaʿaqov to She-la-Golah: Two Titles for One Academy",
+    "text": "ראשי ישיבות (9) אליהו הכהן ראש ישיב⟦ת גאון יעקב⟧//ה שלגולה// (10) ושלמה ראש הישיבה שלגולה (11) ומנחם ראש ישיבה שלגולה",
+    "loi_id": "loi_passage__463",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Für dieselbe Familie wechseln „Geʾon Yaʿaqov\" und „die Jeschiwa der Gola\"; in Z. 9 ist der eine Titel gestrichen und der andere darübergesetzt. Titel als Raumanzeiger. Liegt zeitlich hinter deinem Rahmen.",
+    "work": [
+      {
+        "id": 478,
+        "value": "Memorial list of the priestly heads of the Palestinian academy",
+        "order": "189.00000000000000000000"
+      }
+    ],
+    "german_translation": "Häupter der Jeschiwot: Elijahu ha-Kohen, Haupt der Jeschiwa ⟦getilgt: Geʾon Yaʿaqov⟧ //darüber: der Gola//; und Schelomo, Haupt der Jeschiwa der Gola; und Menachem, Haupt der Jeschiwa der Gola.",
+    "page": "p. 9, v. 8–19",
+    "keywords": [
+      {
+        "id": 840,
+        "value": "memorial list",
+        "order": "593.00000000000000000000"
+      },
+      {
+        "id": 841,
+        "value": "heads of the academy",
+        "order": "594.00000000000000000000"
+      },
+      {
+        "id": 842,
+        "value": "priestly gaonic family",
+        "order": "595.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 43,
+        "value": "Ha-Golah",
+        "order": "11.00000000000000000000"
+      }
+    ]
+  },
+  "464": {
+    "id": 464,
+    "order": "300.00000000000000000000",
+    "title": "Evil Has Come Down to the Gate of the Land of the Gazelle: Ransoming the Captives",
+    "text": "\\[p. 20 (gimel), v. 1–3\\]\n\n\\[וגדלה צעקתנו על\\] כובד יגונם וקראנו עליהם (2) \\[בכל רחובות מ\\]ספד ובכל חוצות אמרנו הו הו (3) \\[כי רעה יצאה\\] מאת יי לשער ארץ הצבי\n\n\n\n\\[p. 21 (dalet), v. 11–14\\]\n\nאלהינו קרן הגולה וחידוש המלוכה וישמיע (12) מ\\[כ\\]ל קצה \\[ה\\]ארץ הנה מלך ה\\[מ\\]לך לבית (13) \\[דוד\\] מלכ\\[נ\\]ו \\[צמח\\] שמו וישב ומשל על כסאו (14) \\[למע\\]ן יי אשר \\[נ\\]אמן ולמען חסדי דוד",
+    "loi_id": "loi_passage__464",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 646,
+        "value": "Zechariah 6:12-13",
+        "order": "429.00000000000000000000"
+      },
+      {
+        "id": 647,
+        "value": "Isaiah 49:7",
+        "order": "430.00000000000000000000"
+      },
+      {
+        "id": 648,
+        "value": "Isaiah 55:3",
+        "order": "431.00000000000000000000"
+      },
+      {
+        "id": 649,
+        "value": "Micah 1:12",
+        "order": "432.00000000000000000000"
+      },
+      {
+        "id": 650,
+        "value": "Isaiah 62:11",
+        "order": "433.00000000000000000000"
+      }
+    ],
+    "commentary": "Klage der Diaspora über das Land mit Lösegeldsammlung; mündet in die Erwartung des Königs aus Davids Haus. Datierung umstritten (Kedar: Kreuzfahrerzeit).",
+    "work": [
+      {
+        "id": 479,
+        "value": "Letter on the destruction of the communities in the Land of Israel",
+        "order": "190.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 20 (gimel), Z. 1–3]\n[Und groß war unser Schreien über] die Schwere ihres Kummers, und wir riefen über sie [auf allen Plätzen] Totenklage aus, und auf allen Gassen sagten wir „Weh, weh“ (vgl. Am 5,16); [denn Unheil ging aus] vom Herrn zum Tor des Landes der Zier (ereẓ ha-ẓevi; vgl. Mi 1,12).\n\n[S. 21 (dalet), Z. 11–14]\n(…) unser Gott das Horn der Gola und die Erneuerung des Königtums, und er lasse hören von [jedem] Ende der Erde (vgl. Jes 62,11): Siehe, König ist geworden der König aus dem Haus [Davids], [unser] König, [„Spross“] ist sein Name, und er wird sitzen und herrschen auf seinem Thron (Sach 6,12–13), um des Herrn willen, der treu ist (Jes 49,7), und um der Gnaden Davids willen (Jes 55,3).",
+    "page": "p. 20, gimel v. 3; p. 21, dalet v. 1–2, 9–15",
+    "keywords": [
+      {
+        "id": 843,
+        "value": "ransom of captives",
+        "order": "596.00000000000000000000"
+      },
+      {
+        "id": 844,
+        "value": "destruction of communities",
+        "order": "597.00000000000000000000"
+      },
+      {
+        "id": 845,
+        "value": "diaspora solidarity",
+        "order": "598.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 36,
+        "value": "Ereẓ ha-Ẓevi",
+        "order": "4.00000000000000000000"
+      }
+    ]
+  },
+  "465": {
+    "id": 465,
+    "order": "301.00000000000000000000",
+    "title": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
+    "text": "\\[p. 30, v. 4\\]\n\nבמדינת רמלה הסמוכה ללוד בנחלת בני יהודה איך מלכה בת רוח\n\n\n\n\\[p. 30, v. 8–9\\]\n\nוגמר דעתי אני מודה בפניכם שנתתי לו ארבע אמות קרקע (9) שלי אשר בארץ ישראל ועל גבן הרשיתיהו והשלטתיהו ומניתיהו",
+    "loi_id": "loi_passage__465",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Vier-Ellen-Klausel in der Praxis, ausgestellt im Land selbst. Dazu wird Ramla als „neben Lod, im Erbteil der Söhne Judas\" verortet: Stammesgeographie in der Datierungsformel.",
+    "work": [
+      {
+        "id": 480,
+        "value": "Power of attorney of Malka bat Rawḥ, Ramla",
+        "order": "191.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 30, Z. 4]\nIn der Stadt Ramla, die bei Lod liegt, im Erbteil der Söhne Judas: wie Malka bat Rawach (…)\n\n[S. 30, Z. 8–9]\n(…) und meinem festen Entschluss: Ich erkenne vor euch an, dass ich ihm vier Ellen Boden gegeben habe, die mir gehören im Land Israel, und auf ihrer Grundlage habe ich ihn ermächtigt, ihm Verfügungsgewalt gegeben und ihn eingesetzt (…)",
+    "page": "p. 30, v. 4, 8–10",
+    "keywords": [
+      {
+        "id": 139,
+        "value": "qinyan agav",
+        "order": "16.00000000000000000000"
+      },
+      {
+        "id": 171,
+        "value": "arba' ammot",
+        "order": "17.00000000000000000000"
+      },
+      {
+        "id": 846,
+        "value": "land as legal basis",
+        "order": "599.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 83,
+        "value": "Yehudah",
+        "order": "19.00000000000000000000"
+      },
+      {
+        "id": 418,
+        "value": "Ramla",
+        "order": "132.00000000000000000000"
+      }
+    ]
+  },
+  "466": {
+    "id": 466,
+    "order": "302.00000000000000000000",
+    "title": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
+    "text": "וקד נקץ נפסה באמרין עטימין אחדהא במסאמחתה לנפסה פי אלעבור עלי סנין (27) ואלתאניה בדכולה תחת נידוי חרמנא פי הר הזתים נחן ואלריס אידה אללה וגמאעת \\[ \\] אלחברים אידהם אללה",
+    "loi_id": "loi_passage__466",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Der auf dem Ölberg verkündete Bann bindet; der Dissident von Tiberias verletzt ihn und schaltet Jahre eigenmächtig (al-ʿubūr ʿalā sinīn, Gils Deutung prüfen). Innerpalästinische Konkurrenz zweier Orte.",
+    "work": [
+      {
+        "id": 481,
+        "value": "Letter of Ḥananiah ha-Kohen on the dispute with Tiberias (copy)",
+        "order": "192.00000000000000000000"
+      }
+    ],
+    "german_translation": "Er hat sich selbst durch zwei schwerwiegende Dinge herabgesetzt: das eine, dass er sich beim ʿibbur nach Jahren (?) eigene Freiheiten herausnahm; das zweite, dass er unter den Bann geriet, den wir auf dem Ölberg ausgesprochen haben, wir und der Raʾis, Gott stärke ihn, und die Gemeinschaft [ ] der Ḥaverim, Gott stärke sie.",
+    "page": "p. 33, v. 11; p. 34, v. 26–30",
+    "keywords": [
+      {
+        "id": 4,
+        "value": "intercalation",
+        "order": "3.00000000000000000000"
+      },
+      {
+        "id": 5,
+        "value": "calendar",
+        "order": "4.00000000000000000000"
+      },
+      {
+        "id": 39,
+        "value": "Jerusalem",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 295,
+        "value": "Tiberias",
+        "order": "79.00000000000000000000"
+      },
+      {
+        "id": 422,
+        "value": "ban",
+        "order": "206.00000000000000000000"
+      },
+      {
+        "id": 528,
+        "value": "Mount of Olives",
+        "order": "312.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 38,
+        "value": "Har ha-Zeitim",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 301,
+        "value": "Qehal Ṭeveryah",
+        "order": "46.00000000000000000000"
+      },
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "467": {
+    "id": 467,
+    "order": "303.00000000000000000000",
+    "title": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
+    "text": "אחינו כי בגולה נשארנו ריקם בלא רועה ולא נביא ולא אורים ותומים שנשאל (36) בהם ונדע בין מעוות למתוקן ובין טוב לרע ובין מיוחס ללא ייחוס ובין נשיא (37) לראש אבל יש לנו בגולה לדעת בין כהן ללוי ובין ללוי (!) לישראלי בקבלה וירושה (38) והכהן שיאמרו לו אחיו הכ\\[ה\\]נים שהוא כהן ויעידו לו אנשי עירו וכן הלוי (39) ולעת שיטלטל ממדינת ה\\[י\\]ם אל מדינות רחוקות ויבא יפרוס כפיו לברך ישראל (40) בשם אי איפשר למנעו \\[ואבוי\\] לאומר לו איה יחוסך אלא הוא מברך ועומד (41) במקום כהן ונוטל מעשר ואוכל חלה וכל מתנות כהונה וכך הלוי (42) ולא נעלם מכם אחינו המעשים העצומים שעשה עם קהלותיכם ועמנו (43) ועם ארץ מצרים ובירושלים ובכל ארץ ישראל אותו האיש הקרוי נשיא (44) ונתכנה שם טוב והיה עמו כתב יחס ושפט ועשה קנתורין ולקח אוקנמים (45) וכתב כתבים ושילח רצים ונטל מעשרות והכביד העול וירד ממקום (46) למקום ושפט ישראל והיו במדינתכם סנהדרין וחברים וחכמים ותלמידים (47) והיו גבורים בתורה יותר מכל ונכנסו תחת רשותו וכיבדוהו וייקרוהו ולא (48) דקדקו אחר ייחוסו והיו שותים בצמאה את דבריו ואומרים לפניו שיר (49) ומשבחים אותו לעיני גויים ומהללים אותו לפני מלכים ורוזנים בכל (50) מקום ומקום שיכנס לשם ממצרים עד כלנה לא הזיקו חכם ולא (51) ראש ולא תלמיד והיו אחרמותיו ק\\[יימי\\]ם וגזירותיו רשומים לעיני (52) כל ולקץ שנתים נתגלה עליו כי אינו נשיא ונעלם מכל הקהלות (53) ייחוסו שהיה אומר ש\\[ה\\]וא שקר ולא בושו ולא נכלמו מכיבודם לו (54) כי אמרו חכם היה ובאימתו העמיד הדינים והוציא הגזילות ולא בישוהו (55) ולא הכלימוהו אבל לקחוהו בעלי היראה והוציאוהו מטיבריה בלא חרפה (56) ולא כלמה ושילחוהו לארץ אדום ומת שם בדרך",
+    "loi_id": "loi_passage__467",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 651,
+        "value": "Numbers 27:17",
+        "order": "434.00000000000000000000"
+      },
+      {
+        "id": 652,
+        "value": "Ezra 2:63",
+        "order": "435.00000000000000000000"
+      },
+      {
+        "id": 653,
+        "value": "I Samuel 28:6",
+        "order": "436.00000000000000000000"
+      }
+    ],
+    "commentary": "Tiberias rechnet sich selbst zur Gola („in der Gola blieben wir leer zurück\", Z. 35, 37), obwohl der Schreiber im Land sitzt; wenige Zeilen später nennt er „ganz Ereẓ Israel\" (Z. 43) als eigenen Raum neben Jerusalem, Ägypten und den Gemeinden der Adressaten. Gola als Zustand, das Land als benannter Raum: zentral für deine Leitfrage.",
+    "work": [
+      {
+        "id": 482,
+        "value": "Letter from Tiberias to the communities of Aleppo on a false Nasi",
+        "order": "193.00000000000000000000"
+      }
+    ],
+    "german_translation": "(…) unsere Brüder. Denn in der Gola blieben wir leer zurück, ohne Hirten (vgl. Num 27,17), ohne Propheten und ohne Urim und Tummim, die wir befragen könnten (vgl. Esr 2,63; 1 Sam 28,6), um zu unterscheiden zwischen krumm und gerade, zwischen gut und schlecht, zwischen dem mit Stammbaum und dem ohne, zwischen Nasi und Rosch. Aber wir haben in der Gola die Möglichkeit, zwischen Kohen und Levit und zwischen Levit und Israelit zu unterscheiden, durch Überlieferung und Erbe. Kohen ist der, dem seine Brüder, die Kohanim, sagen, dass er Kohen ist, und für den die Leute seiner Stadt zeugen, und ebenso der Levit. Und wenn er aus einem Land über See in ferne Länder verschlagen wird und kommt und seine Hände ausbreitet, um Israel im Namen (Gottes) zu segnen, so kann man ihn nicht hindern, [und wehe] dem, der zu ihm sagt: „Wo ist dein Stammbaum?“ Vielmehr segnet er und steht an der Stelle eines Kohen, nimmt den Zehnten und isst Challa und alle Priestergaben, und ebenso der Levit.\nUnd euch, unsere Brüder, sind die gewaltigen Taten nicht verborgen, die jener Mann, der Nasi genannt wurde, an euren Gemeinden und an uns und am Land Ägypten und in Jerusalem und im ganzen Land Israel getan hat. Er trug einen guten Namen und hatte eine Stammbaumurkunde bei sich. Er richtete, setzte Beamte (קנתורין) ein und nahm sich Verwalter (אוקנמים), schrieb Briefe, sandte Boten aus, nahm Zehnte, machte das Joch schwer, zog von Ort zu Ort hinab und richtete Israel. In eurer Stadt gab es einen Sanhedrin, Ḥaverim, Weise und Schüler, die stärker in der Tora waren als alle. Sie traten unter seine Amtsgewalt (reschut), ehrten und achteten ihn und forschten nicht nach seinem Stammbaum. Durstig tranken sie seine Worte, sangen vor ihm, priesen ihn vor den Augen der Völker und rühmten ihn vor Königen und Fürsten an jedem Ort, an den er kam, von Ägypten bis Kalne (vgl. Gen 10,10; nach Gil Raqqa). Kein Weiser, kein Rosch und kein Schüler schadete ihm (?), und seine Bannsprüche galten, und seine Verordnungen waren vor aller Augen verzeichnet. Nach zwei Jahren aber wurde über ihn offenbar, dass er kein Nasi war; und allen Gemeinden war verborgen geblieben, dass sein Stammbaum, den er nannte, Lüge war. Und sie schämten sich nicht und waren nicht beschämt darüber, dass sie ihn geehrt hatten, denn sie sagten: „Er war ein Weiser, und durch die Furcht vor ihm hat er das Recht aufgerichtet und das Geraubte herausgeholt.“ Sie beschämten ihn nicht und stellten ihn nicht bloß, sondern die Gottesfürchtigen nahmen ihn und brachten ihn aus Tiberias hinaus, ohne Schmach und ohne Schande, und schickten ihn in das Land Edom, und er starb dort auf dem Weg.",
+    "page": "p. 39, bet v. 35–43, 46–55; p. 40, bet v. 56",
+    "keywords": [
+      {
+        "id": 477,
+        "value": "Edom",
+        "order": "261.00000000000000000000"
+      },
+      {
+        "id": 847,
+        "value": "golah in the Land",
+        "order": "600.00000000000000000000"
+      },
+      {
+        "id": 848,
+        "value": "Urim and Tummim",
+        "order": "601.00000000000000000000"
+      },
+      {
+        "id": 849,
+        "value": "priestly lineage by tradition",
+        "order": "602.00000000000000000000"
+      },
+      {
+        "id": 850,
+        "value": "Aleppo",
+        "order": "603.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 43,
+        "value": "Ha-Golah",
+        "order": "11.00000000000000000000"
+      },
+      {
+        "id": 157,
+        "value": "Edom",
+        "order": "30.00000000000000000000"
+      },
+      {
+        "id": 259,
+        "value": "Miẓrayim",
+        "order": "36.00000000000000000000"
+      },
+      {
+        "id": 419,
+        "value": "Medinatkhem",
+        "order": "133.00000000000000000000"
+      },
+      {
+        "id": 420,
+        "value": "Kalneh",
+        "order": "134.00000000000000000000"
+      }
+    ]
+  },
+  "468": {
+    "id": 468,
+    "order": "304.00000000000000000000",
+    "title": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
+    "text": "\\[p. 40, v. 1–3\\]\n\nאין רשות ל\\[כל\\] מי שיבוא אליכם מן דיין וא\\[דם\\] (2) מאנשי ביתי ומשפחתי ואפילו דודי ו\\[ (3) בני אדם לדון דין או לכתוב שטר א\\[\n\n\n\n\\[p. 41, v. 19–21\\]\n\nשיפשוט ידו או ימרה על כל מה שפירשנו לכם עשו עמו דין (20) והודיעונו עד שננדה אותו ואכתוב בנידויו בירושלים עיר (21) הקדש ובכל ארץ ישראל וסוריה ובכל המקומות ויהיו תמיד",
+    "loi_id": "loi_passage__468",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Geltungsbereich des Banns räumlich gestuft: Jerusalem, ganz Ereẓ Israel, Syrien, alle Orte. Suriya als Rechtsraum neben dem Land.",
+    "work": [
+      {
+        "id": 483,
+        "value": "Letter from Tiberias on the appointment of Rabbana Mosheh the cantor",
+        "order": "194.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 40, Z. 1–3]\nKeine Befugnis hat [irgendeiner], der zu euch kommt, sei er Richter oder ein Mensch aus meinem Haus und meiner Familie, nicht einmal mein Onkel und (…) Leute, Recht zu sprechen oder eine Urkunde auszustellen (…)\n\n[S. 41, Z. 19–21]\n(…) der seine Hand ausstreckt oder sich allem widersetzt, was wir euch dargelegt haben: Verfahrt mit ihm nach dem Recht und teilt es uns mit, damit wir ihn bannen, und ich werde seinen Bann bekanntmachen in Jerusalem, der heiligen Stadt, und im ganzen Land Israel und in Syrien und an allen Orten.",
+    "page": "p. 40, v. 1–6; p. 41, v. 7–10, 18–25",
+    "keywords": [
+      {
+        "id": 422,
+        "value": "ban",
+        "order": "206.00000000000000000000"
+      },
+      {
+        "id": 851,
+        "value": "judicial appointment",
+        "order": "604.00000000000000000000"
+      },
+      {
+        "id": 852,
+        "value": "exclusive jurisdiction",
+        "order": "605.00000000000000000000"
+      },
+      {
+        "id": 853,
+        "value": "all the Land of Israel and Syria",
+        "order": "606.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 2,
+        "value": "Ir ha-Kodesh",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 297,
+        "value": "Surya",
+        "order": "42.00000000000000000000"
+      }
+    ]
+  },
+  "469": {
+    "id": 469,
+    "order": "305.00000000000000000000",
+    "title": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
+    "text": "\\[p. 44, v. 3–6\\]\n\nכי בא ממנו כתב אל שער הישיבה (4) הגיד בו כי שלח כתב אל מרנו (5) גאון צבי יחי לעד הזהירו לבל (6) יחדש דבר עד אשר יקבנו\n\n\n\n\\[p. 45, v. 12–17\\]\n\nואולם שררה הוא מבקש והיא (13) בורחת ⟦מ⟧/הי/מנו וגם נם כי קבע (14) פרק וכי ברהון עמד על ראשו (15) בהגדה ושבועה כי כל יושבי (16) האדמות ההמה לא ידעו מנהג (17) הפרקים קל וחומר מנהג הישיבה",
+    "loi_id": "loi_passage__469",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 654,
+        "value": "bEruvin 13b",
+        "order": "437.00000000000000000000"
+      }
+    ],
+    "commentary": "Der Exilarch hält sich an die Anweisung des palästinischen Gaon (גאון צבי) und wertet zugleich dessen Raum ab: Bewohner „jener Länder\" kennten den Brauch der Jeschiwa nicht.",
+    "work": [
+      {
+        "id": 484,
+        "value": "Letter of the Exilarch Hezekiah to Judah, Rosh ha-Seder, on Elḥanan b. Shemariah",
+        "order": "195.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 44, Z. 3–6]\nDenn von ihm kam ein Schreiben an das Tor der Jeschiwa, in dem er mitteilte, er habe ein Schreiben an unseren Herrn, den Gaon von Ẓevi, er lebe ewig, gesandt; der habe ihn gewarnt, nichts Neues einzuführen, bis er ihn benenne (?).\n\n[S. 45, Z. 12–17]\nDoch Herrschaft sucht er, und sie flieht vor ihm (nach bEruvin 13b). Auch sagte er, er habe einen Pereq eingerichtet und Barhun habe über ihm gestanden: mit Aussage und Eid, dass alle Bewohner jener Länder den Brauch der Peraqim nicht kennen, um wie viel weniger den Brauch der Jeschiwa.",
+    "page": "p. 44, v. 1–11; p. 45, v. 12–21",
+    "keywords": [
+      {
+        "id": 595,
+        "value": "exilarchs",
+        "order": "348.00000000000000000000"
+      },
+      {
+        "id": 854,
+        "value": "gaʾon ẓevi",
+        "order": "607.00000000000000000000"
+      },
+      {
+        "id": 855,
+        "value": "minhag ha-yeshivah",
+        "order": "608.00000000000000000000"
+      },
+      {
+        "id": 856,
+        "value": "Babylonian view of other lands",
+        "order": "609.00000000000000000000"
+      },
+      {
+        "id": 857,
+        "value": "Fustat",
+        "order": "610.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 36,
+        "value": "Ereẓ ha-Ẓevi",
+        "order": "4.00000000000000000000"
+      },
+      {
+        "id": 43,
+        "value": "Ha-Golah",
+        "order": "11.00000000000000000000"
+      }
+    ]
+  },
+  "470": {
+    "id": 470,
+    "order": "306.00000000000000000000",
+    "title": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
+    "text": "\\[p. 54, v. 8–10\\]\n\nוברכות עד אין קצבה וי/ו/דע לך יקירינו כי תפילותינו (9) וברכותינו עליך עליך (!) תמיד בירושלים ובהר הז\\[י\\]תים (10) בימי החגים בכלל כל קהילות אחינו ישראל \\[ \\]\n\n\n\n\\[p. 55, v. 14–18\\]\n\nועתה בני ארץ ישראל (15) עדיין הם מתעסקים בכנסיותיהם וכבר נדחקנו (16) ואנו שואלים ממך יקירינו שתנהוג עמנו כמנהגך (17) הטוב לפי ש\\[אנ\\]ו דחוקים ביותר תפתח ידך הטובה (18) בנפש רחבה \\[למ\\]ען שיהיה לך שכר טוב מאלה\\[ינו\\]",
+    "loi_id": "loi_passage__470",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Fürbittformel mit Ort und Zeit (Ölberg an den Festen) als Gegenleistung für Spenden. Nüchterner Referenzbeleg für die ganze Formelgruppe.",
+    "work": [
+      {
+        "id": 485,
+        "value": "Letter of Josiah Gaon to Nathaniel the banker",
+        "order": "196.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 54, Z. 8–10]\n(…) und Segnungen ohne Maß. Und es sei dir kundgetan, unser Teurer, dass unsere Gebete und Segnungen stets über dir sind, in Jerusalem und auf dem Ölberg, an den Festtagen, zusammen mit allen Gemeinden unserer Brüder Israel (…)\n\n[S. 55, Z. 14–18]\nUnd jetzt sind die Leute des Landes Israel noch immer mit ihren Synagogen beschäftigt, und wir sind schon in Bedrängnis geraten. Wir bitten dich, unser Teurer, dass du an uns nach deinem guten Brauch handelst, denn wir sind überaus bedrängt. Öffne deine gute Hand mit weitem Herzen, damit dir guter Lohn von unserem Gott zuteilwird.",
+    "page": "p. 54, recto v. 8–12; p. 55, recto v. 14–17",
+    "keywords": [
+      {
+        "id": 858,
+        "value": "intercession",
+        "order": "611.00000000000000000000"
+      },
+      {
+        "id": 859,
+        "value": "prayer on the Mount of Olives",
+        "order": "612.00000000000000000000"
+      },
+      {
+        "id": 860,
+        "value": "pilgrimage festivals",
+        "order": "613.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 38,
+        "value": "Har ha-Zeitim",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
+  },
+  "471": {
+    "id": 471,
+    "order": "307.00000000000000000000",
+    "title": "Like a Basket of First Fruits: Gifts to the Academy of the Land",
+    "text": "\\[p. 60, v. 15–25\\]  \nכי בני ארץ ישראל בצרה גדולה ואנחנו ביותר ומה \\[גם\\] (16) שנהגתם לכבדינו כמנהג גאונים קדמונים נע תוס\\[יפו\\] (17) ידכם ותרויחו עלינו כי זאת יראה עלינו ונתמי\\[ד\\] (18) ברכותיכם ונברך כאשר אנחנו מברכים \\[המקום\\] (19) ישמע ממנו ומכל בני סנהדרין ומכל בני תורה ע\\[ליכם\\] (20) ועל כל ישראל כל תפלה וכל תחנה ויעשה כל מה \\[שיביא\\] (21) רוח לכם במזונותיכם וע/ו/שר בבתיכם וזכיות לפ\\[רנסתכם\\] (22) ולהיטיב אתכם באחריתכם ולהיות לכם משגב \\[ועוז\\] (23) ולתתכם לחן וחסד ולרחמים לעיניו ולעיני הכל \\[והיה\\] (24) כל מה שתעשו כקרבן כליל על גבי המזבח וכטנא (25) בכורים ויפרש עליכם סוכת שלום ושלום כבדכם י\\[רבה\\]",
+    "loi_id": "loi_passage__471",
+    "translation": "",
+    "parallel_text": [
+      {
+        "id": 210,
+        "value": "Deuteronomy 26:2",
+        "order": "82.00000000000000000000"
+      }
+    ],
+    "bibl_quotes": [
+      {
+        "id": 655,
+        "value": "Deuteronomy 33:10",
+        "order": "438.00000000000000000000"
+      }
+    ],
+    "commentary": "Spende wird Ganzopfer und Erstlingskorb gleichgesetzt: ein landgebundenes Gebot wird auf Diasporagaben übertragen.",
+    "work": [
+      {
+        "id": 486,
+        "value": "Letter of Josiah Gaon to the community of Damietta",
+        "order": "197.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 60, Z. 15–25]\nDenn die Leute des Landes Israel sind in großer Not und wir noch mehr, zumal ihr uns zu ehren pflegtet nach dem Brauch der früheren Geonim, sie mögen in Eden ruhen. Streckt weiter eure Hand aus und verschafft uns Erleichterung, denn das wird an uns sichtbar werden (?), und wir werden eure Segnungen beständig sprechen und segnen, wie wir segnen. [Der Ort (= Gott)] erhöre von uns und von allen Söhnen des Sanhedrin und von allen Söhnen der Tora für [euch] und für ganz Israel jedes Gebet und jedes Flehen, und er tue alles, was euch Erleichterung [bringt] in eurem Unterhalt und Reichtum in euren Häusern und Verdienste für [euren Lebensunterhalt], und euch Gutes zu erweisen an eurem Ende und euch Zuflucht [und Stärke] zu sein und euch Gunst, Gnade und Erbarmen zu geben in seinen Augen und in den Augen aller. [Und es sei] alles, was ihr tut, wie ein Ganzopfer auf dem Altar (vgl. Dtn 33,10) und wie ein Korb Erstlingsfrüchte (vgl. Dtn 26,2). Und er breite über euch die Hütte des Friedens (Gebetssprache, Haschkivenu), und euer Friede, ihr Geehrten, [mehre sich].",
+    "page": "p. 60, v. 15–25",
+    "keywords": [
+      {
+        "id": 861,
+        "value": "donations",
+        "order": "614.00000000000000000000"
+      },
+      {
+        "id": 862,
+        "value": "minhag of the early geonim",
+        "order": "615.00000000000000000000"
+      },
+      {
+        "id": 863,
+        "value": "established custom of support",
+        "order": "616.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 41,
+        "value": "Ereẓ Yisra’el",
+        "order": "9.00000000000000000000"
+      }
+    ]
   }
 }
