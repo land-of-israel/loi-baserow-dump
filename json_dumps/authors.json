@@ -1385,5 +1385,60 @@
     "birth_date": [],
     "death_date": [],
     "parallel_texts 2": []
+  },
+  "402": {
+    "id": 402,
+    "order": "93.00000000000000000000",
+    "name": "Solomon b. Judah, Gaon",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__402",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "403": {
+    "id": 403,
+    "order": "94.00000000000000000000",
+    "name": "Abraham, son of Solomon b. Judah",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__403",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "404": {
+    "id": 404,
+    "order": "95.00000000000000000000",
+    "name": "anonymous (Babylonian )",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__404",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "405": {
+    "id": 405,
+    "order": "96.00000000000000000000",
+    "name": "anonymous follower of Nathan b. Abraham",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__405",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
+  },
+  "406": {
+    "id": 406,
+    "order": "97.00000000000000000000",
+    "name": "Nathan b. Abraham",
+    "gnd": "",
+    "wikidata": "",
+    "loi_id": "loi_author__406",
+    "birth_date": [],
+    "death_date": [],
+    "parallel_texts 2": []
   }
 }

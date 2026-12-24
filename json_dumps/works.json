@@ -6125,5 +6125,1604 @@
         "order": "86.00000000000000000000"
       }
     ]
+  },
+  "487": {
+    "id": 487,
+    "order": "198.00000000000000000000",
+    "title": "Letter of Josiah Gaon on the special tax on the Jews of Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 401,
+        "value": "Josiah b. Aaron, Gaon",
+        "order": "92.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 46,
+        "value": "CUL-TS, TS 13 J 25, f. 7 + TS 28.18",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 39,
+        "value": "c. 1020 CE",
+        "order": "7.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__487",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "488": {
+    "id": 488,
+    "order": "199.00000000000000000000",
+    "title": "Letter to the community of Fustat on the decline of the academy",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 47,
+        "value": "CUL-TS, TS NS 324.104",
+        "order": "15.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 42,
+        "value": "c. 1025 CE",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__488",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "489": {
+    "id": 489,
+    "order": "200.00000000000000000000",
+    "title": "Letter to Ephraim b. Shemariah on the markets of Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 48,
+        "value": "CUL-TS, TS 20.102",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 42,
+        "value": "c. 1025 CE",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__489",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "490": {
+    "id": 490,
+    "order": "201.00000000000000000000",
+    "title": "Fragment of a letter, probably to Sahlān b. Abraham",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 49,
+        "value": "ULC, ULC Or 1080 J 105",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 43,
+        "value": "1029 CE",
+        "order": "11.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__490",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "491": {
+    "id": 491,
+    "order": "202.00000000000000000000",
+    "title": "Letter to Ephraim b. Shemariah on a scholar who took a Babylonian title",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 50,
+        "value": "CUL-TS, TS 13 J 15, f. 1",
+        "order": "18.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 42,
+        "value": "c. 1025 CE",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__491",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "492": {
+    "id": 492,
+    "order": "203.00000000000000000000",
+    "title": "Letter to an unidentified person in Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 51,
+        "value": "ULC, Mosseri I a 20 (= L. 290)",
+        "order": "19.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 44,
+        "value": "19 December 1029",
+        "order": "12.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__492",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "493": {
+    "id": 493,
+    "order": "204.00000000000000000000",
+    "title": "Letter on the ban against the Karaites on the Mount of Olives",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 52,
+        "value": "CUL-TS, TS Loan 11",
+        "order": "20.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 45,
+        "value": "c. 1029 CE",
+        "order": "13.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__493",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "494": {
+    "id": 494,
+    "order": "205.00000000000000000000",
+    "title": "Appeal for the Rabbanites of Jerusalem, to Sahlān b. Abraham",
+    "reference": "",
+    "author": [
+      {
+        "id": 403,
+        "value": "Abraham, son of Solomon b. Judah",
+        "order": "94.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 53,
+        "value": "CUL-TS, TS 13 J 26, f. 1",
+        "order": "21.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 45,
+        "value": "c. 1029 CE",
+        "order": "13.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__494",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "495": {
+    "id": 495,
+    "order": "206.00000000000000000000",
+    "title": "Letter to Sahlān b. Abraham on the prisoners of Damascus",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 54,
+        "value": "CUL-TS, TS 13 J 13, f. 28 + TS AS 120.62",
+        "order": "22.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__495",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "496": {
+    "id": 496,
+    "order": "207.00000000000000000000",
+    "title": "Letter to a dignitary in Fustat on the Karaites and on Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 55,
+        "value": "CUL-TS, TS 13 J 19, f. 16 + TS 13 J 16, f. 15",
+        "order": "23.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__496",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "497": {
+    "id": 497,
+    "order": "208.00000000000000000000",
+    "title": "Letter to Abraham b. Sahlān on the return of his son to the academy",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 56,
+        "value": "ULC, Mosseri I a 27 (= L. 297)",
+        "order": "24.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__497",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "498": {
+    "id": 498,
+    "order": "209.00000000000000000000",
+    "title": "Letter to Sahlān b. Abraham in thanks for aid",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 57,
+        "value": "CUL-TS, TS 13 J 11, f. 5",
+        "order": "25.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 47,
+        "value": "c. 1035 CE",
+        "order": "15.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__498",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "499": {
+    "id": 499,
+    "order": "210.00000000000000000000",
+    "title": "Letter, probably to Sahlān b. Abraham, on Hai Gaon's complaints",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 58,
+        "value": "CUL-TS, TS 13 J 14, f. 8",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__499",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "500": {
+    "id": 500,
+    "order": "211.00000000000000000000",
+    "title": "Receipt for ten dinars from Fustat, signed in Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 59,
+        "value": "ULC, Mosseri I a 16 (= L. 286) + ENA 2804, f. 20",
+        "order": "27.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__500",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "501": {
+    "id": 501,
+    "order": "212.00000000000000000000",
+    "title": "Recommendation for a Maghribi who tried to settle in Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 403,
+        "value": "Abraham, son of Solomon b. Judah",
+        "order": "94.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 60,
+        "value": "CUL-TS, TS 13 J 21, f. 19",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 42,
+        "value": "c. 1025 CE",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__501",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "502": {
+    "id": 502,
+    "order": "213.00000000000000000000",
+    "title": "Letter to Abraham ha-Kohen b. Isaac on Faraḥ of Sijilmasa",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 61,
+        "value": "CUL-TS, TS NS J 172",
+        "order": "29.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 48,
+        "value": "1034 CE",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__502",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "503": {
+    "id": 503,
+    "order": "214.00000000000000000000",
+    "title": "Letter on the dispute between Rabbanites and Karaites in Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 62,
+        "value": "CUL-TS, TS 13 J 33, f. 12",
+        "order": "30.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 47,
+        "value": "c. 1035 CE",
+        "order": "15.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__503",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "504": {
+    "id": 504,
+    "order": "215.00000000000000000000",
+    "title": "Letter to Ephraim b. Shemariah on the governor and the ban",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 63,
+        "value": "Bodl., Bodl MS Heb c 13, f. 23",
+        "order": "31.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 47,
+        "value": "c. 1035 CE",
+        "order": "15.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__504",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "505": {
+    "id": 505,
+    "order": "216.00000000000000000000",
+    "title": "Account of the autumn festivals at the academy of Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 403,
+        "value": "Abraham, son of Solomon b. Judah",
+        "order": "94.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 64,
+        "value": "CUL-TS, TS NS 320.42",
+        "order": "32.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 49,
+        "value": "c. 1045 CE",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__505",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 4,
+        "value": "Arabic",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "506": {
+    "id": 506,
+    "order": "217.00000000000000000000",
+    "title": "Letter to Sahlān b. Abraham on the bequest of Abraham of Toledo",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [],
+    "date": [
+      {
+        "id": 49,
+        "value": "c. 1045 CE",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__506",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "507": {
+    "id": 507,
+    "order": "218.00000000000000000000",
+    "title": "Letter to Ephraim b. Shemariah on the house dedicated to the poor of Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 65,
+        "value": "JTS, ENA 2804, f. 18",
+        "order": "33.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 50,
+        "value": "c. 1048 CE",
+        "order": "18.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__507",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "508": {
+    "id": 508,
+    "order": "219.00000000000000000000",
+    "title": "Request for support for the poor of the Land of Israel",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 66,
+        "value": "CUL-TS, TS 12.14",
+        "order": "34.00000000000000000000"
+      }
+    ],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__508",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "509": {
+    "id": 509,
+    "order": "220.00000000000000000000",
+    "title": "End of a letter with wishes for a return to Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 402,
+        "value": "Solomon b. Judah, Gaon",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 67,
+        "value": "CUL-TS, TS Box Misc. 26, f. 22",
+        "order": "35.00000000000000000000"
+      }
+    ],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__509",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "510": {
+    "id": 510,
+    "order": "221.00000000000000000000",
+    "title": "Power of attorney of Riḍā bat Benjamin",
+    "reference": "",
+    "author": [
+      {
+        "id": 403,
+        "value": "Abraham, son of Solomon b. Judah",
+        "order": "94.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 68,
+        "value": "JTS, ENA NS 17, f. 23",
+        "order": "36.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 47,
+        "value": "c. 1035 CE",
+        "order": "15.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__510",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 110,
+        "value": "Legal deed (power of attorney)",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "511": {
+    "id": 511,
+    "order": "222.00000000000000000000",
+    "title": "Letter from Babylonia to Solomon b. Judah",
+    "reference": "",
+    "author": [
+      {
+        "id": 404,
+        "value": "anonymous (Babylonian )",
+        "order": "95.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 69,
+        "value": "CUL-TS, TS 12.247",
+        "order": "37.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 42,
+        "value": "c. 1025 CE",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__511",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "512": {
+    "id": 512,
+    "order": "223.00000000000000000000",
+    "title": "Report on the outbreak of the dispute over the gaonate",
+    "reference": "",
+    "author": [
+      {
+        "id": 405,
+        "value": "anonymous follower of Nathan b. Abraham",
+        "order": "96.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 70,
+        "value": "ULC, ULC Or 1080 J 45r",
+        "order": "38.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 51,
+        "value": "1038 CE",
+        "order": "19.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__512",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "513": {
+    "id": 513,
+    "order": "224.00000000000000000000",
+    "title": "Letter calling followers to the autumn pilgrimage",
+    "reference": "",
+    "author": [
+      {
+        "id": 406,
+        "value": "Nathan b. Abraham",
+        "order": "97.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 71,
+        "value": "CUL-TS, TS 10 J 9, f. 25r",
+        "order": "39.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 52,
+        "value": "1039 CE",
+        "order": "20.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__513",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "514": {
+    "id": 514,
+    "order": "225.00000000000000000000",
+    "title": "Petition of a man who wishes to stay in Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 405,
+        "value": "anonymous follower of Nathan b. Abraham",
+        "order": "96.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 72,
+        "value": "CUL-TS, TS 24.59r",
+        "order": "40.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 53,
+        "value": "c. 1040 CE",
+        "order": "21.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__514",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
   }
 }

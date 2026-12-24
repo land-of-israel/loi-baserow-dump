@@ -19,5 +19,12 @@
     "language": "Judaeo-Arabic",
     "notes": "",
     "loi_id": "loi_lang__3"
+  },
+  "4": {
+    "id": 4,
+    "order": "4.00000000000000000000",
+    "language": "Arabic",
+    "notes": "",
+    "loi_id": "loi_lang__4"
   }
 }

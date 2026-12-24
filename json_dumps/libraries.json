@@ -44,5 +44,13 @@
     "place": [],
     "full_label": "The Library of the Jewish Theological Seminary",
     "loi_id": "loi_library__5"
+  },
+  "6": {
+    "id": 6,
+    "order": "6.00000000000000000000",
+    "label": "ULC",
+    "place": [],
+    "full_label": "Cambridge University Library",
+    "loi_id": "loi_library__6"
   }
 }

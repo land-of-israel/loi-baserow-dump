@@ -280,6 +280,26 @@
         "id": 466,
         "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
         "order": "302.00000000000000000000"
+      },
+      {
+        "id": 485,
+        "value": "Written for Life in Jerusalem: The Donors of Fustat",
+        "order": "321.00000000000000000000"
+      },
+      {
+        "id": 487,
+        "value": "He Became a Settler and Pays the Tax: Faraḥ of Sijilmasa and the Falling Wall",
+        "order": "323.00000000000000000000"
+      },
+      {
+        "id": 491,
+        "value": "From Toledo to the Poor of Jerusalem: A Bequest and a Remembrance",
+        "order": "327.00000000000000000000"
+      },
+      {
+        "id": 500,
+        "value": "Help Me to Remain in This Jerusalem",
+        "order": "335.00000000000000000000"
       }
     ]
   },
@@ -635,6 +655,11 @@
         "id": 465,
         "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
         "order": "301.00000000000000000000"
+      },
+      {
+        "id": 495,
+        "value": "Four Cubits I Have in the Land: Riḍā against Her Husband",
+        "order": "331.00000000000000000000"
       }
     ]
   },
@@ -689,6 +714,11 @@
         "id": 465,
         "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
         "order": "301.00000000000000000000"
+      },
+      {
+        "id": 495,
+        "value": "Four Cubits I Have in the Land: Riḍā against Her Husband",
+        "order": "331.00000000000000000000"
       }
     ]
   },
@@ -745,6 +775,11 @@
         "id": 73,
         "value": "Carrying His Bones to the Land: Executors and a Dying Man’s Instruction",
         "order": "44.00000000000000000000"
+      },
+      {
+        "id": 500,
+        "value": "Help Me to Remain in This Jerusalem",
+        "order": "335.00000000000000000000"
       }
     ]
   },
@@ -929,6 +964,11 @@
         "id": 140,
         "value": "Rolled Like a Torah Scroll, Not Spread Like a Letter",
         "order": "111.00000000000000000000"
+      },
+      {
+        "id": 481,
+        "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
+        "order": "317.00000000000000000000"
       }
     ]
   },
@@ -1000,6 +1040,11 @@
         "id": 447,
         "value": "He Must Direct His Face Toward Ereẓ Israel: Orientation Takes Precedence over the Synagogue",
         "order": "254.50000000000000000000"
+      },
+      {
+        "id": 496,
+        "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
+        "order": "332.00000000000000000000"
       }
     ]
   },
@@ -2420,6 +2465,11 @@
         "id": 205,
         "value": "Five Points of Leniency in Writing a Torah Scroll",
         "order": "175.33333333333334280724"
+      },
+      {
+        "id": 477,
+        "value": "The Rules of the Academy of al-Shaʾm: Who Signs Last Is Greatest",
+        "order": "313.00000000000000000000"
       }
     ]
   },
@@ -2899,6 +2949,11 @@
         "id": 174,
         "value": "As It Was Created: The First Consummation",
         "order": "145.00000000000000000000"
+      },
+      {
+        "id": 487,
+        "value": "He Became a Settler and Pays the Tax: Faraḥ of Sijilmasa and the Falling Wall",
+        "order": "323.00000000000000000000"
       }
     ]
   },
@@ -3055,6 +3110,16 @@
         "id": 317,
         "value": "One and a Half on the Night of Passover: Why the Bread of Affliction Belongs to the Night",
         "order": "288.00000000000000000000"
+      },
+      {
+        "id": 492,
+        "value": "Had Ruins Been Bought with It in the Land of Israel",
+        "order": "328.00000000000000000000"
+      },
+      {
+        "id": 496,
+        "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
+        "order": "332.00000000000000000000"
       }
     ]
   },
@@ -3540,6 +3605,11 @@
         "id": 460,
         "value": "Five Hundred Years of Persecution: The Customs of Ereẓ Israel as Residue of Shemad",
         "order": "295.66666666666668561447"
+      },
+      {
+        "id": 472,
+        "value": "It Began on the Mount of Olives: To All Who Dwell in Safety Far Away",
+        "order": "308.00000000000000000000"
       }
     ]
   },
@@ -4451,6 +4521,11 @@
         "id": 468,
         "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
         "order": "304.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "They Went Up to the Mount as Was Their Custom: The Ban on Meat with Milk",
+        "order": "314.00000000000000000000"
       }
     ]
   },
@@ -4733,6 +4808,11 @@
         "id": 319,
         "value": "Not All the Lands Are Alike: Burial in the Niche in Ereẓ Israel, Under Earth in Bavel",
         "order": "290.00000000000000000000"
+      },
+      {
+        "id": 500,
+        "value": "Help Me to Remain in This Jerusalem",
+        "order": "335.00000000000000000000"
       }
     ]
   },
@@ -6019,6 +6099,11 @@
         "id": 231,
         "value": "David and Solomon on One Side, Jerusalem the Holy City on the Other",
         "order": "202.00000000000000000000"
+      },
+      {
+        "id": 494,
+        "value": "To Return and Dwell in the Holy City",
+        "order": "330.00000000000000000000"
       }
     ]
   },
@@ -6109,6 +6194,41 @@
         "id": 466,
         "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
         "order": "302.00000000000000000000"
+      },
+      {
+        "id": 472,
+        "value": "It Began on the Mount of Olives: To All Who Dwell in Safety Far Away",
+        "order": "308.00000000000000000000"
+      },
+      {
+        "id": 475,
+        "value": "I Named Him on the Mount of Olives on the Day of Hoshaʿna",
+        "order": "311.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "They Went Up to the Mount as Was Their Custom: The Ban on Meat with Milk",
+        "order": "314.00000000000000000000"
+      },
+      {
+        "id": 483,
+        "value": "On That Condition They Dwelt with the Sons of Ishmael: Circling the Gates of the Temple",
+        "order": "319.00000000000000000000"
+      },
+      {
+        "id": 485,
+        "value": "Written for Life in Jerusalem: The Donors of Fustat",
+        "order": "321.00000000000000000000"
+      },
+      {
+        "id": 489,
+        "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
+        "order": "325.00000000000000000000"
+      },
+      {
+        "id": 497,
+        "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
+        "order": "333.00000000000000000000"
       }
     ]
   },
@@ -6123,6 +6243,11 @@
         "id": 233,
         "value": "When They Circle the Mount of Olives with Priests: Hai, Elijah, and the One True Priest",
         "order": "204.00000000000000000000"
+      },
+      {
+        "id": 489,
+        "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
+        "order": "325.00000000000000000000"
       }
     ]
   },
@@ -6292,6 +6417,11 @@
         "id": 240,
         "value": "Rahab and the Seven Nations: Whether the Prohibition Held before the Conquest",
         "order": "211.00000000000000000000"
+      },
+      {
+        "id": 481,
+        "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
+        "order": "317.00000000000000000000"
       }
     ]
   },
@@ -6572,6 +6702,11 @@
         "id": 245,
         "value": "Every Rav from Babylonia, Every Rabbi from the Land: The Titles and Their Ordination",
         "order": "216.00000000000000000000"
+      },
+      {
+        "id": 475,
+        "value": "I Named Him on the Mount of Olives on the Day of Hoshaʿna",
+        "order": "311.00000000000000000000"
       }
     ]
   },
@@ -7775,6 +7910,11 @@
         "id": 269,
         "value": "Two Ways: The Oath Returns to Sinai, or to the One Obliged",
         "order": "240.00000000000000000000"
+      },
+      {
+        "id": 480,
+        "value": "They Shall Not Serve in All the Land of Israel: The Conditions of Release",
+        "order": "316.00000000000000000000"
       }
     ]
   },
@@ -9952,6 +10092,11 @@
         "id": 322,
         "value": "Come to Jerusalem, or Send Five from Every City: The Land's Claim on a Merchant Diaspora",
         "order": "293.00000000000000000000"
+      },
+      {
+        "id": 487,
+        "value": "He Became a Settler and Pays the Tax: Faraḥ of Sijilmasa and the Falling Wall",
+        "order": "323.00000000000000000000"
       }
     ]
   },
@@ -10106,6 +10251,11 @@
         "id": 461,
         "value": "Seventy Families to the South of the City: ʿUmar, the Patriarch and the Return to Jerusalem",
         "order": "297.00000000000000000000"
+      },
+      {
+        "id": 494,
+        "value": "To Return and Dwell in the Holy City",
+        "order": "330.00000000000000000000"
       }
     ]
   },
@@ -10386,6 +10536,21 @@
         "id": 469,
         "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
         "order": "305.00000000000000000000"
+      },
+      {
+        "id": 473,
+        "value": "Glory of Jacob, Now Fallen to the Dust: The Portions Go to the Father's Wife",
+        "order": "309.00000000000000000000"
+      },
+      {
+        "id": 474,
+        "value": "Would He Uproot the Academy of the Land of Israel from Egypt?",
+        "order": "310.00000000000000000000"
+      },
+      {
+        "id": 481,
+        "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
+        "order": "317.00000000000000000000"
       }
     ]
   },
@@ -10400,6 +10565,11 @@
         "id": 470,
         "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
         "order": "306.00000000000000000000"
+      },
+      {
+        "id": 496,
+        "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
+        "order": "332.00000000000000000000"
       }
     ]
   },
@@ -10442,6 +10612,11 @@
         "id": 471,
         "value": "Like a Basket of First Fruits: Gifts to the Academy of the Land",
         "order": "307.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "They Went Up to the Mount as Was Their Custom: The Ban on Meat with Milk",
+        "order": "314.00000000000000000000"
       }
     ]
   },
@@ -10470,6 +10645,1424 @@
         "id": 471,
         "value": "Like a Basket of First Fruits: Gifts to the Academy of the Land",
         "order": "307.00000000000000000000"
+      }
+    ]
+  },
+  "864": {
+    "id": 864,
+    "order": "617.00000000000000000000",
+    "label": "special tax",
+    "notes": "",
+    "loi_id": "loi_keyword__864",
+    "passages": [
+      {
+        "id": 472,
+        "value": "It Began on the Mount of Olives: To All Who Dwell in Safety Far Away",
+        "order": "308.00000000000000000000"
+      }
+    ]
+  },
+  "865": {
+    "id": 865,
+    "order": "618.00000000000000000000",
+    "label": "duty of solidarity",
+    "notes": "",
+    "loi_id": "loi_keyword__865",
+    "passages": [
+      {
+        "id": 472,
+        "value": "It Began on the Mount of Olives: To All Who Dwell in Safety Far Away",
+        "order": "308.00000000000000000000"
+      }
+    ]
+  },
+  "866": {
+    "id": 866,
+    "order": "619.00000000000000000000",
+    "label": "dwellers in safety",
+    "notes": "",
+    "loi_id": "loi_keyword__866",
+    "passages": [
+      {
+        "id": 472,
+        "value": "It Began on the Mount of Olives: To All Who Dwell in Safety Far Away",
+        "order": "308.00000000000000000000"
+      }
+    ]
+  },
+  "867": {
+    "id": 867,
+    "order": "620.00000000000000000000",
+    "label": "decline of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__867",
+    "passages": [
+      {
+        "id": 473,
+        "value": "Glory of Jacob, Now Fallen to the Dust: The Portions Go to the Father's Wife",
+        "order": "309.00000000000000000000"
+      }
+    ]
+  },
+  "868": {
+    "id": 868,
+    "order": "621.00000000000000000000",
+    "label": "origin of Torah",
+    "notes": "",
+    "loi_id": "loi_keyword__868",
+    "passages": [
+      {
+        "id": 473,
+        "value": "Glory of Jacob, Now Fallen to the Dust: The Portions Go to the Father's Wife",
+        "order": "309.00000000000000000000"
+      }
+    ]
+  },
+  "869": {
+    "id": 869,
+    "order": "622.00000000000000000000",
+    "label": "Babylonian rivalry",
+    "notes": "",
+    "loi_id": "loi_keyword__869",
+    "passages": [
+      {
+        "id": 473,
+        "value": "Glory of Jacob, Now Fallen to the Dust: The Portions Go to the Father's Wife",
+        "order": "309.00000000000000000000"
+      }
+    ]
+  },
+  "870": {
+    "id": 870,
+    "order": "623.00000000000000000000",
+    "label": "Palestinian and Babylonian communities",
+    "notes": "",
+    "loi_id": "loi_keyword__870",
+    "passages": [
+      {
+        "id": 474,
+        "value": "Would He Uproot the Academy of the Land of Israel from Egypt?",
+        "order": "310.00000000000000000000"
+      }
+    ]
+  },
+  "871": {
+    "id": 871,
+    "order": "624.00000000000000000000",
+    "label": "market supervision",
+    "notes": "",
+    "loi_id": "loi_keyword__871",
+    "passages": [
+      {
+        "id": 474,
+        "value": "Would He Uproot the Academy of the Land of Israel from Egypt?",
+        "order": "310.00000000000000000000"
+      }
+    ]
+  },
+  "872": {
+    "id": 872,
+    "order": "625.00000000000000000000",
+    "label": "ban with Torah scrolls",
+    "notes": "",
+    "loi_id": "loi_keyword__872",
+    "passages": [
+      {
+        "id": 474,
+        "value": "Would He Uproot the Academy of the Land of Israel from Egypt?",
+        "order": "310.00000000000000000000"
+      }
+    ]
+  },
+  "873": {
+    "id": 873,
+    "order": "626.00000000000000000000",
+    "label": "proclamation",
+    "notes": "",
+    "loi_id": "loi_keyword__873",
+    "passages": [
+      {
+        "id": 475,
+        "value": "I Named Him on the Mount of Olives on the Day of Hoshaʿna",
+        "order": "311.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "They Went Up to the Mount as Was Their Custom: The Ban on Meat with Milk",
+        "order": "314.00000000000000000000"
+      }
+    ]
+  },
+  "874": {
+    "id": 874,
+    "order": "627.00000000000000000000",
+    "label": "conferral of title",
+    "notes": "",
+    "loi_id": "loi_keyword__874",
+    "passages": [
+      {
+        "id": 475,
+        "value": "I Named Him on the Mount of Olives on the Day of Hoshaʿna",
+        "order": "311.00000000000000000000"
+      }
+    ]
+  },
+  "875": {
+    "id": 875,
+    "order": "628.00000000000000000000",
+    "label": "Hoshaʿna Rabba",
+    "notes": "",
+    "loi_id": "loi_keyword__875",
+    "passages": [
+      {
+        "id": 475,
+        "value": "I Named Him on the Mount of Olives on the Day of Hoshaʿna",
+        "order": "311.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "They Went Up to the Mount as Was Their Custom: The Ban on Meat with Milk",
+        "order": "314.00000000000000000000"
+      },
+      {
+        "id": 489,
+        "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
+        "order": "325.00000000000000000000"
+      },
+      {
+        "id": 490,
+        "value": "He Preached on the Mount and the Pilgrims Were Few: An Autumn at the Academy",
+        "order": "326.00000000000000000000"
+      },
+      {
+        "id": 497,
+        "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
+        "order": "333.00000000000000000000"
+      }
+    ]
+  },
+  "876": {
+    "id": 876,
+    "order": "629.00000000000000000000",
+    "label": "waters of Shiloah",
+    "notes": "",
+    "loi_id": "loi_keyword__876",
+    "passages": [
+      {
+        "id": 476,
+        "value": "He Spurned the Waters of Shiloah to Drink the Waters of the River",
+        "order": "312.00000000000000000000"
+      }
+    ]
+  },
+  "877": {
+    "id": 877,
+    "order": "630.00000000000000000000",
+    "label": "waters of the river",
+    "notes": "",
+    "loi_id": "loi_keyword__877",
+    "passages": [
+      {
+        "id": 476,
+        "value": "He Spurned the Waters of Shiloah to Drink the Waters of the River",
+        "order": "312.00000000000000000000"
+      }
+    ]
+  },
+  "878": {
+    "id": 878,
+    "order": "631.00000000000000000000",
+    "label": "Torah of the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__878",
+    "passages": [
+      {
+        "id": 476,
+        "value": "He Spurned the Waters of Shiloah to Drink the Waters of the River",
+        "order": "312.00000000000000000000"
+      }
+    ]
+  },
+  "879": {
+    "id": 879,
+    "order": "632.00000000000000000000",
+    "label": "return of Torah",
+    "notes": "",
+    "loi_id": "loi_keyword__879",
+    "passages": [
+      {
+        "id": 476,
+        "value": "He Spurned the Waters of Shiloah to Drink the Waters of the River",
+        "order": "312.00000000000000000000"
+      }
+    ]
+  },
+  "880": {
+    "id": 880,
+    "order": "633.00000000000000000000",
+    "label": "minhag of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__880",
+    "passages": [
+      {
+        "id": 477,
+        "value": "The Rules of the Academy of al-Shaʾm: Who Signs Last Is Greatest",
+        "order": "313.00000000000000000000"
+      }
+    ]
+  },
+  "881": {
+    "id": 881,
+    "order": "634.00000000000000000000",
+    "label": "order of signatures",
+    "notes": "",
+    "loi_id": "loi_keyword__881",
+    "passages": [
+      {
+        "id": 477,
+        "value": "The Rules of the Academy of al-Shaʾm: Who Signs Last Is Greatest",
+        "order": "313.00000000000000000000"
+      }
+    ]
+  },
+  "882": {
+    "id": 882,
+    "order": "635.00000000000000000000",
+    "label": "meat with milk",
+    "notes": "",
+    "loi_id": "loi_keyword__882",
+    "passages": [
+      {
+        "id": 478,
+        "value": "They Went Up to the Mount as Was Their Custom: The Ban on Meat with Milk",
+        "order": "314.00000000000000000000"
+      },
+      {
+        "id": 488,
+        "value": "Of All the Commandments Only Meat with Milk Is Left to Proclaim",
+        "order": "324.00000000000000000000"
+      },
+      {
+        "id": 497,
+        "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
+        "order": "333.00000000000000000000"
+      }
+    ]
+  },
+  "883": {
+    "id": 883,
+    "order": "636.00000000000000000000",
+    "label": "Karaites",
+    "notes": "",
+    "loi_id": "loi_keyword__883",
+    "passages": [
+      {
+        "id": 478,
+        "value": "They Went Up to the Mount as Was Their Custom: The Ban on Meat with Milk",
+        "order": "314.00000000000000000000"
+      },
+      {
+        "id": 481,
+        "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
+        "order": "317.00000000000000000000"
+      },
+      {
+        "id": 488,
+        "value": "Of All the Commandments Only Meat with Milk Is Left to Proclaim",
+        "order": "324.00000000000000000000"
+      },
+      {
+        "id": 489,
+        "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
+        "order": "325.00000000000000000000"
+      }
+    ]
+  },
+  "884": {
+    "id": 884,
+    "order": "637.00000000000000000000",
+    "label": "custom of the ancestors",
+    "notes": "",
+    "loi_id": "loi_keyword__884",
+    "passages": [
+      {
+        "id": 478,
+        "value": "They Went Up to the Mount as Was Their Custom: The Ban on Meat with Milk",
+        "order": "314.00000000000000000000"
+      }
+    ]
+  },
+  "885": {
+    "id": 885,
+    "order": "638.00000000000000000000",
+    "label": "pilgrims",
+    "notes": "",
+    "loi_id": "loi_keyword__885",
+    "passages": [
+      {
+        "id": 479,
+        "value": "Even the Pilgrims Did Not Come: The Land in Hunger",
+        "order": "315.00000000000000000000"
+      },
+      {
+        "id": 497,
+        "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
+        "order": "333.00000000000000000000"
+      }
+    ]
+  },
+  "886": {
+    "id": 886,
+    "order": "639.00000000000000000000",
+    "label": "insecure roads",
+    "notes": "",
+    "loi_id": "loi_keyword__886",
+    "passages": [
+      {
+        "id": 479,
+        "value": "Even the Pilgrims Did Not Come: The Land in Hunger",
+        "order": "315.00000000000000000000"
+      }
+    ]
+  },
+  "887": {
+    "id": 887,
+    "order": "640.00000000000000000000",
+    "label": "economic dependence on pilgrimage",
+    "notes": "",
+    "loi_id": "loi_keyword__887",
+    "passages": [
+      {
+        "id": 479,
+        "value": "Even the Pilgrims Did Not Come: The Land in Hunger",
+        "order": "315.00000000000000000000"
+      }
+    ]
+  },
+  "888": {
+    "id": 888,
+    "order": "641.00000000000000000000",
+    "label": "prisoners of Damascus",
+    "notes": "",
+    "loi_id": "loi_keyword__888",
+    "passages": [
+      {
+        "id": 480,
+        "value": "They Shall Not Serve in All the Land of Israel: The Conditions of Release",
+        "order": "316.00000000000000000000"
+      }
+    ]
+  },
+  "889": {
+    "id": 889,
+    "order": "642.00000000000000000000",
+    "label": "conditions of release",
+    "notes": "",
+    "loi_id": "loi_keyword__889",
+    "passages": [
+      {
+        "id": 480,
+        "value": "They Shall Not Serve in All the Land of Israel: The Conditions of Release",
+        "order": "316.00000000000000000000"
+      }
+    ]
+  },
+  "890": {
+    "id": 890,
+    "order": "643.00000000000000000000",
+    "label": "ban from Jerusalem and Ramla",
+    "notes": "",
+    "loi_id": "loi_keyword__890",
+    "passages": [
+      {
+        "id": 480,
+        "value": "They Shall Not Serve in All the Land of Israel: The Conditions of Release",
+        "order": "316.00000000000000000000"
+      }
+    ]
+  },
+  "891": {
+    "id": 891,
+    "order": "644.00000000000000000000",
+    "label": "Karaite influence",
+    "notes": "",
+    "loi_id": "loi_keyword__891",
+    "passages": [
+      {
+        "id": 480,
+        "value": "They Shall Not Serve in All the Land of Israel: The Conditions of Release",
+        "order": "316.00000000000000000000"
+      }
+    ]
+  },
+  "892": {
+    "id": 892,
+    "order": "645.00000000000000000000",
+    "label": "reshut",
+    "notes": "",
+    "loi_id": "loi_keyword__892",
+    "passages": [
+      {
+        "id": 481,
+        "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
+        "order": "317.00000000000000000000"
+      }
+    ]
+  },
+  "893": {
+    "id": 893,
+    "order": "646.00000000000000000000",
+    "label": "rashut al-Shaʾm",
+    "notes": "",
+    "loi_id": "loi_keyword__893",
+    "passages": [
+      {
+        "id": 481,
+        "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
+        "order": "317.00000000000000000000"
+      }
+    ]
+  },
+  "894": {
+    "id": 894,
+    "order": "647.00000000000000000000",
+    "label": "Palestinian and Iraqi congregations",
+    "notes": "",
+    "loi_id": "loi_keyword__894",
+    "passages": [
+      {
+        "id": 481,
+        "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
+        "order": "317.00000000000000000000"
+      }
+    ]
+  },
+  "895": {
+    "id": 895,
+    "order": "648.00000000000000000000",
+    "label": "jurisdiction of the gaon",
+    "notes": "",
+    "loi_id": "loi_keyword__895",
+    "passages": [
+      {
+        "id": 481,
+        "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
+        "order": "317.00000000000000000000"
+      }
+    ]
+  },
+  "896": {
+    "id": 896,
+    "order": "649.00000000000000000000",
+    "label": "honour of the Land of Israel",
+    "notes": "",
+    "loi_id": "loi_keyword__896",
+    "passages": [
+      {
+        "id": 482,
+        "value": "Dear Is a Small Band in the Land More Than a Great Sanhedrin Outside It",
+        "order": "318.00000000000000000000"
+      }
+    ]
+  },
+  "897": {
+    "id": 897,
+    "order": "650.00000000000000000000",
+    "label": "dwelling in the Land is dear",
+    "notes": "",
+    "loi_id": "loi_keyword__897",
+    "passages": [
+      {
+        "id": 482,
+        "value": "Dear Is a Small Band in the Land More Than a Great Sanhedrin Outside It",
+        "order": "318.00000000000000000000"
+      }
+    ]
+  },
+  "898": {
+    "id": 898,
+    "order": "651.00000000000000000000",
+    "label": "great Sanhedrin",
+    "notes": "",
+    "loi_id": "loi_keyword__898",
+    "passages": [
+      {
+        "id": 482,
+        "value": "Dear Is a Small Band in the Land More Than a Great Sanhedrin Outside It",
+        "order": "318.00000000000000000000"
+      }
+    ]
+  },
+  "899": {
+    "id": 899,
+    "order": "652.00000000000000000000",
+    "label": "Mount Zion",
+    "notes": "",
+    "loi_id": "loi_keyword__899",
+    "passages": [
+      {
+        "id": 482,
+        "value": "Dear Is a Small Band in the Land More Than a Great Sanhedrin Outside It",
+        "order": "318.00000000000000000000"
+      }
+    ]
+  },
+  "900": {
+    "id": 900,
+    "order": "653.00000000000000000000",
+    "label": "precedence of the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__900",
+    "passages": [
+      {
+        "id": 482,
+        "value": "Dear Is a Small Band in the Land More Than a Great Sanhedrin Outside It",
+        "order": "318.00000000000000000000"
+      }
+    ]
+  },
+  "901": {
+    "id": 901,
+    "order": "654.00000000000000000000",
+    "label": "Palestinian academy",
+    "notes": "",
+    "loi_id": "loi_keyword__901",
+    "passages": [
+      {
+        "id": 482,
+        "value": "Dear Is a Small Band in the Land More Than a Great Sanhedrin Outside It",
+        "order": "318.00000000000000000000"
+      }
+    ]
+  },
+  "902": {
+    "id": 902,
+    "order": "655.00000000000000000000",
+    "label": "pilgrimage ritual",
+    "notes": "",
+    "loi_id": "loi_keyword__902",
+    "passages": [
+      {
+        "id": 483,
+        "value": "On That Condition They Dwelt with the Sons of Ishmael: Circling the Gates of the Temple",
+        "order": "319.00000000000000000000"
+      }
+    ]
+  },
+  "903": {
+    "id": 903,
+    "order": "656.00000000000000000000",
+    "label": "circuit of the Temple gates",
+    "notes": "",
+    "loi_id": "loi_keyword__903",
+    "passages": [
+      {
+        "id": 483,
+        "value": "On That Condition They Dwelt with the Sons of Ishmael: Circling the Gates of the Temple",
+        "order": "319.00000000000000000000"
+      }
+    ]
+  },
+  "904": {
+    "id": 904,
+    "order": "657.00000000000000000000",
+    "label": "settlement agreement",
+    "notes": "",
+    "loi_id": "loi_keyword__904",
+    "passages": [
+      {
+        "id": 483,
+        "value": "On That Condition They Dwelt with the Sons of Ishmael: Circling the Gates of the Temple",
+        "order": "319.00000000000000000000"
+      }
+    ]
+  },
+  "905": {
+    "id": 905,
+    "order": "658.00000000000000000000",
+    "label": "duty of the diaspora",
+    "notes": "",
+    "loi_id": "loi_keyword__905",
+    "passages": [
+      {
+        "id": 483,
+        "value": "On That Condition They Dwelt with the Sons of Ishmael: Circling the Gates of the Temple",
+        "order": "319.00000000000000000000"
+      }
+    ]
+  },
+  "906": {
+    "id": 906,
+    "order": "659.00000000000000000000",
+    "label": "sons of Ishmael",
+    "notes": "",
+    "loi_id": "loi_keyword__906",
+    "passages": [
+      {
+        "id": 483,
+        "value": "On That Condition They Dwelt with the Sons of Ishmael: Circling the Gates of the Temple",
+        "order": "319.00000000000000000000"
+      }
+    ]
+  },
+  "907": {
+    "id": 907,
+    "order": "660.00000000000000000000",
+    "label": "Hai Gaon",
+    "notes": "",
+    "loi_id": "loi_keyword__907",
+    "passages": [
+      {
+        "id": 484,
+        "value": "Leaving the Academy of Ẓevi for the Academy Outside",
+        "order": "320.00000000000000000000"
+      }
+    ]
+  },
+  "908": {
+    "id": 908,
+    "order": "661.00000000000000000000",
+    "label": "letters from Babylonia",
+    "notes": "",
+    "loi_id": "loi_keyword__908",
+    "passages": [
+      {
+        "id": 484,
+        "value": "Leaving the Academy of Ẓevi for the Academy Outside",
+        "order": "320.00000000000000000000"
+      }
+    ]
+  },
+  "909": {
+    "id": 909,
+    "order": "662.00000000000000000000",
+    "label": "reshut Ereẓ Yisraʾel",
+    "notes": "",
+    "loi_id": "loi_keyword__909",
+    "passages": [
+      {
+        "id": 484,
+        "value": "Leaving the Academy of Ẓevi for the Academy Outside",
+        "order": "320.00000000000000000000"
+      }
+    ]
+  },
+  "910": {
+    "id": 910,
+    "order": "663.00000000000000000000",
+    "label": "dwellers outside",
+    "notes": "",
+    "loi_id": "loi_keyword__910",
+    "passages": [
+      {
+        "id": 484,
+        "value": "Leaving the Academy of Ẓevi for the Academy Outside",
+        "order": "320.00000000000000000000"
+      }
+    ]
+  },
+  "911": {
+    "id": 911,
+    "order": "664.00000000000000000000",
+    "label": "receipt",
+    "notes": "",
+    "loi_id": "loi_keyword__911",
+    "passages": [
+      {
+        "id": 485,
+        "value": "Written for Life in Jerusalem: The Donors of Fustat",
+        "order": "321.00000000000000000000"
+      }
+    ]
+  },
+  "912": {
+    "id": 912,
+    "order": "665.00000000000000000000",
+    "label": "donors of Fustat",
+    "notes": "",
+    "loi_id": "loi_keyword__912",
+    "passages": [
+      {
+        "id": 485,
+        "value": "Written for Life in Jerusalem: The Donors of Fustat",
+        "order": "321.00000000000000000000"
+      }
+    ]
+  },
+  "913": {
+    "id": 913,
+    "order": "666.00000000000000000000",
+    "label": "prayer at the gates",
+    "notes": "",
+    "loi_id": "loi_keyword__913",
+    "passages": [
+      {
+        "id": 485,
+        "value": "Written for Life in Jerusalem: The Donors of Fustat",
+        "order": "321.00000000000000000000"
+      }
+    ]
+  },
+  "914": {
+    "id": 914,
+    "order": "667.00000000000000000000",
+    "label": "peace of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__914",
+    "passages": [
+      {
+        "id": 485,
+        "value": "Written for Life in Jerusalem: The Donors of Fustat",
+        "order": "321.00000000000000000000"
+      }
+    ]
+  },
+  "915": {
+    "id": 915,
+    "order": "668.00000000000000000000",
+    "label": "remnant in Zion",
+    "notes": "",
+    "loi_id": "loi_keyword__915",
+    "passages": [
+      {
+        "id": 485,
+        "value": "Written for Life in Jerusalem: The Donors of Fustat",
+        "order": "321.00000000000000000000"
+      }
+    ]
+  },
+  "916": {
+    "id": 916,
+    "order": "669.00000000000000000000",
+    "label": "Maghribi settler",
+    "notes": "",
+    "loi_id": "loi_keyword__916",
+    "passages": [
+      {
+        "id": 486,
+        "value": "He Sought to Dwell in the Holy City and Had to Return",
+        "order": "322.00000000000000000000"
+      }
+    ]
+  },
+  "917": {
+    "id": 917,
+    "order": "670.00000000000000000000",
+    "label": "attempted settlement",
+    "notes": "",
+    "loi_id": "loi_keyword__917",
+    "passages": [
+      {
+        "id": 486,
+        "value": "He Sought to Dwell in the Holy City and Had to Return",
+        "order": "322.00000000000000000000"
+      }
+    ]
+  },
+  "918": {
+    "id": 918,
+    "order": "671.00000000000000000000",
+    "label": "return to the birthplace",
+    "notes": "",
+    "loi_id": "loi_keyword__918",
+    "passages": [
+      {
+        "id": 486,
+        "value": "He Sought to Dwell in the Holy City and Had to Return",
+        "order": "322.00000000000000000000"
+      }
+    ]
+  },
+  "919": {
+    "id": 919,
+    "order": "672.00000000000000000000",
+    "label": "miracle of the falling wall",
+    "notes": "",
+    "loi_id": "loi_keyword__919",
+    "passages": [
+      {
+        "id": 487,
+        "value": "He Became a Settler and Pays the Tax: Faraḥ of Sijilmasa and the Falling Wall",
+        "order": "323.00000000000000000000"
+      }
+    ]
+  },
+  "920": {
+    "id": 920,
+    "order": "673.00000000000000000000",
+    "label": "ban on the Karaites",
+    "notes": "",
+    "loi_id": "loi_keyword__920",
+    "passages": [
+      {
+        "id": 488,
+        "value": "Of All the Commandments Only Meat with Milk Is Left to Proclaim",
+        "order": "324.00000000000000000000"
+      }
+    ]
+  },
+  "921": {
+    "id": 921,
+    "order": "674.00000000000000000000",
+    "label": "self-criticism",
+    "notes": "",
+    "loi_id": "loi_keyword__921",
+    "passages": [
+      {
+        "id": 488,
+        "value": "Of All the Commandments Only Meat with Milk Is Left to Proclaim",
+        "order": "324.00000000000000000000"
+      }
+    ]
+  },
+  "922": {
+    "id": 922,
+    "order": "675.00000000000000000000",
+    "label": "Rabbanites and Karaites",
+    "notes": "",
+    "loi_id": "loi_keyword__922",
+    "passages": [
+      {
+        "id": 488,
+        "value": "Of All the Commandments Only Meat with Milk Is Left to Proclaim",
+        "order": "324.00000000000000000000"
+      }
+    ]
+  },
+  "923": {
+    "id": 923,
+    "order": "676.00000000000000000000",
+    "label": "Fatimid decree",
+    "notes": "",
+    "loi_id": "loi_keyword__923",
+    "passages": [
+      {
+        "id": 489,
+        "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
+        "order": "325.00000000000000000000"
+      }
+    ]
+  },
+  "924": {
+    "id": 924,
+    "order": "677.00000000000000000000",
+    "label": "minhag ha-rishon",
+    "notes": "",
+    "loi_id": "loi_keyword__924",
+    "passages": [
+      {
+        "id": 489,
+        "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
+        "order": "325.00000000000000000000"
+      }
+    ]
+  },
+  "925": {
+    "id": 925,
+    "order": "678.00000000000000000000",
+    "label": "governor of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__925",
+    "passages": [
+      {
+        "id": 489,
+        "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
+        "order": "325.00000000000000000000"
+      }
+    ]
+  },
+  "926": {
+    "id": 926,
+    "order": "679.00000000000000000000",
+    "label": "autumn festivals",
+    "notes": "",
+    "loi_id": "loi_keyword__926",
+    "passages": [
+      {
+        "id": 490,
+        "value": "He Preached on the Mount and the Pilgrims Were Few: An Autumn at the Academy",
+        "order": "326.00000000000000000000"
+      }
+    ]
+  },
+  "927": {
+    "id": 927,
+    "order": "680.00000000000000000000",
+    "label": "Yom Kippur liturgy",
+    "notes": "",
+    "loi_id": "loi_keyword__927",
+    "passages": [
+      {
+        "id": 490,
+        "value": "He Preached on the Mount and the Pilgrims Were Few: An Autumn at the Academy",
+        "order": "326.00000000000000000000"
+      }
+    ]
+  },
+  "928": {
+    "id": 928,
+    "order": "681.00000000000000000000",
+    "label": "Palestinian reading custom",
+    "notes": "",
+    "loi_id": "loi_keyword__928",
+    "passages": [
+      {
+        "id": 490,
+        "value": "He Preached on the Mount and the Pilgrims Were Few: An Autumn at the Academy",
+        "order": "326.00000000000000000000"
+      }
+    ]
+  },
+  "929": {
+    "id": 929,
+    "order": "682.00000000000000000000",
+    "label": "Rosh ha-Shanah",
+    "notes": "",
+    "loi_id": "loi_keyword__929",
+    "passages": [
+      {
+        "id": 490,
+        "value": "He Preached on the Mount and the Pilgrims Were Few: An Autumn at the Academy",
+        "order": "326.00000000000000000000"
+      }
+    ]
+  },
+  "930": {
+    "id": 930,
+    "order": "683.00000000000000000000",
+    "label": "few pilgrims",
+    "notes": "",
+    "loi_id": "loi_keyword__930",
+    "passages": [
+      {
+        "id": 490,
+        "value": "He Preached on the Mount and the Pilgrims Were Few: An Autumn at the Academy",
+        "order": "326.00000000000000000000"
+      }
+    ]
+  },
+  "931": {
+    "id": 931,
+    "order": "684.00000000000000000000",
+    "label": "bequest",
+    "notes": "",
+    "loi_id": "loi_keyword__931",
+    "passages": [
+      {
+        "id": 491,
+        "value": "From Toledo to the Poor of Jerusalem: A Bequest and a Remembrance",
+        "order": "327.00000000000000000000"
+      }
+    ]
+  },
+  "932": {
+    "id": 932,
+    "order": "685.00000000000000000000",
+    "label": "Toledo",
+    "notes": "",
+    "loi_id": "loi_keyword__932",
+    "passages": [
+      {
+        "id": 491,
+        "value": "From Toledo to the Poor of Jerusalem: A Bequest and a Remembrance",
+        "order": "327.00000000000000000000"
+      }
+    ]
+  },
+  "933": {
+    "id": 933,
+    "order": "686.00000000000000000000",
+    "label": "Andalusia",
+    "notes": "",
+    "loi_id": "loi_keyword__933",
+    "passages": [
+      {
+        "id": 491,
+        "value": "From Toledo to the Poor of Jerusalem: A Bequest and a Remembrance",
+        "order": "327.00000000000000000000"
+      }
+    ]
+  },
+  "934": {
+    "id": 934,
+    "order": "687.00000000000000000000",
+    "label": "bill of exchange",
+    "notes": "",
+    "loi_id": "loi_keyword__934",
+    "passages": [
+      {
+        "id": 491,
+        "value": "From Toledo to the Poor of Jerusalem: A Bequest and a Remembrance",
+        "order": "327.00000000000000000000"
+      }
+    ]
+  },
+  "935": {
+    "id": 935,
+    "order": "688.00000000000000000000",
+    "label": "poor of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__935",
+    "passages": [
+      {
+        "id": 491,
+        "value": "From Toledo to the Poor of Jerusalem: A Bequest and a Remembrance",
+        "order": "327.00000000000000000000"
+      },
+      {
+        "id": 492,
+        "value": "Had Ruins Been Bought with It in the Land of Israel",
+        "order": "328.00000000000000000000"
+      }
+    ]
+  },
+  "936": {
+    "id": 936,
+    "order": "689.00000000000000000000",
+    "label": "memorial prayer",
+    "notes": "",
+    "loi_id": "loi_keyword__936",
+    "passages": [
+      {
+        "id": 491,
+        "value": "From Toledo to the Poor of Jerusalem: A Bequest and a Remembrance",
+        "order": "327.00000000000000000000"
+      }
+    ]
+  },
+  "937": {
+    "id": 937,
+    "order": "690.00000000000000000000",
+    "label": "charitable endowment",
+    "notes": "",
+    "loi_id": "loi_keyword__937",
+    "passages": [
+      {
+        "id": 492,
+        "value": "Had Ruins Been Bought with It in the Land of Israel",
+        "order": "328.00000000000000000000"
+      }
+    ]
+  },
+  "938": {
+    "id": 938,
+    "order": "691.00000000000000000000",
+    "label": "heqdesh",
+    "notes": "",
+    "loi_id": "loi_keyword__938",
+    "passages": [
+      {
+        "id": 492,
+        "value": "Had Ruins Been Bought with It in the Land of Israel",
+        "order": "328.00000000000000000000"
+      }
+    ]
+  },
+  "939": {
+    "id": 939,
+    "order": "692.00000000000000000000",
+    "label": "property in the Land of Israel",
+    "notes": "",
+    "loi_id": "loi_keyword__939",
+    "passages": [
+      {
+        "id": 492,
+        "value": "Had Ruins Been Bought with It in the Land of Israel",
+        "order": "328.00000000000000000000"
+      }
+    ]
+  },
+  "940": {
+    "id": 940,
+    "order": "693.00000000000000000000",
+    "label": "economic dependence",
+    "notes": "",
+    "loi_id": "loi_keyword__940",
+    "passages": [
+      {
+        "id": 493,
+        "value": "But for Syria and Outside the Land We Would Be Dust",
+        "order": "329.00000000000000000000"
+      }
+    ]
+  },
+  "941": {
+    "id": 941,
+    "order": "694.00000000000000000000",
+    "label": "Syria",
+    "notes": "",
+    "loi_id": "loi_keyword__941",
+    "passages": [
+      {
+        "id": 493,
+        "value": "But for Syria and Outside the Land We Would Be Dust",
+        "order": "329.00000000000000000000"
+      }
+    ]
+  },
+  "942": {
+    "id": 942,
+    "order": "695.00000000000000000000",
+    "label": "poverty",
+    "notes": "",
+    "loi_id": "loi_keyword__942",
+    "passages": [
+      {
+        "id": 493,
+        "value": "But for Syria and Outside the Land We Would Be Dust",
+        "order": "329.00000000000000000000"
+      }
+    ]
+  },
+  "943": {
+    "id": 943,
+    "order": "696.00000000000000000000",
+    "label": "appeal for support",
+    "notes": "",
+    "loi_id": "loi_keyword__943",
+    "passages": [
+      {
+        "id": 493,
+        "value": "But for Syria and Outside the Land We Would Be Dust",
+        "order": "329.00000000000000000000"
+      }
+    ]
+  },
+  "944": {
+    "id": 944,
+    "order": "697.00000000000000000000",
+    "label": "threefold legal space",
+    "notes": "",
+    "loi_id": "loi_keyword__944",
+    "passages": [
+      {
+        "id": 493,
+        "value": "But for Syria and Outside the Land We Would Be Dust",
+        "order": "329.00000000000000000000"
+      }
+    ]
+  },
+  "945": {
+    "id": 945,
+    "order": "698.00000000000000000000",
+    "label": "rebuilding of the Temple",
+    "notes": "",
+    "loi_id": "loi_keyword__945",
+    "passages": [
+      {
+        "id": 494,
+        "value": "To Return and Dwell in the Holy City",
+        "order": "330.00000000000000000000"
+      }
+    ]
+  },
+  "946": {
+    "id": 946,
+    "order": "699.00000000000000000000",
+    "label": "Messiah",
+    "notes": "",
+    "loi_id": "loi_keyword__946",
+    "passages": [
+      {
+        "id": 494,
+        "value": "To Return and Dwell in the Holy City",
+        "order": "330.00000000000000000000"
+      }
+    ]
+  },
+  "947": {
+    "id": 947,
+    "order": "700.00000000000000000000",
+    "label": "inheritance of the sons of Judah",
+    "notes": "",
+    "loi_id": "loi_keyword__947",
+    "passages": [
+      {
+        "id": 495,
+        "value": "Four Cubits I Have in the Land: Riḍā against Her Husband",
+        "order": "331.00000000000000000000"
+      }
+    ]
+  },
+  "948": {
+    "id": 948,
+    "order": "701.00000000000000000000",
+    "label": "power of attorney",
+    "notes": "",
+    "loi_id": "loi_keyword__948",
+    "passages": [
+      {
+        "id": 495,
+        "value": "Four Cubits I Have in the Land: Riḍā against Her Husband",
+        "order": "331.00000000000000000000"
+      }
+    ]
+  },
+  "949": {
+    "id": 949,
+    "order": "702.00000000000000000000",
+    "label": "prayer toward the Temple",
+    "notes": "",
+    "loi_id": "loi_keyword__949",
+    "passages": [
+      {
+        "id": 496,
+        "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
+        "order": "332.00000000000000000000"
+      }
+    ]
+  },
+  "950": {
+    "id": 950,
+    "order": "703.00000000000000000000",
+    "label": "illness",
+    "notes": "",
+    "loi_id": "loi_keyword__950",
+    "passages": [
+      {
+        "id": 496,
+        "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
+        "order": "332.00000000000000000000"
+      }
+    ]
+  },
+  "951": {
+    "id": 951,
+    "order": "704.00000000000000000000",
+    "label": "elders of Jerusalem and Ramla",
+    "notes": "",
+    "loi_id": "loi_keyword__951",
+    "passages": [
+      {
+        "id": 496,
+        "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
+        "order": "332.00000000000000000000"
+      }
+    ]
+  },
+  "952": {
+    "id": 952,
+    "order": "705.00000000000000000000",
+    "label": "dispute over the gaonate",
+    "notes": "",
+    "loi_id": "loi_keyword__952",
+    "passages": [
+      {
+        "id": 497,
+        "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
+        "order": "333.00000000000000000000"
+      }
+    ]
+  },
+  "953": {
+    "id": 953,
+    "order": "706.00000000000000000000",
+    "label": "calendar proclamation",
+    "notes": "",
+    "loi_id": "loi_keyword__953",
+    "passages": [
+      {
+        "id": 497,
+        "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
+        "order": "333.00000000000000000000"
+      }
+    ]
+  },
+  "954": {
+    "id": 954,
+    "order": "707.00000000000000000000",
+    "label": "origin as qualification",
+    "notes": "",
+    "loi_id": "loi_keyword__954",
+    "passages": [
+      {
+        "id": 499,
+        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
+        "order": "334.00000000000000000000"
+      }
+    ]
+  },
+  "955": {
+    "id": 955,
+    "order": "708.00000000000000000000",
+    "label": "Fatimid court",
+    "notes": "",
+    "loi_id": "loi_keyword__955",
+    "passages": [
+      {
+        "id": 499,
+        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
+        "order": "334.00000000000000000000"
+      }
+    ]
+  },
+  "956": {
+    "id": 956,
+    "order": "709.00000000000000000000",
+    "label": "polemical attribution",
+    "notes": "",
+    "loi_id": "loi_keyword__956",
+    "passages": [
+      {
+        "id": 499,
+        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
+        "order": "334.00000000000000000000"
+      }
+    ]
+  },
+  "957": {
+    "id": 957,
+    "order": "710.00000000000000000000",
+    "label": "gaonate",
+    "notes": "",
+    "loi_id": "loi_keyword__957",
+    "passages": [
+      {
+        "id": 499,
+        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
+        "order": "334.00000000000000000000"
+      }
+    ]
+  },
+  "958": {
+    "id": 958,
+    "order": "711.00000000000000000000",
+    "label": "refusal of burial in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__958",
+    "passages": [
+      {
+        "id": 500,
+        "value": "Help Me to Remain in This Jerusalem",
+        "order": "335.00000000000000000000"
+      }
+    ]
+  },
+  "959": {
+    "id": 959,
+    "order": "712.00000000000000000000",
+    "label": "wish to remain in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__959",
+    "passages": [
+      {
+        "id": 500,
+        "value": "Help Me to Remain in This Jerusalem",
+        "order": "335.00000000000000000000"
+      }
+    ]
+  },
+  "960": {
+    "id": 960,
+    "order": "713.00000000000000000000",
+    "label": "residence in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__960",
+    "passages": [
+      {
+        "id": 500,
+        "value": "Help Me to Remain in This Jerusalem",
+        "order": "335.00000000000000000000"
       }
     ]
   }

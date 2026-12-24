@@ -70,5 +70,101 @@
     "tpq": null,
     "taq": null,
     "loi_id": "loi_date__41"
+  },
+  "42": {
+    "id": 42,
+    "order": "10.00000000000000000000",
+    "label": "c. 1025 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__42"
+  },
+  "43": {
+    "id": 43,
+    "order": "11.00000000000000000000",
+    "label": "1029 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__43"
+  },
+  "44": {
+    "id": 44,
+    "order": "12.00000000000000000000",
+    "label": "19 December 1029",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__44"
+  },
+  "45": {
+    "id": 45,
+    "order": "13.00000000000000000000",
+    "label": "c. 1029 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__45"
+  },
+  "46": {
+    "id": 46,
+    "order": "14.00000000000000000000",
+    "label": "c. 1030 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__46"
+  },
+  "47": {
+    "id": 47,
+    "order": "15.00000000000000000000",
+    "label": "c. 1035 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__47"
+  },
+  "48": {
+    "id": 48,
+    "order": "16.00000000000000000000",
+    "label": "1034 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__48"
+  },
+  "49": {
+    "id": 49,
+    "order": "17.00000000000000000000",
+    "label": "c. 1045 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__49"
+  },
+  "50": {
+    "id": 50,
+    "order": "18.00000000000000000000",
+    "label": "c. 1048 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__50"
+  },
+  "51": {
+    "id": 51,
+    "order": "19.00000000000000000000",
+    "label": "1038 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__51"
+  },
+  "52": {
+    "id": 52,
+    "order": "20.00000000000000000000",
+    "label": "1039 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__52"
+  },
+  "53": {
+    "id": 53,
+    "order": "21.00000000000000000000",
+    "label": "c. 1040 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__53"
   }
 }

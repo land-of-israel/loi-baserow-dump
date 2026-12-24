@@ -9,6 +9,11 @@
         "id": 5,
         "value": "The Institutional Hierarchy of Jerusalem",
         "order": "5.00000000000000000000"
+      },
+      {
+        "id": 473,
+        "value": "Glory of Jacob, Now Fallen to the Dust: The Portions Go to the Father's Wife",
+        "order": "309.00000000000000000000"
       }
     ],
     "form_he": "צבי ארצות",
@@ -59,6 +64,41 @@
         "id": 468,
         "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
         "order": "304.00000000000000000000"
+      },
+      {
+        "id": 479,
+        "value": "Even the Pilgrims Did Not Come: The Land in Hunger",
+        "order": "315.00000000000000000000"
+      },
+      {
+        "id": 480,
+        "value": "They Shall Not Serve in All the Land of Israel: The Conditions of Release",
+        "order": "316.00000000000000000000"
+      },
+      {
+        "id": 483,
+        "value": "On That Condition They Dwelt with the Sons of Ishmael: Circling the Gates of the Temple",
+        "order": "319.00000000000000000000"
+      },
+      {
+        "id": 486,
+        "value": "He Sought to Dwell in the Holy City and Had to Return",
+        "order": "322.00000000000000000000"
+      },
+      {
+        "id": 487,
+        "value": "He Became a Settler and Pays the Tax: Faraḥ of Sijilmasa and the Falling Wall",
+        "order": "323.00000000000000000000"
+      },
+      {
+        "id": 489,
+        "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
+        "order": "325.00000000000000000000"
+      },
+      {
+        "id": 494,
+        "value": "To Return and Dwell in the Holy City",
+        "order": "330.00000000000000000000"
       }
     ],
     "form_he": "עיר הקודש",
@@ -119,6 +159,21 @@
         "id": 462,
         "value": "Three and a Half Years on the Mount of Olives: A Pilgrim's Guide to the Gates and the Mount",
         "order": "298.00000000000000000000"
+      },
+      {
+        "id": 473,
+        "value": "Glory of Jacob, Now Fallen to the Dust: The Portions Go to the Father's Wife",
+        "order": "309.00000000000000000000"
+      },
+      {
+        "id": 482,
+        "value": "Dear Is a Small Band in the Land More Than a Great Sanhedrin Outside It",
+        "order": "318.00000000000000000000"
+      },
+      {
+        "id": 485,
+        "value": "Written for Life in Jerusalem: The Donors of Fustat",
+        "order": "321.00000000000000000000"
       }
     ],
     "form_he": "ציון",
@@ -154,6 +209,16 @@
         "id": 469,
         "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
         "order": "305.00000000000000000000"
+      },
+      {
+        "id": 474,
+        "value": "Would He Uproot the Academy of the Land of Israel from Egypt?",
+        "order": "310.00000000000000000000"
+      },
+      {
+        "id": 484,
+        "value": "Leaving the Academy of Ẓevi for the Academy Outside",
+        "order": "320.00000000000000000000"
       }
     ],
     "form_he": "ארץ הצבי",
@@ -239,6 +304,36 @@
         "id": 470,
         "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
         "order": "306.00000000000000000000"
+      },
+      {
+        "id": 472,
+        "value": "It Began on the Mount of Olives: To All Who Dwell in Safety Far Away",
+        "order": "308.00000000000000000000"
+      },
+      {
+        "id": 475,
+        "value": "I Named Him on the Mount of Olives on the Day of Hoshaʿna",
+        "order": "311.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "They Went Up to the Mount as Was Their Custom: The Ban on Meat with Milk",
+        "order": "314.00000000000000000000"
+      },
+      {
+        "id": 485,
+        "value": "Written for Life in Jerusalem: The Donors of Fustat",
+        "order": "321.00000000000000000000"
+      },
+      {
+        "id": 490,
+        "value": "He Preached on the Mount and the Pilgrims Were Few: An Autumn at the Academy",
+        "order": "326.00000000000000000000"
+      },
+      {
+        "id": 497,
+        "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
+        "order": "333.00000000000000000000"
       }
     ],
     "form_he": "הר הזתים",
@@ -274,6 +369,11 @@
         "id": 6,
         "value": "Prayer at the Mount of Olives and the Memory of Past Support",
         "order": "6.00000000000000000000"
+      },
+      {
+        "id": 486,
+        "value": "He Sought to Dwell in the Holy City and Had to Return",
+        "order": "322.00000000000000000000"
       }
     ],
     "form_he": "ארץ מולדתנו",
@@ -514,6 +614,21 @@
         "id": 470,
         "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
         "order": "306.00000000000000000000"
+      },
+      {
+        "id": 488,
+        "value": "Of All the Commandments Only Meat with Milk Is Left to Proclaim",
+        "order": "324.00000000000000000000"
+      },
+      {
+        "id": 491,
+        "value": "From Toledo to the Poor of Jerusalem: A Bequest and a Remembrance",
+        "order": "327.00000000000000000000"
+      },
+      {
+        "id": 496,
+        "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
+        "order": "332.00000000000000000000"
       }
     ],
     "form_he": "ירושלים",
@@ -1608,6 +1723,51 @@
         "id": 471,
         "value": "Like a Basket of First Fruits: Gifts to the Academy of the Land",
         "order": "307.00000000000000000000"
+      },
+      {
+        "id": 474,
+        "value": "Would He Uproot the Academy of the Land of Israel from Egypt?",
+        "order": "310.00000000000000000000"
+      },
+      {
+        "id": 479,
+        "value": "Even the Pilgrims Did Not Come: The Land in Hunger",
+        "order": "315.00000000000000000000"
+      },
+      {
+        "id": 480,
+        "value": "They Shall Not Serve in All the Land of Israel: The Conditions of Release",
+        "order": "316.00000000000000000000"
+      },
+      {
+        "id": 482,
+        "value": "Dear Is a Small Band in the Land More Than a Great Sanhedrin Outside It",
+        "order": "318.00000000000000000000"
+      },
+      {
+        "id": 484,
+        "value": "Leaving the Academy of Ẓevi for the Academy Outside",
+        "order": "320.00000000000000000000"
+      },
+      {
+        "id": 492,
+        "value": "Had Ruins Been Bought with It in the Land of Israel",
+        "order": "328.00000000000000000000"
+      },
+      {
+        "id": 493,
+        "value": "But for Syria and Outside the Land We Would Be Dust",
+        "order": "329.00000000000000000000"
+      },
+      {
+        "id": 495,
+        "value": "Four Cubits I Have in the Land: Riḍā against Her Husband",
+        "order": "331.00000000000000000000"
+      },
+      {
+        "id": 496,
+        "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
+        "order": "332.00000000000000000000"
       }
     ],
     "form_he": "ארץ ישראל",
@@ -1823,6 +1983,21 @@
         "id": 318,
         "value": "There Is No Commandment of Terumah outside the Land: The Early Rabbis Were Stringent upon Themselves",
         "order": "289.00000000000000000000"
+      },
+      {
+        "id": 482,
+        "value": "Dear Is a Small Band in the Land More Than a Great Sanhedrin Outside It",
+        "order": "318.00000000000000000000"
+      },
+      {
+        "id": 484,
+        "value": "Leaving the Academy of Ẓevi for the Academy Outside",
+        "order": "320.00000000000000000000"
+      },
+      {
+        "id": 493,
+        "value": "But for Syria and Outside the Land We Would Be Dust",
+        "order": "329.00000000000000000000"
       }
     ],
     "form_he": "חוצה לארץ",
@@ -1906,6 +2081,11 @@
         "id": 469,
         "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
         "order": "305.00000000000000000000"
+      },
+      {
+        "id": 488,
+        "value": "Of All the Commandments Only Meat with Milk Is Left to Proclaim",
+        "order": "324.00000000000000000000"
       }
     ],
     "form_he": "הגולה",
@@ -2550,6 +2730,11 @@
         "id": 354,
         "value": "Zion Is Nothing but the Academy: Redemption Comes First to the Yeshivah of Babylonia",
         "order": "295.00000000000000000000"
+      },
+      {
+        "id": 474,
+        "value": "Would He Uproot the Academy of the Land of Israel from Egypt?",
+        "order": "310.00000000000000000000"
       }
     ],
     "form_he": "בבל",
@@ -3103,6 +3288,21 @@
         "id": 298,
         "value": "The Whole Quarter Is Designated: The Temple's South Is the World's South",
         "order": "269.00000000000000000000"
+      },
+      {
+        "id": 483,
+        "value": "On That Condition They Dwelt with the Sons of Ishmael: Circling the Gates of the Temple",
+        "order": "319.00000000000000000000"
+      },
+      {
+        "id": 485,
+        "value": "Written for Life in Jerusalem: The Donors of Fustat",
+        "order": "321.00000000000000000000"
+      },
+      {
+        "id": 496,
+        "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
+        "order": "332.00000000000000000000"
       }
     ],
     "form_he": "מקדש / במקדש",
@@ -3604,6 +3804,11 @@
         "id": 468,
         "value": "No One Judges Among You but My Appointee: Ban in Jerusalem and All the Land and Syria",
         "order": "304.00000000000000000000"
+      },
+      {
+        "id": 493,
+        "value": "But for Syria and Outside the Land We Would Be Dust",
+        "order": "329.00000000000000000000"
       }
     ],
     "form_he": "סוריא",
@@ -5711,6 +5916,11 @@
         "id": 457,
         "value": "He Borrowed in Iraq and Was Sued in Oman: Named Dirhams and the Place of the Loan",
         "order": "267.50000000000000000000"
+      },
+      {
+        "id": 481,
+        "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
+        "order": "317.00000000000000000000"
       }
     ],
     "form_he": "עראק",
@@ -6004,6 +6214,16 @@
         "id": 466,
         "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
         "order": "302.00000000000000000000"
+      },
+      {
+        "id": 497,
+        "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
+        "order": "333.00000000000000000000"
+      },
+      {
+        "id": 500,
+        "value": "Help Me to Remain in This Jerusalem",
+        "order": "335.00000000000000000000"
       }
     ],
     "form_he": "אלקודס",
@@ -6028,6 +6248,16 @@
         "id": 465,
         "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
         "order": "301.00000000000000000000"
+      },
+      {
+        "id": 480,
+        "value": "They Shall Not Serve in All the Land of Israel: The Conditions of Release",
+        "order": "316.00000000000000000000"
+      },
+      {
+        "id": 489,
+        "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
+        "order": "325.00000000000000000000"
       }
     ],
     "form_he": "רמלה",
@@ -6086,6 +6316,171 @@
         "id": 215,
         "value": "Syria",
         "order": "24.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "421": {
+    "id": 421,
+    "order": "135.00000000000000000000",
+    "label": "al-Shaʾm",
+    "loi_id": "loi_parallel__421",
+    "passages": [
+      {
+        "id": 472,
+        "value": "It Began on the Mount of Olives: To All Who Dwell in Safety Far Away",
+        "order": "308.00000000000000000000"
+      },
+      {
+        "id": 477,
+        "value": "The Rules of the Academy of al-Shaʾm: Who Signs Last Is Greatest",
+        "order": "313.00000000000000000000"
+      },
+      {
+        "id": 481,
+        "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
+        "order": "317.00000000000000000000"
+      },
+      {
+        "id": 499,
+        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
+        "order": "334.00000000000000000000"
+      }
+    ],
+    "form_he": "אלשאם",
+    "source": [],
+    "gloss_en": "al-Shaʾm (Palestine, in the usage of these letters); in no. 37 kin in distress to whom the diaspora owes help; in no. 192 the group from which alone the head of the academy may come",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "422": {
+    "id": 422,
+    "order": "136.00000000000000000000",
+    "label": "ha-Meʿarah",
+    "loi_id": "loi_parallel__422",
+    "passages": [
+      {
+        "id": 474,
+        "value": "Would He Uproot the Academy of the Land of Israel from Egypt?",
+        "order": "310.00000000000000000000"
+      }
+    ],
+    "form_he": "המערה",
+    "source": [],
+    "gloss_en": "„the Cave“, name of the synagogue in Jerusalem; in no. 79 the place where the ban is pronounced before a large assembly with Torah scrolls brought out",
+    "referent": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "423": {
+    "id": 423,
+    "order": "137.00000000000000000000",
+    "label": "Mei Shiloaḥ",
+    "loi_id": "loi_parallel__423",
+    "passages": [
+      {
+        "id": 476,
+        "value": "He Spurned the Waters of Shiloah to Drink the Waters of the River",
+        "order": "312.00000000000000000000"
+      }
+    ],
+    "form_he": "מי שילוח",
+    "source": [],
+    "gloss_en": "the waters of Shiloah; figure for the Land of Israel and its academy, which the addressee's acquaintance has spurned",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "424": {
+    "id": 424,
+    "order": "138.00000000000000000000",
+    "label": "Mei Nahar",
+    "loi_id": "loi_parallel__424",
+    "passages": [
+      {
+        "id": 476,
+        "value": "He Spurned the Waters of Shiloah to Drink the Waters of the River",
+        "order": "312.00000000000000000000"
+      }
+    ],
+    "form_he": "מי נהר",
+    "source": [
+      {
+        "id": 673,
+        "value": "Jeremiah 2:18",
+        "order": "456.00000000000000000000"
+      }
+    ],
+    "gloss_en": "the waters of the River (Euphrates); figure for Babylonia and its academy, whose title Alluf he accepted",
+    "referent": [
+      {
+        "id": 37,
+        "value": "Babylonia",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "425": {
+    "id": 425,
+    "order": "139.00000000000000000000",
+    "label": "ha-Ḥaẓer",
+    "loi_id": "loi_parallel__425",
+    "passages": [
+      {
+        "id": 492,
+        "value": "Had Ruins Been Bought with It in the Land of Israel",
+        "order": "328.00000000000000000000"
+      }
+    ],
+    "form_he": "החצר",
+    "source": [],
+    "gloss_en": "\"courtyard“, house property in Fustat dedicated to the poor of Jerusalem, whose rent does not even cover its repair",
+    "referent": [
+      {
+        "id": 273,
+        "value": "Fustat",
+        "order": "50.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "426": {
+    "id": 426,
+    "order": "140.00000000000000000000",
+    "label": "al-Gharb",
+    "loi_id": "loi_parallel__426",
+    "passages": [
+      {
+        "id": 499,
+        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
+        "order": "334.00000000000000000000"
+      }
+    ],
+    "form_he": "אלגרב",
+    "source": [],
+    "gloss_en": "the West (the Maghreb); according to a claim attributed to Nathan b. Abraham, excluded by origin from heading the academy",
+    "referent": [
+      {
+        "id": 222,
+        "value": "Maghreb",
+        "order": "31.00000000000000000000"
       }
     ],
     "commentary": ""
