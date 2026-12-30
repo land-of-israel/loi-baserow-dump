@@ -214,6 +214,46 @@
         "id": 423,
         "value": "Mei Shiloaḥ",
         "order": "137.00000000000000000000"
+      },
+      {
+        "id": 427,
+        "value": "Ereẓ Pelishtim",
+        "order": "141.00000000000000000000"
+      },
+      {
+        "id": 428,
+        "value": "Mivẓerei Ḥof ha-Yam",
+        "order": "142.00000000000000000000"
+      },
+      {
+        "id": 429,
+        "value": "Ereẓ Ḥemdah",
+        "order": "143.00000000000000000000"
+      },
+      {
+        "id": 430,
+        "value": "al-Dārūm",
+        "order": "144.00000000000000000000"
+      },
+      {
+        "id": 431,
+        "value": "Rafaḥ",
+        "order": "145.00000000000000000000"
+      },
+      {
+        "id": 433,
+        "value": "Kūrat Ghazza",
+        "order": "147.00000000000000000000"
+      },
+      {
+        "id": 434,
+        "value": "Filasṭīn",
+        "order": "148.00000000000000000000"
+      },
+      {
+        "id": 435,
+        "value": "Ereẓ ha-Qodesh",
+        "order": "149.00000000000000000000"
       }
     ],
     "edition": []
@@ -291,6 +331,21 @@
         "id": 422,
         "value": "ha-Meʿarah",
         "order": "136.00000000000000000000"
+      },
+      {
+        "id": 436,
+        "value": "Har Marom",
+        "order": "150.00000000000000000000"
+      },
+      {
+        "id": 437,
+        "value": "Baladunā",
+        "order": "151.00000000000000000000"
+      },
+      {
+        "id": 439,
+        "value": "al-Ḥiṣn",
+        "order": "153.00000000000000000000"
       }
     ],
     "edition": [
@@ -1340,6 +1395,11 @@
         "id": 342,
         "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
         "order": "86.00000000000000000000"
+      },
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
       }
     ]
   },
@@ -1373,6 +1433,84 @@
         "id": 425,
         "value": "ha-Ḥaẓer",
         "order": "139.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "274": {
+    "id": 274,
+    "order": "51.00000000000000000000",
+    "name": "Ramla",
+    "geonames": "",
+    "loi_id": "loi_place__274",
+    "wikidata": "",
+    "note": "",
+    "designations": [],
+    "edition": []
+  },
+  "275": {
+    "id": 275,
+    "order": "52.00000000000000000000",
+    "name": "Damascus",
+    "geonames": "",
+    "loi_id": "loi_place__275",
+    "wikidata": "",
+    "note": "",
+    "designations": [],
+    "edition": []
+  },
+  "276": {
+    "id": 276,
+    "order": "53.00000000000000000000",
+    "name": "Tyre",
+    "geonames": "",
+    "loi_id": "loi_place__276",
+    "wikidata": "",
+    "note": "",
+    "designations": [],
+    "edition": []
+  },
+  "277": {
+    "id": 277,
+    "order": "54.00000000000000000000",
+    "name": "Ghawr",
+    "geonames": "",
+    "loi_id": "loi_place__277",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 432,
+        "value": "Zughar (Ẓoʿar)",
+        "order": "146.00000000000000000000"
+      }
+    ],
+    "edition": []
+  },
+  "278": {
+    "id": 278,
+    "order": "55.00000000000000000000",
+    "name": "Qayrawan",
+    "geonames": "",
+    "loi_id": "loi_place__278",
+    "wikidata": "",
+    "note": "",
+    "designations": [],
+    "edition": []
+  },
+  "279": {
+    "id": 279,
+    "order": "56.00000000000000000000",
+    "name": "Hebron",
+    "geonames": "",
+    "loi_id": "loi_place__279",
+    "wikidata": "",
+    "note": "",
+    "designations": [
+      {
+        "id": 438,
+        "value": "Qivrei Avot",
+        "order": "152.00000000000000000000"
       }
     ],
     "edition": []

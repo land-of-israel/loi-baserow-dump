@@ -7724,5 +7724,3621 @@
         "order": "86.00000000000000000000"
       }
     ]
+  },
+  "515": {
+    "id": 515,
+    "order": "226.00000000000000000000",
+    "title": "Draft to the Nagid Jacob b. Amram, Qayrawan",
+    "reference": "",
+    "author": [
+      {
+        "id": 407,
+        "value": "Ghālib ha-Kohen b. Moses",
+        "order": "98.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 73,
+        "value": "JTS, ENA 3765, f. 10r",
+        "order": "41.00000000000000000000"
+      },
+      {
+        "id": 74,
+        "value": "CUL-TS, TS 18 J 4, f. 10v",
+        "order": "42.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 53,
+        "value": "c. 1040 CE",
+        "order": "21.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 273,
+        "value": "Fustat",
+        "order": "50.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__515",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "516": {
+    "id": 516,
+    "order": "227.00000000000000000000",
+    "title": "Agreement ending the dispute over the gaonate, Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 408,
+        "value": "Ẓadok ha-Levi b. Levi (scribe)",
+        "order": "99.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 75,
+        "value": "FGA, Gottheil–Worrell 43",
+        "order": "43.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 54,
+        "value": "8 October 1042",
+        "order": "22.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__516",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 111,
+        "value": "Agreement",
+        "order": "15.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "517": {
+    "id": 517,
+    "order": "228.00000000000000000000",
+    "title": "Report on the earthquake of 1033",
+    "reference": "",
+    "author": [
+      {
+        "id": 409,
+        "value": "Solomon b. Ẓemaḥ",
+        "order": "100.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 76,
+        "value": "CUL-TS, TS 18 J 3, f. 9",
+        "order": "44.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 55,
+        "value": "December 1033",
+        "order": "23.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 274,
+        "value": "Ramla",
+        "order": "51.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__517",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "518": {
+    "id": 518,
+    "order": "229.00000000000000000000",
+    "title": "Letter on the events in the Land and on its learning",
+    "reference": "",
+    "author": [
+      {
+        "id": 408,
+        "value": "Ẓadok ha-Levi b. Levi (scribe)",
+        "order": "99.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 77,
+        "value": "CUL-TS, TS Loan 15 + TS 10 J 10, f. 5",
+        "order": "45.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 274,
+        "value": "Ramla",
+        "order": "51.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__518",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "519": {
+    "id": 519,
+    "order": "230.00000000000000000000",
+    "title": "Recommendation for the Baghdadi cantor Rawḥ b. Phinehas",
+    "reference": "",
+    "author": [
+      {
+        "id": 408,
+        "value": "Ẓadok ha-Levi b. Levi (scribe)",
+        "order": "99.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 78,
+        "value": "JTS, ENA 4020, f. 48",
+        "order": "46.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__519",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "520": {
+    "id": 520,
+    "order": "231.00000000000000000000",
+    "title": "Petition of the daughters of Dosa over their inheritance",
+    "reference": "",
+    "author": [
+      {
+        "id": 410,
+        "value": "orphan daughter of Dosa",
+        "order": "101.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 79,
+        "value": "JTS, ENA 2348, f. 1",
+        "order": "47.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 37,
+        "value": "11th CE",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__520",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 112,
+        "value": "Petition",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "521": {
+    "id": 521,
+    "order": "232.00000000000000000000",
+    "title": "Power of attorney of Rāḍiya, widow of Abraham b. Nathan",
+    "reference": "",
+    "author": [
+      {
+        "id": 411,
+        "value": "court, probably at Acre",
+        "order": "102.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 80,
+        "value": "CUL-TS, TS 20.103",
+        "order": "48.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 37,
+        "value": "11th CE",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__521",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "Aramaic",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 110,
+        "value": "Legal deed (power of attorney)",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "522": {
+    "id": 522,
+    "order": "233.00000000000000000000",
+    "title": "Letter of a Maghribi on his way to Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 412,
+        "value": "Isaac the cantor al-Fāsī",
+        "order": "103.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 81,
+        "value": "JTS, ENA 4020, f. 24",
+        "order": "49.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 47,
+        "value": "c. 1035 CE",
+        "order": "15.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 275,
+        "value": "Damascus",
+        "order": "52.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__522",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "523": {
+    "id": 523,
+    "order": "234.00000000000000000000",
+    "title": "Letter from Tiberias to a brother in Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 413,
+        "value": "wife of Wahb",
+        "order": "104.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 82,
+        "value": "BM, BM Or 5544, f. 9",
+        "order": "50.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 37,
+        "value": "11th CE",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 217,
+        "value": "Tiberias",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__523",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "524": {
+    "id": 524,
+    "order": "235.00000000000000000000",
+    "title": "Power of attorney of Khalaf b. Moses, Tyre",
+    "reference": "",
+    "author": [
+      {
+        "id": 414,
+        "value": "court at Tyre",
+        "order": "105.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 83,
+        "value": "CUL-TS, TS 13 J 33, f. 5",
+        "order": "51.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 56,
+        "value": "25 January 1011",
+        "order": "24.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 276,
+        "value": "Tyre",
+        "order": "53.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__524",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 110,
+        "value": "Legal deed (power of attorney)",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "525": {
+    "id": 525,
+    "order": "236.00000000000000000000",
+    "title": "Letter of a Karaite asked to go up to Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 415,
+        "value": "anonymous Karaite",
+        "order": "106.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 84,
+        "value": "ULC, ULC Or 1080 J 146",
+        "order": "52.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 37,
+        "value": "11th CE",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__525",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "526": {
+    "id": 526,
+    "order": "237.00000000000000000000",
+    "title": "Letter of thanks to Joseph b. Jacob in Tripoli (Libya)",
+    "reference": "",
+    "author": [
+      {
+        "id": 416,
+        "value": "David b. Ḥayyūn",
+        "order": "107.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 85,
+        "value": "CUL-TS, TS 10 J 9, f. 19",
+        "order": "53.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 37,
+        "value": "11th CE",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__526",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "527": {
+    "id": 527,
+    "order": "238.00000000000000000000",
+    "title": "Travel letter from Fustat to Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 417,
+        "value": "Maḥbūb b. Nissim, Karaite",
+        "order": "108.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 86,
+        "value": "JTS, ENA 3616, f. 9",
+        "order": "54.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 37,
+        "value": "11th CE",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__527",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "528": {
+    "id": 528,
+    "order": "239.00000000000000000000",
+    "title": "Letter to the brothers Isaac and Benjamin in Warjlan",
+    "reference": "",
+    "author": [
+      {
+        "id": 418,
+        "value": "Moses b. Isaac, Karaite",
+        "order": "109.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 87,
+        "value": "CUL-TS, TS 18 J 4, f. 14",
+        "order": "55.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 57,
+        "value": "July 1039",
+        "order": "25.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__528",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "529": {
+    "id": 529,
+    "order": "240.00000000000000000000",
+    "title": "Letter to a Karaite leader in Fustat with news of the aviv",
+    "reference": "",
+    "author": [
+      {
+        "id": 418,
+        "value": "Moses b. Isaac, Karaite",
+        "order": "109.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 88,
+        "value": "Bodl., Bodl MS Heb b 11, f. 10",
+        "order": "56.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 49,
+        "value": "c. 1045 CE",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__529",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "530": {
+    "id": 530,
+    "order": "241.00000000000000000000",
+    "title": "Certificate on the state of the aviv near Gaza",
+    "reference": "",
+    "author": [
+      {
+        "id": 419,
+        "value": "Karaites of Jerusalem and Gaza",
+        "order": "110.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 89,
+        "value": "CUL-TS, TS 12.147",
+        "order": "57.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 58,
+        "value": "March 1052",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__530",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 113,
+        "value": "Legal document (certificate)",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "531": {
+    "id": 531,
+    "order": "242.00000000000000000000",
+    "title": "Leaves from a Karaite formulary (marriage contract)",
+    "reference": "",
+    "author": [
+      {
+        "id": 415,
+        "value": "anonymous Karaite",
+        "order": "106.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 90,
+        "value": "CUL-TS, TS Loan 10",
+        "order": "58.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 41,
+        "value": "c. 1015 CE",
+        "order": "9.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__531",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 114,
+        "value": "Formulary",
+        "order": "18.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "532": {
+    "id": 532,
+    "order": "243.00000000000000000000",
+    "title": "Karaite marriage contract of Hezekiah and Sarwa",
+    "reference": "",
+    "author": [
+      {
+        "id": 420,
+        "value": "Karaite court",
+        "order": "111.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 91,
+        "value": "ULC, ULC Add 3430",
+        "order": "59.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 59,
+        "value": "January 1028",
+        "order": "27.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__532",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 115,
+        "value": "Marriage contract",
+        "order": "19.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "533": {
+    "id": 533,
+    "order": "244.00000000000000000000",
+    "title": "Certificate for cheese from the Mount of Olives",
+    "reference": "",
+    "author": [
+      {
+        "id": 421,
+        "value": "Aaron ha-Kohen b. Amram (scribe)",
+        "order": "112.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 92,
+        "value": "CUL-TS, TS 10 J 6, f. 14",
+        "order": "60.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 60,
+        "value": "c. 1050 CE",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__533",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 113,
+        "value": "Legal document (certificate)",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "534": {
+    "id": 534,
+    "order": "245.00000000000000000000",
+    "title": "Caliphal order on the rights of Rabbanites and Karaites",
+    "reference": "",
+    "author": [
+      {
+        "id": 422,
+        "value": "al-Ẓāhir, Fatimid caliph",
+        "order": "113.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 93,
+        "value": "CUL-TS, TS 13 J 7, f. 29",
+        "order": "61.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 48,
+        "value": "1034 CE",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__534",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 116,
+        "value": "Decree",
+        "order": "20.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "535": {
+    "id": 535,
+    "order": "246.00000000000000000000",
+    "title": "Petition to the caliph against a separate Babylonian authority in the Land",
+    "reference": "",
+    "author": [
+      {
+        "id": 423,
+        "value": "Abraham ha-Kohen b. Isaac b. Furāt (?)",
+        "order": "114.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 94,
+        "value": "JTS, ENA 4020, f. 65",
+        "order": "62.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__535",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 112,
+        "value": "Petition",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "536": {
+    "id": 536,
+    "order": "247.00000000000000000000",
+    "title": "Record of the vision of Joseph al-Sijilmāsī",
+    "reference": "",
+    "author": [
+      {
+        "id": 424,
+        "value": "Ephraim b. Shemariah (scribe)",
+        "order": "115.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 95,
+        "value": "CUL-TS, TS 13 J 27, f. 5r + TS 13 J 13, f. 13r",
+        "order": "63.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__536",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 117,
+        "value": "Testimony",
+        "order": "21.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "537": {
+    "id": 537,
+    "order": "248.00000000000000000000",
+    "title": "Power of attorney of Mudallala bat Wahbān",
+    "reference": "",
+    "author": [
+      {
+        "id": 425,
+        "value": "court at Fustat",
+        "order": "116.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 96,
+        "value": "CUL-TS, TS 13 J 1, f. 6",
+        "order": "64.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 61,
+        "value": "14 June 1024",
+        "order": "29.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 273,
+        "value": "Fustat",
+        "order": "50.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__537",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "Aramaic",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 110,
+        "value": "Legal deed (power of attorney)",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "538": {
+    "id": 538,
+    "order": "249.00000000000000000000",
+    "title": "Minutes of a debate in the synagogue of the Palestinians, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 424,
+        "value": "Ephraim b. Shemariah (scribe)",
+        "order": "115.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 97,
+        "value": "Bodl., Bodl MS Heb d 79, f. 34v",
+        "order": "65.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 42,
+        "value": "c. 1025 CE",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__538",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 118,
+        "value": "Minutes",
+        "order": "22.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "539": {
+    "id": 539,
+    "order": "250.00000000000000000000",
+    "title": "Declaration of support for Ephraim b. Shemariah",
+    "reference": "",
+    "author": [
+      {
+        "id": 426,
+        "value": "community of the Palestinians",
+        "order": "117.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 98,
+        "value": "CUL-TS, TS 13 J 7, f. 25",
+        "order": "66.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 62,
+        "value": "7 July 1028",
+        "order": "30.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 273,
+        "value": "Fustat",
+        "order": "50.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__539",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 119,
+        "value": "Communal declaration",
+        "order": "23.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "540": {
+    "id": 540,
+    "order": "251.00000000000000000000",
+    "title": "Fragment on the events on the Mount of Olives",
+    "reference": "",
+    "author": [
+      {
+        "id": 424,
+        "value": "Ephraim b. Shemariah (scribe)",
+        "order": "115.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 99,
+        "value": "ULC, Mosseri VII 142 (= L. 210)",
+        "order": "67.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__540",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "541": {
+    "id": 541,
+    "order": "252.00000000000000000000",
+    "title": "Letter from Qayrawan to Ephraim b. Shemariah",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 100,
+        "value": "Bodl., Bodl MS Heb d 65, f. 4",
+        "order": "68.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 63,
+        "value": "23 July 1035",
+        "order": "31.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 278,
+        "value": "Qayrawan",
+        "order": "55.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__541",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "542": {
+    "id": 542,
+    "order": "253.00000000000000000000",
+    "title": "Appeal of a Jerusalemite who went down to Egypt",
+    "reference": "",
+    "author": [
+      {
+        "id": 427,
+        "value": "Yeshuʿah he-Ḥaver b. Ẓabgha",
+        "order": "118.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 101,
+        "value": "CUL-TS, TS 6 J 3, f. 1",
+        "order": "69.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__542",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "543": {
+    "id": 543,
+    "order": "254.00000000000000000000",
+    "title": "Letter to Abraham ha-Kohen b. Isaac on an unruly cantor",
+    "reference": "",
+    "author": [
+      {
+        "id": 428,
+        "value": "Daniel b. Azariah, Nasi and Gaon",
+        "order": "119.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 102,
+        "value": "JTS, ENA NS 47, f. 2",
+        "order": "70.00000000000000000000"
+      }
+    ],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__543",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "544": {
+    "id": 544,
+    "order": "255.00000000000000000000",
+    "title": "Letter to a dignitary in the Maghrib claiming the gaonate",
+    "reference": "",
+    "author": [
+      {
+        "id": 428,
+        "value": "Daniel b. Azariah, Nasi and Gaon",
+        "order": "119.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 103,
+        "value": "JTS, ENA 3765, f. 5",
+        "order": "71.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 64,
+        "value": "December 1051",
+        "order": "32.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__544",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "545": {
+    "id": 545,
+    "order": "256.00000000000000000000",
+    "title": "Letter on the recovery of a man in Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 428,
+        "value": "Daniel b. Azariah, Nasi and Gaon",
+        "order": "119.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 104,
+        "value": "CUL-TS, TS 12.272",
+        "order": "72.00000000000000000000"
+      }
+    ],
+    "date": [],
+    "place": [],
+    "loi_id": "loi_work__545",
+    "corpus": [],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "546": {
+    "id": 546,
+    "order": "257.00000000000000000000",
+    "title": "Court record on the vow of Ḥayyim b. Hārūn",
+    "reference": "",
+    "author": [
+      {
+        "id": 430,
+        "value": "Daniel b. Azariah (copyist of a Fustat court record)",
+        "order": "120.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 105,
+        "value": "JTS, ENA NS 17, f. 10v",
+        "order": "73.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 65,
+        "value": "10 July 1056 (Gil)",
+        "order": "33.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__546",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "Aramaic",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 120,
+        "value": "Court record",
+        "order": "24.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "547": {
+    "id": 547,
+    "order": "258.00000000000000000000",
+    "title": "Power of attorney of Abraham b. Isaac",
+    "reference": "",
+    "author": [
+      {
+        "id": 431,
+        "value": "court of Daniel b. Azariah",
+        "order": "121.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 106,
+        "value": "CUL-TS, TS 13 J 1, f. 14",
+        "order": "74.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 66,
+        "value": "17 October 1056",
+        "order": "34.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 274,
+        "value": "Ramla",
+        "order": "51.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__547",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "Aramaic",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 110,
+        "value": "Legal deed (power of attorney)",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "548": {
+    "id": 548,
+    "order": "259.00000000000000000000",
+    "title": "Power of attorney of […] b. Ezra",
+    "reference": "",
+    "author": [
+      {
+        "id": 432,
+        "value": "court of Daniel b. Azariah",
+        "order": "122.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 107,
+        "value": "JTS, ENA 3765, f. 7 + ENA NS 44, f. 31",
+        "order": "75.00000000000000000000"
+      }
+    ],
+    "date": [],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__548",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "Aramaic",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 110,
+        "value": "Legal deed (power of attorney)",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "549": {
+    "id": 549,
+    "order": "260.00000000000000000000",
+    "title": "Oath of loyalty to Daniel b. Azariah, Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 433,
+        "value": "Joseph b. Shemariah, of Barqa",
+        "order": "123.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 108,
+        "value": "JTS, ENA 2772, f. 1",
+        "order": "76.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 67,
+        "value": "12 October 1057",
+        "order": "35.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__549",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 121,
+        "value": "Oath",
+        "order": "25.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "550": {
+    "id": 550,
+    "order": "261.00000000000000000000",
+    "title": "Appeal of a pilgrim who vowed to go to Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 176,
+        "value": "anonymous",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 109,
+        "value": "ÖNB, PER H 17 B",
+        "order": "77.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 37,
+        "value": "11th CE",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__550",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "551": {
+    "id": 551,
+    "order": "262.00000000000000000000",
+    "title": "Opening of a letter from the academy to the communities",
+    "reference": "",
+    "author": [
+      {
+        "id": 434,
+        "value": "Joseph ha-Kohen b. Solomon Gaon (by handwriting)",
+        "order": "124.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 110,
+        "value": "CUL-TS, TS Loan 140",
+        "order": "78.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 60,
+        "value": "c. 1050 CE",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__551",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 342,
+        "value": "Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. II",
+        "order": "86.00000000000000000000"
+      }
+    ]
+  },
+  "552": {
+    "id": 552,
+    "order": "263.00000000000000000000",
+    "title": "Letter of recommendation for Samuel b. Ẓemaḥ, scribe of the academy (draft)",
+    "reference": "",
+    "author": [
+      {
+        "id": 435,
+        "value": "Elijah ha-Kohen b. Solomon Gaon",
+        "order": "125.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 111,
+        "value": "CUL-TS, TS 12.16v",
+        "order": "79.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 42,
+        "value": "c. 1025 CE",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__552",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "553": {
+    "id": 553,
+    "order": "264.00000000000000000000",
+    "title": "Letter to Ephraim b. Shemariah",
+    "reference": "",
+    "author": [
+      {
+        "id": 435,
+        "value": "Elijah ha-Kohen b. Solomon Gaon",
+        "order": "125.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 112,
+        "value": "CUL-TS, TS 13 J 18, f. 28",
+        "order": "80.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 273,
+        "value": "Fustat",
+        "order": "50.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__553",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "554": {
+    "id": 554,
+    "order": "265.00000000000000000000",
+    "title": "Letter to David b. Hezekiah the Exilarch",
+    "reference": "",
+    "author": [
+      {
+        "id": 435,
+        "value": "Elijah ha-Kohen b. Solomon Gaon",
+        "order": "125.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 113,
+        "value": "BM, BM Or 5546 + ENA NS 13, f. 1",
+        "order": "81.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 49,
+        "value": "c. 1045 CE",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__554",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "555": {
+    "id": 555,
+    "order": "266.00000000000000000000",
+    "title": "Letter to Ephraim b. Shemariah",
+    "reference": "",
+    "author": [
+      {
+        "id": 436,
+        "value": "Elijah ha-Kohen b. Solomon Gaon, Av Bet Din",
+        "order": "126.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 114,
+        "value": "JTS, ENA 2804, f. 7",
+        "order": "82.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 68,
+        "value": "c. 1055 CE",
+        "order": "36.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__555",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "556": {
+    "id": 556,
+    "order": "267.00000000000000000000",
+    "title": "Circular letter of the academy to the communities of Egypt",
+    "reference": "",
+    "author": [
+      {
+        "id": 437,
+        "value": "probably Elijah ha-Kohen b. Solomon Gaon, in the name of the academy",
+        "order": "127.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 115,
+        "value": "RNL, Firkovitch II (unidentified MS); first ed. Harkavy, Oẓar Ṭov, 77–81",
+        "order": "83.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 69,
+        "value": "probably 3 October 1057",
+        "order": "37.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__556",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "557": {
+    "id": 557,
+    "order": "268.00000000000000000000",
+    "title": "Marriage contract of Joshua b. Joseph and Berukhah b. Ẓedaqah",
+    "reference": "",
+    "author": [
+      {
+        "id": 438,
+        "value": "court of Elijah ha-Kohen Gaon, Ramla",
+        "order": "128.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 116,
+        "value": "Bodl., Bodl MS Heb a 3, f. 32v",
+        "order": "84.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 70,
+        "value": "2 December 1064",
+        "order": "38.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 274,
+        "value": "Ramla",
+        "order": "51.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__557",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "Aramaic",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 115,
+        "value": "Marriage contract",
+        "order": "19.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "558": {
+    "id": 558,
+    "order": "269.00000000000000000000",
+    "title": "Power of attorney for Joshua b. Isaac (fragment)",
+    "reference": "",
+    "author": [
+      {
+        "id": 438,
+        "value": "court of Elijah ha-Kohen Gaon, Ramla",
+        "order": "128.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 117,
+        "value": "CUL-TS, TS 12.507",
+        "order": "85.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 71,
+        "value": "10 July 1066",
+        "order": "39.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 274,
+        "value": "Ramla",
+        "order": "51.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__558",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "Aramaic",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 110,
+        "value": "Legal deed (power of attorney)",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "559": {
+    "id": 559,
+    "order": "270.00000000000000000000",
+    "title": "Power of attorney of Hibah al-Baṣrī b. Israel to bring his wife from Egypt",
+    "reference": "",
+    "author": [
+      {
+        "id": 439,
+        "value": "court at Ramla; confirmed by Elijah ha-Kohen Gaon",
+        "order": "129.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 118,
+        "value": "CUL-TS, TS 10 J 26, f. 1",
+        "order": "86.00000000000000000000"
+      },
+      {
+        "id": 119,
+        "value": "Bodl., Bodl MS Heb d 66, f. 4",
+        "order": "87.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 72,
+        "value": "7 August 1065",
+        "order": "40.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 274,
+        "value": "Ramla",
+        "order": "51.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__559",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 110,
+        "value": "Legal deed (power of attorney)",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "560": {
+    "id": 560,
+    "order": "271.00000000000000000000",
+    "title": "Court record on the claim of Joseph and Nahum b. Yannai al-Baradānī",
+    "reference": "",
+    "author": [
+      {
+        "id": 440,
+        "value": "court of the academy",
+        "order": "130.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 120,
+        "value": "CUL-TS, TS 10 J 4, f. 3",
+        "order": "88.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 73,
+        "value": "c. 1065 CE",
+        "order": "41.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__560",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 120,
+        "value": "Court record",
+        "order": "24.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "561": {
+    "id": 561,
+    "order": "272.00000000000000000000",
+    "title": "Settlement of a maintenance claim, Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 334,
+        "value": "Elijah ha-Kohen Gaon",
+        "order": "57.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 121,
+        "value": "JTS, ENA 2557, f. 1",
+        "order": "89.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 74,
+        "value": "c. 1070 CE",
+        "order": "42.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__561",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 122,
+        "value": "Legal document (settlement)",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "562": {
+    "id": 562,
+    "order": "273.00000000000000000000",
+    "title": "Letter of the Palestinian academy to the community of Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 441,
+        "value": "the academy",
+        "order": "131.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 122,
+        "value": "CUL-TS, TS 6 J 3, f. 31 + f. 23",
+        "order": "90.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 37,
+        "value": "11th CE",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 276,
+        "value": "Tyre",
+        "order": "53.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__562",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "563": {
+    "id": 563,
+    "order": "274.00000000000000000000",
+    "title": "Letter to his brother Abiathar, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 442,
+        "value": "Ẓadoq ha-Kohen b. Elijah",
+        "order": "132.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 123,
+        "value": "BM, BM Or 5529",
+        "order": "91.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 75,
+        "value": "28 June 1056",
+        "order": "43.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__563",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "564": {
+    "id": 564,
+    "order": "275.00000000000000000000",
+    "title": "Letter to Ephraim b. Shemariah on the affair of the ban on the Karaites",
+    "reference": "",
+    "author": [
+      {
+        "id": 443,
+        "value": "ʿEli ha-Kohen b. Ezekiel",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 124,
+        "value": "JTS, ENA 4010, f. 32",
+        "order": "92.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 46,
+        "value": "c. 1030 CE",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__564",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "565": {
+    "id": 565,
+    "order": "276.00000000000000000000",
+    "title": "Letter to Abū Naṣr al-Fuwwāl, Fustat, on the dispute over the gaonate",
+    "reference": "",
+    "author": [
+      {
+        "id": 444,
+        "value": "Ḥasan b. Muʾammal",
+        "order": "134.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 125,
+        "value": "CUL-TS, TS 8 J 22, f. 25",
+        "order": "93.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 76,
+        "value": "27 September 1052",
+        "order": "44.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 274,
+        "value": "Ramla",
+        "order": "51.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__565",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "566": {
+    "id": 566,
+    "order": "277.00000000000000000000",
+    "title": "Letter of thanks to Abraham ha-Kohen b. Isaac b. Furāt, Cairo",
+    "reference": "",
+    "author": [
+      {
+        "id": 445,
+        "value": "heads of the community of Jerusalem (six signatories)",
+        "order": "135.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 126,
+        "value": "JTS, ENA NS 18, f. 38",
+        "order": "94.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 68,
+        "value": "c. 1055 CE",
+        "order": "36.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__566",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "567": {
+    "id": 567,
+    "order": "278.00000000000000000000",
+    "title": "Letter to ʿEli ha-Kohen b. Ḥayyim on taxes and the poor of Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 443,
+        "value": "ʿEli ha-Kohen b. Ezekiel",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 127,
+        "value": "JTS, ENA NS 1, f. 75",
+        "order": "95.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 60,
+        "value": "c. 1050 CE",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__567",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "568": {
+    "id": 568,
+    "order": "279.00000000000000000000",
+    "title": "Letter to ʿEli ha-Kohen b. Ḥayyim, Fustat, on a ban and an orphans’ estate",
+    "reference": "",
+    "author": [
+      {
+        "id": 443,
+        "value": "ʿEli ha-Kohen b. Ezekiel",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 128,
+        "value": "CUL-TS, TS 10 J 29, f. 5",
+        "order": "96.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 60,
+        "value": "c. 1050 CE",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__568",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "569": {
+    "id": 569,
+    "order": "280.00000000000000000000",
+    "title": "Letter to a ḥaver in Fustat, probably ʿEli b. ʿAmram",
+    "reference": "",
+    "author": [
+      {
+        "id": 443,
+        "value": "ʿEli ha-Kohen b. Ezekiel",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 129,
+        "value": "BM, BM Or 5566 B, f. 14",
+        "order": "97.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 77,
+        "value": "c. 1060 CE",
+        "order": "45.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__569",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "570": {
+    "id": 570,
+    "order": "281.00000000000000000000",
+    "title": "Letter to ʿEli ha-Kohen b. Ḥayyim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 443,
+        "value": "ʿEli ha-Kohen b. Ezekiel",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 130,
+        "value": "UPenn, Dropsie 397",
+        "order": "98.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 77,
+        "value": "c. 1060 CE",
+        "order": "45.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__570",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "571": {
+    "id": 571,
+    "order": "282.00000000000000000000",
+    "title": "Letter to ʿEli ha-Kohen b. Ḥayyim on a visit to the graves of the fathers",
+    "reference": "",
+    "author": [
+      {
+        "id": 443,
+        "value": "ʿEli ha-Kohen b. Ezekiel",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 131,
+        "value": "CUL-TS, TS 10 J 19, f. 16",
+        "order": "99.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 77,
+        "value": "c. 1060 CE",
+        "order": "45.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__571",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "572": {
+    "id": 572,
+    "order": "283.00000000000000000000",
+    "title": "Letter to two men in Ramla on a case of the Jews of Jerusalem before the qadi",
+    "reference": "",
+    "author": [
+      {
+        "id": 443,
+        "value": "ʿEli ha-Kohen b. Ezekiel",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 132,
+        "value": "Bodl., Bodl MS Heb c 28, f. 36",
+        "order": "100.00000000000000000000"
+      }
+    ],
+    "date": [],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__572",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "573": {
+    "id": 573,
+    "order": "284.00000000000000000000",
+    "title": "Letter to Abiathar ha-Kohen during the Turkmen invasion",
+    "reference": "",
+    "author": [
+      {
+        "id": 443,
+        "value": "ʿEli ha-Kohen b. Ezekiel",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 133,
+        "value": "CUL-TS, TS 13 J 15, f. 23",
+        "order": "101.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 78,
+        "value": "15 April 1071",
+        "order": "46.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__573",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
   }
 }

@@ -745,5 +745,50 @@
     "loi_id": "loi_parallel__211",
     "excerpt_he": "הֵן־תֹּחַלְתּוֹ נִכְזָבָה הֲגַם אֶל־מַרְאָיו יֻטָל",
     "url": "https://www.sefaria.org/Job.41.1?lang=bi"
+  },
+  "212": {
+    "id": 212,
+    "order": "84.00000000000000000000",
+    "label": "bBava Batra 60b",
+    "excerpt": "",
+    "loi_id": "loi_parallel__212",
+    "excerpt_he": "",
+    "url": ""
+  },
+  "213": {
+    "id": 213,
+    "order": "85.00000000000000000000",
+    "label": "Psalms 99:6",
+    "excerpt": "Moses and Aaron among God’s priests,\nSamuel, among those who call on the divine name—\nwhen they called to GOD,\nthey were answered.",
+    "loi_id": "loi_parallel__213",
+    "excerpt_he": "מֹשֶׁה וְאַהֲרֹן  בְּכֹהֲנָיו וּשְׁמוּאֵל בְּקֹרְאֵי שְׁמוֹ קֹרִאים אֶל־יְהֹוָה וְהוּא יַעֲנֵם",
+    "url": "https://www.sefaria.org/Psalms.99.6?lang=bi"
+  },
+  "214": {
+    "id": 214,
+    "order": "86.00000000000000000000",
+    "label": "Jonah 1:5",
+    "excerpt": "In their fright, the sailors cried out, each to his own god; and they flung the ship’s cargo overboard to make it lighter for them. Jonah, meanwhile, had gone down into the hold of the vessel where he lay down and fell asleep.",
+    "loi_id": "loi_parallel__214",
+    "excerpt_he": "וַיִּירְאוּ הַמַּלָּחִים וַיִּזְעֲקוּ אִישׁ אֶל־אֱלֹהָיו וַיָּטִלוּ אֶת־הַכֵּלִים אֲשֶׁר בָּאֳנִיָּה אֶל־הַיָּם לְהָקֵל מֵעֲלֵיהֶם וְיוֹנָה יָרַד אֶל־יַרְכְּתֵי הַסְּפִינָה וַיִּשְׁכַּב וַיֵּרָדַם",
+    "url": "https://www.sefaria.org/Jonah.1.5?lang=bi&with=all&lang2=en"
+  },
+  "215": {
+    "id": 215,
+    "order": "87.00000000000000000000",
+    "label": "bPesachim 114a",
+    "excerpt": "",
+    "loi_id": "loi_parallel__215",
+    "excerpt_he": "",
+    "url": ""
+  },
+  "216": {
+    "id": 216,
+    "order": "88.00000000000000000000",
+    "label": "Jeremiah 31:13",
+    "excerpt": "Then shall maidens dance gaily,\nYoung men and old alike.\nI will turn their mourning to joy,\nI will comfort them and cheer them in their grief.",
+    "loi_id": "loi_parallel__216",
+    "excerpt_he": "אָז תִּשְׂמַח בְּתוּלָה בְּמָחוֹל וּבַחֻרִים וּזְקֵנִים יַחְדָּו וְהָפַכְתִּי אֶבְלָם לְשָׂשׂוֹן וְנִחַמְתִּים וְשִׂמַּחְתִּים מִיגוֹנָם",
+    "url": "https://www.sefaria.org/Jeremiah.31.13?lang=bi"
   }
 }

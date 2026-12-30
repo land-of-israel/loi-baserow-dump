@@ -52,5 +52,37 @@
     "place": [],
     "full_label": "Cambridge University Library",
     "loi_id": "loi_library__6"
+  },
+  "7": {
+    "id": 7,
+    "order": "7.00000000000000000000",
+    "label": "FGA",
+    "place": [],
+    "full_label": "Freer Gallery of Art",
+    "loi_id": "loi_library__7"
+  },
+  "8": {
+    "id": 8,
+    "order": "8.00000000000000000000",
+    "label": "ÖNB",
+    "place": [],
+    "full_label": "Österreichische Nationalbibliothek",
+    "loi_id": "loi_library__8"
+  },
+  "9": {
+    "id": 9,
+    "order": "9.00000000000000000000",
+    "label": "RNL",
+    "place": [],
+    "full_label": "National Library of Russia",
+    "loi_id": "loi_library__9"
+  },
+  "10": {
+    "id": 10,
+    "order": "10.00000000000000000000",
+    "label": "UPenn",
+    "place": [],
+    "full_label": "University of Pennsylvania Libraries",
+    "loi_id": "loi_library__10"
   }
 }

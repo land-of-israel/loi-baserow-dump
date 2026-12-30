@@ -300,6 +300,16 @@
         "id": 500,
         "value": "Help Me to Remain in This Jerusalem",
         "order": "335.00000000000000000000"
+      },
+      {
+        "id": 549,
+        "value": "In Jerusalem, May It Be Built and the Temple Founded",
+        "order": "383.00000000000000000000"
+      },
+      {
+        "id": 556,
+        "value": "I Proclaimed the Ban on the Day of Hoshaʿna and Renew It Every Festival",
+        "order": "390.00000000000000000000"
       }
     ]
   },
@@ -660,6 +670,36 @@
         "id": 495,
         "value": "Four Cubits I Have in the Land: Riḍā against Her Husband",
         "order": "331.00000000000000000000"
+      },
+      {
+        "id": 508,
+        "value": "Four Cubits of My Ground in the Land of the Gazelle",
+        "order": "343.00000000000000000000"
+      },
+      {
+        "id": 511,
+        "value": "Four Cubits of My Ground, No Land Named",
+        "order": "346.00000000000000000000"
+      },
+      {
+        "id": 524,
+        "value": "Four Cubits of My Portion in the Land of Israel: A Deed Drawn in Fustat",
+        "order": "359.00000000000000000000"
+      },
+      {
+        "id": 534,
+        "value": "Four Cubits of Ground from My Portion: The Gaon's Own Court",
+        "order": "369.00000000000000000000"
+      },
+      {
+        "id": 535,
+        "value": "Whether in the Land of Israel or Tyre and Damascus or Outside",
+        "order": "370.00000000000000000000"
+      },
+      {
+        "id": 547,
+        "value": "Four Cubits of Ground in My Portion in the Land of Israel: To Bring a Wife from Egypt",
+        "order": "381.00000000000000000000"
       }
     ]
   },
@@ -719,6 +759,36 @@
         "id": 495,
         "value": "Four Cubits I Have in the Land: Riḍā against Her Husband",
         "order": "331.00000000000000000000"
+      },
+      {
+        "id": 508,
+        "value": "Four Cubits of My Ground in the Land of the Gazelle",
+        "order": "343.00000000000000000000"
+      },
+      {
+        "id": 511,
+        "value": "Four Cubits of My Ground, No Land Named",
+        "order": "346.00000000000000000000"
+      },
+      {
+        "id": 524,
+        "value": "Four Cubits of My Portion in the Land of Israel: A Deed Drawn in Fustat",
+        "order": "359.00000000000000000000"
+      },
+      {
+        "id": 534,
+        "value": "Four Cubits of Ground from My Portion: The Gaon's Own Court",
+        "order": "369.00000000000000000000"
+      },
+      {
+        "id": 535,
+        "value": "Whether in the Land of Israel or Tyre and Damascus or Outside",
+        "order": "370.00000000000000000000"
+      },
+      {
+        "id": 547,
+        "value": "Four Cubits of Ground in My Portion in the Land of Israel: To Bring a Wife from Egypt",
+        "order": "381.00000000000000000000"
       }
     ]
   },
@@ -917,6 +987,11 @@
         "id": 177,
         "value": "No Claim to the Ketubbah of an Apostate Daughter",
         "order": "148.00000000000000000000"
+      },
+      {
+        "id": 535,
+        "value": "Whether in the Land of Israel or Tyre and Damascus or Outside",
+        "order": "370.00000000000000000000"
       }
     ]
   },
@@ -1131,6 +1206,11 @@
         "id": 212,
         "value": "There Is No Custom Worse and More Unseemly Than Yours",
         "order": "183.00000000000000000000"
+      },
+      {
+        "id": 545,
+        "value": "At Ramla near Lod That Is in Judah: A Marriage Contract",
+        "order": "379.00000000000000000000"
       }
     ]
   },
@@ -2067,6 +2147,11 @@
         "id": 466,
         "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
         "order": "302.00000000000000000000"
+      },
+      {
+        "id": 510,
+        "value": "Come to Tiberias, It Is Cheaper Than Ramla",
+        "order": "345.00000000000000000000"
       }
     ]
   },
@@ -3120,6 +3205,11 @@
         "id": 496,
         "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
         "order": "332.00000000000000000000"
+      },
+      {
+        "id": 509,
+        "value": "If God Helps Me I Shall Go to the Temple",
+        "order": "344.00000000000000000000"
       }
     ]
   },
@@ -4243,6 +4333,11 @@
         "id": 311,
         "value": "Forty Lashes and the First Testimony Stands: The Witness Who Changes His Evidence",
         "order": "282.00000000000000000000"
+      },
+      {
+        "id": 560,
+        "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
+        "order": "394.00000000000000000000"
       }
     ]
   },
@@ -4526,6 +4621,11 @@
         "id": 478,
         "value": "They Went Up to the Mount as Was Their Custom: The Ban on Meat with Milk",
         "order": "314.00000000000000000000"
+      },
+      {
+        "id": 556,
+        "value": "I Proclaimed the Ban on the Day of Hoshaʿna and Renew It Every Festival",
+        "order": "390.00000000000000000000"
       }
     ]
   },
@@ -5024,6 +5124,11 @@
         "id": 203,
         "value": "Even in the Land of Israel: Leasing to Gentiles",
         "order": "174.00000000000000000000"
+      },
+      {
+        "id": 515,
+        "value": "That They Resolve to Come to This Blessed Jerusalem",
+        "order": "350.00000000000000000000"
       }
     ]
   },
@@ -6229,6 +6334,36 @@
         "id": 497,
         "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
         "order": "333.00000000000000000000"
+      },
+      {
+        "id": 527,
+        "value": "We Will Not Ban Them: The View from Fustat",
+        "order": "362.00000000000000000000"
+      },
+      {
+        "id": 538,
+        "value": "Where the Shekhinah Stands: Dwellers of the City Trampled by the Worst of Nations",
+        "order": "373.00000000000000000000"
+      },
+      {
+        "id": 541,
+        "value": "I Shall Write You All That Happens on the Day of Hoshaʿna on the Mount of Olives",
+        "order": "375.00000000000000000000"
+      },
+      {
+        "id": 552,
+        "value": "They Went Up the Mount of Olives and Broke the Chair, That No Rabbanite Go Up to Jerusalem",
+        "order": "386.00000000000000000000"
+      },
+      {
+        "id": 553,
+        "value": "He Went Up with the People to the Mount: Daniel and Joseph Pray for Each Other",
+        "order": "387.00000000000000000000"
+      },
+      {
+        "id": 558,
+        "value": "Walking around the Gates of Jerusalem and on the Mount of Olives, Station of the Shekhinah",
+        "order": "392.00000000000000000000"
       }
     ]
   },
@@ -6773,6 +6908,11 @@
         "id": 469,
         "value": "The Gaon of Ẓevi Forbade It: The Exilarch on a Title Sought in Fustat",
         "order": "305.00000000000000000000"
+      },
+      {
+        "id": 542,
+        "value": "Our Nasi Has Left Jerusalem Like Those Who Go Forth into Exile",
+        "order": "376.00000000000000000000"
       }
     ]
   },
@@ -6871,6 +7011,11 @@
         "id": 247,
         "value": "A Question Saadia Put from the Land of Israel before He Came to Babylonia",
         "order": "218.00000000000000000000"
+      },
+      {
+        "id": 528,
+        "value": "Our Master, Head of the Academy of the Land of the Gazelle",
+        "order": "363.00000000000000000000"
       }
     ]
   },
@@ -7030,6 +7175,11 @@
         "id": 250,
         "value": "Responsa Issued from the Heads of the Academies of Babylonia and of Jerusalem",
         "order": "221.00000000000000000000"
+      },
+      {
+        "id": 551,
+        "value": "Written in the Year 987 of the Destruction of the House",
+        "order": "385.00000000000000000000"
       }
     ]
   },
@@ -7882,6 +8032,16 @@
         "id": 267,
         "value": "Five Things the Second Temple Lacked",
         "order": "238.00000000000000000000"
+      },
+      {
+        "id": 538,
+        "value": "Where the Shekhinah Stands: Dwellers of the City Trampled by the Worst of Nations",
+        "order": "373.00000000000000000000"
+      },
+      {
+        "id": 558,
+        "value": "Walking around the Gates of Jerusalem and on the Mount of Olives, Station of the Shekhinah",
+        "order": "392.00000000000000000000"
       }
     ]
   },
@@ -7915,6 +8075,21 @@
         "id": 480,
         "value": "They Shall Not Serve in All the Land of Israel: The Conditions of Release",
         "order": "316.00000000000000000000"
+      },
+      {
+        "id": 520,
+        "value": "Cheese Made on the Mount of Olives, Fit for Rabbanites",
+        "order": "355.00000000000000000000"
+      },
+      {
+        "id": 536,
+        "value": "I Shall Not Speak Ill of Those Who Dwell in Jerusalem",
+        "order": "371.00000000000000000000"
+      },
+      {
+        "id": 549,
+        "value": "In Jerusalem, May It Be Built and the Temple Founded",
+        "order": "383.00000000000000000000"
       }
     ]
   },
@@ -8111,6 +8286,11 @@
         "id": 272,
         "value": "The Princes Who Apportioned the Land: Guardian and Lot in the Division of an Estate",
         "order": "243.00000000000000000000"
+      },
+      {
+        "id": 556,
+        "value": "I Proclaimed the Ban on the Day of Hoshaʿna and Renew It Every Festival",
+        "order": "390.00000000000000000000"
       }
     ]
   },
@@ -10064,6 +10244,21 @@
         "id": 322,
         "value": "Come to Jerusalem, or Send Five from Every City: The Land's Claim on a Merchant Diaspora",
         "order": "293.00000000000000000000"
+      },
+      {
+        "id": 513,
+        "value": "When I Go Up the Mount of Olives and at the Gates of Mercy",
+        "order": "348.00000000000000000000"
+      },
+      {
+        "id": 514,
+        "value": "God Granted Us to Look upon the Mountain of Jerusalem: No Meat, No Fowl",
+        "order": "349.00000000000000000000"
+      },
+      {
+        "id": 515,
+        "value": "That They Resolve to Come to This Blessed Jerusalem",
+        "order": "350.00000000000000000000"
       }
     ]
   },
@@ -10097,6 +10292,11 @@
         "id": 487,
         "value": "He Became a Settler and Pays the Tax: Faraḥ of Sijilmasa and the Falling Wall",
         "order": "323.00000000000000000000"
+      },
+      {
+        "id": 515,
+        "value": "That They Resolve to Come to This Blessed Jerusalem",
+        "order": "350.00000000000000000000"
       }
     ]
   },
@@ -10326,6 +10526,11 @@
         "id": 463,
         "value": "From Geʾon Yaʿaqov to She-la-Golah: Two Titles for One Academy",
         "order": "299.00000000000000000000"
+      },
+      {
+        "id": 551,
+        "value": "Written in the Year 987 of the Destruction of the House",
+        "order": "385.00000000000000000000"
       }
     ]
   },
@@ -10551,6 +10756,11 @@
         "id": 481,
         "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
         "order": "317.00000000000000000000"
+      },
+      {
+        "id": 557,
+        "value": "On My Arrival in Jerusalem I Prayed for Them",
+        "order": "391.00000000000000000000"
       }
     ]
   },
@@ -10570,6 +10780,11 @@
         "id": 496,
         "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
         "order": "332.00000000000000000000"
+      },
+      {
+        "id": 557,
+        "value": "On My Arrival in Jerusalem I Prayed for Them",
+        "order": "391.00000000000000000000"
       }
     ]
   },
@@ -10584,6 +10799,11 @@
         "id": 470,
         "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
         "order": "306.00000000000000000000"
+      },
+      {
+        "id": 513,
+        "value": "When I Go Up the Mount of Olives and at the Gates of Mercy",
+        "order": "348.00000000000000000000"
       }
     ]
   },
@@ -10598,6 +10818,11 @@
         "id": 470,
         "value": "Our Prayers for You Always in Jerusalem and on the Mount of Olives",
         "order": "306.00000000000000000000"
+      },
+      {
+        "id": 553,
+        "value": "He Went Up with the People to the Mount: Daniel and Joseph Pray for Each Other",
+        "order": "387.00000000000000000000"
       }
     ]
   },
@@ -10838,6 +11063,21 @@
         "id": 497,
         "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
         "order": "333.00000000000000000000"
+      },
+      {
+        "id": 503,
+        "value": "No Transfer of the Case from Ramla except to the Head of the Academy",
+        "order": "338.00000000000000000000"
+      },
+      {
+        "id": 541,
+        "value": "I Shall Write You All That Happens on the Day of Hoshaʿna on the Mount of Olives",
+        "order": "375.00000000000000000000"
+      },
+      {
+        "id": 556,
+        "value": "I Proclaimed the Ban on the Day of Hoshaʿna and Renew It Every Festival",
+        "order": "390.00000000000000000000"
       }
     ]
   },
@@ -10946,6 +11186,11 @@
         "id": 497,
         "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
         "order": "333.00000000000000000000"
+      },
+      {
+        "id": 527,
+        "value": "We Will Not Ban Them: The View from Fustat",
+        "order": "362.00000000000000000000"
       }
     ]
   },
@@ -10975,6 +11220,26 @@
         "id": 489,
         "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
         "order": "325.00000000000000000000"
+      },
+      {
+        "id": 512,
+        "value": "You Wrote to Me to Go Up to the Temple",
+        "order": "347.00000000000000000000"
+      },
+      {
+        "id": 513,
+        "value": "When I Go Up the Mount of Olives and at the Gates of Mercy",
+        "order": "348.00000000000000000000"
+      },
+      {
+        "id": 514,
+        "value": "God Granted Us to Look upon the Mountain of Jerusalem: No Meat, No Fowl",
+        "order": "349.00000000000000000000"
+      },
+      {
+        "id": 515,
+        "value": "That They Resolve to Come to This Blessed Jerusalem",
+        "order": "350.00000000000000000000"
       }
     ]
   },
@@ -11106,6 +11371,11 @@
         "id": 481,
         "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
         "order": "317.00000000000000000000"
+      },
+      {
+        "id": 525,
+        "value": "My Synagogue, the Place of My Authority: Two Courts in One City",
+        "order": "360.00000000000000000000"
       }
     ]
   },
@@ -11498,6 +11768,16 @@
         "id": 488,
         "value": "Of All the Commandments Only Meat with Milk Is Left to Proclaim",
         "order": "324.00000000000000000000"
+      },
+      {
+        "id": 527,
+        "value": "We Will Not Ban Them: The View from Fustat",
+        "order": "362.00000000000000000000"
+      },
+      {
+        "id": 552,
+        "value": "They Went Up the Mount of Olives and Broke the Chair, That No Rabbanite Go Up to Jerusalem",
+        "order": "386.00000000000000000000"
       }
     ]
   },
@@ -11526,6 +11806,16 @@
         "id": 488,
         "value": "Of All the Commandments Only Meat with Milk Is Left to Proclaim",
         "order": "324.00000000000000000000"
+      },
+      {
+        "id": 521,
+        "value": "Neither Party to Be Driven from Jerusalem and Filasṭīn",
+        "order": "356.00000000000000000000"
+      },
+      {
+        "id": 552,
+        "value": "They Went Up the Mount of Olives and Broke the Chair, That No Rabbanite Go Up to Jerusalem",
+        "order": "386.00000000000000000000"
       }
     ]
   },
@@ -11540,6 +11830,11 @@
         "id": 489,
         "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
         "order": "325.00000000000000000000"
+      },
+      {
+        "id": 521,
+        "value": "Neither Party to Be Driven from Jerusalem and Filasṭīn",
+        "order": "356.00000000000000000000"
       }
     ]
   },
@@ -11582,6 +11877,11 @@
         "id": 490,
         "value": "He Preached on the Mount and the Pilgrims Were Few: An Autumn at the Academy",
         "order": "326.00000000000000000000"
+      },
+      {
+        "id": 556,
+        "value": "I Proclaimed the Ban on the Day of Hoshaʿna and Renew It Every Festival",
+        "order": "390.00000000000000000000"
       }
     ]
   },
@@ -11755,6 +12055,11 @@
         "id": 492,
         "value": "Had Ruins Been Bought with It in the Land of Israel",
         "order": "328.00000000000000000000"
+      },
+      {
+        "id": 533,
+        "value": "Ten Dinars for the Temple, May It Be Built: A Vow Enforced in Fustat",
+        "order": "368.00000000000000000000"
       }
     ]
   },
@@ -11797,6 +12102,11 @@
         "id": 493,
         "value": "But for Syria and Outside the Land We Would Be Dust",
         "order": "329.00000000000000000000"
+      },
+      {
+        "id": 535,
+        "value": "Whether in the Land of Israel or Tyre and Damascus or Outside",
+        "order": "370.00000000000000000000"
       }
     ]
   },
@@ -11853,6 +12163,21 @@
         "id": 494,
         "value": "To Return and Dwell in the Holy City",
         "order": "330.00000000000000000000"
+      },
+      {
+        "id": 549,
+        "value": "In Jerusalem, May It Be Built and the Temple Founded",
+        "order": "383.00000000000000000000"
+      },
+      {
+        "id": 551,
+        "value": "Written in the Year 987 of the Destruction of the House",
+        "order": "385.00000000000000000000"
+      },
+      {
+        "id": 559,
+        "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
+        "order": "393.00000000000000000000"
       }
     ]
   },
@@ -11895,6 +12220,21 @@
         "id": 495,
         "value": "Four Cubits I Have in the Land: Riḍā against Her Husband",
         "order": "331.00000000000000000000"
+      },
+      {
+        "id": 524,
+        "value": "Four Cubits of My Portion in the Land of Israel: A Deed Drawn in Fustat",
+        "order": "359.00000000000000000000"
+      },
+      {
+        "id": 534,
+        "value": "Four Cubits of Ground from My Portion: The Gaon's Own Court",
+        "order": "369.00000000000000000000"
+      },
+      {
+        "id": 546,
+        "value": "A Power of Attorney Drawn at Ramla near Lod in Judah",
+        "order": "380.00000000000000000000"
       }
     ]
   },
@@ -11951,6 +12291,16 @@
         "id": 497,
         "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
         "order": "333.00000000000000000000"
+      },
+      {
+        "id": 499,
+        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
+        "order": "334.00000000000000000000"
+      },
+      {
+        "id": 553,
+        "value": "He Went Up with the People to the Mount: Daniel and Joseph Pray for Each Other",
+        "order": "387.00000000000000000000"
       }
     ]
   },
@@ -11976,9 +12326,9 @@
     "loi_id": "loi_keyword__954",
     "passages": [
       {
-        "id": 499,
-        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
-        "order": "334.00000000000000000000"
+        "id": 501,
+        "value": "None May Sit on This Chair but a Man of al-Shaʾm",
+        "order": "336.00000000000000000000"
       }
     ]
   },
@@ -11990,9 +12340,9 @@
     "loi_id": "loi_keyword__955",
     "passages": [
       {
-        "id": 499,
-        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
-        "order": "334.00000000000000000000"
+        "id": 501,
+        "value": "None May Sit on This Chair but a Man of al-Shaʾm",
+        "order": "336.00000000000000000000"
       }
     ]
   },
@@ -12004,9 +12354,9 @@
     "loi_id": "loi_keyword__956",
     "passages": [
       {
-        "id": 499,
-        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
-        "order": "334.00000000000000000000"
+        "id": 501,
+        "value": "None May Sit on This Chair but a Man of al-Shaʾm",
+        "order": "336.00000000000000000000"
       }
     ]
   },
@@ -12018,9 +12368,19 @@
     "loi_id": "loi_keyword__957",
     "passages": [
       {
-        "id": 499,
-        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
-        "order": "334.00000000000000000000"
+        "id": 501,
+        "value": "None May Sit on This Chair but a Man of al-Shaʾm",
+        "order": "336.00000000000000000000"
+      },
+      {
+        "id": 503,
+        "value": "No Transfer of the Case from Ramla except to the Head of the Academy",
+        "order": "338.00000000000000000000"
+      },
+      {
+        "id": 531,
+        "value": "We Lead All Israel in All the Land of the Gazelle and Syria",
+        "order": "366.00000000000000000000"
       }
     ]
   },
@@ -12063,6 +12423,2088 @@
         "id": 500,
         "value": "Help Me to Remain in This Jerusalem",
         "order": "335.00000000000000000000"
+      }
+    ]
+  },
+  "961": {
+    "id": 961,
+    "order": "714.00000000000000000000",
+    "label": "pilgrimage as mobilisation",
+    "notes": "",
+    "loi_id": "loi_keyword__961",
+    "passages": [
+      {
+        "id": 499,
+        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
+        "order": "334.00000000000000000000"
+      }
+    ]
+  },
+  "962": {
+    "id": 962,
+    "order": "715.00000000000000000000",
+    "label": "agreement",
+    "notes": "",
+    "loi_id": "loi_keyword__962",
+    "passages": [
+      {
+        "id": 503,
+        "value": "No Transfer of the Case from Ramla except to the Head of the Academy",
+        "order": "338.00000000000000000000"
+      }
+    ]
+  },
+  "963": {
+    "id": 963,
+    "order": "716.00000000000000000000",
+    "label": "jurisdiction of Ramla",
+    "notes": "",
+    "loi_id": "loi_keyword__963",
+    "passages": [
+      {
+        "id": 503,
+        "value": "No Transfer of the Case from Ramla except to the Head of the Academy",
+        "order": "338.00000000000000000000"
+      }
+    ]
+  },
+  "964": {
+    "id": 964,
+    "order": "717.00000000000000000000",
+    "label": "earthquake of 1033",
+    "notes": "",
+    "loi_id": "loi_keyword__964",
+    "passages": [
+      {
+        "id": 504,
+        "value": "From Ramla to Tiberias and All the Land of the Gazelle: The Earthquake",
+        "order": "339.00000000000000000000"
+      }
+    ]
+  },
+  "965": {
+    "id": 965,
+    "order": "718.00000000000000000000",
+    "label": "land of the Philistines",
+    "notes": "",
+    "loi_id": "loi_keyword__965",
+    "passages": [
+      {
+        "id": 504,
+        "value": "From Ramla to Tiberias and All the Land of the Gazelle: The Earthquake",
+        "order": "339.00000000000000000000"
+      }
+    ]
+  },
+  "966": {
+    "id": 966,
+    "order": "719.00000000000000000000",
+    "label": "regional geography",
+    "notes": "",
+    "loi_id": "loi_keyword__966",
+    "passages": [
+      {
+        "id": 504,
+        "value": "From Ramla to Tiberias and All the Land of the Gazelle: The Earthquake",
+        "order": "339.00000000000000000000"
+      }
+    ]
+  },
+  "967": {
+    "id": 967,
+    "order": "720.00000000000000000000",
+    "label": "origin of Babylonian learning",
+    "notes": "",
+    "loi_id": "loi_keyword__967",
+    "passages": [
+      {
+        "id": 505,
+        "value": "Their Pupils Went Down to Bavel: Torah Has Not Diminished among the Sons of the Land",
+        "order": "340.00000000000000000000"
+      }
+    ]
+  },
+  "968": {
+    "id": 968,
+    "order": "721.00000000000000000000",
+    "label": "pupils from the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__968",
+    "passages": [
+      {
+        "id": 505,
+        "value": "Their Pupils Went Down to Bavel: Torah Has Not Diminished among the Sons of the Land",
+        "order": "340.00000000000000000000"
+      }
+    ]
+  },
+  "969": {
+    "id": 969,
+    "order": "722.00000000000000000000",
+    "label": "descent from the holy city",
+    "notes": "",
+    "loi_id": "loi_keyword__969",
+    "passages": [
+      {
+        "id": 505,
+        "value": "Their Pupils Went Down to Bavel: Torah Has Not Diminished among the Sons of the Land",
+        "order": "340.00000000000000000000"
+      }
+    ]
+  },
+  "970": {
+    "id": 970,
+    "order": "723.00000000000000000000",
+    "label": "pilgrimage",
+    "notes": "",
+    "loi_id": "loi_keyword__970",
+    "passages": [
+      {
+        "id": 506,
+        "value": "From the Exile of Bavel He Was Exiled to the Land of Israel to Bow Down",
+        "order": "341.00000000000000000000"
+      },
+      {
+        "id": 509,
+        "value": "If God Helps Me I Shall Go to the Temple",
+        "order": "344.00000000000000000000"
+      },
+      {
+        "id": 531,
+        "value": "We Lead All Israel in All the Land of the Gazelle and Syria",
+        "order": "366.00000000000000000000"
+      },
+      {
+        "id": 553,
+        "value": "He Went Up with the People to the Mount: Daniel and Joseph Pray for Each Other",
+        "order": "387.00000000000000000000"
+      }
+    ]
+  },
+  "971": {
+    "id": 971,
+    "order": "724.00000000000000000000",
+    "label": "exile to the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__971",
+    "passages": [
+      {
+        "id": 506,
+        "value": "From the Exile of Bavel He Was Exiled to the Land of Israel to Bow Down",
+        "order": "341.00000000000000000000"
+      }
+    ]
+  },
+  "972": {
+    "id": 972,
+    "order": "725.00000000000000000000",
+    "label": "seeing the Land of Israel",
+    "notes": "",
+    "loi_id": "loi_keyword__972",
+    "passages": [
+      {
+        "id": 506,
+        "value": "From the Exile of Bavel He Was Exiled to the Land of Israel to Bow Down",
+        "order": "341.00000000000000000000"
+      }
+    ]
+  },
+  "973": {
+    "id": 973,
+    "order": "726.00000000000000000000",
+    "label": "ban on the Mount of Olives",
+    "notes": "",
+    "loi_id": "loi_keyword__973",
+    "passages": [
+      {
+        "id": 507,
+        "value": "You Ban on the Mount of Olives Whoever Inherits by Gentile Law",
+        "order": "342.00000000000000000000"
+      }
+    ]
+  },
+  "974": {
+    "id": 974,
+    "order": "727.00000000000000000000",
+    "label": "gentile courts",
+    "notes": "",
+    "loi_id": "loi_keyword__974",
+    "passages": [
+      {
+        "id": 507,
+        "value": "You Ban on the Mount of Olives Whoever Inherits by Gentile Law",
+        "order": "342.00000000000000000000"
+      }
+    ]
+  },
+  "975": {
+    "id": 975,
+    "order": "728.00000000000000000000",
+    "label": "inheritance of daughters",
+    "notes": "",
+    "loi_id": "loi_keyword__975",
+    "passages": [
+      {
+        "id": 507,
+        "value": "You Ban on the Mount of Olives Whoever Inherits by Gentile Law",
+        "order": "342.00000000000000000000"
+      }
+    ]
+  },
+  "976": {
+    "id": 976,
+    "order": "729.00000000000000000000",
+    "label": "planned pilgrimage",
+    "notes": "",
+    "loi_id": "loi_keyword__976",
+    "passages": [
+      {
+        "id": 509,
+        "value": "If God Helps Me I Shall Go to the Temple",
+        "order": "344.00000000000000000000"
+      }
+    ]
+  },
+  "977": {
+    "id": 977,
+    "order": "730.00000000000000000000",
+    "label": "Maghribi traveller",
+    "notes": "",
+    "loi_id": "loi_keyword__977",
+    "passages": [
+      {
+        "id": 509,
+        "value": "If God Helps Me I Shall Go to the Temple",
+        "order": "344.00000000000000000000"
+      }
+    ]
+  },
+  "978": {
+    "id": 978,
+    "order": "731.00000000000000000000",
+    "label": "settlement",
+    "notes": "",
+    "loi_id": "loi_keyword__978",
+    "passages": [
+      {
+        "id": 510,
+        "value": "Come to Tiberias, It Is Cheaper Than Ramla",
+        "order": "345.00000000000000000000"
+      }
+    ]
+  },
+  "979": {
+    "id": 979,
+    "order": "732.00000000000000000000",
+    "label": "land without place name",
+    "notes": "",
+    "loi_id": "loi_keyword__979",
+    "passages": [
+      {
+        "id": 511,
+        "value": "Four Cubits of My Ground, No Land Named",
+        "order": "346.00000000000000000000"
+      }
+    ]
+  },
+  "980": {
+    "id": 980,
+    "order": "733.00000000000000000000",
+    "label": "call to go up to Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__980",
+    "passages": [
+      {
+        "id": 512,
+        "value": "You Wrote to Me to Go Up to the Temple",
+        "order": "347.00000000000000000000"
+      }
+    ]
+  },
+  "981": {
+    "id": 981,
+    "order": "734.00000000000000000000",
+    "label": "Gate of Mercy",
+    "notes": "",
+    "loi_id": "loi_keyword__981",
+    "passages": [
+      {
+        "id": 513,
+        "value": "When I Go Up the Mount of Olives and at the Gates of Mercy",
+        "order": "348.00000000000000000000"
+      }
+    ]
+  },
+  "982": {
+    "id": 982,
+    "order": "735.00000000000000000000",
+    "label": "Tripoli in Libya",
+    "notes": "",
+    "loi_id": "loi_keyword__982",
+    "passages": [
+      {
+        "id": 513,
+        "value": "When I Go Up the Mount of Olives and at the Gates of Mercy",
+        "order": "348.00000000000000000000"
+      }
+    ]
+  },
+  "983": {
+    "id": 983,
+    "order": "736.00000000000000000000",
+    "label": "travel to Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__983",
+    "passages": [
+      {
+        "id": 514,
+        "value": "God Granted Us to Look upon the Mountain of Jerusalem: No Meat, No Fowl",
+        "order": "349.00000000000000000000"
+      }
+    ]
+  },
+  "984": {
+    "id": 984,
+    "order": "737.00000000000000000000",
+    "label": "abstention from meat",
+    "notes": "",
+    "loi_id": "loi_keyword__984",
+    "passages": [
+      {
+        "id": 514,
+        "value": "God Granted Us to Look upon the Mountain of Jerusalem: No Meat, No Fowl",
+        "order": "349.00000000000000000000"
+      }
+    ]
+  },
+  "985": {
+    "id": 985,
+    "order": "738.00000000000000000000",
+    "label": "support from the Sahara",
+    "notes": "",
+    "loi_id": "loi_keyword__985",
+    "passages": [
+      {
+        "id": 515,
+        "value": "That They Resolve to Come to This Blessed Jerusalem",
+        "order": "350.00000000000000000000"
+      }
+    ]
+  },
+  "986": {
+    "id": 986,
+    "order": "739.00000000000000000000",
+    "label": "aviv",
+    "notes": "",
+    "loi_id": "loi_keyword__986",
+    "passages": [
+      {
+        "id": 516,
+        "value": "Yellow-Green at Darom, None Riper at Zoar: News of the Aviv",
+        "order": "351.00000000000000000000"
+      },
+      {
+        "id": 517,
+        "value": "We Stood over a Field near Gaza: A Certificate of the Aviv",
+        "order": "352.00000000000000000000"
+      },
+      {
+        "id": 519,
+        "value": "No Beef or Mutton in Jerusalem until the Altar Stands",
+        "order": "354.00000000000000000000"
+      }
+    ]
+  },
+  "987": {
+    "id": 987,
+    "order": "740.00000000000000000000",
+    "label": "barley fields",
+    "notes": "",
+    "loi_id": "loi_keyword__987",
+    "passages": [
+      {
+        "id": 516,
+        "value": "Yellow-Green at Darom, None Riper at Zoar: News of the Aviv",
+        "order": "351.00000000000000000000"
+      },
+      {
+        "id": 517,
+        "value": "We Stood over a Field near Gaza: A Certificate of the Aviv",
+        "order": "352.00000000000000000000"
+      }
+    ]
+  },
+  "988": {
+    "id": 988,
+    "order": "741.00000000000000000000",
+    "label": "Karaite calendar",
+    "notes": "",
+    "loi_id": "loi_keyword__988",
+    "passages": [
+      {
+        "id": 516,
+        "value": "Yellow-Green at Darom, None Riper at Zoar: News of the Aviv",
+        "order": "351.00000000000000000000"
+      },
+      {
+        "id": 517,
+        "value": "We Stood over a Field near Gaza: A Certificate of the Aviv",
+        "order": "352.00000000000000000000"
+      }
+    ]
+  },
+  "989": {
+    "id": 989,
+    "order": "742.00000000000000000000",
+    "label": "prayer at the gates of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__989",
+    "passages": [
+      {
+        "id": 516,
+        "value": "Yellow-Green at Darom, None Riper at Zoar: News of the Aviv",
+        "order": "351.00000000000000000000"
+      }
+    ]
+  },
+  "990": {
+    "id": 990,
+    "order": "743.00000000000000000000",
+    "label": "Karaite marriage contract",
+    "notes": "",
+    "loi_id": "loi_keyword__990",
+    "passages": [
+      {
+        "id": 518,
+        "value": "To Keep the Festivals by the Aviv Found in the Land of Israel: The Formula",
+        "order": "353.00000000000000000000"
+      },
+      {
+        "id": 519,
+        "value": "No Beef or Mutton in Jerusalem until the Altar Stands",
+        "order": "354.00000000000000000000"
+      }
+    ]
+  },
+  "991": {
+    "id": 991,
+    "order": "744.00000000000000000000",
+    "label": "formulary",
+    "notes": "",
+    "loi_id": "loi_keyword__991",
+    "passages": [
+      {
+        "id": 518,
+        "value": "To Keep the Festivals by the Aviv Found in the Land of Israel: The Formula",
+        "order": "353.00000000000000000000"
+      }
+    ]
+  },
+  "992": {
+    "id": 992,
+    "order": "745.00000000000000000000",
+    "label": "calendar clause",
+    "notes": "",
+    "loi_id": "loi_keyword__992",
+    "passages": [
+      {
+        "id": 518,
+        "value": "To Keep the Festivals by the Aviv Found in the Land of Israel: The Formula",
+        "order": "353.00000000000000000000"
+      }
+    ]
+  },
+  "993": {
+    "id": 993,
+    "order": "746.00000000000000000000",
+    "label": "sighting of the moon",
+    "notes": "",
+    "loi_id": "loi_keyword__993",
+    "passages": [
+      {
+        "id": 518,
+        "value": "To Keep the Festivals by the Aviv Found in the Land of Israel: The Formula",
+        "order": "353.00000000000000000000"
+      },
+      {
+        "id": 519,
+        "value": "No Beef or Mutton in Jerusalem until the Altar Stands",
+        "order": "354.00000000000000000000"
+      }
+    ]
+  },
+  "994": {
+    "id": 994,
+    "order": "747.00000000000000000000",
+    "label": "aviv in the Land of Israel",
+    "notes": "",
+    "loi_id": "loi_keyword__994",
+    "passages": [
+      {
+        "id": 518,
+        "value": "To Keep the Festivals by the Aviv Found in the Land of Israel: The Formula",
+        "order": "353.00000000000000000000"
+      }
+    ]
+  },
+  "995": {
+    "id": 995,
+    "order": "748.00000000000000000000",
+    "label": "no beef or mutton in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__995",
+    "passages": [
+      {
+        "id": 519,
+        "value": "No Beef or Mutton in Jerusalem until the Altar Stands",
+        "order": "354.00000000000000000000"
+      }
+    ]
+  },
+  "996": {
+    "id": 996,
+    "order": "749.00000000000000000000",
+    "label": "cheese",
+    "notes": "",
+    "loi_id": "loi_keyword__996",
+    "passages": [
+      {
+        "id": 520,
+        "value": "Cheese Made on the Mount of Olives, Fit for Rabbanites",
+        "order": "355.00000000000000000000"
+      }
+    ]
+  },
+  "997": {
+    "id": 997,
+    "order": "750.00000000000000000000",
+    "label": "kashrut certificate",
+    "notes": "",
+    "loi_id": "loi_keyword__997",
+    "passages": [
+      {
+        "id": 520,
+        "value": "Cheese Made on the Mount of Olives, Fit for Rabbanites",
+        "order": "355.00000000000000000000"
+      }
+    ]
+  },
+  "998": {
+    "id": 998,
+    "order": "751.00000000000000000000",
+    "label": "Karaites and Rabbanites",
+    "notes": "",
+    "loi_id": "loi_keyword__998",
+    "passages": [
+      {
+        "id": 520,
+        "value": "Cheese Made on the Mount of Olives, Fit for Rabbanites",
+        "order": "355.00000000000000000000"
+      }
+    ]
+  },
+  "999": {
+    "id": 999,
+    "order": "752.00000000000000000000",
+    "label": "trade",
+    "notes": "",
+    "loi_id": "loi_keyword__999",
+    "passages": [
+      {
+        "id": 520,
+        "value": "Cheese Made on the Mount of Olives, Fit for Rabbanites",
+        "order": "355.00000000000000000000"
+      }
+    ]
+  },
+  "1000": {
+    "id": 1000,
+    "order": "753.00000000000000000000",
+    "label": "Jerusalem and Filasṭīn",
+    "notes": "",
+    "loi_id": "loi_keyword__1000",
+    "passages": [
+      {
+        "id": 521,
+        "value": "Neither Party to Be Driven from Jerusalem and Filasṭīn",
+        "order": "356.00000000000000000000"
+      }
+    ]
+  },
+  "1001": {
+    "id": 1001,
+    "order": "754.00000000000000000000",
+    "label": "government regulation",
+    "notes": "",
+    "loi_id": "loi_keyword__1001",
+    "passages": [
+      {
+        "id": 521,
+        "value": "Neither Party to Be Driven from Jerusalem and Filasṭīn",
+        "order": "356.00000000000000000000"
+      }
+    ]
+  },
+  "1002": {
+    "id": 1002,
+    "order": "755.00000000000000000000",
+    "label": "headship of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1002",
+    "passages": [
+      {
+        "id": 522,
+        "value": "No Headship over the Headship of Jerusalem, for It Is Their Qibla",
+        "order": "357.00000000000000000000"
+      }
+    ]
+  },
+  "1003": {
+    "id": 1003,
+    "order": "756.00000000000000000000",
+    "label": "Babylonian synagogues in al-Shaʾm",
+    "notes": "",
+    "loi_id": "loi_keyword__1003",
+    "passages": [
+      {
+        "id": 522,
+        "value": "No Headship over the Headship of Jerusalem, for It Is Their Qibla",
+        "order": "357.00000000000000000000"
+      }
+    ]
+  },
+  "1004": {
+    "id": 1004,
+    "order": "757.00000000000000000000",
+    "label": "pilgrimage to Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1004",
+    "passages": [
+      {
+        "id": 522,
+        "value": "No Headship over the Headship of Jerusalem, for It Is Their Qibla",
+        "order": "357.00000000000000000000"
+      }
+    ]
+  },
+  "1005": {
+    "id": 1005,
+    "order": "758.00000000000000000000",
+    "label": "petition to the caliph",
+    "notes": "",
+    "loi_id": "loi_keyword__1005",
+    "passages": [
+      {
+        "id": 522,
+        "value": "No Headship over the Headship of Jerusalem, for It Is Their Qibla",
+        "order": "357.00000000000000000000"
+      }
+    ]
+  },
+  "1006": {
+    "id": 1006,
+    "order": "759.00000000000000000000",
+    "label": "vision",
+    "notes": "",
+    "loi_id": "loi_keyword__1006",
+    "passages": [
+      {
+        "id": 523,
+        "value": "Moses, Aaron and Samuel among the Graves: A Vision before the Fall of Ramla",
+        "order": "358.00000000000000000000"
+      }
+    ]
+  },
+  "1007": {
+    "id": 1007,
+    "order": "760.00000000000000000000",
+    "label": "Moses, Aaron and Samuel",
+    "notes": "",
+    "loi_id": "loi_keyword__1007",
+    "passages": [
+      {
+        "id": 523,
+        "value": "Moses, Aaron and Samuel among the Graves: A Vision before the Fall of Ramla",
+        "order": "358.00000000000000000000"
+      }
+    ]
+  },
+  "1008": {
+    "id": 1008,
+    "order": "761.00000000000000000000",
+    "label": "Gate of Judah",
+    "notes": "",
+    "loi_id": "loi_keyword__1008",
+    "passages": [
+      {
+        "id": 523,
+        "value": "Moses, Aaron and Samuel among the Graves: A Vision before the Fall of Ramla",
+        "order": "358.00000000000000000000"
+      }
+    ]
+  },
+  "1009": {
+    "id": 1009,
+    "order": "762.00000000000000000000",
+    "label": "share in the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__1009",
+    "passages": [
+      {
+        "id": 524,
+        "value": "Four Cubits of My Portion in the Land of Israel: A Deed Drawn in Fustat",
+        "order": "359.00000000000000000000"
+      },
+      {
+        "id": 534,
+        "value": "Four Cubits of Ground from My Portion: The Gaon's Own Court",
+        "order": "369.00000000000000000000"
+      },
+      {
+        "id": 535,
+        "value": "Whether in the Land of Israel or Tyre and Damascus or Outside",
+        "order": "370.00000000000000000000"
+      },
+      {
+        "id": 547,
+        "value": "Four Cubits of Ground in My Portion in the Land of Israel: To Bring a Wife from Egypt",
+        "order": "381.00000000000000000000"
+      }
+    ]
+  },
+  "1010": {
+    "id": 1010,
+    "order": "763.00000000000000000000",
+    "label": "synagogue as jurisdiction",
+    "notes": "",
+    "loi_id": "loi_keyword__1010",
+    "passages": [
+      {
+        "id": 525,
+        "value": "My Synagogue, the Place of My Authority: Two Courts in One City",
+        "order": "360.00000000000000000000"
+      }
+    ]
+  },
+  "1011": {
+    "id": 1011,
+    "order": "764.00000000000000000000",
+    "label": "Iraqis and Palestinians",
+    "notes": "",
+    "loi_id": "loi_keyword__1011",
+    "passages": [
+      {
+        "id": 525,
+        "value": "My Synagogue, the Place of My Authority: Two Courts in One City",
+        "order": "360.00000000000000000000"
+      }
+    ]
+  },
+  "1012": {
+    "id": 1012,
+    "order": "765.00000000000000000000",
+    "label": "four academies of Iraq",
+    "notes": "",
+    "loi_id": "loi_keyword__1012",
+    "passages": [
+      {
+        "id": 525,
+        "value": "My Synagogue, the Place of My Authority: Two Courts in One City",
+        "order": "360.00000000000000000000"
+      }
+    ]
+  },
+  "1013": {
+    "id": 1013,
+    "order": "766.00000000000000000000",
+    "label": "great Sanhedrin of the Land of Israel",
+    "notes": "",
+    "loi_id": "loi_keyword__1013",
+    "passages": [
+      {
+        "id": 526,
+        "value": "They Are the Great Sanhedrin of the Land of Israel",
+        "order": "361.00000000000000000000"
+      }
+    ]
+  },
+  "1014": {
+    "id": 1014,
+    "order": "767.00000000000000000000",
+    "label": "communal declaration",
+    "notes": "",
+    "loi_id": "loi_keyword__1014",
+    "passages": [
+      {
+        "id": 526,
+        "value": "They Are the Great Sanhedrin of the Land of Israel",
+        "order": "361.00000000000000000000"
+      }
+    ]
+  },
+  "1015": {
+    "id": 1015,
+    "order": "768.00000000000000000000",
+    "label": "appointment of a judge",
+    "notes": "",
+    "loi_id": "loi_keyword__1015",
+    "passages": [
+      {
+        "id": 526,
+        "value": "They Are the Great Sanhedrin of the Land of Israel",
+        "order": "361.00000000000000000000"
+      }
+    ]
+  },
+  "1016": {
+    "id": 1016,
+    "order": "769.00000000000000000000",
+    "label": "authority of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__1016",
+    "passages": [
+      {
+        "id": 526,
+        "value": "They Are the Great Sanhedrin of the Land of Israel",
+        "order": "361.00000000000000000000"
+      }
+    ]
+  },
+  "1017": {
+    "id": 1017,
+    "order": "770.00000000000000000000",
+    "label": "fragment",
+    "notes": "",
+    "loi_id": "loi_keyword__1017",
+    "passages": [
+      {
+        "id": 527,
+        "value": "We Will Not Ban Them: The View from Fustat",
+        "order": "362.00000000000000000000"
+      }
+    ]
+  },
+  "1018": {
+    "id": 1018,
+    "order": "771.00000000000000000000",
+    "label": "yeshivat ereẓ ẓevi",
+    "notes": "",
+    "loi_id": "loi_keyword__1018",
+    "passages": [
+      {
+        "id": 528,
+        "value": "Our Master, Head of the Academy of the Land of the Gazelle",
+        "order": "363.00000000000000000000"
+      }
+    ]
+  },
+  "1019": {
+    "id": 1019,
+    "order": "772.00000000000000000000",
+    "label": "title of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__1019",
+    "passages": [
+      {
+        "id": 528,
+        "value": "Our Master, Head of the Academy of the Land of the Gazelle",
+        "order": "363.00000000000000000000"
+      }
+    ]
+  },
+  "1020": {
+    "id": 1020,
+    "order": "773.00000000000000000000",
+    "label": "Qayrawan",
+    "notes": "",
+    "loi_id": "loi_keyword__1020",
+    "passages": [
+      {
+        "id": 528,
+        "value": "Our Master, Head of the Academy of the Land of the Gazelle",
+        "order": "363.00000000000000000000"
+      }
+    ]
+  },
+  "1021": {
+    "id": 1021,
+    "order": "774.00000000000000000000",
+    "label": "designation of the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__1021",
+    "passages": [
+      {
+        "id": 528,
+        "value": "Our Master, Head of the Academy of the Land of the Gazelle",
+        "order": "363.00000000000000000000"
+      }
+    ]
+  },
+  "1022": {
+    "id": 1022,
+    "order": "775.00000000000000000000",
+    "label": "Jerusalemite in Egypt",
+    "notes": "",
+    "loi_id": "loi_keyword__1022",
+    "passages": [
+      {
+        "id": 529,
+        "value": "From Jerusalem to Egypt, Like a Basket of First Fruits",
+        "order": "364.00000000000000000000"
+      }
+    ]
+  },
+  "1023": {
+    "id": 1023,
+    "order": "776.00000000000000000000",
+    "label": "appeal for aid",
+    "notes": "",
+    "loi_id": "loi_keyword__1023",
+    "passages": [
+      {
+        "id": 529,
+        "value": "From Jerusalem to Egypt, Like a Basket of First Fruits",
+        "order": "364.00000000000000000000"
+      }
+    ]
+  },
+  "1024": {
+    "id": 1024,
+    "order": "777.00000000000000000000",
+    "label": "first fruits",
+    "notes": "",
+    "loi_id": "loi_keyword__1024",
+    "passages": [
+      {
+        "id": 529,
+        "value": "From Jerusalem to Egypt, Like a Basket of First Fruits",
+        "order": "364.00000000000000000000"
+      }
+    ]
+  },
+  "1025": {
+    "id": 1025,
+    "order": "778.00000000000000000000",
+    "label": "Sanhedrin",
+    "notes": "",
+    "loi_id": "loi_keyword__1025",
+    "passages": [
+      {
+        "id": 529,
+        "value": "From Jerusalem to Egypt, Like a Basket of First Fruits",
+        "order": "364.00000000000000000000"
+      }
+    ]
+  },
+  "1026": {
+    "id": 1026,
+    "order": "779.00000000000000000000",
+    "label": "portable sanctity of the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__1026",
+    "passages": [
+      {
+        "id": 529,
+        "value": "From Jerusalem to Egypt, Like a Basket of First Fruits",
+        "order": "364.00000000000000000000"
+      }
+    ]
+  },
+  "1027": {
+    "id": 1027,
+    "order": "780.00000000000000000000",
+    "label": "factionalism",
+    "notes": "",
+    "loi_id": "loi_keyword__1027",
+    "passages": [
+      {
+        "id": 530,
+        "value": "Let Him Not Mention Palestinian and Babylonian",
+        "order": "365.00000000000000000000"
+      }
+    ]
+  },
+  "1028": {
+    "id": 1028,
+    "order": "781.00000000000000000000",
+    "label": "cantor",
+    "notes": "",
+    "loi_id": "loi_keyword__1028",
+    "passages": [
+      {
+        "id": 530,
+        "value": "Let Him Not Mention Palestinian and Babylonian",
+        "order": "365.00000000000000000000"
+      }
+    ]
+  },
+  "1029": {
+    "id": 1029,
+    "order": "782.00000000000000000000",
+    "label": "discipline",
+    "notes": "",
+    "loi_id": "loi_keyword__1029",
+    "passages": [
+      {
+        "id": 530,
+        "value": "Let Him Not Mention Palestinian and Babylonian",
+        "order": "365.00000000000000000000"
+      }
+    ]
+  },
+  "1030": {
+    "id": 1030,
+    "order": "783.00000000000000000000",
+    "label": "liturgy",
+    "notes": "",
+    "loi_id": "loi_keyword__1030",
+    "passages": [
+      {
+        "id": 530,
+        "value": "Let Him Not Mention Palestinian and Babylonian",
+        "order": "365.00000000000000000000"
+      }
+    ]
+  },
+  "1031": {
+    "id": 1031,
+    "order": "784.00000000000000000000",
+    "label": "Davidic authority",
+    "notes": "",
+    "loi_id": "loi_keyword__1031",
+    "passages": [
+      {
+        "id": 531,
+        "value": "We Lead All Israel in All the Land of the Gazelle and Syria",
+        "order": "366.00000000000000000000"
+      }
+    ]
+  },
+  "1032": {
+    "id": 1032,
+    "order": "785.00000000000000000000",
+    "label": "all Ereẓ Ẓevi and Syria",
+    "notes": "",
+    "loi_id": "loi_keyword__1032",
+    "passages": [
+      {
+        "id": 531,
+        "value": "We Lead All Israel in All the Land of the Gazelle and Syria",
+        "order": "366.00000000000000000000"
+      }
+    ]
+  },
+  "1033": {
+    "id": 1033,
+    "order": "786.00000000000000000000",
+    "label": "appointment of judges",
+    "notes": "",
+    "loi_id": "loi_keyword__1033",
+    "passages": [
+      {
+        "id": 531,
+        "value": "We Lead All Israel in All the Land of the Gazelle and Syria",
+        "order": "366.00000000000000000000"
+      }
+    ]
+  },
+  "1034": {
+    "id": 1034,
+    "order": "787.00000000000000000000",
+    "label": "prayer for the gaon",
+    "notes": "",
+    "loi_id": "loi_keyword__1034",
+    "passages": [
+      {
+        "id": 531,
+        "value": "We Lead All Israel in All the Land of the Gazelle and Syria",
+        "order": "366.00000000000000000000"
+      }
+    ]
+  },
+  "1035": {
+    "id": 1035,
+    "order": "788.00000000000000000000",
+    "label": "fasting",
+    "notes": "",
+    "loi_id": "loi_keyword__1035",
+    "passages": [
+      {
+        "id": 532,
+        "value": "Fasting at the Gates of the House and the Resting Place of My Fathers",
+        "order": "367.00000000000000000000"
+      }
+    ]
+  },
+  "1036": {
+    "id": 1036,
+    "order": "789.00000000000000000000",
+    "label": "prayer at the gates of the Temple",
+    "notes": "",
+    "loi_id": "loi_keyword__1036",
+    "passages": [
+      {
+        "id": 532,
+        "value": "Fasting at the Gates of the House and the Resting Place of My Fathers",
+        "order": "367.00000000000000000000"
+      }
+    ]
+  },
+  "1037": {
+    "id": 1037,
+    "order": "790.00000000000000000000",
+    "label": "resting place of the fathers",
+    "notes": "",
+    "loi_id": "loi_keyword__1037",
+    "passages": [
+      {
+        "id": 532,
+        "value": "Fasting at the Gates of the House and the Resting Place of My Fathers",
+        "order": "367.00000000000000000000"
+      }
+    ]
+  },
+  "1038": {
+    "id": 1038,
+    "order": "791.00000000000000000000",
+    "label": "vow",
+    "notes": "",
+    "loi_id": "loi_keyword__1038",
+    "passages": [
+      {
+        "id": 533,
+        "value": "Ten Dinars for the Temple, May It Be Built: A Vow Enforced in Fustat",
+        "order": "368.00000000000000000000"
+      }
+    ]
+  },
+  "1039": {
+    "id": 1039,
+    "order": "792.00000000000000000000",
+    "label": "bet ha-miqdash as name of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1039",
+    "passages": [
+      {
+        "id": 533,
+        "value": "Ten Dinars for the Temple, May It Be Built: A Vow Enforced in Fustat",
+        "order": "368.00000000000000000000"
+      }
+    ]
+  },
+  "1040": {
+    "id": 1040,
+    "order": "793.00000000000000000000",
+    "label": "payment by instalments",
+    "notes": "",
+    "loi_id": "loi_keyword__1040",
+    "passages": [
+      {
+        "id": 533,
+        "value": "Ten Dinars for the Temple, May It Be Built: A Vow Enforced in Fustat",
+        "order": "368.00000000000000000000"
+      }
+    ]
+  },
+  "1041": {
+    "id": 1041,
+    "order": "794.00000000000000000000",
+    "label": "synagogue of Ṣahrasht",
+    "notes": "",
+    "loi_id": "loi_keyword__1041",
+    "passages": [
+      {
+        "id": 533,
+        "value": "Ten Dinars for the Temple, May It Be Built: A Vow Enforced in Fustat",
+        "order": "368.00000000000000000000"
+      }
+    ]
+  },
+  "1042": {
+    "id": 1042,
+    "order": "795.00000000000000000000",
+    "label": "Tyre and Damascus",
+    "notes": "",
+    "loi_id": "loi_keyword__1042",
+    "passages": [
+      {
+        "id": 535,
+        "value": "Whether in the Land of Israel or Tyre and Damascus or Outside",
+        "order": "370.00000000000000000000"
+      }
+    ]
+  },
+  "1043": {
+    "id": 1043,
+    "order": "796.00000000000000000000",
+    "label": "oath of loyalty",
+    "notes": "",
+    "loi_id": "loi_keyword__1043",
+    "passages": [
+      {
+        "id": 536,
+        "value": "I Shall Not Speak Ill of Those Who Dwell in Jerusalem",
+        "order": "371.00000000000000000000"
+      }
+    ]
+  },
+  "1044": {
+    "id": 1044,
+    "order": "797.00000000000000000000",
+    "label": "dwellers of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1044",
+    "passages": [
+      {
+        "id": 536,
+        "value": "I Shall Not Speak Ill of Those Who Dwell in Jerusalem",
+        "order": "371.00000000000000000000"
+      }
+    ]
+  },
+  "1045": {
+    "id": 1045,
+    "order": "798.00000000000000000000",
+    "label": "vow of pilgrimage",
+    "notes": "",
+    "loi_id": "loi_keyword__1045",
+    "passages": [
+      {
+        "id": 537,
+        "value": "I Vowed to Go to Jerusalem: A Pilgrim Hidden from the Tax Collector",
+        "order": "372.00000000000000000000"
+      }
+    ]
+  },
+  "1046": {
+    "id": 1046,
+    "order": "799.00000000000000000000",
+    "label": "distress at sea",
+    "notes": "",
+    "loi_id": "loi_keyword__1046",
+    "passages": [
+      {
+        "id": 537,
+        "value": "I Vowed to Go to Jerusalem: A Pilgrim Hidden from the Tax Collector",
+        "order": "372.00000000000000000000"
+      }
+    ]
+  },
+  "1047": {
+    "id": 1047,
+    "order": "800.00000000000000000000",
+    "label": "imprisonment",
+    "notes": "",
+    "loi_id": "loi_keyword__1047",
+    "passages": [
+      {
+        "id": 537,
+        "value": "I Vowed to Go to Jerusalem: A Pilgrim Hidden from the Tax Collector",
+        "order": "372.00000000000000000000"
+      }
+    ]
+  },
+  "1048": {
+    "id": 1048,
+    "order": "801.00000000000000000000",
+    "label": "gates of the Temple",
+    "notes": "",
+    "loi_id": "loi_keyword__1048",
+    "passages": [
+      {
+        "id": 538,
+        "value": "Where the Shekhinah Stands: Dwellers of the City Trampled by the Worst of Nations",
+        "order": "373.00000000000000000000"
+      }
+    ]
+  },
+  "1049": {
+    "id": 1049,
+    "order": "802.00000000000000000000",
+    "label": "dwellers of the holy city",
+    "notes": "",
+    "loi_id": "loi_keyword__1049",
+    "passages": [
+      {
+        "id": 538,
+        "value": "Where the Shekhinah Stands: Dwellers of the City Trampled by the Worst of Nations",
+        "order": "373.00000000000000000000"
+      }
+    ]
+  },
+  "1050": {
+    "id": 1050,
+    "order": "803.00000000000000000000",
+    "label": "destruction of synagogues",
+    "notes": "",
+    "loi_id": "loi_keyword__1050",
+    "passages": [
+      {
+        "id": 540,
+        "value": "The Synagogues Laid Waste, a Remnant Left in the Settlements",
+        "order": "374.00000000000000000000"
+      }
+    ]
+  },
+  "1051": {
+    "id": 1051,
+    "order": "804.00000000000000000000",
+    "label": "remnant",
+    "notes": "",
+    "loi_id": "loi_keyword__1051",
+    "passages": [
+      {
+        "id": 540,
+        "value": "The Synagogues Laid Waste, a Remnant Left in the Settlements",
+        "order": "374.00000000000000000000"
+      }
+    ]
+  },
+  "1052": {
+    "id": 1052,
+    "order": "805.00000000000000000000",
+    "label": "fundraising in Egypt",
+    "notes": "",
+    "loi_id": "loi_keyword__1052",
+    "passages": [
+      {
+        "id": 540,
+        "value": "The Synagogues Laid Waste, a Remnant Left in the Settlements",
+        "order": "374.00000000000000000000"
+      }
+    ]
+  },
+  "1053": {
+    "id": 1053,
+    "order": "806.00000000000000000000",
+    "label": "bet al-maqdis as name of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1053",
+    "passages": [
+      {
+        "id": 541,
+        "value": "I Shall Write You All That Happens on the Day of Hoshaʿna on the Mount of Olives",
+        "order": "375.00000000000000000000"
+      }
+    ]
+  },
+  "1054": {
+    "id": 1054,
+    "order": "807.00000000000000000000",
+    "label": "Spanish immigrant",
+    "notes": "",
+    "loi_id": "loi_keyword__1054",
+    "passages": [
+      {
+        "id": 541,
+        "value": "I Shall Write You All That Happens on the Day of Hoshaʿna on the Mount of Olives",
+        "order": "375.00000000000000000000"
+      }
+    ]
+  },
+  "1055": {
+    "id": 1055,
+    "order": "808.00000000000000000000",
+    "label": "departure from Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1055",
+    "passages": [
+      {
+        "id": 542,
+        "value": "Our Nasi Has Left Jerusalem Like Those Who Go Forth into Exile",
+        "order": "376.00000000000000000000"
+      }
+    ]
+  },
+  "1056": {
+    "id": 1056,
+    "order": "809.00000000000000000000",
+    "label": "going into exile",
+    "notes": "",
+    "loi_id": "loi_keyword__1056",
+    "passages": [
+      {
+        "id": 542,
+        "value": "Our Nasi Has Left Jerusalem Like Those Who Go Forth into Exile",
+        "order": "376.00000000000000000000"
+      }
+    ]
+  },
+  "1057": {
+    "id": 1057,
+    "order": "810.00000000000000000000",
+    "label": "Jerusalem as deserted city",
+    "notes": "",
+    "loi_id": "loi_keyword__1057",
+    "passages": [
+      {
+        "id": 542,
+        "value": "Our Nasi Has Left Jerusalem Like Those Who Go Forth into Exile",
+        "order": "376.00000000000000000000"
+      }
+    ]
+  },
+  "1058": {
+    "id": 1058,
+    "order": "811.00000000000000000000",
+    "label": "proverb",
+    "notes": "",
+    "loi_id": "loi_keyword__1058",
+    "passages": [
+      {
+        "id": 543,
+        "value": "An Onion in Jerusalem Rather Than a Chicken in Egypt",
+        "order": "377.00000000000000000000"
+      }
+    ]
+  },
+  "1059": {
+    "id": 1059,
+    "order": "812.00000000000000000000",
+    "label": "onion and chicken",
+    "notes": "",
+    "loi_id": "loi_keyword__1059",
+    "passages": [
+      {
+        "id": 543,
+        "value": "An Onion in Jerusalem Rather Than a Chicken in Egypt",
+        "order": "377.00000000000000000000"
+      }
+    ]
+  },
+  "1060": {
+    "id": 1060,
+    "order": "813.00000000000000000000",
+    "label": "dwelling in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1060",
+    "passages": [
+      {
+        "id": 543,
+        "value": "An Onion in Jerusalem Rather Than a Chicken in Egypt",
+        "order": "377.00000000000000000000"
+      }
+    ]
+  },
+  "1061": {
+    "id": 1061,
+    "order": "814.00000000000000000000",
+    "label": "return from Egypt",
+    "notes": "",
+    "loi_id": "loi_keyword__1061",
+    "passages": [
+      {
+        "id": 543,
+        "value": "An Onion in Jerusalem Rather Than a Chicken in Egypt",
+        "order": "377.00000000000000000000"
+      }
+    ]
+  },
+  "1062": {
+    "id": 1062,
+    "order": "815.00000000000000000000",
+    "label": "poverty in the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__1062",
+    "passages": [
+      {
+        "id": 543,
+        "value": "An Onion in Jerusalem Rather Than a Chicken in Egypt",
+        "order": "377.00000000000000000000"
+      }
+    ]
+  },
+  "1063": {
+    "id": 1063,
+    "order": "816.00000000000000000000",
+    "label": "circular of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__1063",
+    "passages": [
+      {
+        "id": 544,
+        "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
+        "order": "378.00000000000000000000"
+      }
+    ]
+  },
+  "1064": {
+    "id": 1064,
+    "order": "817.00000000000000000000",
+    "label": "land of the enemies",
+    "notes": "",
+    "loi_id": "loi_keyword__1064",
+    "passages": [
+      {
+        "id": 544,
+        "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
+        "order": "378.00000000000000000000"
+      }
+    ]
+  },
+  "1065": {
+    "id": 1065,
+    "order": "818.00000000000000000000",
+    "label": "yeshivat Ẓiyyon",
+    "notes": "",
+    "loi_id": "loi_keyword__1065",
+    "passages": [
+      {
+        "id": 544,
+        "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
+        "order": "378.00000000000000000000"
+      }
+    ]
+  },
+  "1066": {
+    "id": 1066,
+    "order": "819.00000000000000000000",
+    "label": "cleaning the city",
+    "notes": "",
+    "loi_id": "loi_keyword__1066",
+    "passages": [
+      {
+        "id": 544,
+        "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
+        "order": "378.00000000000000000000"
+      }
+    ]
+  },
+  "1067": {
+    "id": 1067,
+    "order": "820.00000000000000000000",
+    "label": "dating formula",
+    "notes": "",
+    "loi_id": "loi_keyword__1067",
+    "passages": [
+      {
+        "id": 545,
+        "value": "At Ramla near Lod That Is in Judah: A Marriage Contract",
+        "order": "379.00000000000000000000"
+      },
+      {
+        "id": 546,
+        "value": "A Power of Attorney Drawn at Ramla near Lod in Judah",
+        "order": "380.00000000000000000000"
+      },
+      {
+        "id": 549,
+        "value": "In Jerusalem, May It Be Built and the Temple Founded",
+        "order": "383.00000000000000000000"
+      }
+    ]
+  },
+  "1068": {
+    "id": 1068,
+    "order": "821.00000000000000000000",
+    "label": "Ramla near Lod",
+    "notes": "",
+    "loi_id": "loi_keyword__1068",
+    "passages": [
+      {
+        "id": 545,
+        "value": "At Ramla near Lod That Is in Judah: A Marriage Contract",
+        "order": "379.00000000000000000000"
+      },
+      {
+        "id": 546,
+        "value": "A Power of Attorney Drawn at Ramla near Lod in Judah",
+        "order": "380.00000000000000000000"
+      },
+      {
+        "id": 547,
+        "value": "Four Cubits of Ground in My Portion in the Land of Israel: To Bring a Wife from Egypt",
+        "order": "381.00000000000000000000"
+      }
+    ]
+  },
+  "1069": {
+    "id": 1069,
+    "order": "822.00000000000000000000",
+    "label": "tribal geography",
+    "notes": "",
+    "loi_id": "loi_keyword__1069",
+    "passages": [
+      {
+        "id": 545,
+        "value": "At Ramla near Lod That Is in Judah: A Marriage Contract",
+        "order": "379.00000000000000000000"
+      }
+    ]
+  },
+  "1070": {
+    "id": 1070,
+    "order": "823.00000000000000000000",
+    "label": "court of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__1070",
+    "passages": [
+      {
+        "id": 548,
+        "value": "Books from the Maghreb to Be Taken Up to Jerusalem",
+        "order": "382.00000000000000000000"
+      }
+    ]
+  },
+  "1071": {
+    "id": 1071,
+    "order": "824.00000000000000000000",
+    "label": "gate of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__1071",
+    "passages": [
+      {
+        "id": 548,
+        "value": "Books from the Maghreb to Be Taken Up to Jerusalem",
+        "order": "382.00000000000000000000"
+      }
+    ]
+  },
+  "1072": {
+    "id": 1072,
+    "order": "825.00000000000000000000",
+    "label": "going up to Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1072",
+    "passages": [
+      {
+        "id": 548,
+        "value": "Books from the Maghreb to Be Taken Up to Jerusalem",
+        "order": "382.00000000000000000000"
+      }
+    ]
+  },
+  "1073": {
+    "id": 1073,
+    "order": "826.00000000000000000000",
+    "label": "books",
+    "notes": "",
+    "loi_id": "loi_keyword__1073",
+    "passages": [
+      {
+        "id": 548,
+        "value": "Books from the Maghreb to Be Taken Up to Jerusalem",
+        "order": "382.00000000000000000000"
+      }
+    ]
+  },
+  "1074": {
+    "id": 1074,
+    "order": "827.00000000000000000000",
+    "label": "academy in Tyre",
+    "notes": "",
+    "loi_id": "loi_keyword__1074",
+    "passages": [
+      {
+        "id": 550,
+        "value": "To Strengthen the Repair of the House of the Lord: The Academy in Tyre as Temple Court",
+        "order": "384.00000000000000000000"
+      }
+    ]
+  },
+  "1075": {
+    "id": 1075,
+    "order": "828.00000000000000000000",
+    "label": "Temple language",
+    "notes": "",
+    "loi_id": "loi_keyword__1075",
+    "passages": [
+      {
+        "id": 550,
+        "value": "To Strengthen the Repair of the House of the Lord: The Academy in Tyre as Temple Court",
+        "order": "384.00000000000000000000"
+      }
+    ]
+  },
+  "1076": {
+    "id": 1076,
+    "order": "829.00000000000000000000",
+    "label": "courts of the Temple",
+    "notes": "",
+    "loi_id": "loi_keyword__1076",
+    "passages": [
+      {
+        "id": 550,
+        "value": "To Strengthen the Repair of the House of the Lord: The Academy in Tyre as Temple Court",
+        "order": "384.00000000000000000000"
+      }
+    ]
+  },
+  "1077": {
+    "id": 1077,
+    "order": "830.00000000000000000000",
+    "label": "vows",
+    "notes": "",
+    "loi_id": "loi_keyword__1077",
+    "passages": [
+      {
+        "id": 550,
+        "value": "To Strengthen the Repair of the House of the Lord: The Academy in Tyre as Temple Court",
+        "order": "384.00000000000000000000"
+      }
+    ]
+  },
+  "1078": {
+    "id": 1078,
+    "order": "831.00000000000000000000",
+    "label": "displacement of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__1078",
+    "passages": [
+      {
+        "id": 550,
+        "value": "To Strengthen the Repair of the House of the Lord: The Academy in Tyre as Temple Court",
+        "order": "384.00000000000000000000"
+      }
+    ]
+  },
+  "1079": {
+    "id": 1079,
+    "order": "832.00000000000000000000",
+    "label": "chair",
+    "notes": "",
+    "loi_id": "loi_keyword__1079",
+    "passages": [
+      {
+        "id": 552,
+        "value": "They Went Up the Mount of Olives and Broke the Chair, That No Rabbanite Go Up to Jerusalem",
+        "order": "386.00000000000000000000"
+      }
+    ]
+  },
+  "1080": {
+    "id": 1080,
+    "order": "833.00000000000000000000",
+    "label": "pilgrims from Tyre and Tiberias",
+    "notes": "",
+    "loi_id": "loi_keyword__1080",
+    "passages": [
+      {
+        "id": 553,
+        "value": "He Went Up with the People to the Mount: Daniel and Joseph Pray for Each Other",
+        "order": "387.00000000000000000000"
+      }
+    ]
+  },
+  "1081": {
+    "id": 1081,
+    "order": "834.00000000000000000000",
+    "label": "Yom Kippur",
+    "notes": "",
+    "loi_id": "loi_keyword__1081",
+    "passages": [
+      {
+        "id": 553,
+        "value": "He Went Up with the People to the Mount: Daniel and Joseph Pray for Each Other",
+        "order": "387.00000000000000000000"
+      }
+    ]
+  },
+  "1082": {
+    "id": 1082,
+    "order": "835.00000000000000000000",
+    "label": "community of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1082",
+    "passages": [
+      {
+        "id": 554,
+        "value": "From the City of the Great King: The Remnant of the High Mountain",
+        "order": "388.00000000000000000000"
+      }
+    ]
+  },
+  "1083": {
+    "id": 1083,
+    "order": "836.00000000000000000000",
+    "label": "city of the great King",
+    "notes": "",
+    "loi_id": "loi_keyword__1083",
+    "passages": [
+      {
+        "id": 554,
+        "value": "From the City of the Great King: The Remnant of the High Mountain",
+        "order": "388.00000000000000000000"
+      }
+    ]
+  },
+  "1084": {
+    "id": 1084,
+    "order": "837.00000000000000000000",
+    "label": "high mountain",
+    "notes": "",
+    "loi_id": "loi_keyword__1084",
+    "passages": [
+      {
+        "id": 554,
+        "value": "From the City of the Great King: The Remnant of the High Mountain",
+        "order": "388.00000000000000000000"
+      }
+    ]
+  },
+  "1085": {
+    "id": 1085,
+    "order": "838.00000000000000000000",
+    "label": "intercession for donors",
+    "notes": "",
+    "loi_id": "loi_keyword__1085",
+    "passages": [
+      {
+        "id": 554,
+        "value": "From the City of the Great King: The Remnant of the High Mountain",
+        "order": "388.00000000000000000000"
+      }
+    ]
+  },
+  "1086": {
+    "id": 1086,
+    "order": "839.00000000000000000000",
+    "label": "tax burden",
+    "notes": "",
+    "loi_id": "loi_keyword__1086",
+    "passages": [
+      {
+        "id": 555,
+        "value": "A Hundred and Fifty Dinars a Year from the Rabbanites of Jerusalem",
+        "order": "389.00000000000000000000"
+      }
+    ]
+  },
+  "1087": {
+    "id": 1087,
+    "order": "840.00000000000000000000",
+    "label": "Rabbanites of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1087",
+    "passages": [
+      {
+        "id": 555,
+        "value": "A Hundred and Fifty Dinars a Year from the Rabbanites of Jerusalem",
+        "order": "389.00000000000000000000"
+      }
+    ]
+  },
+  "1088": {
+    "id": 1088,
+    "order": "841.00000000000000000000",
+    "label": "heqdesh houses in Fustat",
+    "notes": "",
+    "loi_id": "loi_keyword__1088",
+    "passages": [
+      {
+        "id": 555,
+        "value": "A Hundred and Fifty Dinars a Year from the Rabbanites of Jerusalem",
+        "order": "389.00000000000000000000"
+      }
+    ]
+  },
+  "1089": {
+    "id": 1089,
+    "order": "842.00000000000000000000",
+    "label": "embezzlement",
+    "notes": "",
+    "loi_id": "loi_keyword__1089",
+    "passages": [
+      {
+        "id": 555,
+        "value": "A Hundred and Fifty Dinars a Year from the Rabbanites of Jerusalem",
+        "order": "389.00000000000000000000"
+      }
+    ]
+  },
+  "1090": {
+    "id": 1090,
+    "order": "843.00000000000000000000",
+    "label": "enforcement",
+    "notes": "",
+    "loi_id": "loi_keyword__1090",
+    "passages": [
+      {
+        "id": 556,
+        "value": "I Proclaimed the Ban on the Day of Hoshaʿna and Renew It Every Festival",
+        "order": "390.00000000000000000000"
+      }
+    ]
+  },
+  "1091": {
+    "id": 1091,
+    "order": "844.00000000000000000000",
+    "label": "arrival in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1091",
+    "passages": [
+      {
+        "id": 557,
+        "value": "On My Arrival in Jerusalem I Prayed for Them",
+        "order": "391.00000000000000000000"
+      }
+    ]
+  },
+  "1092": {
+    "id": 1092,
+    "order": "845.00000000000000000000",
+    "label": "prayer for benefactors",
+    "notes": "",
+    "loi_id": "loi_keyword__1092",
+    "passages": [
+      {
+        "id": 557,
+        "value": "On My Arrival in Jerusalem I Prayed for Them",
+        "order": "391.00000000000000000000"
+      }
+    ]
+  },
+  "1093": {
+    "id": 1093,
+    "order": "846.00000000000000000000",
+    "label": "station of the Shekhinah",
+    "notes": "",
+    "loi_id": "loi_keyword__1093",
+    "passages": [
+      {
+        "id": 558,
+        "value": "Walking around the Gates of Jerusalem and on the Mount of Olives, Station of the Shekhinah",
+        "order": "392.00000000000000000000"
+      }
+    ]
+  },
+  "1094": {
+    "id": 1094,
+    "order": "847.00000000000000000000",
+    "label": "intercession for benefactors",
+    "notes": "",
+    "loi_id": "loi_keyword__1094",
+    "passages": [
+      {
+        "id": 558,
+        "value": "Walking around the Gates of Jerusalem and on the Mount of Olives, Station of the Shekhinah",
+        "order": "392.00000000000000000000"
+      }
+    ]
+  },
+  "1095": {
+    "id": 1095,
+    "order": "848.00000000000000000000",
+    "label": "graves of the fathers",
+    "notes": "",
+    "loi_id": "loi_keyword__1095",
+    "passages": [
+      {
+        "id": 559,
+        "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
+        "order": "393.00000000000000000000"
+      }
+    ]
+  },
+  "1096": {
+    "id": 1096,
+    "order": "849.00000000000000000000",
+    "label": "Hebron",
+    "notes": "",
+    "loi_id": "loi_keyword__1096",
+    "passages": [
+      {
+        "id": 559,
+        "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
+        "order": "393.00000000000000000000"
+      }
+    ]
+  },
+  "1097": {
+    "id": 1097,
+    "order": "850.00000000000000000000",
+    "label": "group visit",
+    "notes": "",
+    "loi_id": "loi_keyword__1097",
+    "passages": [
+      {
+        "id": 559,
+        "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
+        "order": "393.00000000000000000000"
+      }
+    ]
+  },
+  "1098": {
+    "id": 1098,
+    "order": "851.00000000000000000000",
+    "label": "oath by Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1098",
+    "passages": [
+      {
+        "id": 559,
+        "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
+        "order": "393.00000000000000000000"
+      }
+    ]
+  },
+  "1099": {
+    "id": 1099,
+    "order": "852.00000000000000000000",
+    "label": "Jews of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1099",
+    "passages": [
+      {
+        "id": 560,
+        "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
+        "order": "394.00000000000000000000"
+      }
+    ]
+  },
+  "1100": {
+    "id": 1100,
+    "order": "853.00000000000000000000",
+    "label": "fortress",
+    "notes": "",
+    "loi_id": "loi_keyword__1100",
+    "passages": [
+      {
+        "id": 560,
+        "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
+        "order": "394.00000000000000000000"
+      }
+    ]
+  },
+  "1101": {
+    "id": 1101,
+    "order": "854.00000000000000000000",
+    "label": "strangers",
+    "notes": "",
+    "loi_id": "loi_keyword__1101",
+    "passages": [
+      {
+        "id": 560,
+        "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
+        "order": "394.00000000000000000000"
+      }
+    ]
+  },
+  "1102": {
+    "id": 1102,
+    "order": "855.00000000000000000000",
+    "label": "title deed",
+    "notes": "",
+    "loi_id": "loi_keyword__1102",
+    "passages": [
+      {
+        "id": 560,
+        "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
+        "order": "394.00000000000000000000"
+      }
+    ]
+  },
+  "1103": {
+    "id": 1103,
+    "order": "856.00000000000000000000",
+    "label": "Islamic court",
+    "notes": "",
+    "loi_id": "loi_keyword__1103",
+    "passages": [
+      {
+        "id": 560,
+        "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
+        "order": "394.00000000000000000000"
       }
     ]
   }

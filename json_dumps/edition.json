@@ -2877,9 +2877,328 @@
         "id": 514,
         "value": "Petition of a man who wishes to stay in Jerusalem",
         "order": "225.00000000000000000000"
+      },
+      {
+        "id": 515,
+        "value": "Draft to the Nagid Jacob b. Amram, Qayrawan",
+        "order": "226.00000000000000000000"
+      },
+      {
+        "id": 516,
+        "value": "Agreement ending the dispute over the gaonate, Jerusalem",
+        "order": "227.00000000000000000000"
+      },
+      {
+        "id": 517,
+        "value": "Report on the earthquake of 1033",
+        "order": "228.00000000000000000000"
+      },
+      {
+        "id": 518,
+        "value": "Letter on the events in the Land and on its learning",
+        "order": "229.00000000000000000000"
+      },
+      {
+        "id": 519,
+        "value": "Recommendation for the Baghdadi cantor Rawḥ b. Phinehas",
+        "order": "230.00000000000000000000"
+      },
+      {
+        "id": 520,
+        "value": "Petition of the daughters of Dosa over their inheritance",
+        "order": "231.00000000000000000000"
+      },
+      {
+        "id": 521,
+        "value": "Power of attorney of Rāḍiya, widow of Abraham b. Nathan",
+        "order": "232.00000000000000000000"
+      },
+      {
+        "id": 522,
+        "value": "Letter of a Maghribi on his way to Jerusalem",
+        "order": "233.00000000000000000000"
+      },
+      {
+        "id": 523,
+        "value": "Letter from Tiberias to a brother in Fustat",
+        "order": "234.00000000000000000000"
+      },
+      {
+        "id": 524,
+        "value": "Power of attorney of Khalaf b. Moses, Tyre",
+        "order": "235.00000000000000000000"
+      },
+      {
+        "id": 525,
+        "value": "Letter of a Karaite asked to go up to Jerusalem",
+        "order": "236.00000000000000000000"
+      },
+      {
+        "id": 526,
+        "value": "Letter of thanks to Joseph b. Jacob in Tripoli (Libya)",
+        "order": "237.00000000000000000000"
+      },
+      {
+        "id": 527,
+        "value": "Travel letter from Fustat to Jerusalem",
+        "order": "238.00000000000000000000"
+      },
+      {
+        "id": 528,
+        "value": "Letter to the brothers Isaac and Benjamin in Warjlan",
+        "order": "239.00000000000000000000"
+      },
+      {
+        "id": 529,
+        "value": "Letter to a Karaite leader in Fustat with news of the aviv",
+        "order": "240.00000000000000000000"
+      },
+      {
+        "id": 530,
+        "value": "Certificate on the state of the aviv near Gaza",
+        "order": "241.00000000000000000000"
+      },
+      {
+        "id": 531,
+        "value": "Leaves from a Karaite formulary (marriage contract)",
+        "order": "242.00000000000000000000"
+      },
+      {
+        "id": 532,
+        "value": "Karaite marriage contract of Hezekiah and Sarwa",
+        "order": "243.00000000000000000000"
+      },
+      {
+        "id": 533,
+        "value": "Certificate for cheese from the Mount of Olives",
+        "order": "244.00000000000000000000"
+      },
+      {
+        "id": 534,
+        "value": "Caliphal order on the rights of Rabbanites and Karaites",
+        "order": "245.00000000000000000000"
+      },
+      {
+        "id": 535,
+        "value": "Petition to the caliph against a separate Babylonian authority in the Land",
+        "order": "246.00000000000000000000"
+      },
+      {
+        "id": 536,
+        "value": "Record of the vision of Joseph al-Sijilmāsī",
+        "order": "247.00000000000000000000"
+      },
+      {
+        "id": 537,
+        "value": "Power of attorney of Mudallala bat Wahbān",
+        "order": "248.00000000000000000000"
+      },
+      {
+        "id": 538,
+        "value": "Minutes of a debate in the synagogue of the Palestinians, Fustat",
+        "order": "249.00000000000000000000"
+      },
+      {
+        "id": 539,
+        "value": "Declaration of support for Ephraim b. Shemariah",
+        "order": "250.00000000000000000000"
+      },
+      {
+        "id": 540,
+        "value": "Fragment on the events on the Mount of Olives",
+        "order": "251.00000000000000000000"
+      },
+      {
+        "id": 541,
+        "value": "Letter from Qayrawan to Ephraim b. Shemariah",
+        "order": "252.00000000000000000000"
+      },
+      {
+        "id": 542,
+        "value": "Appeal of a Jerusalemite who went down to Egypt",
+        "order": "253.00000000000000000000"
+      },
+      {
+        "id": 543,
+        "value": "Letter to Abraham ha-Kohen b. Isaac on an unruly cantor",
+        "order": "254.00000000000000000000"
+      },
+      {
+        "id": 544,
+        "value": "Letter to a dignitary in the Maghrib claiming the gaonate",
+        "order": "255.00000000000000000000"
+      },
+      {
+        "id": 545,
+        "value": "Letter on the recovery of a man in Fustat",
+        "order": "256.00000000000000000000"
+      },
+      {
+        "id": 546,
+        "value": "Court record on the vow of Ḥayyim b. Hārūn",
+        "order": "257.00000000000000000000"
+      },
+      {
+        "id": 547,
+        "value": "Power of attorney of Abraham b. Isaac",
+        "order": "258.00000000000000000000"
+      },
+      {
+        "id": 548,
+        "value": "Power of attorney of […] b. Ezra",
+        "order": "259.00000000000000000000"
+      },
+      {
+        "id": 549,
+        "value": "Oath of loyalty to Daniel b. Azariah, Jerusalem",
+        "order": "260.00000000000000000000"
+      },
+      {
+        "id": 550,
+        "value": "Appeal of a pilgrim who vowed to go to Jerusalem",
+        "order": "261.00000000000000000000"
+      },
+      {
+        "id": 551,
+        "value": "Opening of a letter from the academy to the communities",
+        "order": "262.00000000000000000000"
       }
     ],
     "publisher": "Tel Aviv Univ.",
+    "place": [
+      {
+        "id": 271,
+        "value": "Tel Aviv",
+        "order": "48.00000000000000000000"
+      }
+    ],
+    "year": "1983"
+  },
+  "343": {
+    "id": 343,
+    "order": "87.00000000000000000000",
+    "label": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+    "editor": [
+      {
+        "id": 395,
+        "value": "Moshe Gil",
+        "order": "86.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_parallel__343",
+    "works": [
+      {
+        "id": 552,
+        "value": "Letter of recommendation for Samuel b. Ẓemaḥ, scribe of the academy (draft)",
+        "order": "263.00000000000000000000"
+      },
+      {
+        "id": 553,
+        "value": "Letter to Ephraim b. Shemariah",
+        "order": "264.00000000000000000000"
+      },
+      {
+        "id": 554,
+        "value": "Letter to David b. Hezekiah the Exilarch",
+        "order": "265.00000000000000000000"
+      },
+      {
+        "id": 555,
+        "value": "Letter to Ephraim b. Shemariah",
+        "order": "266.00000000000000000000"
+      },
+      {
+        "id": 556,
+        "value": "Circular letter of the academy to the communities of Egypt",
+        "order": "267.00000000000000000000"
+      },
+      {
+        "id": 557,
+        "value": "Marriage contract of Joshua b. Joseph and Berukhah b. Ẓedaqah",
+        "order": "268.00000000000000000000"
+      },
+      {
+        "id": 558,
+        "value": "Power of attorney for Joshua b. Isaac (fragment)",
+        "order": "269.00000000000000000000"
+      },
+      {
+        "id": 559,
+        "value": "Power of attorney of Hibah al-Baṣrī b. Israel to bring his wife from Egypt",
+        "order": "270.00000000000000000000"
+      },
+      {
+        "id": 560,
+        "value": "Court record on the claim of Joseph and Nahum b. Yannai al-Baradānī",
+        "order": "271.00000000000000000000"
+      },
+      {
+        "id": 561,
+        "value": "Settlement of a maintenance claim, Jerusalem",
+        "order": "272.00000000000000000000"
+      },
+      {
+        "id": 562,
+        "value": "Letter of the Palestinian academy to the community of Fustat",
+        "order": "273.00000000000000000000"
+      },
+      {
+        "id": 563,
+        "value": "Letter to his brother Abiathar, Fustat",
+        "order": "274.00000000000000000000"
+      },
+      {
+        "id": 564,
+        "value": "Letter to Ephraim b. Shemariah on the affair of the ban on the Karaites",
+        "order": "275.00000000000000000000"
+      },
+      {
+        "id": 565,
+        "value": "Letter to Abū Naṣr al-Fuwwāl, Fustat, on the dispute over the gaonate",
+        "order": "276.00000000000000000000"
+      },
+      {
+        "id": 566,
+        "value": "Letter of thanks to Abraham ha-Kohen b. Isaac b. Furāt, Cairo",
+        "order": "277.00000000000000000000"
+      },
+      {
+        "id": 567,
+        "value": "Letter to ʿEli ha-Kohen b. Ḥayyim on taxes and the poor of Jerusalem",
+        "order": "278.00000000000000000000"
+      },
+      {
+        "id": 568,
+        "value": "Letter to ʿEli ha-Kohen b. Ḥayyim, Fustat, on a ban and an orphans’ estate",
+        "order": "279.00000000000000000000"
+      },
+      {
+        "id": 569,
+        "value": "Letter to a ḥaver in Fustat, probably ʿEli b. ʿAmram",
+        "order": "280.00000000000000000000"
+      },
+      {
+        "id": 570,
+        "value": "Letter to ʿEli ha-Kohen b. Ḥayyim, Fustat",
+        "order": "281.00000000000000000000"
+      },
+      {
+        "id": 571,
+        "value": "Letter to ʿEli ha-Kohen b. Ḥayyim on a visit to the graves of the fathers",
+        "order": "282.00000000000000000000"
+      },
+      {
+        "id": 572,
+        "value": "Letter to two men in Ramla on a case of the Jews of Jerusalem before the qadi",
+        "order": "283.00000000000000000000"
+      },
+      {
+        "id": 573,
+        "value": "Letter to Abiathar ha-Kohen during the Turkmen invasion",
+        "order": "284.00000000000000000000"
+      }
+    ],
+    "publisher": "",
     "place": [
       {
         "id": 271,

@@ -5219,5 +5219,623 @@
     "loi_id": "loi_biblref__701",
     "text_he": "הַמְעַט־לָנוּ אֶת־עֲוֺן פְּעוֹר אֲשֶׁר לֹא־הִטַּהַרְנוּ מִמֶּנּוּ עַד הַיּוֹם הַזֶּה וַיְהִי הַנֶּגֶף בַּעֲדַת יְהֹוָה",
     "designations": []
+  },
+  "702": {
+    "id": 702,
+    "order": "485.00000000000000000000",
+    "bible": "I Samuel 10:26",
+    "text": "Saul also went home to Gibeah, accompanied by upstanding men whose hearts God had touched.",
+    "url": "https://www.sefaria.org/I_Samuel.10.26?lang=bi",
+    "loi_id": "loi_biblref__702",
+    "text_he": "וְגַם־שָׁאוּל הָלַךְ לְבֵיתוֹ גִּבְעָתָה וַיֵּלְכוּ עִמּוֹ הַחַיִל אֲשֶׁר־נָגַע אֱלֹהִים בְּלִבָּם",
+    "designations": []
+  },
+  "703": {
+    "id": 703,
+    "order": "486.00000000000000000000",
+    "bible": "Genesis 21:32",
+    "text": "When they had concluded the pact at Beer-sheba, Abimelech and Phicol, chief of his troops, departed and returned to the land of the Philistines.",
+    "url": "https://www.sefaria.org/Genesis.21.32?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__703",
+    "text_he": "וַיִּכְרְתוּ בְרִית בִּבְאֵר שָׁבַע וַיָּקׇם אֲבִימֶלֶךְ וּפִיכֹל שַׂר־צְבָאוֹ וַיָּשֻׁבוּ אֶל־אֶרֶץ פְּלִשְׁתִּים",
+    "designations": [
+      {
+        "id": 427,
+        "value": "Ereẓ Pelishtim",
+        "order": "141.00000000000000000000"
+      }
+    ]
+  },
+  "704": {
+    "id": 704,
+    "order": "487.00000000000000000000",
+    "bible": "Hosea 4:3",
+    "text": "For that, the earth is withered:\nEverything that dwells on it languishes—\nBeasts of the field and birds of the sky—\nEven the fish of the sea perish.",
+    "url": "https://www.sefaria.org/Hosea.4.3?lang=bi",
+    "loi_id": "loi_biblref__704",
+    "text_he": "עַל־כֵּן  תֶּאֱבַל הָאָרֶץ וְאֻמְלַל כׇּל־יוֹשֵׁב בָּהּ בְּחַיַּת הַשָּׂדֶה וּבְעוֹף הַשָּׁמָיִם וְגַם־דְּגֵי הַיָּם יֵאָסֵפוּ",
+    "designations": []
+  },
+  "705": {
+    "id": 705,
+    "order": "488.00000000000000000000",
+    "bible": "Nahum 1:6",
+    "text": "Who can stand before God’s wrath?\nWho can resist such fury?\nGod’s anger pours out like fire,\nAnd rocks are shattered as a result.",
+    "url": "https://www.sefaria.org/Nahum.1.6?lang=bi",
+    "loi_id": "loi_biblref__705",
+    "text_he": "לִפְנֵי זַעְמוֹ מִי יַעֲמוֹד וּמִי יָקוּם בַּחֲרוֹן אַפּוֹ חֲמָתוֹ נִתְּכָה כָאֵשׁ וְהַצֻּרִים נִתְּצוּ מִמֶּנּוּ",
+    "designations": []
+  },
+  "706": {
+    "id": 706,
+    "order": "489.00000000000000000000",
+    "bible": "I Samuel 6:18",
+    "text": "As for the golden mice, their number accorded with all the Philistine towns that belonged to the five lords—both fortified towns and unwalled villages, as far as the great stone on which the Ark of GOD was set down, to this day, in the field of Joshua of Beth-shemesh.",
+    "url": "https://www.sefaria.org/I_Samuel.6.18?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__706",
+    "text_he": "וְעַכְבְּרֵי הַזָּהָב מִסְפַּר כׇּל־עָרֵי פְלִשְׁתִּים לַחֲמֵשֶׁת הַסְּרָנִים מֵעִיר מִבְצָר וְעַד כֹּפֶר הַפְּרָזִי וְעַד  אָבֵל הַגְּדוֹלָה אֲשֶׁר הִנִּיחוּ עָלֶיהָ אֵת אֲרוֹן יְהֹוָה עַד הַיּוֹם הַזֶּה בִּשְׂדֵה יְהוֹשֻׁעַ בֵּית הַשִּׁמְשִׁי",
+    "designations": []
+  },
+  "707": {
+    "id": 707,
+    "order": "490.00000000000000000000",
+    "bible": "Leviticus 25:35",
+    "text": "If your kin, being in straits, come under your authority, and are held by you as though resident aliens, let them live by your side",
+    "url": "https://www.sefaria.org/Leviticus.25.35?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__707",
+    "text_he": "וְכִי־יָמוּךְ אָחִיךָ וּמָטָה יָדוֹ עִמָּךְ וְהֶחֱזַקְתָּ בּוֹ גֵּר וְתוֹשָׁב וָחַי עִמָּךְ",
+    "designations": []
+  },
+  "708": {
+    "id": 708,
+    "order": "491.00000000000000000000",
+    "bible": "Deuteronomy 33:4",
+    "text": "When Moses charged us with the Teaching\nAs the heritage of the congregation of Jacob.",
+    "url": "https://www.sefaria.org/Deuteronomy.33.4?lang=bi&aliyot=0&with=all&lang2=en",
+    "loi_id": "loi_biblref__708",
+    "text_he": "תּוֹרָה צִוָּה־לָנוּ מֹשֶׁה מוֹרָשָׁה קְהִלַּת יַעֲקֹב",
+    "designations": []
+  },
+  "709": {
+    "id": 709,
+    "order": "492.00000000000000000000",
+    "bible": "Jeremiah 3:19",
+    "text": "I had resolved to adopt you as My child, and I gave you a desirable land—the fairest heritage of all the nations; and I thought you would surely call Me “Father,” and never cease to be loyal to Me.",
+    "url": "https://www.sefaria.org/Jeremiah.3.19?lang=bi",
+    "loi_id": "loi_biblref__709",
+    "text_he": "וְאָנֹכִי אָמַרְתִּי אֵיךְ אֲשִׁיתֵךְ בַּבָּנִים וְאֶתֶּן־לָךְ אֶרֶץ חֶמְדָּה נַחֲלַת צְבִי צִבְאוֹת גּוֹיִם וָאֹמַר אָבִי (תקראו) [תִּקְרְאִי־]לִי וּמֵאַחֲרַי לֹא (תשובו) [תָשׁוּבִי]",
+    "designations": [
+      {
+        "id": 429,
+        "value": "Ereẓ Ḥemdah",
+        "order": "143.00000000000000000000"
+      }
+    ]
+  },
+  "710": {
+    "id": 710,
+    "order": "493.00000000000000000000",
+    "bible": "Jeremiah 39:18",
+    "text": "I will rescue you, and you shall not fall by the sword. You shall escape with your life, because you trusted Me—declares GOD.”",
+    "url": "https://www.sefaria.org/Jeremiah.39.18?lang=bi",
+    "loi_id": "loi_biblref__710",
+    "text_he": "כִּי מַלֵּט אֲמַלֶּטְךָ וּבַחֶרֶב לֹא תִפֹּל וְהָיְתָה לְךָ נַפְשְׁךָ לְשָׁלָל כִּי־בָטַחְתָּ בִּי נְאֻם־יְהֹוָה",
+    "designations": []
+  },
+  "711": {
+    "id": 711,
+    "order": "494.00000000000000000000",
+    "bible": "Isaiah 35:2",
+    "text": "It shall blossom abundantly,\nIt shall also exult and shout.\nIt shall receive the glory of Lebanon,\nThe splendor of Carmel and Sharon.\nThey shall behold the glory of  GOD,\nThe splendor of our God.",
+    "url": "https://www.sefaria.org/Isaiah.35.2?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__711",
+    "text_he": "פָּרֹחַ תִּפְרַח וְתָגֵל אַף גִּילַת וְרַנֵּן כְּבוֹד הַלְּבָנוֹן נִתַּן־לָהּ הֲדַר הַכַּרְמֶל וְהַשָּׁרוֹן הֵמָּה יִרְאוּ כְבוֹד־יְהֹוָה הֲדַר אֱלֹהֵינוּ",
+    "designations": []
+  },
+  "712": {
+    "id": 712,
+    "order": "495.00000000000000000000",
+    "bible": "Deuteronomy 16:18",
+    "text": "You shall appoint magistrates and officials for your tribes, in all the settlements that the ETERNAL your God is giving you, and they shall govern the people with due justice.",
+    "url": "https://www.sefaria.org/Deuteronomy.16.18?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__712",
+    "text_he": "שֹׁפְטִים וְשֹׁטְרִים תִּתֶּן־לְךָ בְּכׇל־שְׁעָרֶיךָ אֲשֶׁר יְהֹוָה אֱלֹהֶיךָ נֹתֵן לְךָ לִשְׁבָטֶיךָ וְשָׁפְטוּ אֶת־הָעָם מִשְׁפַּט־צֶדֶק",
+    "designations": []
+  },
+  "713": {
+    "id": 713,
+    "order": "496.00000000000000000000",
+    "bible": "Deuteronomy 26:2",
+    "text": "you shall take some of every first fruit of the soil, which you harvest from the land that the ETERNAL your God is giving you, put it in a basket and go to the place where the ETERNAL your God will choose to establish the divine name.",
+    "url": "https://www.sefaria.org/Deuteronomy.26.2?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__713",
+    "text_he": "וְלָקַחְתָּ מֵרֵאשִׁית  כׇּל־פְּרִי הָאֲדָמָה אֲשֶׁר תָּבִיא מֵאַרְצְךָ אֲשֶׁר יְהֹוָה אֱלֹהֶיךָ נֹתֵן לָךְ וְשַׂמְתָּ בַטֶּנֶא וְהָלַכְתָּ אֶל־הַמָּקוֹם אֲשֶׁר יִבְחַר יְהֹוָה אֱלֹהֶיךָ לְשַׁכֵּן שְׁמוֹ שָׁם",
+    "designations": []
+  },
+  "714": {
+    "id": 714,
+    "order": "497.00000000000000000000",
+    "bible": "Hosea 3:5",
+    "text": "Afterward, the Israelites will turn back and will seek the ETERNAL their God and David their king—and they will thrill over GOD and over God’s bounty in the days to come.",
+    "url": "https://www.sefaria.org/Hosea.3.5?lang=bi",
+    "loi_id": "loi_biblref__714",
+    "text_he": "אַחַר יָשֻׁבוּ בְּנֵי יִשְׂרָאֵל וּבִקְשׁוּ אֶת־יְהֹוָה אֱלֹהֵיהֶם וְאֵת דָּוִיד מַלְכָּם וּפָחֲדוּ אֶל־יְהֹוָה וְאֶל־טוּבוֹ בְּאַחֲרִית הַיָּמִים",
+    "designations": []
+  },
+  "715": {
+    "id": 715,
+    "order": "498.00000000000000000000",
+    "bible": "I Kings 8:66",
+    "text": "On the eighth day he let the people go. They bade the king good-bye and went to their homes, joyful and glad of heart over all the goodness that GOD had shown to God’s servant David and to Israel—God’s people.",
+    "url": "https://www.sefaria.org/I_Kings.8.66?lang=bi",
+    "loi_id": "loi_biblref__715",
+    "text_he": "בַּיּוֹם הַשְּׁמִינִי שִׁלַּח אֶת־הָעָם וַיְבָרְכוּ אֶת־הַמֶּלֶךְ וַיֵּלְכוּ לְאׇהֳלֵיהֶם שְׂמֵחִים וְטוֹבֵי לֵב עַל כׇּל־הַטּוֹבָה אֲשֶׁר עָשָׂה יְהֹוָה לְדָוִד עַבְדּוֹ וּלְיִשְׂרָאֵל עַמּוֹ",
+    "designations": []
+  },
+  "716": {
+    "id": 716,
+    "order": "499.00000000000000000000",
+    "bible": "Psalms 34:14",
+    "text": "Guard your tongue from evil,\nyour lips from deceitful speech.",
+    "url": "https://www.sefaria.org/Psalms.34.14?lang=bi",
+    "loi_id": "loi_biblref__716",
+    "text_he": "נְצֹר לְשׁוֹנְךָ מֵרָע וּשְׂפָתֶיךָ מִדַּבֵּר מִרְמָה",
+    "designations": []
+  },
+  "717": {
+    "id": 717,
+    "order": "500.00000000000000000000",
+    "bible": "Isaiah 34:14",
+    "text": "Wildcats shall meet hyenas,\nGoat-demons shall greet each other;\nThere too the lilith shall repose\nAnd find herself a resting place.",
+    "url": "https://www.sefaria.org/Isaiah.34.14?lang=bi",
+    "loi_id": "loi_biblref__717",
+    "text_he": "וּפָגְשׁוּ צִיִּים אֶת־אִיִּים וְשָׂעִיר עַל־רֵעֵהוּ יִקְרָא אַךְ־שָׁם הִרְגִּיעָה לִּילִית וּמָצְאָה לָהּ מָנוֹחַ",
+    "designations": []
+  },
+  "718": {
+    "id": 718,
+    "order": "501.00000000000000000000",
+    "bible": "Isaiah 13:21-22",
+    "text": "But beasts shall lie down there,\nAnd the houses be filled with owls; \nThere shall ostriches make their home,\nAnd there shall satyrs dance.\nAnd jackals shall abide in its castles\nAnd dragons in the palaces of pleasure.\nHer hour is close at hand;\nHer days will not be long.",
+    "url": "https://www.sefaria.org/Isaiah.13.21-22?lang=bi",
+    "loi_id": "loi_biblref__718",
+    "text_he": "וְרָבְצוּ־שָׁם צִיִּים וּמָלְאוּ בָתֵּיהֶם אֹחִים וְשָׁכְנוּ שָׁם בְּנוֹת יַעֲנָה וּשְׂעִירִים יְרַקְּדוּ־שָׁם\nוְעָנָה אִיִּים בְּאַלְמְנוֹתָיו וְתַנִּים בְּהֵיכְלֵי עֹנֶג וְקָרוֹב לָבוֹא עִתָּהּ וְיָמֶיהָ לֹא יִמָּשֵׁכוּ",
+    "designations": []
+  },
+  "719": {
+    "id": 719,
+    "order": "502.00000000000000000000",
+    "bible": "II Kings 10:27",
+    "text": "They destroyed the pillar of Baal, and they tore down the temple of Baal and turned it into latrines, as is still the case.",
+    "url": "https://www.sefaria.org/II_Kings.10.27?lang=bi",
+    "loi_id": "loi_biblref__719",
+    "text_he": "וַיִּתְּצוּ אֵת מַצְּבַת הַבָּעַל וַיִּתְּצוּ אֶת־בֵּית הַבַּעַל וַיְשִׂמֻהוּ (למחראות) [לְמוֹצָאוֹת] עַד־הַיּוֹם",
+    "designations": []
+  },
+  "720": {
+    "id": 720,
+    "order": "503.00000000000000000000",
+    "bible": "Micah 3:12",
+    "text": "Assuredly, because of you\nZion shall be plowed as a field,\nJerusalem shall become heaps of ruins\nAnd the Temple Mount a shrine in the woods.",
+    "url": "https://www.sefaria.org/Micah.3.12?lang=bi",
+    "loi_id": "loi_biblref__720",
+    "text_he": "לָכֵן בִּגְלַלְכֶם צִיּוֹן שָׂדֶה תֵחָרֵשׁ וִירוּשָׁלַ͏ִם עִיִּין תִּהְיֶה וְהַר הַבַּיִת לְבָמוֹת יָעַר",
+    "designations": []
+  },
+  "721": {
+    "id": 721,
+    "order": "504.00000000000000000000",
+    "bible": "Isaiah 63:7–9",
+    "text": "I will recount GOD’s kind acts,  \nGOD’s praises—\nFor all that  GOD has wrought for us,\nThe vast bounty to the House of Israel\nThat was bestowed upon them\nAccording to God’s mercy and great kindness.",
+    "url": "https://www.sefaria.org/Isaiah.63.7-9?lang=bi",
+    "loi_id": "loi_biblref__721",
+    "text_he": "חַסְדֵי יְהֹוָה  אַזְכִּיר תְּהִלֹּת יְהֹוָה כְּעַל כֹּל אֲשֶׁר־גְּמָלָנוּ יְהֹוָה וְרַב־טוּב לְבֵית יִשְׂרָאֵל אֲשֶׁר־גְּמָלָם כְּרַחֲמָיו וּכְרֹב חֲסָדָיו",
+    "designations": []
+  },
+  "722": {
+    "id": 722,
+    "order": "505.00000000000000000000",
+    "bible": "Psalms 124:3",
+    "text": "they would have swallowed us alive\nin their burning rage against us",
+    "url": "https://www.sefaria.org/Psalms.124.3?lang=bi",
+    "loi_id": "loi_biblref__722",
+    "text_he": "אֲזַי חַיִּים בְּלָעוּנוּ בַּחֲרוֹת אַפָּם בָּנוּ",
+    "designations": []
+  },
+  "723": {
+    "id": 723,
+    "order": "506.00000000000000000000",
+    "bible": "Isaiah 57:1",
+    "text": "A righteous person perishes,\nAnd no one considers;\nThe pious are taken away,\nAnd no one gives thought\nThat because of evil\nThe righteous one was taken away.",
+    "url": "https://www.sefaria.org/Isaiah.57.1?lang=bi",
+    "loi_id": "loi_biblref__723",
+    "text_he": "הַצַּדִּיק אָבָד וְאֵין אִישׁ שָׂם עַל־לֵב וְאַנְשֵׁי־חֶסֶד נֶאֱסָפִים בְּאֵין מֵבִין כִּי־מִפְּנֵי הָרָעָה נֶאֱסַף הַצַּדִּיק",
+    "designations": []
+  },
+  "724": {
+    "id": 724,
+    "order": "507.00000000000000000000",
+    "bible": "Lamentations 3:22",
+    "text": "The kindness of GOD has not ended,\nAnd God’s mercies are not spent.",
+    "url": "https://www.sefaria.org/Lamentations.3.22?lang=bi",
+    "loi_id": "loi_biblref__724",
+    "text_he": "חַסְדֵי יְהֹוָה כִּי לֹא־תָמְנוּ כִּי לֹא־כָלוּ רַחֲמָיו",
+    "designations": []
+  },
+  "725": {
+    "id": 725,
+    "order": "508.00000000000000000000",
+    "bible": "Ezekiel 12:4",
+    "text": "Carry out your gear as gear for exile by day before their very eyes; and go out again in the evening before their eyes, as one who goes out into exile.",
+    "url": "https://www.sefaria.org/Ezekiel.12.4?lang=bi",
+    "loi_id": "loi_biblref__725",
+    "text_he": "וְהוֹצֵאתָ כֵלֶיךָ כִּכְלֵי גוֹלָה יוֹמָם לְעֵינֵיהֶם וְאַתָּה תֵּצֵא בָעֶרֶב לְעֵינֵיהֶם כְּמוֹצָאֵי גּוֹלָה",
+    "designations": []
+  },
+  "726": {
+    "id": 726,
+    "order": "509.00000000000000000000",
+    "bible": "Psalms 128:5",
+    "text": "May GOD bless you from Zion;\nmay you share the prosperity of Jerusalem\nall the days of your life,",
+    "url": "https://www.sefaria.org/Psalms.128.5?lang=bi",
+    "loi_id": "loi_biblref__726",
+    "text_he": "יְבָרֶכְךָ יְהֹוָה מִצִּיּוֹן וּרְאֵה בְּטוּב יְרוּשָׁלָ͏ִם כֹּל יְמֵי חַיֶּיךָ",
+    "designations": []
+  },
+  "727": {
+    "id": 727,
+    "order": "510.00000000000000000000",
+    "bible": "Isaiah 1:23",
+    "text": "שָׂרַיִךְ סוֹרְרִים וְחַבְרֵי גַּנָּבִים כֻּלּוֹ אֹהֵב שֹׁחַד וְרֹדֵף שַׁלְמֹנִים יָתוֹם לֹא יִשְׁפֹּטוּ וְרִיב אַלְמָנָה לֹא־יָבוֹא אֲלֵיהֶם",
+    "url": "https://www.sefaria.org/Isaiah.1.23?lang=bi",
+    "loi_id": "loi_biblref__727",
+    "text_he": "Your rulers are rogues\nAnd cronies of thieves,\nEvery one avid for presents\nAnd greedy for gifts;\nThey do not judge the case of the orphan,\nAnd the widow’s cause never reaches them.",
+    "designations": []
+  },
+  "728": {
+    "id": 728,
+    "order": "511.00000000000000000000",
+    "bible": "Psalms 12:2",
+    "text": "Help, O ETERNAL One!\nFor the faithful are no more;\nthe loyal have vanished from among mortals.",
+    "url": "https://www.sefaria.org/Psalms.12.2?lang=bi",
+    "loi_id": "loi_biblref__728",
+    "text_he": "הוֹשִׁיעָה יְהֹוָה כִּי־גָמַר חָסִיד כִּי־פַסּוּ אֱמוּנִים מִבְּנֵי אָדָם",
+    "designations": []
+  },
+  "729": {
+    "id": 729,
+    "order": "512.00000000000000000000",
+    "bible": "Micah 7:2",
+    "text": "The pious are vanished from the land,\nNone upright are left among its people;\nAll lie in wait to commit crimes,\nOne traps the other in a net.",
+    "url": "https://www.sefaria.org/Micah.7.2?lang=bi",
+    "loi_id": "loi_biblref__729",
+    "text_he": "אָבַד חָסִיד מִן־הָאָרֶץ וְיָשָׁר בָּאָדָם אָיִן כֻּלָּם לְדָמִים יֶאֱרֹבוּ אִישׁ אֶת־אָחִיהוּ יָצוּדוּ חֵרֶם",
+    "designations": []
+  },
+  "730": {
+    "id": 730,
+    "order": "513.00000000000000000000",
+    "bible": "Isaiah 59:15",
+    "text": "Honesty has been lacking,\nWhoever turns away from evil is despoiled.”\n  GOD   saw and was displeased\nThat there was no redress.",
+    "url": "https://www.sefaria.org/Isaiah.59.15?lang=bi",
+    "loi_id": "loi_biblref__730",
+    "text_he": "וַתְּהִי הָאֱמֶת נֶעְדֶּרֶת וְסָר מֵרָע מִשְׁתּוֹלֵל וַיַּרְא יְהֹוָה וַיֵּרַע בְּעֵינָיו כִּי־אֵין מִשְׁפָּט",
+    "designations": []
+  },
+  "731": {
+    "id": 731,
+    "order": "514.00000000000000000000",
+    "bible": "Jeremiah 51:56",
+    "text": "For a ravager is coming upon Babylon,\nHer warriors shall be captured, their bows shall be snapped.\nFor  the ETERNAL is a God of requital—\nWho deals retribution.",
+    "url": "https://www.sefaria.org/Jeremiah.51.56?lang=bi",
+    "loi_id": "loi_biblref__731",
+    "text_he": "כִּי בָא עָלֶיהָ עַל־בָּבֶל שׁוֹדֵד וְנִלְכְּדוּ גִּבּוֹרֶיהָ חִתְּתָה קַשְּׁתוֹתָם כִּי אֵל גְּמֻלוֹת יְהֹוָה שַׁלֵּם יְשַׁלֵּם",
+    "designations": []
+  },
+  "732": {
+    "id": 732,
+    "order": "515.00000000000000000000",
+    "bible": "Isaiah 24:12",
+    "text": "Desolation is left in the town\nAnd the gate is battered to ruins.",
+    "url": "https://www.sefaria.org/Isaiah.24.12?lang=bi",
+    "loi_id": "loi_biblref__732",
+    "text_he": "נִשְׁאַר בָּעִיר שַׁמָּה וּשְׁאִיָּה יֻכַּת־שָׁעַר",
+    "designations": []
+  },
+  "733": {
+    "id": 733,
+    "order": "516.00000000000000000000",
+    "bible": "Psalms 55:12",
+    "text": "Malice is within it;\nfraud and deceit never leave its square.",
+    "url": "https://www.sefaria.org/Psalms.55.12?lang=bi",
+    "loi_id": "loi_biblref__733",
+    "text_he": "הַוּוֹת בְּקִרְבָּהּ וְלֹא־יָמִישׁ מֵרְחֹבָהּ תֹּךְ וּמִרְמָה",
+    "designations": []
+  },
+  "734": {
+    "id": 734,
+    "order": "517.00000000000000000000",
+    "bible": "I Samuel 22:8",
+    "text": "Is that why all of you have conspired against me? For no one informs me when my own son makes a pact with the son of Jesse; no one is concerned for me and no one informs me when my own son has set my servant in ambush against me, as is now the case.”",
+    "url": "https://www.sefaria.org/I_Samuel.22.8?lang=bi",
+    "loi_id": "loi_biblref__734",
+    "text_he": "כִּי קְשַׁרְתֶּם כֻּלְּכֶם עָלַי וְאֵין־גֹּלֶה אֶת־אׇזְנִי בִּכְרׇת־בְּנִי עִם־בֶּן־יִשַׁי וְאֵין־חֹלֶה מִכֶּם עָלַי וְגֹלֶה אֶת־אׇזְנִי כִּי הֵקִים בְּנִי אֶת־עַבְדִּי עָלַי לְאֹרֵב כַּיּוֹם הַזֶּה",
+    "designations": []
+  },
+  "735": {
+    "id": 735,
+    "order": "518.00000000000000000000",
+    "bible": "Isaiah 30:29",
+    "text": "For you, there shall be singing\nAs on a night when a festival is hallowed;\nThere shall be rejoicing as when they march\nWith flute, with hand-drums, and with lyres \nTo the Rock of Israel on the Mount of  GOD.",
+    "url": "https://www.sefaria.org/Isaiah.30.29?lang=bi",
+    "loi_id": "loi_biblref__735",
+    "text_he": "הַשִּׁיר יִהְיֶה לָכֶם כְּלֵיל הִתְקַדֶּשׁ־חָג וְשִׂמְחַת לֵבָב כַּהוֹלֵךְ בֶּחָלִיל לָבוֹא בְהַר־יְהֹוָה אֶל־צוּר יִשְׂרָאֵל",
+    "designations": []
+  },
+  "736": {
+    "id": 736,
+    "order": "519.00000000000000000000",
+    "bible": "II Samuel 23:20",
+    "text": "Benaiah son of Jehoiada, from Kabzeel, was a brave soldier who performed great deeds. He killed the two [sons] of Ariel of Moab. Once, on a snowy day, he went down into a pit and killed a lion.",
+    "url": "https://www.sefaria.org/II_Samuel.23.20?lang=bi",
+    "loi_id": "loi_biblref__736",
+    "text_he": "וּבְנָיָהוּ בֶן־יְהוֹיָדָע בֶּן־אִישׁ־[חַיִל] (חי) רַב־פְּעָלִים מִקַּבְצְאֵל הוּא הִכָּה אֵת שְׁנֵי אֲרִאֵל מוֹאָב וְהוּא יָרַד וְהִכָּה אֶת־[הָאֲרִי] (האריה) בְּתוֹךְ הַבֹּאר בְּיוֹם הַשָּׁלֶג",
+    "designations": []
+  },
+  "737": {
+    "id": 737,
+    "order": "520.00000000000000000000",
+    "bible": "Jeremiah 51:50",
+    "text": "You fugitives from the sword,\nGo, don’t delay!\nRemember  GOD from afar,\nAnd call Jerusalem to mind.",
+    "url": "https://www.sefaria.org/Jeremiah.51.50?lang=bi",
+    "loi_id": "loi_biblref__737",
+    "text_he": "פְּלֵטִים מֵחֶרֶב הִלְכוּ אַל־תַּעֲמֹדוּ זִכְרוּ מֵרָחוֹק אֶת־יְהֹוָה וִירוּשָׁלַ͏ִם תַּעֲלֶה עַל־לְבַבְכֶם",
+    "designations": []
+  },
+  "738": {
+    "id": 738,
+    "order": "521.00000000000000000000",
+    "bible": "Psalms 78:54",
+    "text": "[God] brought them to the holy realm, \nthe mountain God’s right hand had acquired.",
+    "url": "https://www.sefaria.org/Psalms.78.54?lang=bi",
+    "loi_id": "loi_biblref__738",
+    "text_he": "וַיְבִיאֵם אֶל־גְּבוּל קׇדְשׁוֹ הַר־זֶה קָנְתָה יְמִינוֹ",
+    "designations": []
+  },
+  "739": {
+    "id": 739,
+    "order": "522.00000000000000000000",
+    "bible": "Isaiah 33:17",
+    "text": "When your eyes behold a king in his beauty, \nWhen they contemplate the land round about,",
+    "url": "https://www.sefaria.org/Isaiah.33.17?lang=bi",
+    "loi_id": "loi_biblref__739",
+    "text_he": "מֶלֶךְ בְּיׇפְיוֹ תֶּחֱזֶינָה עֵינֶיךָ תִּרְאֶינָה אֶרֶץ מַרְחַקִּים",
+    "designations": []
+  },
+  "740": {
+    "id": 740,
+    "order": "523.00000000000000000000",
+    "bible": "Isaiah 29:1",
+    "text": "“Ah, Ariel, Ariel,\nCity where David camped!\nAdd year to year,\nLet festivals come in their cycles!",
+    "url": "https://www.sefaria.org/Isaiah.29.1?lang=bi",
+    "loi_id": "loi_biblref__740",
+    "text_he": "הוֹי אֲרִיאֵל אֲרִיאֵל קִרְיַת חָנָה דָוִד סְפוּ שָׁנָה עַל־שָׁנָה חַגִּים יִנְקֹפוּ",
+    "designations": []
+  },
+  "741": {
+    "id": 741,
+    "order": "524.00000000000000000000",
+    "bible": "Jeremiah 51:51",
+    "text": "“We were shamed, we heard taunts;\nHumiliation covered our faces,\nWhen aliens entered\nThe sacred areas of  GOD’s House.”",
+    "url": "https://www.sefaria.org/Jeremiah.51.51?lang=bi",
+    "loi_id": "loi_biblref__741",
+    "text_he": "בֹּשְׁנוּ כִּי־שָׁמַעְנוּ חֶרְפָּה כִּסְּתָה כְלִמָּה פָּנֵינוּ כִּי בָּאוּ זָרִים עַל־מִקְדְּשֵׁי בֵּית יְהֹוָה",
+    "designations": []
+  },
+  "742": {
+    "id": 742,
+    "order": "525.00000000000000000000",
+    "bible": "Ezekiel 7:22",
+    "text": "I will turn My face from them, and My treasures shall be defiled; ruffians shall invade it and defile it.",
+    "url": "https://www.sefaria.org/Ezekiel.7.22?lang=bi",
+    "loi_id": "loi_biblref__742",
+    "text_he": "וַהֲסִבּוֹתִי פָנַי מֵהֶם וְחִלְּלוּ אֶת־צְפוּנִי וּבָאוּ־בָהּ פָּרִיצִים וְחִלְּלוּהָ",
+    "designations": []
+  },
+  "743": {
+    "id": 743,
+    "order": "526.00000000000000000000",
+    "bible": "Psalms 74:4",
+    "text": "Your foes roar inside Your meeting-place;\nthey take their signs for true signs.",
+    "url": "https://www.sefaria.org/Psalms.74.4?lang=bi",
+    "loi_id": "loi_biblref__743",
+    "text_he": "שָׁאֲגוּ צֹרְרֶיךָ בְּקֶרֶב מוֹעֲדֶךָ שָׂמוּ אוֹתֹתָם אֹתוֹת",
+    "designations": []
+  },
+  "744": {
+    "id": 744,
+    "order": "527.00000000000000000000",
+    "bible": "Ezekiel 11:16",
+    "text": "Say then: Thus said the Sovereign GOD: I have indeed removed them far among the nations and have scattered them among the countries, and I have become to them a diminished sanctity in the countries whither they have gone.",
+    "url": "https://www.sefaria.org/Ezekiel.11.16?lang=bi",
+    "loi_id": "loi_biblref__744",
+    "text_he": "לָכֵן אֱמֹר כֹּה־אָמַר אֲדֹנָי יֱהֹוִה כִּי הִרְחַקְתִּים בַּגּוֹיִם וְכִי הֲפִיצוֹתִים בָּאֲרָצוֹת וָאֱהִי לָהֶם לְמִקְדָּשׁ מְעַט בָּאֲרָצוֹת אֲשֶׁר־בָּאוּ שָׁם",
+    "designations": []
+  },
+  "745": {
+    "id": 745,
+    "order": "528.00000000000000000000",
+    "bible": "Nehemia 9:29",
+    "text": "You admonished them in order to turn them back to Your Teaching, but they acted presumptuously and disobeyed Your commandments, and sinned against Your rules—those whereby a person shall live. They turned a defiant shoulder, stiffened their neck, and would not obey.",
+    "url": "https://www.sefaria.org/Nehemiah.9.29?lang=bi",
+    "loi_id": "loi_biblref__745",
+    "text_he": "וַתָּעַד בָּהֶם לַהֲשִׁיבָם אֶל־תּוֹרָתֶךָ וְהֵמָּה הֵזִידוּ וְלֹא־שָׁמְעוּ לְמִצְוֺתֶיךָ וּבְמִשְׁפָּטֶיךָ חָטְאוּ־בָם אֲשֶׁר־יַעֲשֶׂה אָדָם וְחָיָה בָהֶם וַיִּתְּנוּ כָתֵף סוֹרֶרֶת וְעׇרְפָּם הִקְשׁוּ וְלֹא שָׁמֵעוּ",
+    "designations": []
+  },
+  "746": {
+    "id": 746,
+    "order": "529.00000000000000000000",
+    "bible": "Hosea 5:15",
+    "text": "And I will return to My abode—\nTill they realize their guilt.\nIn their distress, they will seek Me\nAnd beg for My favor.",
+    "url": "https://www.sefaria.org/Hosea.5.15?lang=bi",
+    "loi_id": "loi_biblref__746",
+    "text_he": "אֵלֵךְ אָשׁוּבָה אֶל־מְקוֹמִי עַד אֲשֶׁר־יֶאְשְׁמוּ וּבִקְשׁוּ פָנָי בַּצַּר לָהֶם יְשַׁחֲרֻנְנִי",
+    "designations": []
+  },
+  "747": {
+    "id": 747,
+    "order": "530.00000000000000000000",
+    "bible": "Isaiah 66:10",
+    "text": "Rejoice with Jerusalem and be glad for her,\nAll you who love her!\nJoin in her jubilation,\nAll you who mourned over her—",
+    "url": "https://www.sefaria.org/Isaiah.66.10?lang=bi",
+    "loi_id": "loi_biblref__747",
+    "text_he": "שִׂמְחוּ אֶת־יְרוּשָׁלַ͏ִם וְגִילוּ בָהּ כׇּל־אֹהֲבֶיהָ שִׂישׂוּ אִתָּהּ מָשׂוֹשׂ כׇּל־הַמִּתְאַבְּלִים עָלֶיהָ",
+    "designations": []
+  },
+  "748": {
+    "id": 748,
+    "order": "531.00000000000000000000",
+    "bible": "Psalms 120:5",
+    "text": "Woe is me, that I live with Meshech,\nthat I dwell among the clans of Kedar.",
+    "url": "https://www.sefaria.org/Psalms.120.5?lang=bi",
+    "loi_id": "loi_biblref__748",
+    "text_he": "אוֹיָה־לִי כִּי־גַרְתִּי מֶשֶׁךְ שָׁכַנְתִּי עִם־אׇהֳלֵי קֵדָר",
+    "designations": []
+  },
+  "749": {
+    "id": 749,
+    "order": "532.00000000000000000000",
+    "bible": "Psalms 68:31",
+    "text": "Blast the beast of the marsh,\nthe herd of bulls among the peoples, the calves,\ntill they come cringing with pieces of silver.\nScatter the peoples who delight in wars!",
+    "url": "https://www.sefaria.org/Psalms.68.31?lang=bi",
+    "loi_id": "loi_biblref__749",
+    "text_he": "גְּעַר חַיַּת קָנֶה עֲדַת אַבִּירִים  בְּעֶגְלֵי עַמִּים מִתְרַפֵּס בְּרַצֵּי־כָסֶף בִּזַּר עַמִּים קְרָבוֹת יֶחְפָּצוּ",
+    "designations": []
+  },
+  "750": {
+    "id": 750,
+    "order": "533.00000000000000000000",
+    "bible": "Psalms 5:10",
+    "text": "For there is no sincerity on their lips; \ntheir heart is [filled with] malice;\ntheir throat is an open grave;\ntheir tongue slippery.",
+    "url": "https://www.sefaria.org/Psalms.5.10?lang=bi",
+    "loi_id": "loi_biblref__750",
+    "text_he": "כִּי אֵין בְּפִיהוּ נְכוֹנָה קִרְבָּם הַוּוֹת קֶבֶר־פָּתוּחַ גְּרֹנָם לְשׁוֹנָם יַחֲלִיקוּן",
+    "designations": []
+  },
+  "751": {
+    "id": 751,
+    "order": "534.00000000000000000000",
+    "bible": "II Kings 18:16",
+    "text": "At that time Hezekiah cut down the doors and the doorposts of the Temple of GOD, which King Hezekiah had overlaid [with gold], and gave them to the king of Assyria.",
+    "url": "https://www.sefaria.org/II_Kings.18.16?lang=bi",
+    "loi_id": "loi_biblref__751",
+    "text_he": "בָּעֵת הַהִיא קִצַּץ חִזְקִיָּה אֶת־דַּלְתוֹת הֵיכַל יְהֹוָה וְאֶת־הָאֹמְנוֹת אֲשֶׁר צִפָּה חִזְקִיָּה מֶלֶךְ יְהוּדָה וַיִּתְּנֵם לְמֶלֶךְ אַשּׁוּר",
+    "designations": []
+  },
+  "752": {
+    "id": 752,
+    "order": "535.00000000000000000000",
+    "bible": "Isaiah 22:25",
+    "text": "In that day—declares GOD of Hosts—the peg fixed in a firm place shall give way: it shall be cut down and shall fall, and the weight it supports shall be destroyed. For it is GOD who has spoken.",
+    "url": "https://www.sefaria.org/Isaiah.22.25?lang=bi",
+    "loi_id": "loi_biblref__752",
+    "text_he": "בַּיּוֹם הַהוּא נְאֻם יְהֹוָה צְבָאוֹת תָּמוּשׁ הַיָּתֵד הַתְּקוּעָה בְּמָקוֹם נֶאֱמָן וְנִגְדְּעָה וְנָפְלָה וְנִכְרַת הַמַּשָּׂא אֲשֶׁר־עָלֶיהָ כִּי יְהֹוָה דִּבֵּר",
+    "designations": []
+  },
+  "753": {
+    "id": 753,
+    "order": "536.00000000000000000000",
+    "bible": "Nehemia 2:20",
+    "text": "I said to them in reply, “The God of Heaven will grant us success—and so we, God’s servants, will start building. But you have no share or claim or stake in Jerusalem!”",
+    "url": "https://www.sefaria.org/Nehemiah.2.20?lang=bi",
+    "loi_id": "loi_biblref__753",
+    "text_he": "וָאָשִׁיב אוֹתָם דָּבָר וָאוֹמַר לָהֶם אֱלֹהֵי הַשָּׁמַיִם הוּא יַצְלִיחַ לָנוּ וַאֲנַחְנוּ עֲבָדָיו נָקוּם וּבָנִינוּ וְלָכֶם אֵין־חֵלֶק וּצְדָקָה וְזִכָּרוֹן בִּירוּשָׁלָ͏ִם",
+    "designations": []
+  },
+  "754": {
+    "id": 754,
+    "order": "537.00000000000000000000",
+    "bible": "bBava Batra 44b",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__754",
+    "text_he": "",
+    "designations": []
+  },
+  "755": {
+    "id": 755,
+    "order": "538.00000000000000000000",
+    "bible": "Isaiah 44:28",
+    "text": "Am the same who says of Cyrus, “He is My shepherd; \nHe shall fulfill all My purposes!\nHe shall say of Jerusalem, ‘She shall be rebuilt,’\nAnd to the temple: ‘You shall be founded again.’”",
+    "url": "https://www.sefaria.org/Isaiah.44.28?lang=bi",
+    "loi_id": "loi_biblref__755",
+    "text_he": "הָאֹמֵר לְכוֹרֶשׁ רֹעִי וְכׇל־חֶפְצִי יַשְׁלִם וְלֵאמֹר לִירוּשָׁלַ͏ִם תִּבָּנֶה וְהֵיכָל תִּוָּסֵד",
+    "designations": []
+  },
+  "756": {
+    "id": 756,
+    "order": "539.00000000000000000000",
+    "bible": "II Kings 12:6-9",
+    "text": "let the priests receive it, each from his benefactor; they, in turn, shall make repairs on the House, wherever damage may be found.”\nBut in the twenty-third year of King Jehoash, [it was found that] the priests had not made the repairs on the House.  \nSo King Jehoash summoned the priest Jehoiada and the other priests and said to them, “Why have you not kept the House in repair? Now do not accept money from your benefactors anymore, but have it donated for the repair of the House.”  \nThe priests agreed that they would neither accept money from the people nor make repairs on the House.",
+    "url": "https://www.sefaria.org/II_Kings.12.6-9?lang=bi",
+    "loi_id": "loi_biblref__756",
+    "text_he": "יִקְחוּ לָהֶם הַכֹּהֲנִים אִישׁ מֵאֵת מַכָּרוֹ וְהֵם יְחַזְּקוּ אֶת־בֶּדֶק הַבַּיִת לְכֹל אֲשֶׁר־יִמָּצֵא שָׁם בָּדֶק\nוַיְהִי בִּשְׁנַת עֶשְׂרִים וְשָׁלֹשׁ שָׁנָה לַמֶּלֶךְ יְהוֹאָשׁ לֹא־חִזְּקוּ הַכֹּהֲנִים אֶת־בֶּדֶק הַבָּיִת\nוַיִּקְרָא הַמֶּלֶךְ יְהוֹאָשׁ לִיהוֹיָדָע הַכֹּהֵן וְלַכֹּהֲנִים וַיֹּאמֶר אֲלֵהֶם מַדּוּעַ אֵינְכֶם מְחַזְּקִים אֶת־בֶּדֶק הַבָּיִת וְעַתָּה אַל־תִּקְחוּ־כֶסֶף מֵאֵת מַכָּרֵיכֶם כִּי־לְבֶדֶק הַבַּיִת תִּתְּנֻהוּ\nוַיֵּאֹתוּ הַכֹּהֲנִים לְבִלְתִּי קְחַת־כֶּסֶף מֵאֵת הָעָם וּלְבִלְתִּי חַזֵּק אֶת־בֶּדֶק הַבָּיִת",
+    "designations": []
+  },
+  "757": {
+    "id": 757,
+    "order": "540.00000000000000000000",
+    "bible": "Exodus 30:15-16",
+    "text": "the rich shall not pay more and the poor shall not pay less than half a shekel when giving GOD’s offering as expiation for your persons. \nYou shall take the expiation money from the Israelites and assign it to the service of the Tent of Meeting; it shall serve the Israelites as a reminder before GOD, as expiation for your persons.",
+    "url": "https://www.sefaria.org/Exodus.30.15-16?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__757",
+    "text_he": "הֶעָשִׁיר לֹא־יַרְבֶּה וְהַדַּל לֹא יַמְעִיט מִמַּחֲצִית הַשָּׁקֶל לָתֵת אֶת־תְּרוּמַת יְהֹוָה לְכַפֵּר עַל־נַפְשֹׁתֵיכֶם\nוְלָקַחְתָּ אֶת־כֶּסֶף הַכִּפֻּרִים מֵאֵת בְּנֵי יִשְׂרָאֵל וְנָתַתָּ אֹתוֹ עַל־עֲבֹדַת אֹהֶל מוֹעֵד וְהָיָה לִבְנֵי יִשְׂרָאֵל לְזִכָּרוֹן לִפְנֵי יְהֹוָה לְכַפֵּר עַל־נַפְשֹׁתֵיכֶם",
+    "designations": []
+  },
+  "758": {
+    "id": 758,
+    "order": "541.00000000000000000000",
+    "bible": "Genesis 31:29",
+    "text": "I have it in my power to do you harm; but the God of your father said to me last night, ‘Beware of attempting anything with Jacob, good or bad.’",
+    "url": "https://www.sefaria.org/Genesis.31.29?lang=bi&aliyot=0",
+    "loi_id": "loi_biblref__758",
+    "text_he": "יֶשׁ־לְאֵל יָדִי לַעֲשׂוֹת עִמָּכֶם רָע וֵאלֹהֵי אֲבִיכֶם אֶמֶשׁ  אָמַר אֵלַי לֵאמֹר הִשָּׁמֶר לְךָ מִדַּבֵּר עִם־יַעֲקֹב מִטּוֹב עַד־רָע",
+    "designations": []
+  },
+  "759": {
+    "id": 759,
+    "order": "542.00000000000000000000",
+    "bible": "Psalms 48:3",
+    "text": "fair-crested, joy of all the earth,\nMount Zion, summit of Zaphon, \ncity of the great ruler.",
+    "url": "https://www.sefaria.org/Psalms.48.3?lang=bi",
+    "loi_id": "loi_biblref__759",
+    "text_he": "יְפֵה נוֹף מְשׂוֹשׂ כׇּל־הָאָרֶץ הַר־צִיּוֹן יַרְכְּתֵי צָפוֹן קִרְיַת מֶלֶךְ רָב",
+    "designations": []
+  },
+  "760": {
+    "id": 760,
+    "order": "543.00000000000000000000",
+    "bible": "Isaiah 45:17",
+    "text": "But Israel has won through  GOD \nTriumph everlasting.\nYou shall not be shamed or disgraced\nIn all the ages to come!”",
+    "url": "https://www.sefaria.org/Isaiah.45.17?lang=bi",
+    "loi_id": "loi_biblref__760",
+    "text_he": "יִשְׂרָאֵל נוֹשַׁע בַּיהֹוָה תְּשׁוּעַת עוֹלָמִים לֹא־תֵבֹשׁוּ וְלֹא־תִכָּלְמוּ עַד־עוֹלְמֵי עַד",
+    "designations": []
+  },
+  "761": {
+    "id": 761,
+    "order": "544.00000000000000000000",
+    "bible": "Ezekiel 20:40",
+    "text": "For only on My holy mountain, on the lofty mount of Israel—declares the Sovereign GOD—there, in the land, the entire House of Israel, all of it, must worship Me. There I will accept them, and there I will take note of your contributions and the choicest offerings of all your sacred things.",
+    "url": "https://www.sefaria.org/Ezekiel.20.40?lang=bi",
+    "loi_id": "loi_biblref__761",
+    "text_he": "כִּי בְהַר־קׇדְשִׁי בְּהַר  מְרוֹם יִשְׂרָאֵל נְאֻם אֲדֹנָי יֱהֹוִה שָׁם יַעַבְדֻנִי כׇּל־בֵּית יִשְׂרָאֵל כֻּלֹּה בָּאָרֶץ שָׁם אֶרְצֵם וְשָׁם אֶדְרוֹשׁ אֶת־תְּרוּמֹתֵיכֶם וְאֶת־רֵאשִׁית מַשְׂאוֹתֵיכֶם בְּכׇל־קׇדְשֵׁיכֶם",
+    "designations": [
+      {
+        "id": 436,
+        "value": "Har Marom",
+        "order": "150.00000000000000000000"
+      }
+    ]
   }
 }

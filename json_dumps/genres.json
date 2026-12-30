@@ -132,5 +132,113 @@
     "reference": "",
     "loi_id": "loi_genre__110",
     "main_genre": null
+  },
+  "111": {
+    "id": 111,
+    "order": "15.00000000000000000000",
+    "name": "Agreement",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__111",
+    "main_genre": null
+  },
+  "112": {
+    "id": 112,
+    "order": "16.00000000000000000000",
+    "name": "Petition",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__112",
+    "main_genre": null
+  },
+  "113": {
+    "id": 113,
+    "order": "17.00000000000000000000",
+    "name": "Legal document (certificate)",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__113",
+    "main_genre": null
+  },
+  "114": {
+    "id": 114,
+    "order": "18.00000000000000000000",
+    "name": "Formulary",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__114",
+    "main_genre": null
+  },
+  "115": {
+    "id": 115,
+    "order": "19.00000000000000000000",
+    "name": "Marriage contract",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__115",
+    "main_genre": null
+  },
+  "116": {
+    "id": 116,
+    "order": "20.00000000000000000000",
+    "name": "Decree",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__116",
+    "main_genre": null
+  },
+  "117": {
+    "id": 117,
+    "order": "21.00000000000000000000",
+    "name": "Testimony",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__117",
+    "main_genre": null
+  },
+  "118": {
+    "id": 118,
+    "order": "22.00000000000000000000",
+    "name": "Minutes",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__118",
+    "main_genre": null
+  },
+  "119": {
+    "id": 119,
+    "order": "23.00000000000000000000",
+    "name": "Communal declaration",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__119",
+    "main_genre": null
+  },
+  "120": {
+    "id": 120,
+    "order": "24.00000000000000000000",
+    "name": "Court record",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__120",
+    "main_genre": null
+  },
+  "121": {
+    "id": 121,
+    "order": "25.00000000000000000000",
+    "name": "Oath",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__121",
+    "main_genre": null
+  },
+  "122": {
+    "id": 122,
+    "order": "26.00000000000000000000",
+    "name": "Legal document (settlement)",
+    "note": "",
+    "reference": "",
+    "loi_id": "loi_genre__122",
+    "main_genre": null
   }
 }

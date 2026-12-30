@@ -166,5 +166,205 @@
     "tpq": null,
     "taq": null,
     "loi_id": "loi_date__53"
+  },
+  "54": {
+    "id": 54,
+    "order": "22.00000000000000000000",
+    "label": "8 October 1042",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__54"
+  },
+  "55": {
+    "id": 55,
+    "order": "23.00000000000000000000",
+    "label": "December 1033",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__55"
+  },
+  "56": {
+    "id": 56,
+    "order": "24.00000000000000000000",
+    "label": "25 January 1011",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__56"
+  },
+  "57": {
+    "id": 57,
+    "order": "25.00000000000000000000",
+    "label": "July 1039",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__57"
+  },
+  "58": {
+    "id": 58,
+    "order": "26.00000000000000000000",
+    "label": "March 1052",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__58"
+  },
+  "59": {
+    "id": 59,
+    "order": "27.00000000000000000000",
+    "label": "January 1028",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__59"
+  },
+  "60": {
+    "id": 60,
+    "order": "28.00000000000000000000",
+    "label": "c. 1050 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__60"
+  },
+  "61": {
+    "id": 61,
+    "order": "29.00000000000000000000",
+    "label": "14 June 1024",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__61"
+  },
+  "62": {
+    "id": 62,
+    "order": "30.00000000000000000000",
+    "label": "7 July 1028",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__62"
+  },
+  "63": {
+    "id": 63,
+    "order": "31.00000000000000000000",
+    "label": "23 July 1035",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__63"
+  },
+  "64": {
+    "id": 64,
+    "order": "32.00000000000000000000",
+    "label": "December 1051",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__64"
+  },
+  "65": {
+    "id": 65,
+    "order": "33.00000000000000000000",
+    "label": "10 July 1056 (Gil)",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__65"
+  },
+  "66": {
+    "id": 66,
+    "order": "34.00000000000000000000",
+    "label": "17 October 1056",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__66"
+  },
+  "67": {
+    "id": 67,
+    "order": "35.00000000000000000000",
+    "label": "12 October 1057",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__67"
+  },
+  "68": {
+    "id": 68,
+    "order": "36.00000000000000000000",
+    "label": "c. 1055 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__68"
+  },
+  "69": {
+    "id": 69,
+    "order": "37.00000000000000000000",
+    "label": "probably 3 October 1057",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__69"
+  },
+  "70": {
+    "id": 70,
+    "order": "38.00000000000000000000",
+    "label": "2 December 1064",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__70"
+  },
+  "71": {
+    "id": 71,
+    "order": "39.00000000000000000000",
+    "label": "10 July 1066",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__71"
+  },
+  "72": {
+    "id": 72,
+    "order": "40.00000000000000000000",
+    "label": "7 August 1065",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__72"
+  },
+  "73": {
+    "id": 73,
+    "order": "41.00000000000000000000",
+    "label": "c. 1065 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__73"
+  },
+  "74": {
+    "id": 74,
+    "order": "42.00000000000000000000",
+    "label": "c. 1070 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__74"
+  },
+  "75": {
+    "id": 75,
+    "order": "43.00000000000000000000",
+    "label": "28 June 1056",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__75"
+  },
+  "76": {
+    "id": 76,
+    "order": "44.00000000000000000000",
+    "label": "27 September 1052",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__76"
+  },
+  "77": {
+    "id": 77,
+    "order": "45.00000000000000000000",
+    "label": "c. 1060 CE",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__77"
+  },
+  "78": {
+    "id": 78,
+    "order": "46.00000000000000000000",
+    "label": "15 April 1071",
+    "tpq": null,
+    "taq": null,
+    "loi_id": "loi_date__78"
   }
 }

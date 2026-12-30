@@ -99,6 +99,26 @@
         "id": 494,
         "value": "To Return and Dwell in the Holy City",
         "order": "330.00000000000000000000"
+      },
+      {
+        "id": 506,
+        "value": "From the Exile of Bavel He Was Exiled to the Land of Israel to Bow Down",
+        "order": "341.00000000000000000000"
+      },
+      {
+        "id": 518,
+        "value": "To Keep the Festivals by the Aviv Found in the Land of Israel: The Formula",
+        "order": "353.00000000000000000000"
+      },
+      {
+        "id": 527,
+        "value": "We Will Not Ban Them: The View from Fustat",
+        "order": "362.00000000000000000000"
+      },
+      {
+        "id": 544,
+        "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
+        "order": "378.00000000000000000000"
       }
     ],
     "form_he": "עיר הקודש",
@@ -174,6 +194,11 @@
         "id": 485,
         "value": "Written for Life in Jerusalem: The Donors of Fustat",
         "order": "321.00000000000000000000"
+      },
+      {
+        "id": 544,
+        "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
+        "order": "378.00000000000000000000"
       }
     ],
     "form_he": "ציון",
@@ -219,6 +244,36 @@
         "id": 484,
         "value": "Leaving the Academy of Ẓevi for the Academy Outside",
         "order": "320.00000000000000000000"
+      },
+      {
+        "id": 504,
+        "value": "From Ramla to Tiberias and All the Land of the Gazelle: The Earthquake",
+        "order": "339.00000000000000000000"
+      },
+      {
+        "id": 505,
+        "value": "Their Pupils Went Down to Bavel: Torah Has Not Diminished among the Sons of the Land",
+        "order": "340.00000000000000000000"
+      },
+      {
+        "id": 508,
+        "value": "Four Cubits of My Ground in the Land of the Gazelle",
+        "order": "343.00000000000000000000"
+      },
+      {
+        "id": 528,
+        "value": "Our Master, Head of the Academy of the Land of the Gazelle",
+        "order": "363.00000000000000000000"
+      },
+      {
+        "id": 531,
+        "value": "We Lead All Israel in All the Land of the Gazelle and Syria",
+        "order": "366.00000000000000000000"
+      },
+      {
+        "id": 544,
+        "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
+        "order": "378.00000000000000000000"
       }
     ],
     "form_he": "ארץ הצבי",
@@ -334,6 +389,46 @@
         "id": 497,
         "value": "They Banned All Who Profane the Festivals as Transmitted: Sukkot on the Mount",
         "order": "333.00000000000000000000"
+      },
+      {
+        "id": 507,
+        "value": "You Ban on the Mount of Olives Whoever Inherits by Gentile Law",
+        "order": "342.00000000000000000000"
+      },
+      {
+        "id": 513,
+        "value": "When I Go Up the Mount of Olives and at the Gates of Mercy",
+        "order": "348.00000000000000000000"
+      },
+      {
+        "id": 520,
+        "value": "Cheese Made on the Mount of Olives, Fit for Rabbanites",
+        "order": "355.00000000000000000000"
+      },
+      {
+        "id": 541,
+        "value": "I Shall Write You All That Happens on the Day of Hoshaʿna on the Mount of Olives",
+        "order": "375.00000000000000000000"
+      },
+      {
+        "id": 544,
+        "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
+        "order": "378.00000000000000000000"
+      },
+      {
+        "id": 552,
+        "value": "They Went Up the Mount of Olives and Broke the Chair, That No Rabbanite Go Up to Jerusalem",
+        "order": "386.00000000000000000000"
+      },
+      {
+        "id": 553,
+        "value": "He Went Up with the People to the Mount: Daniel and Joseph Pray for Each Other",
+        "order": "387.00000000000000000000"
+      },
+      {
+        "id": 558,
+        "value": "Walking around the Gates of Jerusalem and on the Mount of Olives, Station of the Shekhinah",
+        "order": "392.00000000000000000000"
       }
     ],
     "form_he": "הר הזתים",
@@ -629,6 +724,66 @@
         "id": 496,
         "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
         "order": "332.00000000000000000000"
+      },
+      {
+        "id": 503,
+        "value": "No Transfer of the Case from Ramla except to the Head of the Academy",
+        "order": "338.00000000000000000000"
+      },
+      {
+        "id": 518,
+        "value": "To Keep the Festivals by the Aviv Found in the Land of Israel: The Formula",
+        "order": "353.00000000000000000000"
+      },
+      {
+        "id": 519,
+        "value": "No Beef or Mutton in Jerusalem until the Altar Stands",
+        "order": "354.00000000000000000000"
+      },
+      {
+        "id": 529,
+        "value": "From Jerusalem to Egypt, Like a Basket of First Fruits",
+        "order": "364.00000000000000000000"
+      },
+      {
+        "id": 536,
+        "value": "I Shall Not Speak Ill of Those Who Dwell in Jerusalem",
+        "order": "371.00000000000000000000"
+      },
+      {
+        "id": 537,
+        "value": "I Vowed to Go to Jerusalem: A Pilgrim Hidden from the Tax Collector",
+        "order": "372.00000000000000000000"
+      },
+      {
+        "id": 542,
+        "value": "Our Nasi Has Left Jerusalem Like Those Who Go Forth into Exile",
+        "order": "376.00000000000000000000"
+      },
+      {
+        "id": 543,
+        "value": "An Onion in Jerusalem Rather Than a Chicken in Egypt",
+        "order": "377.00000000000000000000"
+      },
+      {
+        "id": 544,
+        "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
+        "order": "378.00000000000000000000"
+      },
+      {
+        "id": 548,
+        "value": "Books from the Maghreb to Be Taken Up to Jerusalem",
+        "order": "382.00000000000000000000"
+      },
+      {
+        "id": 549,
+        "value": "In Jerusalem, May It Be Built and the Temple Founded",
+        "order": "383.00000000000000000000"
+      },
+      {
+        "id": 550,
+        "value": "To Strengthen the Repair of the House of the Lord: The Academy in Tyre as Temple Court",
+        "order": "384.00000000000000000000"
       }
     ],
     "form_he": "ירושלים",
@@ -1768,6 +1923,51 @@
         "id": 496,
         "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
         "order": "332.00000000000000000000"
+      },
+      {
+        "id": 505,
+        "value": "Their Pupils Went Down to Bavel: Torah Has Not Diminished among the Sons of the Land",
+        "order": "340.00000000000000000000"
+      },
+      {
+        "id": 506,
+        "value": "From the Exile of Bavel He Was Exiled to the Land of Israel to Bow Down",
+        "order": "341.00000000000000000000"
+      },
+      {
+        "id": 518,
+        "value": "To Keep the Festivals by the Aviv Found in the Land of Israel: The Formula",
+        "order": "353.00000000000000000000"
+      },
+      {
+        "id": 519,
+        "value": "No Beef or Mutton in Jerusalem until the Altar Stands",
+        "order": "354.00000000000000000000"
+      },
+      {
+        "id": 524,
+        "value": "Four Cubits of My Portion in the Land of Israel: A Deed Drawn in Fustat",
+        "order": "359.00000000000000000000"
+      },
+      {
+        "id": 526,
+        "value": "They Are the Great Sanhedrin of the Land of Israel",
+        "order": "361.00000000000000000000"
+      },
+      {
+        "id": 534,
+        "value": "Four Cubits of Ground from My Portion: The Gaon's Own Court",
+        "order": "369.00000000000000000000"
+      },
+      {
+        "id": 535,
+        "value": "Whether in the Land of Israel or Tyre and Damascus or Outside",
+        "order": "370.00000000000000000000"
+      },
+      {
+        "id": 547,
+        "value": "Four Cubits of Ground in My Portion in the Land of Israel: To Bring a Wife from Egypt",
+        "order": "381.00000000000000000000"
       }
     ],
     "form_he": "ארץ ישראל",
@@ -1998,6 +2198,11 @@
         "id": 493,
         "value": "But for Syria and Outside the Land We Would Be Dust",
         "order": "329.00000000000000000000"
+      },
+      {
+        "id": 535,
+        "value": "Whether in the Land of Israel or Tyre and Damascus or Outside",
+        "order": "370.00000000000000000000"
       }
     ],
     "form_he": "חוצה לארץ",
@@ -2086,6 +2291,11 @@
         "id": 488,
         "value": "Of All the Commandments Only Meat with Milk Is Left to Proclaim",
         "order": "324.00000000000000000000"
+      },
+      {
+        "id": 542,
+        "value": "Our Nasi Has Left Jerusalem Like Those Who Go Forth into Exile",
+        "order": "376.00000000000000000000"
       }
     ],
     "form_he": "הגולה",
@@ -2735,6 +2945,11 @@
         "id": 474,
         "value": "Would He Uproot the Academy of the Land of Israel from Egypt?",
         "order": "310.00000000000000000000"
+      },
+      {
+        "id": 506,
+        "value": "From the Exile of Bavel He Was Exiled to the Land of Israel to Bow Down",
+        "order": "341.00000000000000000000"
       }
     ],
     "form_he": "בבל",
@@ -2955,6 +3170,26 @@
         "id": 465,
         "value": "Four Cubits of Mine in the Land of Israel: A Wife Sues from Ramla",
         "order": "301.00000000000000000000"
+      },
+      {
+        "id": 523,
+        "value": "Moses, Aaron and Samuel among the Graves: A Vision before the Fall of Ramla",
+        "order": "358.00000000000000000000"
+      },
+      {
+        "id": 545,
+        "value": "At Ramla near Lod That Is in Judah: A Marriage Contract",
+        "order": "379.00000000000000000000"
+      },
+      {
+        "id": 546,
+        "value": "A Power of Attorney Drawn at Ramla near Lod in Judah",
+        "order": "380.00000000000000000000"
+      },
+      {
+        "id": 547,
+        "value": "Four Cubits of Ground in My Portion in the Land of Israel: To Bring a Wife from Egypt",
+        "order": "381.00000000000000000000"
       }
     ],
     "form_he": "יהודה",
@@ -3009,6 +3244,11 @@
         "id": 295,
         "value": "Babylonia and the Whole World Are like Judaea? The Widow's Maintenance and the Case of the Exilarch's Widow",
         "order": "266.00000000000000000000"
+      },
+      {
+        "id": 504,
+        "value": "From Ramla to Tiberias and All the Land of the Gazelle: The Earthquake",
+        "order": "339.00000000000000000000"
       }
     ],
     "form_he": "גליל",
@@ -3303,6 +3543,31 @@
         "id": 496,
         "value": "Pray for Us toward His Sanctuary and at the Gates of His House",
         "order": "332.00000000000000000000"
+      },
+      {
+        "id": 509,
+        "value": "If God Helps Me I Shall Go to the Temple",
+        "order": "344.00000000000000000000"
+      },
+      {
+        "id": 512,
+        "value": "You Wrote to Me to Go Up to the Temple",
+        "order": "347.00000000000000000000"
+      },
+      {
+        "id": 533,
+        "value": "Ten Dinars for the Temple, May It Be Built: A Vow Enforced in Fustat",
+        "order": "368.00000000000000000000"
+      },
+      {
+        "id": 541,
+        "value": "I Shall Write You All That Happens on the Day of Hoshaʿna on the Mount of Olives",
+        "order": "375.00000000000000000000"
+      },
+      {
+        "id": 550,
+        "value": "To Strengthen the Repair of the House of the Lord: The Academy in Tyre as Temple Court",
+        "order": "384.00000000000000000000"
       }
     ],
     "form_he": "מקדש / במקדש",
@@ -3549,6 +3814,11 @@
         "id": 295,
         "value": "Babylonia and the Whole World Are like Judaea? The Widow's Maintenance and the Case of the Exilarch's Widow",
         "order": "266.00000000000000000000"
+      },
+      {
+        "id": 506,
+        "value": "From the Exile of Bavel He Was Exiled to the Land of Israel to Bow Down",
+        "order": "341.00000000000000000000"
       }
     ],
     "form_he": "גלות",
@@ -3639,6 +3909,21 @@
         "id": 467,
         "value": "In Exile We Were Left Empty, without Shepherd, without Urim: The False Nasi",
         "order": "303.00000000000000000000"
+      },
+      {
+        "id": 520,
+        "value": "Cheese Made on the Mount of Olives, Fit for Rabbanites",
+        "order": "355.00000000000000000000"
+      },
+      {
+        "id": 529,
+        "value": "From Jerusalem to Egypt, Like a Basket of First Fruits",
+        "order": "364.00000000000000000000"
+      },
+      {
+        "id": 543,
+        "value": "An Onion in Jerusalem Rather Than a Chicken in Egypt",
+        "order": "377.00000000000000000000"
       }
     ],
     "form_he": "מצרים",
@@ -3809,6 +4094,11 @@
         "id": 493,
         "value": "But for Syria and Outside the Land We Would Be Dust",
         "order": "329.00000000000000000000"
+      },
+      {
+        "id": 531,
+        "value": "We Lead All Israel in All the Land of the Gazelle and Syria",
+        "order": "366.00000000000000000000"
       }
     ],
     "form_he": "סוריא",
@@ -3920,6 +4210,11 @@
         "id": 466,
         "value": "Under the Ban We Proclaimed on the Mount of Olives: Jerusalem against a Rival at Tiberias",
         "order": "302.00000000000000000000"
+      },
+      {
+        "id": 510,
+        "value": "Come to Tiberias, It Is Cheaper Than Ramla",
+        "order": "345.00000000000000000000"
       }
     ],
     "form_he": "קהל טבריה",
@@ -5921,6 +6216,21 @@
         "id": 481,
         "value": "Lest It Depart from the Jurisdiction of al-Shaʾm: Karaites, Purim and Fustat",
         "order": "317.00000000000000000000"
+      },
+      {
+        "id": 522,
+        "value": "No Headship over the Headship of Jerusalem, for It Is Their Qibla",
+        "order": "357.00000000000000000000"
+      },
+      {
+        "id": 525,
+        "value": "My Synagogue, the Place of My Authority: Two Courts in One City",
+        "order": "360.00000000000000000000"
+      },
+      {
+        "id": 530,
+        "value": "Let Him Not Mention Palestinian and Babylonian",
+        "order": "365.00000000000000000000"
       }
     ],
     "form_he": "עראק",
@@ -6224,6 +6534,71 @@
         "id": 500,
         "value": "Help Me to Remain in This Jerusalem",
         "order": "335.00000000000000000000"
+      },
+      {
+        "id": 513,
+        "value": "When I Go Up the Mount of Olives and at the Gates of Mercy",
+        "order": "348.00000000000000000000"
+      },
+      {
+        "id": 514,
+        "value": "God Granted Us to Look upon the Mountain of Jerusalem: No Meat, No Fowl",
+        "order": "349.00000000000000000000"
+      },
+      {
+        "id": 515,
+        "value": "That They Resolve to Come to This Blessed Jerusalem",
+        "order": "350.00000000000000000000"
+      },
+      {
+        "id": 516,
+        "value": "Yellow-Green at Darom, None Riper at Zoar: News of the Aviv",
+        "order": "351.00000000000000000000"
+      },
+      {
+        "id": 521,
+        "value": "Neither Party to Be Driven from Jerusalem and Filasṭīn",
+        "order": "356.00000000000000000000"
+      },
+      {
+        "id": 522,
+        "value": "No Headship over the Headship of Jerusalem, for It Is Their Qibla",
+        "order": "357.00000000000000000000"
+      },
+      {
+        "id": 523,
+        "value": "Moses, Aaron and Samuel among the Graves: A Vision before the Fall of Ramla",
+        "order": "358.00000000000000000000"
+      },
+      {
+        "id": 541,
+        "value": "I Shall Write You All That Happens on the Day of Hoshaʿna on the Mount of Olives",
+        "order": "375.00000000000000000000"
+      },
+      {
+        "id": 552,
+        "value": "They Went Up the Mount of Olives and Broke the Chair, That No Rabbanite Go Up to Jerusalem",
+        "order": "386.00000000000000000000"
+      },
+      {
+        "id": 557,
+        "value": "On My Arrival in Jerusalem I Prayed for Them",
+        "order": "391.00000000000000000000"
+      },
+      {
+        "id": 558,
+        "value": "Walking around the Gates of Jerusalem and on the Mount of Olives, Station of the Shekhinah",
+        "order": "392.00000000000000000000"
+      },
+      {
+        "id": 559,
+        "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
+        "order": "393.00000000000000000000"
+      },
+      {
+        "id": 560,
+        "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
+        "order": "394.00000000000000000000"
       }
     ],
     "form_he": "אלקודס",
@@ -6258,6 +6633,51 @@
         "id": 489,
         "value": "The Governor on the Mount with Instruments of Torture: Hoshaʿna Rabba under Order",
         "order": "325.00000000000000000000"
+      },
+      {
+        "id": 503,
+        "value": "No Transfer of the Case from Ramla except to the Head of the Academy",
+        "order": "338.00000000000000000000"
+      },
+      {
+        "id": 510,
+        "value": "Come to Tiberias, It Is Cheaper Than Ramla",
+        "order": "345.00000000000000000000"
+      },
+      {
+        "id": 521,
+        "value": "Neither Party to Be Driven from Jerusalem and Filasṭīn",
+        "order": "356.00000000000000000000"
+      },
+      {
+        "id": 523,
+        "value": "Moses, Aaron and Samuel among the Graves: A Vision before the Fall of Ramla",
+        "order": "358.00000000000000000000"
+      },
+      {
+        "id": 540,
+        "value": "The Synagogues Laid Waste, a Remnant Left in the Settlements",
+        "order": "374.00000000000000000000"
+      },
+      {
+        "id": 545,
+        "value": "At Ramla near Lod That Is in Judah: A Marriage Contract",
+        "order": "379.00000000000000000000"
+      },
+      {
+        "id": 546,
+        "value": "A Power of Attorney Drawn at Ramla near Lod in Judah",
+        "order": "380.00000000000000000000"
+      },
+      {
+        "id": 547,
+        "value": "Four Cubits of Ground in My Portion in the Land of Israel: To Bring a Wife from Egypt",
+        "order": "381.00000000000000000000"
+      },
+      {
+        "id": 560,
+        "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
+        "order": "394.00000000000000000000"
       }
     ],
     "form_he": "רמלה",
@@ -6342,9 +6762,24 @@
         "order": "317.00000000000000000000"
       },
       {
-        "id": 499,
-        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
-        "order": "334.00000000000000000000"
+        "id": 501,
+        "value": "None May Sit on This Chair but a Man of al-Shaʾm",
+        "order": "336.00000000000000000000"
+      },
+      {
+        "id": 510,
+        "value": "Come to Tiberias, It Is Cheaper Than Ramla",
+        "order": "345.00000000000000000000"
+      },
+      {
+        "id": 522,
+        "value": "No Headship over the Headship of Jerusalem, for It Is Their Qibla",
+        "order": "357.00000000000000000000"
+      },
+      {
+        "id": 558,
+        "value": "Walking around the Gates of Jerusalem and on the Mount of Olives, Station of the Shekhinah",
+        "order": "392.00000000000000000000"
       }
     ],
     "form_he": "אלשאם",
@@ -6468,9 +6903,9 @@
     "loi_id": "loi_parallel__426",
     "passages": [
       {
-        "id": 499,
-        "value": "All Israel Will Go Up, Whether to Mend or to Help the Truth",
-        "order": "334.00000000000000000000"
+        "id": 501,
+        "value": "None May Sit on This Chair but a Man of al-Shaʾm",
+        "order": "336.00000000000000000000"
       }
     ],
     "form_he": "אלגרב",
@@ -6481,6 +6916,341 @@
         "id": 222,
         "value": "Maghreb",
         "order": "31.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "427": {
+    "id": 427,
+    "order": "141.00000000000000000000",
+    "label": "Ereẓ Pelishtim",
+    "loi_id": "loi_parallel__427",
+    "passages": [
+      {
+        "id": 504,
+        "value": "From Ramla to Tiberias and All the Land of the Gazelle: The Earthquake",
+        "order": "339.00000000000000000000"
+      },
+      {
+        "id": 506,
+        "value": "From the Exile of Bavel He Was Exiled to the Land of Israel to Bow Down",
+        "order": "341.00000000000000000000"
+      }
+    ],
+    "form_he": "ארץ פלשתים",
+    "source": [
+      {
+        "id": 703,
+        "value": "Genesis 21:32",
+        "order": "486.00000000000000000000"
+      }
+    ],
+    "gloss_en": "„the land of the Philistines“, biblical name for the contemporary district around Ramla (Arabic Filasṭīn)",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "428": {
+    "id": 428,
+    "order": "142.00000000000000000000",
+    "label": "Mivẓerei Ḥof ha-Yam",
+    "loi_id": "loi_parallel__428",
+    "passages": [
+      {
+        "id": 504,
+        "value": "From Ramla to Tiberias and All the Land of the Gazelle: The Earthquake",
+        "order": "339.00000000000000000000"
+      }
+    ],
+    "form_he": "מבצרי חוף הים",
+    "source": [],
+    "gloss_en": "the fortresses of the sea coast, down to the fortress of Haifa; one of the regions struck by the earthquake of 1033",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "429": {
+    "id": 429,
+    "order": "143.00000000000000000000",
+    "label": "Ereẓ Ḥemdah",
+    "loi_id": "loi_parallel__429",
+    "passages": [
+      {
+        "id": 505,
+        "value": "Their Pupils Went Down to Bavel: Torah Has Not Diminished among the Sons of the Land",
+        "order": "340.00000000000000000000"
+      }
+    ],
+    "form_he": "ארץ חמדה",
+    "source": [
+      {
+        "id": 709,
+        "value": "Jeremiah 3:19",
+        "order": "492.00000000000000000000"
+      }
+    ],
+    "gloss_en": "the land of desire, the coveted land; biblical and liturgical epithet of the Land of Israel, here in a lament over its devastation",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "430": {
+    "id": 430,
+    "order": "144.00000000000000000000",
+    "label": "al-Dārūm",
+    "loi_id": "loi_parallel__430",
+    "passages": [
+      {
+        "id": 516,
+        "value": "Yellow-Green at Darom, None Riper at Zoar: News of the Aviv",
+        "order": "351.00000000000000000000"
+      }
+    ],
+    "form_he": "אלדארום",
+    "source": [],
+    "gloss_en": "„the South“, the southern district of Palestine, described as the earliest of all regions to ripen",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "431": {
+    "id": 431,
+    "order": "145.00000000000000000000",
+    "label": "Rafaḥ",
+    "loi_id": "loi_parallel__431",
+    "passages": [
+      {
+        "id": 516,
+        "value": "Yellow-Green at Darom, None Riper at Zoar: News of the Aviv",
+        "order": "351.00000000000000000000"
+      }
+    ],
+    "form_he": "רפח",
+    "source": [],
+    "gloss_en": "Rafaḥ, on the southern coast; in no. 43 a Jewish community with its own judge, in no. 301 an area searched for the aviv",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "432": {
+    "id": 432,
+    "order": "146.00000000000000000000",
+    "label": "Zughar (Ẓoʿar)",
+    "loi_id": "loi_parallel__432",
+    "passages": [
+      {
+        "id": 516,
+        "value": "Yellow-Green at Darom, None Riper at Zoar: News of the Aviv",
+        "order": "351.00000000000000000000"
+      }
+    ],
+    "form_he": "זגר",
+    "source": [],
+    "gloss_en": "Zughar, the biblical Zoar, in the Ghawr south of the Dead Sea; searched for the aviv together with its surroundings",
+    "referent": [
+      {
+        "id": 277,
+        "value": "Ghawr",
+        "order": "54.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "433": {
+    "id": 433,
+    "order": "147.00000000000000000000",
+    "label": "Kūrat Ghazza",
+    "loi_id": "loi_parallel__433",
+    "passages": [
+      {
+        "id": 517,
+        "value": "We Stood over a Field near Gaza: A Certificate of the Aviv",
+        "order": "352.00000000000000000000"
+      }
+    ],
+    "form_he": "כורה גזה; עמל גזה",
+    "source": [],
+    "gloss_en": "the district of Gaza, an Arabic administrative term; here the area in which the Karaites inspect the barley fields",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "434": {
+    "id": 434,
+    "order": "148.00000000000000000000",
+    "label": "Filasṭīn",
+    "loi_id": "loi_parallel__434",
+    "passages": [
+      {
+        "id": 521,
+        "value": "Neither Party to Be Driven from Jerusalem and Filasṭīn",
+        "order": "356.00000000000000000000"
+      }
+    ],
+    "form_he": "פלסטין",
+    "source": [],
+    "gloss_en": "Filasṭīn, the Arabic administrative name, in a caliphal order named beside Jerusalem as an area from which the Rabbanite leaders may not be driven; according to Gil probably in the narrower sense of Ramla",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "435": {
+    "id": 435,
+    "order": "149.00000000000000000000",
+    "label": "Ereẓ ha-Qodesh",
+    "loi_id": "loi_parallel__435",
+    "passages": [
+      {
+        "id": 524,
+        "value": "Four Cubits of My Portion in the Land of Israel: A Deed Drawn in Fustat",
+        "order": "359.00000000000000000000"
+      }
+    ],
+    "form_he": "ארץ הקדש",
+    "source": [],
+    "gloss_en": "the holy land; here used in plain narrative by a woman in Fustat for the place to which her husband has gone",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "436": {
+    "id": 436,
+    "order": "150.00000000000000000000",
+    "label": "Har Marom",
+    "loi_id": "loi_parallel__436",
+    "passages": [
+      {
+        "id": 554,
+        "value": "From the City of the Great King: The Remnant of the High Mountain",
+        "order": "388.00000000000000000000"
+      }
+    ],
+    "form_he": "הר מרום",
+    "source": [
+      {
+        "id": 761,
+        "value": "Ezekiel 20:40",
+        "order": "544.00000000000000000000"
+      }
+    ],
+    "gloss_en": "the lofty mountain",
+    "referent": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "437": {
+    "id": 437,
+    "order": "151.00000000000000000000",
+    "label": "Baladunā",
+    "loi_id": "loi_parallel__437",
+    "passages": [
+      {
+        "id": 555,
+        "value": "A Hundred and Fifty Dinars a Year from the Rabbanites of Jerusalem",
+        "order": "389.00000000000000000000"
+      }
+    ],
+    "form_he": "בלדנא (arab. بلدنا)",
+    "source": [],
+    "gloss_en": "our city",
+    "referent": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "438": {
+    "id": 438,
+    "order": "152.00000000000000000000",
+    "label": "Qivrei Avot",
+    "loi_id": "loi_parallel__438",
+    "passages": [
+      {
+        "id": 559,
+        "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
+        "order": "393.00000000000000000000"
+      }
+    ],
+    "form_he": "קברי אבות",
+    "source": [],
+    "gloss_en": "the graves of the fathers",
+    "referent": [
+      {
+        "id": 279,
+        "value": "Hebron",
+        "order": "56.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "439": {
+    "id": 439,
+    "order": "153.00000000000000000000",
+    "label": "al-Ḥiṣn",
+    "loi_id": "loi_parallel__439",
+    "passages": [
+      {
+        "id": 560,
+        "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
+        "order": "394.00000000000000000000"
+      }
+    ],
+    "form_he": "אלחצן (arab. لحصن)",
+    "source": [],
+    "gloss_en": "the fortress",
+    "referent": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
       }
     ],
     "commentary": ""
