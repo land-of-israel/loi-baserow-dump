@@ -119,6 +119,11 @@
         "id": 544,
         "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
         "order": "378.00000000000000000000"
+      },
+      {
+        "id": 628,
+        "value": "At the Gates of the Temple and on the Mount of Olives, under the Wings of His Shekhinah",
+        "order": "429.00000000000000000000"
       }
     ],
     "form_he": "עיר הקודש",
@@ -199,6 +204,11 @@
         "id": 544,
         "value": "They Took the Land of the Gazelle from Edom, and Israel Showed Them the Place of the Temple",
         "order": "378.00000000000000000000"
+      },
+      {
+        "id": 618,
+        "value": "Two Dinars for Every Corpse: By Which Gate May We Carry Our Dead?",
+        "order": "419.00000000000000000000"
       }
     ],
     "form_he": "ציון",
@@ -429,6 +439,16 @@
         "id": 558,
         "value": "Walking around the Gates of Jerusalem and on the Mount of Olives, Station of the Shekhinah",
         "order": "392.00000000000000000000"
+      },
+      {
+        "id": 562,
+        "value": "He Clings to the Mount of Olives and the Temple of the Lord: Toledans in Jerusalem",
+        "order": "396.00000000000000000000"
+      },
+      {
+        "id": 628,
+        "value": "At the Gates of the Temple and on the Mount of Olives, under the Wings of His Shekhinah",
+        "order": "429.00000000000000000000"
       }
     ],
     "form_he": "הר הזתים",
@@ -784,6 +804,16 @@
         "id": 550,
         "value": "To Strengthen the Repair of the House of the Lord: The Academy in Tyre as Temple Court",
         "order": "384.00000000000000000000"
+      },
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 625,
+        "value": "Merchants of Toledo or Pilgrims Returned to Madrid; the Joy of Jerusalem with All Israel",
+        "order": "426.00000000000000000000"
       }
     ],
     "form_he": "ירושלים",
@@ -3190,6 +3220,11 @@
         "id": 547,
         "value": "Four Cubits of Ground in My Portion in the Land of Israel: To Bring a Wife from Egypt",
         "order": "381.00000000000000000000"
+      },
+      {
+        "id": 619,
+        "value": "The Quarter of the Jews near the Synagogue; Isaac Went to the Graves of the Fathers",
+        "order": "420.00000000000000000000"
       }
     ],
     "form_he": "יהודה",
@@ -3568,6 +3603,21 @@
         "id": 550,
         "value": "To Strengthen the Repair of the House of the Lord: The Academy in Tyre as Temple Court",
         "order": "384.00000000000000000000"
+      },
+      {
+        "id": 573,
+        "value": "Corals Sell Poorly in Jerusalem, for It Is a Poor City",
+        "order": "407.00000000000000000000"
+      },
+      {
+        "id": 621,
+        "value": "The Land Is Dead and Its People Poor, Especially in Jerusalem",
+        "order": "422.00000000000000000000"
+      },
+      {
+        "id": 628,
+        "value": "At the Gates of the Temple and on the Mount of Olives, under the Wings of His Shekhinah",
+        "order": "429.00000000000000000000"
       }
     ],
     "form_he": "מקדש / במקדש",
@@ -3982,6 +4032,21 @@
         "id": 303,
         "value": "We Made Ourselves in Bavel like Ereẓ Israel: The Borders, the Bridge of Maḥoza, and Two Legal Zones",
         "order": "274.00000000000000000000"
+      },
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 622,
+        "value": "Not in Ashkelon, nor in Ramla, nor in Jerusalem: The Liveliest Prices in al-Shaʾm",
+        "order": "423.00000000000000000000"
+      },
+      {
+        "id": 632,
+        "value": "Proclaim the Ban There in Jerusalem against Those Who Slander the Children",
+        "order": "433.00000000000000000000"
       }
     ],
     "form_he": "אשקלון",
@@ -6599,6 +6664,106 @@
         "id": 560,
         "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
         "order": "394.00000000000000000000"
+      },
+      {
+        "id": 562,
+        "value": "He Clings to the Mount of Olives and the Temple of the Lord: Toledans in Jerusalem",
+        "order": "396.00000000000000000000"
+      },
+      {
+        "id": 563,
+        "value": "After the Fast We Go to the Graves of the Fathers",
+        "order": "397.00000000000000000000"
+      },
+      {
+        "id": 568,
+        "value": "Return to Blessed Jerusalem: Barzillai and the Race That Is Not to the Swift",
+        "order": "402.00000000000000000000"
+      },
+      {
+        "id": 569,
+        "value": "If God Frees Me from Rūm I Shall Dwell in Jerusalem",
+        "order": "403.00000000000000000000"
+      },
+      {
+        "id": 573,
+        "value": "Corals Sell Poorly in Jerusalem, for It Is a Poor City",
+        "order": "407.00000000000000000000"
+      },
+      {
+        "id": 574,
+        "value": "Of the People of Rūm Who Came, One Is in Jerusalem until Now",
+        "order": "408.00000000000000000000"
+      },
+      {
+        "id": 575,
+        "value": "And in Jerusalem There Is Hunger",
+        "order": "409.00000000000000000000"
+      },
+      {
+        "id": 578,
+        "value": "I Reckoned the Month of Tishri Would Find You in Jerusalem, May It Soon Be Built",
+        "order": "412.00000000000000000000"
+      },
+      {
+        "id": 579,
+        "value": "That Exalted Sight: Arrival in Jerusalem through Snow",
+        "order": "413.00000000000000000000"
+      },
+      {
+        "id": 614,
+        "value": "A Dinar for the Head, a Half for the Av, a Quarter for the Third",
+        "order": "415.00000000000000000000"
+      },
+      {
+        "id": 615,
+        "value": "May God Make Your Journey from Blessed Jerusalem an Atonement and Forgiveness",
+        "order": "416.00000000000000000000"
+      },
+      {
+        "id": 616,
+        "value": "By the Right of Jerusalem, Your Letter Has Arrived",
+        "order": "417.00000000000000000000"
+      },
+      {
+        "id": 617,
+        "value": "By Glorious Jerusalem, I Eat Only What Is My Own; There Is No Profit in This City",
+        "order": "418.00000000000000000000"
+      },
+      {
+        "id": 619,
+        "value": "The Quarter of the Jews near the Synagogue; Isaac Went to the Graves of the Fathers",
+        "order": "420.00000000000000000000"
+      },
+      {
+        "id": 620,
+        "value": "To the Graves of the Fathers and on to Zoar; Up to Jerusalem for Passover",
+        "order": "421.00000000000000000000"
+      },
+      {
+        "id": 622,
+        "value": "Not in Ashkelon, nor in Ramla, nor in Jerusalem: The Liveliest Prices in al-Shaʾm",
+        "order": "423.00000000000000000000"
+      },
+      {
+        "id": 624,
+        "value": "I Am Going Up to Jerusalem; By Means of Four Cubits of Ground",
+        "order": "425.00000000000000000000"
+      },
+      {
+        "id": 629,
+        "value": "To the Head of the Academy of Jerusalem through Your Hands",
+        "order": "430.00000000000000000000"
+      },
+      {
+        "id": 631,
+        "value": "To Jerusalem the Inhabited, the Gate of the Cave",
+        "order": "432.00000000000000000000"
+      },
+      {
+        "id": 632,
+        "value": "Proclaim the Ban There in Jerusalem against Those Who Slander the Children",
+        "order": "433.00000000000000000000"
       }
     ],
     "form_he": "אלקודס",
@@ -6678,6 +6843,26 @@
         "id": 560,
         "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
         "order": "394.00000000000000000000"
+      },
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 613,
+        "value": "They Resolved to Send the Agent Out to al-Shaʾm",
+        "order": "414.00000000000000000000"
+      },
+      {
+        "id": 621,
+        "value": "The Land Is Dead and Its People Poor, Especially in Jerusalem",
+        "order": "422.00000000000000000000"
+      },
+      {
+        "id": 622,
+        "value": "Not in Ashkelon, nor in Ramla, nor in Jerusalem: The Liveliest Prices in al-Shaʾm",
+        "order": "423.00000000000000000000"
       }
     ],
     "form_he": "רמלה",
@@ -6780,6 +6965,46 @@
         "id": 558,
         "value": "Walking around the Gates of Jerusalem and on the Mount of Olives, Station of the Shekhinah",
         "order": "392.00000000000000000000"
+      },
+      {
+        "id": 562,
+        "value": "He Clings to the Mount of Olives and the Temple of the Lord: Toledans in Jerusalem",
+        "order": "396.00000000000000000000"
+      },
+      {
+        "id": 564,
+        "value": "The State of al-Shaʾm Has Improved: Prayer in This Hallowed Place",
+        "order": "398.00000000000000000000"
+      },
+      {
+        "id": 572,
+        "value": "To Winter in al-Shaʾm or Laodicea",
+        "order": "406.00000000000000000000"
+      },
+      {
+        "id": 574,
+        "value": "Of the People of Rūm Who Came, One Is in Jerusalem until Now",
+        "order": "408.00000000000000000000"
+      },
+      {
+        "id": 613,
+        "value": "They Resolved to Send the Agent Out to al-Shaʾm",
+        "order": "414.00000000000000000000"
+      },
+      {
+        "id": 622,
+        "value": "Not in Ashkelon, nor in Ramla, nor in Jerusalem: The Liveliest Prices in al-Shaʾm",
+        "order": "423.00000000000000000000"
+      },
+      {
+        "id": 623,
+        "value": "The People of al-Shaʾm and the Maghribis Sought It: Spices of al-Shaʾm and of the East",
+        "order": "424.00000000000000000000"
+      },
+      {
+        "id": 627,
+        "value": "From Damascus to the Whole of al-Shaʾm",
+        "order": "428.00000000000000000000"
       }
     ],
     "form_he": "אלשאם",
@@ -7067,6 +7292,11 @@
         "id": 516,
         "value": "Yellow-Green at Darom, None Riper at Zoar: News of the Aviv",
         "order": "351.00000000000000000000"
+      },
+      {
+        "id": 620,
+        "value": "To the Graves of the Fathers and on to Zoar; Up to Jerusalem for Passover",
+        "order": "421.00000000000000000000"
       }
     ],
     "form_he": "זגר",
@@ -7217,6 +7447,21 @@
         "id": 559,
         "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
         "order": "393.00000000000000000000"
+      },
+      {
+        "id": 563,
+        "value": "After the Fast We Go to the Graves of the Fathers",
+        "order": "397.00000000000000000000"
+      },
+      {
+        "id": 619,
+        "value": "The Quarter of the Jews near the Synagogue; Isaac Went to the Graves of the Fathers",
+        "order": "420.00000000000000000000"
+      },
+      {
+        "id": 620,
+        "value": "To the Graves of the Fathers and on to Zoar; Up to Jerusalem for Passover",
+        "order": "421.00000000000000000000"
       }
     ],
     "form_he": "קברי אבות",
@@ -7251,6 +7496,209 @@
         "id": 36,
         "value": "Jerusalem",
         "order": "4.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "440": {
+    "id": 440,
+    "order": "154.00000000000000000000",
+    "label": "Ẓor",
+    "loi_id": "loi_parallel__440",
+    "passages": [
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 627,
+        "value": "From Damascus to the Whole of al-Shaʾm",
+        "order": "428.00000000000000000000"
+      }
+    ],
+    "form_he": "צור",
+    "source": [
+      {
+        "id": 763,
+        "value": "Joshua 19:29",
+        "order": "546.00000000000000000000"
+      }
+    ],
+    "gloss_en": "Tyre",
+    "referent": [
+      {
+        "id": 276,
+        "value": "Tyre",
+        "order": "53.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "441": {
+    "id": 441,
+    "order": "155.00000000000000000000",
+    "label": "Yafo",
+    "loi_id": "loi_parallel__441",
+    "passages": [
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      }
+    ],
+    "form_he": "יפו; jud.-arab. יאפא, יאפה (Yāfā)",
+    "source": [
+      {
+        "id": 764,
+        "value": "Joshua 19:46",
+        "order": "547.00000000000000000000"
+      }
+    ],
+    "gloss_en": "Jaffa",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "442": {
+    "id": 442,
+    "order": "156.00000000000000000000",
+    "label": "Balad al-Rūm",
+    "loi_id": "loi_parallel__442",
+    "passages": [
+      {
+        "id": 569,
+        "value": "If God Frees Me from Rūm I Shall Dwell in Jerusalem",
+        "order": "403.00000000000000000000"
+      }
+    ],
+    "form_he": "בלד אלרום",
+    "source": [],
+    "gloss_en": "the land of the Romans (Byzantium)",
+    "referent": [
+      {
+        "id": 143,
+        "value": "Byzantine Empire",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "443": {
+    "id": 443,
+    "order": "157.00000000000000000000",
+    "label": "al-Lādhiqiyya",
+    "loi_id": "loi_parallel__443",
+    "passages": [
+      {
+        "id": 572,
+        "value": "To Winter in al-Shaʾm or Laodicea",
+        "order": "406.00000000000000000000"
+      }
+    ],
+    "form_he": "אללאדקיה",
+    "source": [],
+    "gloss_en": "Laodicea (Latakia)",
+    "referent": [
+      {
+        "id": 215,
+        "value": "Syria",
+        "order": "24.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "476": {
+    "id": 476,
+    "order": "158.00000000000000000000",
+    "label": "al-Balad",
+    "loi_id": "loi_parallel__476",
+    "passages": [
+      {
+        "id": 621,
+        "value": "The Land Is Dead and Its People Poor, Especially in Jerusalem",
+        "order": "422.00000000000000000000"
+      }
+    ],
+    "form_he": "אלבלד",
+    "source": [],
+    "gloss_en": "the land; the town",
+    "referent": [
+      {
+        "id": 3,
+        "value": "Eretz Israel/Palestine",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "477": {
+    "id": 477,
+    "order": "159.00000000000000000000",
+    "label": "al-Sharq",
+    "loi_id": "loi_parallel__477",
+    "passages": [
+      {
+        "id": 623,
+        "value": "The People of al-Shaʾm and the Maghribis Sought It: Spices of al-Shaʾm and of the East",
+        "order": "424.00000000000000000000"
+      }
+    ],
+    "form_he": "אלשרק",
+    "source": [],
+    "gloss_en": "the East",
+    "referent": [],
+    "commentary": ""
+  },
+  "478": {
+    "id": 478,
+    "order": "160.00000000000000000000",
+    "label": "al-Maghrib",
+    "loi_id": "loi_parallel__478",
+    "passages": [
+      {
+        "id": 623,
+        "value": "The People of al-Shaʾm and the Maghribis Sought It: Spices of al-Shaʾm and of the East",
+        "order": "424.00000000000000000000"
+      }
+    ],
+    "form_he": "אלמגרב",
+    "source": [],
+    "gloss_en": "the West, the Maghreb",
+    "referent": [
+      {
+        "id": 222,
+        "value": "Maghreb",
+        "order": "31.00000000000000000000"
+      }
+    ],
+    "commentary": ""
+  },
+  "479": {
+    "id": 479,
+    "order": "161.00000000000000000000",
+    "label": "Dammeseq",
+    "loi_id": "loi_parallel__479",
+    "passages": [
+      {
+        "id": 627,
+        "value": "From Damascus to the Whole of al-Shaʾm",
+        "order": "428.00000000000000000000"
+      }
+    ],
+    "form_he": "דמשק",
+    "source": [],
+    "gloss_en": "Damascus",
+    "referent": [
+      {
+        "id": 275,
+        "value": "Damascus",
+        "order": "52.00000000000000000000"
       }
     ],
     "commentary": ""

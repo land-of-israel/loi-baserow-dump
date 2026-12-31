@@ -2018,5 +2018,765 @@
     "idno": "TS 13 J 15, f. 23",
     "loi_id": "loi_ms__133",
     "facsimile": ""
+  },
+  "134": {
+    "id": 134,
+    "order": "102.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 9, f. 4"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 9, f. 4",
+    "loi_id": "loi_ms__134",
+    "facsimile": ""
+  },
+  "135": {
+    "id": 135,
+    "order": "103.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS Box Misc. 28, f. 225"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS Box Misc. 28, f. 225",
+    "loi_id": "loi_ms__135",
+    "facsimile": ""
+  },
+  "136": {
+    "id": 136,
+    "order": "104.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 13, f. 5"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 13, f. 5",
+    "loi_id": "loi_ms__136",
+    "facsimile": ""
+  },
+  "137": {
+    "id": 137,
+    "order": "105.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 6, f. 22"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 6, f. 22",
+    "loi_id": "loi_ms__137",
+    "facsimile": ""
+  },
+  "138": {
+    "id": 138,
+    "order": "106.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 17, f. 18"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 17, f. 18",
+    "loi_id": "loi_ms__138",
+    "facsimile": ""
+  },
+  "139": {
+    "id": 139,
+    "order": "107.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 10,
+        "value": "UPenn, Dropsie 411"
+      }
+    ],
+    "library": [
+      {
+        "id": 10,
+        "value": "UPenn",
+        "order": "10.00000000000000000000"
+      }
+    ],
+    "idno": "Dropsie 411",
+    "loi_id": "loi_ms__139",
+    "facsimile": ""
+  },
+  "140": {
+    "id": 140,
+    "order": "108.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 11,
+        "value": "LHAS, DK 333"
+      }
+    ],
+    "library": [
+      {
+        "id": 11,
+        "value": "LHAS",
+        "order": "11.00000000000000000000"
+      }
+    ],
+    "idno": "DK 333",
+    "loi_id": "loi_ms__140",
+    "facsimile": ""
+  },
+  "141": {
+    "id": 141,
+    "order": "109.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 16, f. 4"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 16, f. 4",
+    "loi_id": "loi_ms__141",
+    "facsimile": ""
+  },
+  "142": {
+    "id": 142,
+    "order": "110.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 16, f. 7"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 16, f. 7",
+    "loi_id": "loi_ms__142",
+    "facsimile": ""
+  },
+  "143": {
+    "id": 143,
+    "order": "111.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 14, f. 18"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 14, f. 18",
+    "loi_id": "loi_ms__143",
+    "facsimile": ""
+  },
+  "144": {
+    "id": 144,
+    "order": "112.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 8 J 38, f. 7"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 8 J 38, f. 7",
+    "loi_id": "loi_ms__144",
+    "facsimile": ""
+  },
+  "145": {
+    "id": 145,
+    "order": "113.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 5,
+        "value": "JTS, JTS Geniza Misc. 15"
+      }
+    ],
+    "library": [
+      {
+        "id": 5,
+        "value": "JTS",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "idno": "JTS Geniza Misc. 15",
+    "loi_id": "loi_ms__145",
+    "facsimile": ""
+  },
+  "146": {
+    "id": 146,
+    "order": "114.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 6,
+        "value": "ULC, ULC Or 1080 J 78"
+      }
+    ],
+    "library": [
+      {
+        "id": 6,
+        "value": "ULC",
+        "order": "6.00000000000000000000"
+      }
+    ],
+    "idno": "ULC Or 1080 J 78",
+    "loi_id": "loi_ms__146",
+    "facsimile": ""
+  },
+  "147": {
+    "id": 147,
+    "order": "115.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 12.364"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 12.364",
+    "loi_id": "loi_ms__147",
+    "facsimile": ""
+  },
+  "148": {
+    "id": 148,
+    "order": "116.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 26, f. 4"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 26, f. 4",
+    "loi_id": "loi_ms__148",
+    "facsimile": ""
+  },
+  "149": {
+    "id": 149,
+    "order": "117.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 10 J 15, f. 12"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 10 J 15, f. 12",
+    "loi_id": "loi_ms__149",
+    "facsimile": ""
+  },
+  "150": {
+    "id": 150,
+    "order": "118.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 11,
+        "value": "LHAS, DK XV"
+      }
+    ],
+    "library": [
+      {
+        "id": 11,
+        "value": "LHAS",
+        "order": "11.00000000000000000000"
+      }
+    ],
+    "idno": "DK XV",
+    "loi_id": "loi_ms__150",
+    "facsimile": ""
+  },
+  "151": {
+    "id": 151,
+    "order": "119.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS Box Misc. 25, f. 124"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS Box Misc. 25, f. 124",
+    "loi_id": "loi_ms__151",
+    "facsimile": ""
+  },
+  "181": {
+    "id": 181,
+    "order": "120.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 10 J 15, f. 5"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 10 J 15, f. 5",
+    "loi_id": "loi_ms__181",
+    "facsimile": ""
+  },
+  "182": {
+    "id": 182,
+    "order": "121.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS Box Misc. 28, f. 199"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS Box Misc. 28, f. 199",
+    "loi_id": "loi_ms__182",
+    "facsimile": ""
+  },
+  "183": {
+    "id": 183,
+    "order": "122.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 1,
+        "value": "Bodl., Bodl MS Heb d 66, f. 60"
+      }
+    ],
+    "library": [
+      {
+        "id": 1,
+        "value": "Bodl.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "idno": "Bodl MS Heb d 66, f. 60",
+    "loi_id": "loi_ms__183",
+    "facsimile": ""
+  },
+  "184": {
+    "id": 184,
+    "order": "123.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 25, f. 12"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 25, f. 12",
+    "loi_id": "loi_ms__184",
+    "facsimile": ""
+  },
+  "185": {
+    "id": 185,
+    "order": "124.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 8 J 19, f. 23"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 8 J 19, f. 23",
+    "loi_id": "loi_ms__185",
+    "facsimile": ""
+  },
+  "186": {
+    "id": 186,
+    "order": "125.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 10 J 5, f. 10 + TS 10 J 11, f. 13"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 10 J 5, f. 10 + TS 10 J 11, f. 13",
+    "loi_id": "loi_ms__186",
+    "facsimile": ""
+  },
+  "187": {
+    "id": 187,
+    "order": "126.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 7,
+        "value": "FGA, Gottheil–Worrell 27"
+      }
+    ],
+    "library": [
+      {
+        "id": 7,
+        "value": "FGA",
+        "order": "7.00000000000000000000"
+      }
+    ],
+    "idno": "Gottheil–Worrell 27",
+    "loi_id": "loi_ms__187",
+    "facsimile": ""
+  },
+  "188": {
+    "id": 188,
+    "order": "127.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 5,
+        "value": "JTS, ENA 4100, f. 8"
+      }
+    ],
+    "library": [
+      {
+        "id": 5,
+        "value": "JTS",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "idno": "ENA 4100, f. 8",
+    "loi_id": "loi_ms__188",
+    "facsimile": ""
+  },
+  "189": {
+    "id": 189,
+    "order": "128.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 44,
+        "value": "AIU, Consistoire israélite VII E 4"
+      }
+    ],
+    "library": [
+      {
+        "id": 44,
+        "value": "AIU",
+        "order": "12.00000000000000000000"
+      }
+    ],
+    "idno": "Consistoire israélite VII E 4",
+    "loi_id": "loi_ms__189",
+    "facsimile": ""
+  },
+  "190": {
+    "id": 190,
+    "order": "129.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 10 J 16, f. 10"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 10 J 16, f. 10",
+    "loi_id": "loi_ms__190",
+    "facsimile": ""
+  },
+  "191": {
+    "id": 191,
+    "order": "130.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 45,
+        "value": "NLI, National Library Jerusalem, 4°577.3, no. 2"
+      }
+    ],
+    "library": [
+      {
+        "id": 45,
+        "value": "NLI",
+        "order": "13.00000000000000000000"
+      }
+    ],
+    "idno": "National Library Jerusalem, 4°577.3, no. 2",
+    "loi_id": "loi_ms__191",
+    "facsimile": ""
+  },
+  "192": {
+    "id": 192,
+    "order": "131.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 10 J 5, f. 12"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 10 J 5, f. 12",
+    "loi_id": "loi_ms__192",
+    "facsimile": ""
+  },
+  "193": {
+    "id": 193,
+    "order": "132.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS 13 J 23, f. 22"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS 13 J 23, f. 22",
+    "loi_id": "loi_ms__193",
+    "facsimile": ""
+  },
+  "194": {
+    "id": 194,
+    "order": "133.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 1,
+        "value": "Bodl., Bodl MS Heb b 3, f. 24"
+      }
+    ],
+    "library": [
+      {
+        "id": 1,
+        "value": "Bodl.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "idno": "Bodl MS Heb b 3, f. 24",
+    "loi_id": "loi_ms__194",
+    "facsimile": ""
+  },
+  "195": {
+    "id": 195,
+    "order": "134.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 6,
+        "value": "ULC, ULC Or 1080 J 42"
+      }
+    ],
+    "library": [
+      {
+        "id": 6,
+        "value": "ULC",
+        "order": "6.00000000000000000000"
+      }
+    ],
+    "idno": "ULC Or 1080 J 42",
+    "loi_id": "loi_ms__195",
+    "facsimile": ""
+  },
+  "196": {
+    "id": 196,
+    "order": "135.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 2,
+        "value": "CUL-TS, TS AS 145.107"
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "value": "CUL-TS",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "idno": "TS AS 145.107",
+    "loi_id": "loi_ms__196",
+    "facsimile": ""
+  },
+  "197": {
+    "id": 197,
+    "order": "136.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 6,
+        "value": "ULC, Mosseri V 363 (5) [= L. 162a]"
+      }
+    ],
+    "library": [
+      {
+        "id": 6,
+        "value": "ULC",
+        "order": "6.00000000000000000000"
+      }
+    ],
+    "idno": "Mosseri V 363 (5) [= L. 162a]",
+    "loi_id": "loi_ms__197",
+    "facsimile": ""
+  },
+  "198": {
+    "id": 198,
+    "order": "137.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 1,
+        "value": "Bodl., Bodl MS Heb d 66, f. 12"
+      }
+    ],
+    "library": [
+      {
+        "id": 1,
+        "value": "Bodl.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "idno": "Bodl MS Heb d 66, f. 12",
+    "loi_id": "loi_ms__198",
+    "facsimile": ""
+  },
+  "199": {
+    "id": 199,
+    "order": "138.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 46,
+        "value": "Private Collection, MS Chapira 1*"
+      }
+    ],
+    "library": [
+      {
+        "id": 46,
+        "value": "Private Collection",
+        "order": "14.00000000000000000000"
+      }
+    ],
+    "idno": "MS Chapira 1*",
+    "loi_id": "loi_ms__199",
+    "facsimile": ""
+  },
+  "200": {
+    "id": 200,
+    "order": "139.00000000000000000000",
+    "shelfmark": [
+      {
+        "id": 6,
+        "value": "ULC, Mosseri V 363 (4) [= L. II 30d]"
+      }
+    ],
+    "library": [
+      {
+        "id": 6,
+        "value": "ULC",
+        "order": "6.00000000000000000000"
+      }
+    ],
+    "idno": "Mosseri V 363 (4) [= L. II 30d]",
+    "loi_id": "loi_ms__200",
+    "facsimile": ""
   }
 }

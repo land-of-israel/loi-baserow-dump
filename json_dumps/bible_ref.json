@@ -5837,5 +5837,197 @@
         "order": "150.00000000000000000000"
       }
     ]
+  },
+  "762": {
+    "id": 762,
+    "order": "545.00000000000000000000",
+    "bible": "II Chronicles 15:5",
+    "text": "At those times, no wayfarer was safe, for there was much tumult among all the inhabitants of the lands.",
+    "url": "https://www.sefaria.org/II_Chronicles.15.5?lang=bi",
+    "loi_id": "loi_biblref__762",
+    "text_he": "וּבָעִתִּים הָהֵם אֵין שָׁלוֹם לַיּוֹצֵא וְלַבָּא כִּי מְהוּמֹת רַבּוֹת עַל כׇּל־יֹשְׁבֵי הָאֲרָצוֹת",
+    "designations": []
+  },
+  "763": {
+    "id": 763,
+    "order": "546.00000000000000000000",
+    "bible": "Joshua 19:29",
+    "text": "וְשָׁב הַגְּבוּל הָרָמָה וְעַד־עִיר מִבְצַר־צֹר וְשָׁב הַגְּבוּל חֹסָה (ויהיו) [וְהָיוּ] תֹצְאֹתָיו הַיָּמָּה מֵחֶבֶל אַכְזִיבָה",
+    "url": "https://www.sefaria.org/Joshua.19.29?lang=bi",
+    "loi_id": "loi_biblref__763",
+    "text_he": "The boundary turned to Ramah and on to the fortified city of Tyre; then the boundary turned to Hosah and it ran on westward to Mehebel, Achzib,",
+    "designations": [
+      {
+        "id": 440,
+        "value": "Ẓor",
+        "order": "154.00000000000000000000"
+      }
+    ]
+  },
+  "764": {
+    "id": 764,
+    "order": "547.00000000000000000000",
+    "bible": "Joshua 19:46",
+    "text": "Me-jarkon, and Rakkon, at the border near Joppa.",
+    "url": "https://www.sefaria.org/Joshua.19.46?lang=bi",
+    "loi_id": "loi_biblref__764",
+    "text_he": "וּמֵי הַיַּרְקוֹן וְהָרַקּוֹן עִם־הַגְּבוּל מוּל יָפוֹ",
+    "designations": [
+      {
+        "id": 441,
+        "value": "Yafo",
+        "order": "155.00000000000000000000"
+      }
+    ]
+  },
+  "765": {
+    "id": 765,
+    "order": "548.00000000000000000000",
+    "bible": "Psalms 42:5",
+    "text": "When I think of this, I pour out my soul:\nhow I walked with the crowd, moved with them, \nthe festive throng, to the House of God\nwith joyous shouts of praise.",
+    "url": "https://www.sefaria.org/Psalms.42.5?lang=bi",
+    "loi_id": "loi_biblref__765",
+    "text_he": "אֵלֶּה אֶזְכְּרָה  וְאֶשְׁפְּכָה עָלַי  נַפְשִׁי כִּי אֶעֱבֹר  בַּסָּךְ אֶדַּדֵּם עַד־בֵּית־אֱלֹהִים בְּקוֹל־רִנָּה וְתוֹדָה הָמוֹן חוֹגֵג",
+    "designations": []
+  },
+  "766": {
+    "id": 766,
+    "order": "549.00000000000000000000",
+    "bible": "II Samuel 19:38",
+    "text": "Let your servant go back, and let me die in my own town, near the graves of my father and mother. But here is your servant Chimham; let him cross with my lord the king, and do for him as you see fit.”",
+    "url": "https://www.sefaria.org/II_Samuel.19.38?lang=bi",
+    "loi_id": "loi_biblref__766",
+    "text_he": "יָשׇׁב־נָא עַבְדְּךָ וְאָמֻת בְּעִירִי עִם קֶבֶר אָבִי וְאִמִּי וְהִנֵּה  עַבְדְּךָ כִמְהָם יַעֲבֹר עִם־אֲדֹנִי הַמֶּלֶךְ וַעֲשֵׂה־לוֹ אֵת אֲשֶׁר־טוֹב בְּעֵינֶיךָ",
+    "designations": []
+  },
+  "767": {
+    "id": 767,
+    "order": "550.00000000000000000000",
+    "bible": "Ecclesiastes 9:11",
+    "text": "I have further observed under the sun that\nThe race is not won by the swift,\nNor the battle by the valiant;\nNor is bread won by the wise,\nNor wealth by the intelligent,\nNor favor by the learned.\nFor the time of mischance comes to all.",
+    "url": "https://www.sefaria.org/Ecclesiastes.9?lang=bi",
+    "loi_id": "loi_biblref__767",
+    "text_he": "שַׁבְתִּי וְרָאֹה תַחַת־הַשֶּׁמֶשׁ כִּי לֹא לַקַּלִּים הַמֵּרוֹץ וְלֹא לַגִּבּוֹרִים הַמִּלְחָמָה וְגַם לֹא לַחֲכָמִים לֶחֶם וְגַם לֹא לַנְּבֹנִים עֹשֶׁר וְגַם לֹא לַיֹּדְעִים חֵן כִּי־עֵת וָפֶגַע יִקְרֶה אֶת־כֻּלָּם",
+    "designations": []
+  },
+  "768": {
+    "id": 768,
+    "order": "551.00000000000000000000",
+    "bible": "Psalms 139:14",
+    "text": "I praise You,\nfor I am awesomely, wondrously made;\nYour work is wonderful;\nI know it very well.",
+    "url": "https://www.sefaria.org/Psalms.139.14?lang=bi",
+    "loi_id": "loi_biblref__768",
+    "text_he": "אוֹדְךָ עַל כִּי נוֹרָאוֹת נִפְלֵיתִי נִפְלָאִים מַעֲשֶׂיךָ וְנַפְשִׁי יֹדַעַת מְאֹד",
+    "designations": []
+  },
+  "769": {
+    "id": 769,
+    "order": "552.00000000000000000000",
+    "bible": "Psalms 35:10",
+    "text": "All my bones shall say,\n“ETERNAL One, who is like You?\nYou save a pauper from someone stronger,\na needy pauper from a despoiler.”",
+    "url": "https://www.sefaria.org/Psalms.35.10?lang=bi",
+    "loi_id": "loi_biblref__769",
+    "text_he": "כׇּל־עַצְמוֹתַי  תֹּאמַרְנָה יְהֹוָה מִי־כָמוֹךָ מַצִּיל עָנִי מֵחָזָק מִמֶּנּוּ וְעָנִי וְאֶבְיוֹן מִגֹּזְלוֹ",
+    "designations": []
+  },
+  "770": {
+    "id": 770,
+    "order": "553.00000000000000000000",
+    "bible": "bKetubbot 111a",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__770",
+    "text_he": "",
+    "designations": []
+  },
+  "771": {
+    "id": 771,
+    "order": "554.00000000000000000000",
+    "bible": "Psalms 147:2",
+    "text": "GOD rebuilds Jerusalem,\ngathering in the exiles of Israel—",
+    "url": "https://www.sefaria.org/Psalms.147.2?lang=bi",
+    "loi_id": "loi_biblref__771",
+    "text_he": "בּוֹנֵה יְרוּשָׁלַ͏ִם יְהֹוָה נִדְחֵי יִשְׂרָאֵל יְכַנֵּס",
+    "designations": []
+  },
+  "772": {
+    "id": 772,
+    "order": "555.00000000000000000000",
+    "bible": "Zechariah 1:3",
+    "text": "Say to them further:\nThus said GOD of Hosts: Turn back to me—says GOD of Hosts—and I will turn back to you—said GOD of Hosts.",
+    "url": "https://www.sefaria.org/Zechariah.1.3?lang=bi",
+    "loi_id": "loi_biblref__772",
+    "text_he": "וְאָמַרְתָּ אֲלֵהֶם כֹּה אָמַר יְהֹוָה צְבָאוֹת שׁוּבוּ אֵלַי נְאֻם יְהֹוָה צְבָאוֹת וְאָשׁוּב אֲלֵיכֶם אָמַר יְהֹוָה צְבָאוֹת",
+    "designations": []
+  },
+  "805": {
+    "id": 805,
+    "order": "556.00000000000000000000",
+    "bible": "Malachi 3:7",
+    "text": "From the very days of your ancestors you have turned away from My laws and have not observed them. Turn back to Me, and I will turn back to you—said GOD of Hosts. But you ask, “How shall we turn back?",
+    "url": "https://www.sefaria.org/Malachi.3.7?lang=bi",
+    "loi_id": "loi_biblref__805",
+    "text_he": "לְמִימֵי אֲבֹתֵיכֶם סַרְתֶּם מֵחֻקַּי וְלֹא שְׁמַרְתֶּם שׁוּבוּ אֵלַי וְאָשׁוּבָה אֲלֵיכֶם אָמַר יְהֹוָה צְבָאוֹת וַאֲמַרְתֶּם בַּמֶּה נָשׁוּב",
+    "designations": []
+  },
+  "838": {
+    "id": 838,
+    "order": "557.00000000000000000000",
+    "bible": "Jeremiah 20:8",
+    "text": "For every time I speak, I must cry out,\nMust shout, “Lawlessness and rapine!”\nFor the word of  GOD causes me\nConstant disgrace and contempt.",
+    "url": "https://www.sefaria.org/Jeremiah.20.8?lang=bi",
+    "loi_id": "loi_biblref__838",
+    "text_he": "כִּי־מִדֵּי אֲדַבֵּר אֶזְעָק חָמָס וָשֹׁד אֶקְרָא כִּי־הָיָה דְבַר־יְהֹוָה לִי לְחֶרְפָּה וּלְקֶלֶס כׇּל־הַיּוֹם",
+    "designations": []
+  },
+  "839": {
+    "id": 839,
+    "order": "558.00000000000000000000",
+    "bible": "Isaiah 19:24",
+    "text": "In that day, Israel shall be a third partner with Egypt and Assyria as a blessing on earth;",
+    "url": "https://www.sefaria.org/Isaiah.19.24?lang=bi",
+    "loi_id": "loi_biblref__839",
+    "text_he": "בַּיּוֹם הַהוּא יִהְיֶה יִשְׂרָאֵל שְׁלִישִׁיָּה לְמִצְרַיִם וּלְאַשּׁוּר בְּרָכָה בְּקֶרֶב הָאָרֶץ",
+    "designations": []
+  },
+  "840": {
+    "id": 840,
+    "order": "559.00000000000000000000",
+    "bible": "Judges 20:11",
+    "text": "So Israel’s entire force, united as one, massed against the town.",
+    "url": "https://www.sefaria.org/Judges.20.11?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__840",
+    "text_he": "וַיֵּאָסֵף כׇּל־אִישׁ יִשְׂרָאֵל אֶל־הָעִיר כְּאִישׁ אֶחָד חֲבֵרִים",
+    "designations": []
+  },
+  "841": {
+    "id": 841,
+    "order": "560.00000000000000000000",
+    "bible": "yḤagigah 3,6",
+    "text": "",
+    "url": "",
+    "loi_id": "loi_biblref__841",
+    "text_he": "",
+    "designations": []
+  },
+  "842": {
+    "id": 842,
+    "order": "561.00000000000000000000",
+    "bible": "Ruth 2:12",
+    "text": "May GOD reward your deeds. May you have a full recompense from the ETERNAL, the God of Israel, under whose wings you have sought refuge!”",
+    "url": "https://www.sefaria.org/Ruth.2.12?lang=bi",
+    "loi_id": "loi_biblref__842",
+    "text_he": "יְשַׁלֵּם יְהֹוָה פׇּעֳלֵךְ וּתְהִי מַשְׂכֻּרְתֵּךְ שְׁלֵמָה מֵעִם יְהֹוָה אֱלֹהֵי יִשְׂרָאֵל אֲשֶׁר־בָּאת לַחֲסוֹת תַּחַת־כְּנָפָיו",
+    "designations": []
+  },
+  "843": {
+    "id": 843,
+    "order": "562.00000000000000000000",
+    "bible": "Psalms 116:12",
+    "text": "How can I repay GOD \nfor all the bounties given to me?",
+    "url": "https://www.sefaria.org/Psalms.116.12?lang=bi&with=all&lang2=en",
+    "loi_id": "loi_biblref__843",
+    "text_he": "מָה־אָשִׁיב לַיהֹוָה כׇּל־תַּגְמוּלוֹהִי עָלָי",
+    "designations": []
   }
 }

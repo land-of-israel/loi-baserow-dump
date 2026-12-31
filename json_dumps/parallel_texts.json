@@ -790,5 +790,23 @@
     "loi_id": "loi_parallel__216",
     "excerpt_he": "אָז תִּשְׂמַח בְּתוּלָה בְּמָחוֹל וּבַחֻרִים וּזְקֵנִים יַחְדָּו וְהָפַכְתִּי אֶבְלָם לְשָׂשׂוֹן וְנִחַמְתִּים וְשִׂמַּחְתִּים מִיגוֹנָם",
     "url": "https://www.sefaria.org/Jeremiah.31.13?lang=bi"
+  },
+  "217": {
+    "id": 217,
+    "order": "89.00000000000000000000",
+    "label": "Qurʾān 106:3",
+    "excerpt": "",
+    "loi_id": "loi_parallel__217",
+    "excerpt_he": "",
+    "url": ""
+  },
+  "250": {
+    "id": 250,
+    "order": "90.00000000000000000000",
+    "label": "bKetubbot 111a",
+    "excerpt": "",
+    "loi_id": "loi_parallel__250",
+    "excerpt_he": "",
+    "url": ""
   }
 }

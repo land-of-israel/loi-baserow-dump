@@ -310,6 +310,16 @@
         "id": 556,
         "value": "I Proclaimed the Ban on the Day of Hoshaʿna and Renew It Every Festival",
         "order": "390.00000000000000000000"
+      },
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 575,
+        "value": "And in Jerusalem There Is Hunger",
+        "order": "409.00000000000000000000"
       }
     ]
   },
@@ -700,6 +710,11 @@
         "id": 547,
         "value": "Four Cubits of Ground in My Portion in the Land of Israel: To Bring a Wife from Egypt",
         "order": "381.00000000000000000000"
+      },
+      {
+        "id": 624,
+        "value": "I Am Going Up to Jerusalem; By Means of Four Cubits of Ground",
+        "order": "425.00000000000000000000"
       }
     ]
   },
@@ -789,6 +804,11 @@
         "id": 547,
         "value": "Four Cubits of Ground in My Portion in the Land of Israel: To Bring a Wife from Egypt",
         "order": "381.00000000000000000000"
+      },
+      {
+        "id": 624,
+        "value": "I Am Going Up to Jerusalem; By Means of Four Cubits of Ground",
+        "order": "425.00000000000000000000"
       }
     ]
   },
@@ -1139,6 +1159,11 @@
         "id": 194,
         "value": "The Mourner Enters Only on the Sabbath",
         "order": "165.00000000000000000000"
+      },
+      {
+        "id": 619,
+        "value": "The Quarter of the Jews near the Synagogue; Isaac Went to the Graves of the Fathers",
+        "order": "420.00000000000000000000"
       }
     ]
   },
@@ -2692,6 +2717,11 @@
         "id": 402,
         "value": "In the Land They Do Not Eat the Evening Meal",
         "order": "171.50000000000000000000"
+      },
+      {
+        "id": 619,
+        "value": "The Quarter of the Jews near the Synagogue; Isaac Went to the Graves of the Fathers",
+        "order": "420.00000000000000000000"
       }
     ]
   },
@@ -2900,6 +2930,11 @@
         "id": 137,
         "value": "Simḥat Torah in Bavel and in the Land",
         "order": "108.00000000000000000000"
+      },
+      {
+        "id": 618,
+        "value": "Two Dinars for Every Corpse: By Which Gate May We Carry Our Dead?",
+        "order": "419.00000000000000000000"
       }
     ]
   },
@@ -3567,6 +3602,16 @@
         "id": 161,
         "value": "That He May Hold Both in One Hand: A Palestinian Teaching on the Four Species",
         "order": "132.00000000000000000000"
+      },
+      {
+        "id": 565,
+        "value": "The Fittest Time to Turn to This House Is the Days of Mourning",
+        "order": "399.00000000000000000000"
+      },
+      {
+        "id": 569,
+        "value": "If God Frees Me from Rūm I Shall Dwell in Jerusalem",
+        "order": "403.00000000000000000000"
       }
     ]
   },
@@ -4626,6 +4671,11 @@
         "id": 556,
         "value": "I Proclaimed the Ban on the Day of Hoshaʿna and Renew It Every Festival",
         "order": "390.00000000000000000000"
+      },
+      {
+        "id": 632,
+        "value": "Proclaim the Ban There in Jerusalem against Those Who Slander the Children",
+        "order": "433.00000000000000000000"
       }
     ]
   },
@@ -4913,6 +4963,16 @@
         "id": 500,
         "value": "Help Me to Remain in This Jerusalem",
         "order": "335.00000000000000000000"
+      },
+      {
+        "id": 618,
+        "value": "Two Dinars for Every Corpse: By Which Gate May We Carry Our Dead?",
+        "order": "419.00000000000000000000"
+      },
+      {
+        "id": 626,
+        "value": "He Merited Coming to This Place While Alive",
+        "order": "427.00000000000000000000"
       }
     ]
   },
@@ -6364,6 +6424,21 @@
         "id": 558,
         "value": "Walking around the Gates of Jerusalem and on the Mount of Olives, Station of the Shekhinah",
         "order": "392.00000000000000000000"
+      },
+      {
+        "id": 562,
+        "value": "He Clings to the Mount of Olives and the Temple of the Lord: Toledans in Jerusalem",
+        "order": "396.00000000000000000000"
+      },
+      {
+        "id": 628,
+        "value": "At the Gates of the Temple and on the Mount of Olives, under the Wings of His Shekhinah",
+        "order": "429.00000000000000000000"
+      },
+      {
+        "id": 630,
+        "value": "We Never Cease Praying at the Gates and on the Mount",
+        "order": "431.00000000000000000000"
       }
     ]
   },
@@ -8090,6 +8165,26 @@
         "id": 549,
         "value": "In Jerusalem, May It Be Built and the Temple Founded",
         "order": "383.00000000000000000000"
+      },
+      {
+        "id": 577,
+        "value": "By the Right of This Noble Place, Do Not Cut Off Your Letters",
+        "order": "411.00000000000000000000"
+      },
+      {
+        "id": 616,
+        "value": "By the Right of Jerusalem, Your Letter Has Arrived",
+        "order": "417.00000000000000000000"
+      },
+      {
+        "id": 617,
+        "value": "By Glorious Jerusalem, I Eat Only What Is My Own; There Is No Profit in This City",
+        "order": "418.00000000000000000000"
+      },
+      {
+        "id": 620,
+        "value": "To the Graves of the Fathers and on to Zoar; Up to Jerusalem for Passover",
+        "order": "421.00000000000000000000"
       }
     ]
   },
@@ -10456,6 +10551,11 @@
         "id": 494,
         "value": "To Return and Dwell in the Holy City",
         "order": "330.00000000000000000000"
+      },
+      {
+        "id": 568,
+        "value": "Return to Blessed Jerusalem: Barzillai and the Race That Is Not to the Swift",
+        "order": "402.00000000000000000000"
       }
     ]
   },
@@ -10785,6 +10885,21 @@
         "id": 557,
         "value": "On My Arrival in Jerusalem I Prayed for Them",
         "order": "391.00000000000000000000"
+      },
+      {
+        "id": 564,
+        "value": "The State of al-Shaʾm Has Improved: Prayer in This Hallowed Place",
+        "order": "398.00000000000000000000"
+      },
+      {
+        "id": 571,
+        "value": "At the Gates of Mercy, for I Go to Them on Mondays and Thursdays",
+        "order": "405.00000000000000000000"
+      },
+      {
+        "id": 630,
+        "value": "We Never Cease Praying at the Gates and on the Mount",
+        "order": "431.00000000000000000000"
       }
     ]
   },
@@ -11287,6 +11402,11 @@
         "id": 479,
         "value": "Even the Pilgrims Did Not Come: The Land in Hunger",
         "order": "315.00000000000000000000"
+      },
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
       }
     ]
   },
@@ -11966,6 +12086,16 @@
         "id": 491,
         "value": "From Toledo to the Poor of Jerusalem: A Bequest and a Remembrance",
         "order": "327.00000000000000000000"
+      },
+      {
+        "id": 562,
+        "value": "He Clings to the Mount of Olives and the Temple of the Lord: Toledans in Jerusalem",
+        "order": "396.00000000000000000000"
+      },
+      {
+        "id": 625,
+        "value": "Merchants of Toledo or Pilgrims Returned to Madrid; the Joy of Jerusalem with All Israel",
+        "order": "426.00000000000000000000"
       }
     ]
   },
@@ -12121,6 +12251,21 @@
         "id": 493,
         "value": "But for Syria and Outside the Land We Would Be Dust",
         "order": "329.00000000000000000000"
+      },
+      {
+        "id": 573,
+        "value": "Corals Sell Poorly in Jerusalem, for It Is a Poor City",
+        "order": "407.00000000000000000000"
+      },
+      {
+        "id": 575,
+        "value": "And in Jerusalem There Is Hunger",
+        "order": "409.00000000000000000000"
+      },
+      {
+        "id": 621,
+        "value": "The Land Is Dead and Its People Poor, Especially in Jerusalem",
+        "order": "422.00000000000000000000"
       }
     ]
   },
@@ -12178,6 +12323,16 @@
         "id": 559,
         "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
         "order": "393.00000000000000000000"
+      },
+      {
+        "id": 618,
+        "value": "Two Dinars for Every Corpse: By Which Gate May We Carry Our Dead?",
+        "order": "419.00000000000000000000"
+      },
+      {
+        "id": 628,
+        "value": "At the Gates of the Temple and on the Mount of Olives, under the Wings of His Shekhinah",
+        "order": "429.00000000000000000000"
       }
     ]
   },
@@ -12235,6 +12390,11 @@
         "id": 546,
         "value": "A Power of Attorney Drawn at Ramla near Lod in Judah",
         "order": "380.00000000000000000000"
+      },
+      {
+        "id": 624,
+        "value": "I Am Going Up to Jerusalem; By Means of Four Cubits of Ground",
+        "order": "425.00000000000000000000"
       }
     ]
   },
@@ -12578,6 +12738,21 @@
         "id": 553,
         "value": "He Went Up with the People to the Mount: Daniel and Joseph Pray for Each Other",
         "order": "387.00000000000000000000"
+      },
+      {
+        "id": 563,
+        "value": "After the Fast We Go to the Graves of the Fathers",
+        "order": "397.00000000000000000000"
+      },
+      {
+        "id": 565,
+        "value": "The Fittest Time to Turn to This House Is the Days of Mourning",
+        "order": "399.00000000000000000000"
+      },
+      {
+        "id": 615,
+        "value": "May God Make Your Journey from Blessed Jerusalem an Atonement and Forgiveness",
+        "order": "416.00000000000000000000"
       }
     ]
   },
@@ -12732,6 +12907,11 @@
         "id": 513,
         "value": "When I Go Up the Mount of Olives and at the Gates of Mercy",
         "order": "348.00000000000000000000"
+      },
+      {
+        "id": 571,
+        "value": "At the Gates of Mercy, for I Go to Them on Mondays and Thursdays",
+        "order": "405.00000000000000000000"
       }
     ]
   },
@@ -12746,6 +12926,11 @@
         "id": 513,
         "value": "When I Go Up the Mount of Olives and at the Gates of Mercy",
         "order": "348.00000000000000000000"
+      },
+      {
+        "id": 615,
+        "value": "May God Make Your Journey from Blessed Jerusalem an Atonement and Forgiveness",
+        "order": "416.00000000000000000000"
       }
     ]
   },
@@ -13000,6 +13185,11 @@
         "id": 520,
         "value": "Cheese Made on the Mount of Olives, Fit for Rabbanites",
         "order": "355.00000000000000000000"
+      },
+      {
+        "id": 562,
+        "value": "He Clings to the Mount of Olives and the Temple of the Lord: Toledans in Jerusalem",
+        "order": "396.00000000000000000000"
       }
     ]
   },
@@ -13014,6 +13204,11 @@
         "id": 520,
         "value": "Cheese Made on the Mount of Olives, Fit for Rabbanites",
         "order": "355.00000000000000000000"
+      },
+      {
+        "id": 617,
+        "value": "By Glorious Jerusalem, I Eat Only What Is My Own; There Is No Profit in This City",
+        "order": "418.00000000000000000000"
       }
     ]
   },
@@ -13337,6 +13532,26 @@
         "id": 528,
         "value": "Our Master, Head of the Academy of the Land of the Gazelle",
         "order": "363.00000000000000000000"
+      },
+      {
+        "id": 572,
+        "value": "To Winter in al-Shaʾm or Laodicea",
+        "order": "406.00000000000000000000"
+      },
+      {
+        "id": 613,
+        "value": "They Resolved to Send the Agent Out to al-Shaʾm",
+        "order": "414.00000000000000000000"
+      },
+      {
+        "id": 622,
+        "value": "Not in Ashkelon, nor in Ramla, nor in Jerusalem: The Liveliest Prices in al-Shaʾm",
+        "order": "423.00000000000000000000"
+      },
+      {
+        "id": 623,
+        "value": "The People of al-Shaʾm and the Maghribis Sought It: Spices of al-Shaʾm and of the East",
+        "order": "424.00000000000000000000"
       }
     ]
   },
@@ -13715,6 +13930,11 @@
         "id": 538,
         "value": "Where the Shekhinah Stands: Dwellers of the City Trampled by the Worst of Nations",
         "order": "373.00000000000000000000"
+      },
+      {
+        "id": 628,
+        "value": "At the Gates of the Temple and on the Mount of Olives, under the Wings of His Shekhinah",
+        "order": "429.00000000000000000000"
       }
     ]
   },
@@ -13883,6 +14103,11 @@
         "id": 543,
         "value": "An Onion in Jerusalem Rather Than a Chicken in Egypt",
         "order": "377.00000000000000000000"
+      },
+      {
+        "id": 570,
+        "value": "In This Place of Which It Is Said: The People That Dwell Therein Are Forgiven Their Iniquity",
+        "order": "404.00000000000000000000"
       }
     ]
   },
@@ -14071,6 +14296,11 @@
         "id": 548,
         "value": "Books from the Maghreb to Be Taken Up to Jerusalem",
         "order": "382.00000000000000000000"
+      },
+      {
+        "id": 624,
+        "value": "I Am Going Up to Jerusalem; By Means of Four Cubits of Ground",
+        "order": "425.00000000000000000000"
       }
     ]
   },
@@ -14197,6 +14427,11 @@
         "id": 553,
         "value": "He Went Up with the People to the Mount: Daniel and Joseph Pray for Each Other",
         "order": "387.00000000000000000000"
+      },
+      {
+        "id": 563,
+        "value": "After the Fast We Go to the Graves of the Fathers",
+        "order": "397.00000000000000000000"
       }
     ]
   },
@@ -14337,6 +14572,11 @@
         "id": 557,
         "value": "On My Arrival in Jerusalem I Prayed for Them",
         "order": "391.00000000000000000000"
+      },
+      {
+        "id": 579,
+        "value": "That Exalted Sight: Arrival in Jerusalem through Snow",
+        "order": "413.00000000000000000000"
       }
     ]
   },
@@ -14393,6 +14633,21 @@
         "id": 559,
         "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
         "order": "393.00000000000000000000"
+      },
+      {
+        "id": 563,
+        "value": "After the Fast We Go to the Graves of the Fathers",
+        "order": "397.00000000000000000000"
+      },
+      {
+        "id": 619,
+        "value": "The Quarter of the Jews near the Synagogue; Isaac Went to the Graves of the Fathers",
+        "order": "420.00000000000000000000"
+      },
+      {
+        "id": 620,
+        "value": "To the Graves of the Fathers and on to Zoar; Up to Jerusalem for Passover",
+        "order": "421.00000000000000000000"
       }
     ]
   },
@@ -14407,6 +14662,21 @@
         "id": 559,
         "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
         "order": "393.00000000000000000000"
+      },
+      {
+        "id": 563,
+        "value": "After the Fast We Go to the Graves of the Fathers",
+        "order": "397.00000000000000000000"
+      },
+      {
+        "id": 619,
+        "value": "The Quarter of the Jews near the Synagogue; Isaac Went to the Graves of the Fathers",
+        "order": "420.00000000000000000000"
+      },
+      {
+        "id": 620,
+        "value": "To the Graves of the Fathers and on to Zoar; Up to Jerusalem for Passover",
+        "order": "421.00000000000000000000"
       }
     ]
   },
@@ -14435,6 +14705,11 @@
         "id": 559,
         "value": "I Went to the Graves of the Fathers and Prayed for You at the Opening of the Scroll",
         "order": "393.00000000000000000000"
+      },
+      {
+        "id": 619,
+        "value": "The Quarter of the Jews near the Synagogue; Isaac Went to the Graves of the Fathers",
+        "order": "420.00000000000000000000"
       }
     ]
   },
@@ -14505,6 +14780,1330 @@
         "id": 560,
         "value": "The Case of the Jews in Jerusalem: Two Strangers Testify about the Fortress",
         "order": "394.00000000000000000000"
+      }
+    ]
+  },
+  "1104": {
+    "id": 1104,
+    "order": "857.00000000000000000000",
+    "label": "Turkmen invasion",
+    "notes": "",
+    "loi_id": "loi_keyword__1104",
+    "passages": [
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      }
+    ]
+  },
+  "1105": {
+    "id": 1105,
+    "order": "858.00000000000000000000",
+    "label": "siege",
+    "notes": "",
+    "loi_id": "loi_keyword__1105",
+    "passages": [
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      }
+    ]
+  },
+  "1106": {
+    "id": 1106,
+    "order": "859.00000000000000000000",
+    "label": "Tyre",
+    "notes": "",
+    "loi_id": "loi_keyword__1106",
+    "passages": [
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 623,
+        "value": "The People of al-Shaʾm and the Maghribis Sought It: Spices of al-Shaʾm and of the East",
+        "order": "424.00000000000000000000"
+      },
+      {
+        "id": 627,
+        "value": "From Damascus to the Whole of al-Shaʾm",
+        "order": "428.00000000000000000000"
+      }
+    ]
+  },
+  "1107": {
+    "id": 1107,
+    "order": "860.00000000000000000000",
+    "label": "Ashkelon",
+    "notes": "",
+    "loi_id": "loi_keyword__1107",
+    "passages": [
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 622,
+        "value": "Not in Ashkelon, nor in Ramla, nor in Jerusalem: The Liveliest Prices in al-Shaʾm",
+        "order": "423.00000000000000000000"
+      },
+      {
+        "id": 631,
+        "value": "To Jerusalem the Inhabited, the Gate of the Cave",
+        "order": "432.00000000000000000000"
+      }
+    ]
+  },
+  "1108": {
+    "id": 1108,
+    "order": "861.00000000000000000000",
+    "label": "Jaffa",
+    "notes": "",
+    "loi_id": "loi_keyword__1108",
+    "passages": [
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      }
+    ]
+  },
+  "1109": {
+    "id": 1109,
+    "order": "862.00000000000000000000",
+    "label": "famine",
+    "notes": "",
+    "loi_id": "loi_keyword__1109",
+    "passages": [
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 575,
+        "value": "And in Jerusalem There Is Hunger",
+        "order": "409.00000000000000000000"
+      }
+    ]
+  },
+  "1110": {
+    "id": 1110,
+    "order": "863.00000000000000000000",
+    "label": "code-switching into Hebrew",
+    "notes": "",
+    "loi_id": "loi_keyword__1110",
+    "passages": [
+      {
+        "id": 561,
+        "value": "Tyre Is Shut, None Can Leave Jerusalem for Ramla: The Land under the Turkmens",
+        "order": "395.00000000000000000000"
+      }
+    ]
+  },
+  "1111": {
+    "id": 1111,
+    "order": "864.00000000000000000000",
+    "label": "Andalusian settlers",
+    "notes": "",
+    "loi_id": "loi_keyword__1111",
+    "passages": [
+      {
+        "id": 562,
+        "value": "He Clings to the Mount of Olives and the Temple of the Lord: Toledans in Jerusalem",
+        "order": "396.00000000000000000000"
+      }
+    ]
+  },
+  "1112": {
+    "id": 1112,
+    "order": "865.00000000000000000000",
+    "label": "Temple",
+    "notes": "",
+    "loi_id": "loi_keyword__1112",
+    "passages": [
+      {
+        "id": 562,
+        "value": "He Clings to the Mount of Olives and the Temple of the Lord: Toledans in Jerusalem",
+        "order": "396.00000000000000000000"
+      },
+      {
+        "id": 564,
+        "value": "The State of al-Shaʾm Has Improved: Prayer in This Hallowed Place",
+        "order": "398.00000000000000000000"
+      }
+    ]
+  },
+  "1113": {
+    "id": 1113,
+    "order": "866.00000000000000000000",
+    "label": "al-Shaʾm as the Land",
+    "notes": "",
+    "loi_id": "loi_keyword__1113",
+    "passages": [
+      {
+        "id": 564,
+        "value": "The State of al-Shaʾm Has Improved: Prayer in This Hallowed Place",
+        "order": "398.00000000000000000000"
+      }
+    ]
+  },
+  "1114": {
+    "id": 1114,
+    "order": "867.00000000000000000000",
+    "label": "safe roads",
+    "notes": "",
+    "loi_id": "loi_keyword__1114",
+    "passages": [
+      {
+        "id": 564,
+        "value": "The State of al-Shaʾm Has Improved: Prayer in This Hallowed Place",
+        "order": "398.00000000000000000000"
+      }
+    ]
+  },
+  "1115": {
+    "id": 1115,
+    "order": "868.00000000000000000000",
+    "label": "fall in prices",
+    "notes": "",
+    "loi_id": "loi_keyword__1115",
+    "passages": [
+      {
+        "id": 564,
+        "value": "The State of al-Shaʾm Has Improved: Prayer in This Hallowed Place",
+        "order": "398.00000000000000000000"
+      }
+    ]
+  },
+  "1116": {
+    "id": 1116,
+    "order": "869.00000000000000000000",
+    "label": "days of mourning",
+    "notes": "",
+    "loi_id": "loi_keyword__1116",
+    "passages": [
+      {
+        "id": 565,
+        "value": "The Fittest Time to Turn to This House Is the Days of Mourning",
+        "order": "399.00000000000000000000"
+      }
+    ]
+  },
+  "1117": {
+    "id": 1117,
+    "order": "870.00000000000000000000",
+    "label": "mourning for the Temple",
+    "notes": "",
+    "loi_id": "loi_keyword__1117",
+    "passages": [
+      {
+        "id": 565,
+        "value": "The Fittest Time to Turn to This House Is the Days of Mourning",
+        "order": "399.00000000000000000000"
+      }
+    ]
+  },
+  "1118": {
+    "id": 1118,
+    "order": "871.00000000000000000000",
+    "label": "waṭan",
+    "notes": "",
+    "loi_id": "loi_keyword__1118",
+    "passages": [
+      {
+        "id": 566,
+        "value": "My Letter from the Hallowed Homeland and the Excellent Place",
+        "order": "400.00000000000000000000"
+      }
+    ]
+  },
+  "1119": {
+    "id": 1119,
+    "order": "872.00000000000000000000",
+    "label": "hallowed homeland",
+    "notes": "",
+    "loi_id": "loi_keyword__1119",
+    "passages": [
+      {
+        "id": 566,
+        "value": "My Letter from the Hallowed Homeland and the Excellent Place",
+        "order": "400.00000000000000000000"
+      }
+    ]
+  },
+  "1120": {
+    "id": 1120,
+    "order": "873.00000000000000000000",
+    "label": "designation of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1120",
+    "passages": [
+      {
+        "id": 566,
+        "value": "My Letter from the Hallowed Homeland and the Excellent Place",
+        "order": "400.00000000000000000000"
+      }
+    ]
+  },
+  "1121": {
+    "id": 1121,
+    "order": "874.00000000000000000000",
+    "label": "love of the place",
+    "notes": "",
+    "loi_id": "loi_keyword__1121",
+    "passages": [
+      {
+        "id": 567,
+        "value": "In the Sight of the Hallowed Place the Soul Finds Delight",
+        "order": "401.00000000000000000000"
+      }
+    ]
+  },
+  "1122": {
+    "id": 1122,
+    "order": "875.00000000000000000000",
+    "label": "sight of the hallowed place",
+    "notes": "",
+    "loi_id": "loi_keyword__1122",
+    "passages": [
+      {
+        "id": 567,
+        "value": "In the Sight of the Hallowed Place the Soul Finds Delight",
+        "order": "401.00000000000000000000"
+      }
+    ]
+  },
+  "1123": {
+    "id": 1123,
+    "order": "876.00000000000000000000",
+    "label": "hardship",
+    "notes": "",
+    "loi_id": "loi_keyword__1123",
+    "passages": [
+      {
+        "id": 567,
+        "value": "In the Sight of the Hallowed Place the Soul Finds Delight",
+        "order": "401.00000000000000000000"
+      }
+    ]
+  },
+  "1124": {
+    "id": 1124,
+    "order": "877.00000000000000000000",
+    "label": "affective attachment",
+    "notes": "",
+    "loi_id": "loi_keyword__1124",
+    "passages": [
+      {
+        "id": 567,
+        "value": "In the Sight of the Hallowed Place the Soul Finds Delight",
+        "order": "401.00000000000000000000"
+      }
+    ]
+  },
+  "1125": {
+    "id": 1125,
+    "order": "878.00000000000000000000",
+    "label": "exhortation",
+    "notes": "",
+    "loi_id": "loi_keyword__1125",
+    "passages": [
+      {
+        "id": 568,
+        "value": "Return to Blessed Jerusalem: Barzillai and the Race That Is Not to the Swift",
+        "order": "402.00000000000000000000"
+      }
+    ]
+  },
+  "1126": {
+    "id": 1126,
+    "order": "879.00000000000000000000",
+    "label": "livelihood",
+    "notes": "",
+    "loi_id": "loi_keyword__1126",
+    "passages": [
+      {
+        "id": 568,
+        "value": "Return to Blessed Jerusalem: Barzillai and the Race That Is Not to the Swift",
+        "order": "402.00000000000000000000"
+      }
+    ]
+  },
+  "1127": {
+    "id": 1127,
+    "order": "880.00000000000000000000",
+    "label": "vow to dwell in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1127",
+    "passages": [
+      {
+        "id": 569,
+        "value": "If God Frees Me from Rūm I Shall Dwell in Jerusalem",
+        "order": "403.00000000000000000000"
+      }
+    ]
+  },
+  "1128": {
+    "id": 1128,
+    "order": "881.00000000000000000000",
+    "label": "captivity",
+    "notes": "",
+    "loi_id": "loi_keyword__1128",
+    "passages": [
+      {
+        "id": 569,
+        "value": "If God Frees Me from Rūm I Shall Dwell in Jerusalem",
+        "order": "403.00000000000000000000"
+      }
+    ]
+  },
+  "1129": {
+    "id": 1129,
+    "order": "882.00000000000000000000",
+    "label": "Constantinople",
+    "notes": "",
+    "loi_id": "loi_keyword__1129",
+    "passages": [
+      {
+        "id": 569,
+        "value": "If God Frees Me from Rūm I Shall Dwell in Jerusalem",
+        "order": "403.00000000000000000000"
+      }
+    ]
+  },
+  "1130": {
+    "id": 1130,
+    "order": "883.00000000000000000000",
+    "label": "Byzantium",
+    "notes": "",
+    "loi_id": "loi_keyword__1130",
+    "passages": [
+      {
+        "id": 569,
+        "value": "If God Frees Me from Rūm I Shall Dwell in Jerusalem",
+        "order": "403.00000000000000000000"
+      }
+    ]
+  },
+  "1131": {
+    "id": 1131,
+    "order": "884.00000000000000000000",
+    "label": "forgiveness of sin",
+    "notes": "",
+    "loi_id": "loi_keyword__1131",
+    "passages": [
+      {
+        "id": 570,
+        "value": "In This Place of Which It Is Said: The People That Dwell Therein Are Forgiven Their Iniquity",
+        "order": "404.00000000000000000000"
+      }
+    ]
+  },
+  "1132": {
+    "id": 1132,
+    "order": "885.00000000000000000000",
+    "label": "atoning power of the place",
+    "notes": "",
+    "loi_id": "loi_keyword__1132",
+    "passages": [
+      {
+        "id": 570,
+        "value": "In This Place of Which It Is Said: The People That Dwell Therein Are Forgiven Their Iniquity",
+        "order": "404.00000000000000000000"
+      }
+    ]
+  },
+  "1133": {
+    "id": 1133,
+    "order": "886.00000000000000000000",
+    "label": "regular circuit of the gates",
+    "notes": "",
+    "loi_id": "loi_keyword__1133",
+    "passages": [
+      {
+        "id": 571,
+        "value": "At the Gates of Mercy, for I Go to Them on Mondays and Thursdays",
+        "order": "405.00000000000000000000"
+      }
+    ]
+  },
+  "1134": {
+    "id": 1134,
+    "order": "887.00000000000000000000",
+    "label": "wintering in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1134",
+    "passages": [
+      {
+        "id": 571,
+        "value": "At the Gates of Mercy, for I Go to Them on Mondays and Thursdays",
+        "order": "405.00000000000000000000"
+      }
+    ]
+  },
+  "1135": {
+    "id": 1135,
+    "order": "888.00000000000000000000",
+    "label": "Laodicea",
+    "notes": "",
+    "loi_id": "loi_keyword__1135",
+    "passages": [
+      {
+        "id": 572,
+        "value": "To Winter in al-Shaʾm or Laodicea",
+        "order": "406.00000000000000000000"
+      },
+      {
+        "id": 624,
+        "value": "I Am Going Up to Jerusalem; By Means of Four Cubits of Ground",
+        "order": "425.00000000000000000000"
+      }
+    ]
+  },
+  "1136": {
+    "id": 1136,
+    "order": "889.00000000000000000000",
+    "label": "poll tax",
+    "notes": "",
+    "loi_id": "loi_keyword__1136",
+    "passages": [
+      {
+        "id": 572,
+        "value": "To Winter in al-Shaʾm or Laodicea",
+        "order": "406.00000000000000000000"
+      }
+    ]
+  },
+  "1137": {
+    "id": 1137,
+    "order": "890.00000000000000000000",
+    "label": "market of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1137",
+    "passages": [
+      {
+        "id": 573,
+        "value": "Corals Sell Poorly in Jerusalem, for It Is a Poor City",
+        "order": "407.00000000000000000000"
+      }
+    ]
+  },
+  "1138": {
+    "id": 1138,
+    "order": "891.00000000000000000000",
+    "label": "corals",
+    "notes": "",
+    "loi_id": "loi_keyword__1138",
+    "passages": [
+      {
+        "id": 573,
+        "value": "Corals Sell Poorly in Jerusalem, for It Is a Poor City",
+        "order": "407.00000000000000000000"
+      }
+    ]
+  },
+  "1139": {
+    "id": 1139,
+    "order": "892.00000000000000000000",
+    "label": "immigrants from Byzantium",
+    "notes": "",
+    "loi_id": "loi_keyword__1139",
+    "passages": [
+      {
+        "id": 574,
+        "value": "Of the People of Rūm Who Came, One Is in Jerusalem until Now",
+        "order": "408.00000000000000000000"
+      }
+    ]
+  },
+  "1140": {
+    "id": 1140,
+    "order": "893.00000000000000000000",
+    "label": "scholars",
+    "notes": "",
+    "loi_id": "loi_keyword__1140",
+    "passages": [
+      {
+        "id": 574,
+        "value": "Of the People of Rūm Who Came, One Is in Jerusalem until Now",
+        "order": "408.00000000000000000000"
+      }
+    ]
+  },
+  "1141": {
+    "id": 1141,
+    "order": "894.00000000000000000000",
+    "label": "settlement in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1141",
+    "passages": [
+      {
+        "id": 574,
+        "value": "Of the People of Rūm Who Came, One Is in Jerusalem until Now",
+        "order": "408.00000000000000000000"
+      }
+    ]
+  },
+  "1142": {
+    "id": 1142,
+    "order": "895.00000000000000000000",
+    "label": "price of wheat",
+    "notes": "",
+    "loi_id": "loi_keyword__1142",
+    "passages": [
+      {
+        "id": 575,
+        "value": "And in Jerusalem There Is Hunger",
+        "order": "409.00000000000000000000"
+      }
+    ]
+  },
+  "1143": {
+    "id": 1143,
+    "order": "896.00000000000000000000",
+    "label": "women from Nahray’s family in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1143",
+    "passages": [
+      {
+        "id": 575,
+        "value": "And in Jerusalem There Is Hunger",
+        "order": "409.00000000000000000000"
+      }
+    ]
+  },
+  "1144": {
+    "id": 1144,
+    "order": "897.00000000000000000000",
+    "label": "ingathering of exiles",
+    "notes": "",
+    "loi_id": "loi_keyword__1144",
+    "passages": [
+      {
+        "id": 576,
+        "value": "Our Meeting in This Place and the Ingathering of All Israel",
+        "order": "410.00000000000000000000"
+      }
+    ]
+  },
+  "1145": {
+    "id": 1145,
+    "order": "898.00000000000000000000",
+    "label": "epistolary formula",
+    "notes": "",
+    "loi_id": "loi_keyword__1145",
+    "passages": [
+      {
+        "id": 576,
+        "value": "Our Meeting in This Place and the Ingathering of All Israel",
+        "order": "410.00000000000000000000"
+      }
+    ]
+  },
+  "1146": {
+    "id": 1146,
+    "order": "899.00000000000000000000",
+    "label": "reunion",
+    "notes": "",
+    "loi_id": "loi_keyword__1146",
+    "passages": [
+      {
+        "id": 576,
+        "value": "Our Meeting in This Place and the Ingathering of All Israel",
+        "order": "410.00000000000000000000"
+      }
+    ]
+  },
+  "1147": {
+    "id": 1147,
+    "order": "900.00000000000000000000",
+    "label": "noble place",
+    "notes": "",
+    "loi_id": "loi_keyword__1147",
+    "passages": [
+      {
+        "id": 577,
+        "value": "By the Right of This Noble Place, Do Not Cut Off Your Letters",
+        "order": "411.00000000000000000000"
+      }
+    ]
+  },
+  "1148": {
+    "id": 1148,
+    "order": "901.00000000000000000000",
+    "label": "adjuration",
+    "notes": "",
+    "loi_id": "loi_keyword__1148",
+    "passages": [
+      {
+        "id": 577,
+        "value": "By the Right of This Noble Place, Do Not Cut Off Your Letters",
+        "order": "411.00000000000000000000"
+      }
+    ]
+  },
+  "1149": {
+    "id": 1149,
+    "order": "902.00000000000000000000",
+    "label": "family in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1149",
+    "passages": [
+      {
+        "id": 577,
+        "value": "By the Right of This Noble Place, Do Not Cut Off Your Letters",
+        "order": "411.00000000000000000000"
+      }
+    ]
+  },
+  "1150": {
+    "id": 1150,
+    "order": "903.00000000000000000000",
+    "label": "Tishri",
+    "notes": "",
+    "loi_id": "loi_keyword__1150",
+    "passages": [
+      {
+        "id": 578,
+        "value": "I Reckoned the Month of Tishri Would Find You in Jerusalem, May It Soon Be Built",
+        "order": "412.00000000000000000000"
+      }
+    ]
+  },
+  "1151": {
+    "id": 1151,
+    "order": "904.00000000000000000000",
+    "label": "pilgrimage season",
+    "notes": "",
+    "loi_id": "loi_keyword__1151",
+    "passages": [
+      {
+        "id": 578,
+        "value": "I Reckoned the Month of Tishri Would Find You in Jerusalem, May It Soon Be Built",
+        "order": "412.00000000000000000000"
+      },
+      {
+        "id": 620,
+        "value": "To the Graves of the Fathers and on to Zoar; Up to Jerusalem for Passover",
+        "order": "421.00000000000000000000"
+      }
+    ]
+  },
+  "1152": {
+    "id": 1152,
+    "order": "905.00000000000000000000",
+    "label": "festivals",
+    "notes": "",
+    "loi_id": "loi_keyword__1152",
+    "passages": [
+      {
+        "id": 578,
+        "value": "I Reckoned the Month of Tishri Would Find You in Jerusalem, May It Soon Be Built",
+        "order": "412.00000000000000000000"
+      }
+    ]
+  },
+  "1153": {
+    "id": 1153,
+    "order": "906.00000000000000000000",
+    "label": "sight of the holy city",
+    "notes": "",
+    "loi_id": "loi_keyword__1153",
+    "passages": [
+      {
+        "id": 579,
+        "value": "That Exalted Sight: Arrival in Jerusalem through Snow",
+        "order": "413.00000000000000000000"
+      }
+    ]
+  },
+  "1154": {
+    "id": 1154,
+    "order": "907.00000000000000000000",
+    "label": "Maghribi pilgrim",
+    "notes": "",
+    "loi_id": "loi_keyword__1154",
+    "passages": [
+      {
+        "id": 579,
+        "value": "That Exalted Sight: Arrival in Jerusalem through Snow",
+        "order": "413.00000000000000000000"
+      }
+    ]
+  },
+  "1180": {
+    "id": 1180,
+    "order": "908.00000000000000000000",
+    "label": "merchants’ agent (wakīl)",
+    "notes": "",
+    "loi_id": "loi_keyword__1180",
+    "passages": [
+      {
+        "id": 613,
+        "value": "They Resolved to Send the Agent Out to al-Shaʾm",
+        "order": "414.00000000000000000000"
+      }
+    ]
+  },
+  "1181": {
+    "id": 1181,
+    "order": "909.00000000000000000000",
+    "label": "Ramla",
+    "notes": "",
+    "loi_id": "loi_keyword__1181",
+    "passages": [
+      {
+        "id": 613,
+        "value": "They Resolved to Send the Agent Out to al-Shaʾm",
+        "order": "414.00000000000000000000"
+      },
+      {
+        "id": 620,
+        "value": "To the Graves of the Fathers and on to Zoar; Up to Jerusalem for Passover",
+        "order": "421.00000000000000000000"
+      },
+      {
+        "id": 622,
+        "value": "Not in Ashkelon, nor in Ramla, nor in Jerusalem: The Liveliest Prices in al-Shaʾm",
+        "order": "423.00000000000000000000"
+      }
+    ]
+  },
+  "1182": {
+    "id": 1182,
+    "order": "910.00000000000000000000",
+    "label": "donations to the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__1182",
+    "passages": [
+      {
+        "id": 614,
+        "value": "A Dinar for the Head, a Half for the Av, a Quarter for the Third",
+        "order": "415.00000000000000000000"
+      }
+    ]
+  },
+  "1183": {
+    "id": 1183,
+    "order": "911.00000000000000000000",
+    "label": "hierarchy of the academy",
+    "notes": "",
+    "loi_id": "loi_keyword__1183",
+    "passages": [
+      {
+        "id": 614,
+        "value": "A Dinar for the Head, a Half for the Av, a Quarter for the Third",
+        "order": "415.00000000000000000000"
+      }
+    ]
+  },
+  "1184": {
+    "id": 1184,
+    "order": "912.00000000000000000000",
+    "label": "money transfer to Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1184",
+    "passages": [
+      {
+        "id": 614,
+        "value": "A Dinar for the Head, a Half for the Av, a Quarter for the Third",
+        "order": "415.00000000000000000000"
+      }
+    ]
+  },
+  "1185": {
+    "id": 1185,
+    "order": "913.00000000000000000000",
+    "label": "atonement",
+    "notes": "",
+    "loi_id": "loi_keyword__1185",
+    "passages": [
+      {
+        "id": 615,
+        "value": "May God Make Your Journey from Blessed Jerusalem an Atonement and Forgiveness",
+        "order": "416.00000000000000000000"
+      }
+    ]
+  },
+  "1186": {
+    "id": 1186,
+    "order": "914.00000000000000000000",
+    "label": "forgiveness",
+    "notes": "",
+    "loi_id": "loi_keyword__1186",
+    "passages": [
+      {
+        "id": 615,
+        "value": "May God Make Your Journey from Blessed Jerusalem an Atonement and Forgiveness",
+        "order": "416.00000000000000000000"
+      }
+    ]
+  },
+  "1187": {
+    "id": 1187,
+    "order": "915.00000000000000000000",
+    "label": "accusation",
+    "notes": "",
+    "loi_id": "loi_keyword__1187",
+    "passages": [
+      {
+        "id": 616,
+        "value": "By the Right of Jerusalem, Your Letter Has Arrived",
+        "order": "417.00000000000000000000"
+      }
+    ]
+  },
+  "1188": {
+    "id": 1188,
+    "order": "916.00000000000000000000",
+    "label": "reputation",
+    "notes": "",
+    "loi_id": "loi_keyword__1188",
+    "passages": [
+      {
+        "id": 616,
+        "value": "By the Right of Jerusalem, Your Letter Has Arrived",
+        "order": "417.00000000000000000000"
+      }
+    ]
+  },
+  "1189": {
+    "id": 1189,
+    "order": "917.00000000000000000000",
+    "label": "no livelihood in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1189",
+    "passages": [
+      {
+        "id": 617,
+        "value": "By Glorious Jerusalem, I Eat Only What Is My Own; There Is No Profit in This City",
+        "order": "418.00000000000000000000"
+      }
+    ]
+  },
+  "1190": {
+    "id": 1190,
+    "order": "918.00000000000000000000",
+    "label": "lack of solidarity",
+    "notes": "",
+    "loi_id": "loi_keyword__1190",
+    "passages": [
+      {
+        "id": 617,
+        "value": "By Glorious Jerusalem, I Eat Only What Is My Own; There Is No Profit in This City",
+        "order": "418.00000000000000000000"
+      }
+    ]
+  },
+  "1191": {
+    "id": 1191,
+    "order": "919.00000000000000000000",
+    "label": "funeral procession",
+    "notes": "",
+    "loi_id": "loi_keyword__1191",
+    "passages": [
+      {
+        "id": 618,
+        "value": "Two Dinars for Every Corpse: By Which Gate May We Carry Our Dead?",
+        "order": "419.00000000000000000000"
+      }
+    ]
+  },
+  "1192": {
+    "id": 1192,
+    "order": "920.00000000000000000000",
+    "label": "Jewish quarter of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1192",
+    "passages": [
+      {
+        "id": 619,
+        "value": "The Quarter of the Jews near the Synagogue; Isaac Went to the Graves of the Fathers",
+        "order": "420.00000000000000000000"
+      }
+    ]
+  },
+  "1193": {
+    "id": 1193,
+    "order": "921.00000000000000000000",
+    "label": "dead land",
+    "notes": "",
+    "loi_id": "loi_keyword__1193",
+    "passages": [
+      {
+        "id": 621,
+        "value": "The Land Is Dead and Its People Poor, Especially in Jerusalem",
+        "order": "422.00000000000000000000"
+      }
+    ]
+  },
+  "1194": {
+    "id": 1194,
+    "order": "922.00000000000000000000",
+    "label": "Jerusalem worse than the rest",
+    "notes": "",
+    "loi_id": "loi_keyword__1194",
+    "passages": [
+      {
+        "id": 621,
+        "value": "The Land Is Dead and Its People Poor, Especially in Jerusalem",
+        "order": "422.00000000000000000000"
+      }
+    ]
+  },
+  "1195": {
+    "id": 1195,
+    "order": "923.00000000000000000000",
+    "label": "Andalusian merchant",
+    "notes": "",
+    "loi_id": "loi_keyword__1195",
+    "passages": [
+      {
+        "id": 621,
+        "value": "The Land Is Dead and Its People Poor, Especially in Jerusalem",
+        "order": "422.00000000000000000000"
+      }
+    ]
+  },
+  "1196": {
+    "id": 1196,
+    "order": "924.00000000000000000000",
+    "label": "al-Shaʾm",
+    "notes": "",
+    "loi_id": "loi_keyword__1196",
+    "passages": [
+      {
+        "id": 622,
+        "value": "Not in Ashkelon, nor in Ramla, nor in Jerusalem: The Liveliest Prices in al-Shaʾm",
+        "order": "423.00000000000000000000"
+      }
+    ]
+  },
+  "1197": {
+    "id": 1197,
+    "order": "925.00000000000000000000",
+    "label": "ascent and descent",
+    "notes": "",
+    "loi_id": "loi_keyword__1197",
+    "passages": [
+      {
+        "id": 622,
+        "value": "Not in Ashkelon, nor in Ramla, nor in Jerusalem: The Liveliest Prices in al-Shaʾm",
+        "order": "423.00000000000000000000"
+      }
+    ]
+  },
+  "1198": {
+    "id": 1198,
+    "order": "926.00000000000000000000",
+    "label": "Maghribis",
+    "notes": "",
+    "loi_id": "loi_keyword__1198",
+    "passages": [
+      {
+        "id": 623,
+        "value": "The People of al-Shaʾm and the Maghribis Sought It: Spices of al-Shaʾm and of the East",
+        "order": "424.00000000000000000000"
+      }
+    ]
+  },
+  "1199": {
+    "id": 1199,
+    "order": "927.00000000000000000000",
+    "label": "spices",
+    "notes": "",
+    "loi_id": "loi_keyword__1199",
+    "passages": [
+      {
+        "id": 623,
+        "value": "The People of al-Shaʾm and the Maghribis Sought It: Spices of al-Shaʾm and of the East",
+        "order": "424.00000000000000000000"
+      }
+    ]
+  },
+  "1200": {
+    "id": 1200,
+    "order": "928.00000000000000000000",
+    "label": "pilgrims from Spain",
+    "notes": "",
+    "loi_id": "loi_keyword__1200",
+    "passages": [
+      {
+        "id": 625,
+        "value": "Merchants of Toledo or Pilgrims Returned to Madrid; the Joy of Jerusalem with All Israel",
+        "order": "426.00000000000000000000"
+      }
+    ]
+  },
+  "1201": {
+    "id": 1201,
+    "order": "929.00000000000000000000",
+    "label": "Madrid",
+    "notes": "",
+    "loi_id": "loi_keyword__1201",
+    "passages": [
+      {
+        "id": 625,
+        "value": "Merchants of Toledo or Pilgrims Returned to Madrid; the Joy of Jerusalem with All Israel",
+        "order": "426.00000000000000000000"
+      }
+    ]
+  },
+  "1202": {
+    "id": 1202,
+    "order": "930.00000000000000000000",
+    "label": "death in Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1202",
+    "passages": [
+      {
+        "id": 626,
+        "value": "He Merited Coming to This Place While Alive",
+        "order": "427.00000000000000000000"
+      }
+    ]
+  },
+  "1203": {
+    "id": 1203,
+    "order": "931.00000000000000000000",
+    "label": "merit",
+    "notes": "",
+    "loi_id": "loi_keyword__1203",
+    "passages": [
+      {
+        "id": 626,
+        "value": "He Merited Coming to This Place While Alive",
+        "order": "427.00000000000000000000"
+      }
+    ]
+  },
+  "1204": {
+    "id": 1204,
+    "order": "932.00000000000000000000",
+    "label": "coming alive to the place",
+    "notes": "",
+    "loi_id": "loi_keyword__1204",
+    "passages": [
+      {
+        "id": 626,
+        "value": "He Merited Coming to This Place While Alive",
+        "order": "427.00000000000000000000"
+      }
+    ]
+  },
+  "1205": {
+    "id": 1205,
+    "order": "933.00000000000000000000",
+    "label": "Damascus",
+    "notes": "",
+    "loi_id": "loi_keyword__1205",
+    "passages": [
+      {
+        "id": 627,
+        "value": "From Damascus to the Whole of al-Shaʾm",
+        "order": "428.00000000000000000000"
+      }
+    ]
+  },
+  "1206": {
+    "id": 1206,
+    "order": "934.00000000000000000000",
+    "label": "paper trade",
+    "notes": "",
+    "loi_id": "loi_keyword__1206",
+    "passages": [
+      {
+        "id": 627,
+        "value": "From Damascus to the Whole of al-Shaʾm",
+        "order": "428.00000000000000000000"
+      }
+    ]
+  },
+  "1207": {
+    "id": 1207,
+    "order": "935.00000000000000000000",
+    "label": "wings of the Shekhinah",
+    "notes": "",
+    "loi_id": "loi_keyword__1207",
+    "passages": [
+      {
+        "id": 628,
+        "value": "At the Gates of the Temple and on the Mount of Olives, under the Wings of His Shekhinah",
+        "order": "429.00000000000000000000"
+      }
+    ]
+  },
+  "1208": {
+    "id": 1208,
+    "order": "936.00000000000000000000",
+    "label": "daily intercession",
+    "notes": "",
+    "loi_id": "loi_keyword__1208",
+    "passages": [
+      {
+        "id": 628,
+        "value": "At the Gates of the Temple and on the Mount of Olives, under the Wings of His Shekhinah",
+        "order": "429.00000000000000000000"
+      }
+    ]
+  },
+  "1209": {
+    "id": 1209,
+    "order": "937.00000000000000000000",
+    "label": "academy of Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1209",
+    "passages": [
+      {
+        "id": 629,
+        "value": "To the Head of the Academy of Jerusalem through Your Hands",
+        "order": "430.00000000000000000000"
+      }
+    ]
+  },
+  "1210": {
+    "id": 1210,
+    "order": "938.00000000000000000000",
+    "label": "Maghribi merchant",
+    "notes": "",
+    "loi_id": "loi_keyword__1210",
+    "passages": [
+      {
+        "id": 629,
+        "value": "To the Head of the Academy of Jerusalem through Your Hands",
+        "order": "430.00000000000000000000"
+      }
+    ]
+  },
+  "1211": {
+    "id": 1211,
+    "order": "939.00000000000000000000",
+    "label": "court record",
+    "notes": "",
+    "loi_id": "loi_keyword__1211",
+    "passages": [
+      {
+        "id": 629,
+        "value": "To the Head of the Academy of Jerusalem through Your Hands",
+        "order": "430.00000000000000000000"
+      }
+    ]
+  },
+  "1212": {
+    "id": 1212,
+    "order": "940.00000000000000000000",
+    "label": "gates",
+    "notes": "",
+    "loi_id": "loi_keyword__1212",
+    "passages": [
+      {
+        "id": 630,
+        "value": "We Never Cease Praying at the Gates and on the Mount",
+        "order": "431.00000000000000000000"
+      }
+    ]
+  },
+  "1213": {
+    "id": 1213,
+    "order": "941.00000000000000000000",
+    "label": "Maghreb",
+    "notes": "",
+    "loi_id": "loi_keyword__1213",
+    "passages": [
+      {
+        "id": 630,
+        "value": "We Never Cease Praying at the Gates and on the Mount",
+        "order": "431.00000000000000000000"
+      }
+    ]
+  },
+  "1214": {
+    "id": 1214,
+    "order": "942.00000000000000000000",
+    "label": "address",
+    "notes": "",
+    "loi_id": "loi_keyword__1214",
+    "passages": [
+      {
+        "id": 631,
+        "value": "To Jerusalem the Inhabited, the Gate of the Cave",
+        "order": "432.00000000000000000000"
+      }
+    ]
+  },
+  "1215": {
+    "id": 1215,
+    "order": "943.00000000000000000000",
+    "label": "gate of the cave",
+    "notes": "",
+    "loi_id": "loi_keyword__1215",
+    "passages": [
+      {
+        "id": 631,
+        "value": "To Jerusalem the Inhabited, the Gate of the Cave",
+        "order": "432.00000000000000000000"
+      }
+    ]
+  },
+  "1216": {
+    "id": 1216,
+    "order": "944.00000000000000000000",
+    "label": "cave synagogue",
+    "notes": "",
+    "loi_id": "loi_keyword__1216",
+    "passages": [
+      {
+        "id": 631,
+        "value": "To Jerusalem the Inhabited, the Gate of the Cave",
+        "order": "432.00000000000000000000"
+      }
+    ]
+  },
+  "1217": {
+    "id": 1217,
+    "order": "945.00000000000000000000",
+    "label": "Ramla",
+    "notes": "",
+    "loi_id": "loi_keyword__1217",
+    "passages": [
+      {
+        "id": 631,
+        "value": "To Jerusalem the Inhabited, the Gate of the Cave",
+        "order": "432.00000000000000000000"
+      }
+    ]
+  },
+  "1218": {
+    "id": 1218,
+    "order": "946.00000000000000000000",
+    "label": "Ashkelon and Jerusalem",
+    "notes": "",
+    "loi_id": "loi_keyword__1218",
+    "passages": [
+      {
+        "id": 632,
+        "value": "Proclaim the Ban There in Jerusalem against Those Who Slander the Children",
+        "order": "433.00000000000000000000"
+      }
+    ]
+  },
+  "1219": {
+    "id": 1219,
+    "order": "947.00000000000000000000",
+    "label": "communal conflict",
+    "notes": "",
+    "loi_id": "loi_keyword__1219",
+    "passages": [
+      {
+        "id": 632,
+        "value": "Proclaim the Ban There in Jerusalem against Those Who Slander the Children",
+        "order": "433.00000000000000000000"
       }
     ]
   }

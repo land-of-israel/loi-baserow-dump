@@ -84,5 +84,37 @@
     "place": [],
     "full_label": "University of Pennsylvania Libraries",
     "loi_id": "loi_library__10"
+  },
+  "11": {
+    "id": 11,
+    "order": "11.00000000000000000000",
+    "label": "LHAS",
+    "place": [],
+    "full_label": "Hungarian Academy of Sciences",
+    "loi_id": "loi_library__11"
+  },
+  "44": {
+    "id": 44,
+    "order": "12.00000000000000000000",
+    "label": "AIU",
+    "place": [],
+    "full_label": "Alliance Israélite Universelle",
+    "loi_id": "loi_library__44"
+  },
+  "45": {
+    "id": 45,
+    "order": "13.00000000000000000000",
+    "label": "NLI",
+    "place": [],
+    "full_label": "National Library of Israel",
+    "loi_id": "loi_library__45"
+  },
+  "46": {
+    "id": 46,
+    "order": "14.00000000000000000000",
+    "label": "Private Collection",
+    "place": [],
+    "full_label": "Private Collection",
+    "loi_id": "loi_library__46"
   }
 }

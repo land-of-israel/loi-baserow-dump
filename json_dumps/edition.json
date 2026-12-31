@@ -3196,6 +3196,196 @@
         "id": 573,
         "value": "Letter to Abiathar ha-Kohen during the Turkmen invasion",
         "order": "284.00000000000000000000"
+      },
+      {
+        "id": 574,
+        "value": "Letter to his sister Balluṭah in Toledo",
+        "order": "285.00000000000000000000"
+      },
+      {
+        "id": 575,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "286.00000000000000000000"
+      },
+      {
+        "id": 576,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "287.00000000000000000000"
+      },
+      {
+        "id": 577,
+        "value": "Letter to Nahray b. Nissim on the postponed pilgrimage of Mūsā b. Barhūn",
+        "order": "288.00000000000000000000"
+      },
+      {
+        "id": 578,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "289.00000000000000000000"
+      },
+      {
+        "id": 579,
+        "value": "Letter to Nahray b. Nissim, Fustat, on hardship and the consolation of the place",
+        "order": "290.00000000000000000000"
+      },
+      {
+        "id": 580,
+        "value": "Letter to Isaac b. Jacob he-Ḥaver, Fustat",
+        "order": "291.00000000000000000000"
+      },
+      {
+        "id": 581,
+        "value": "Letter to Nahray b. Nissim, Fustat, after captivity in Byzantium",
+        "order": "292.00000000000000000000"
+      },
+      {
+        "id": 582,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "293.00000000000000000000"
+      },
+      {
+        "id": 583,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "294.00000000000000000000"
+      },
+      {
+        "id": 584,
+        "value": "Letter to Nahray b. Nissim (fragment)",
+        "order": "295.00000000000000000000"
+      },
+      {
+        "id": 585,
+        "value": "Letter to Nahray b. Nissim on the cloth market of Jerusalem (fragment)",
+        "order": "296.00000000000000000000"
+      },
+      {
+        "id": 586,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "297.00000000000000000000"
+      },
+      {
+        "id": 587,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "298.00000000000000000000"
+      },
+      {
+        "id": 588,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "299.00000000000000000000"
+      },
+      {
+        "id": 589,
+        "value": "Letter to Ismāʿīl b. Isaac al-Andalusī, Fustat",
+        "order": "300.00000000000000000000"
+      },
+      {
+        "id": 590,
+        "value": "Letter to his partner Makhlūf b. Azariah, Jerusalem",
+        "order": "301.00000000000000000000"
+      },
+      {
+        "id": 591,
+        "value": "Letter to Nahray b. Nissim, Fustat, on his arrival in Jerusalem",
+        "order": "302.00000000000000000000"
+      },
+      {
+        "id": 615,
+        "value": "Letter to Nahray b. Nissim",
+        "order": "303.00000000000000000000"
+      },
+      {
+        "id": 616,
+        "value": "Letter to Joseph b. Nahum al-Baradānī, Fustat",
+        "order": "304.00000000000000000000"
+      },
+      {
+        "id": 617,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "305.00000000000000000000"
+      },
+      {
+        "id": 618,
+        "value": "Letter to Ḥayyim b. ʿAmmār, Alexandria",
+        "order": "306.00000000000000000000"
+      },
+      {
+        "id": 619,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "307.00000000000000000000"
+      },
+      {
+        "id": 620,
+        "value": "Letter to Nahray b. Nissim, Fustat, on burial troubles in Jerusalem",
+        "order": "308.00000000000000000000"
+      },
+      {
+        "id": 621,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "309.00000000000000000000"
+      },
+      {
+        "id": 622,
+        "value": "Letter to Nahray b. Nissim, Fustat, on a dispute with Ibn ʿAllūsh al-Jazzār",
+        "order": "310.00000000000000000000"
+      },
+      {
+        "id": 623,
+        "value": "Letter to Joseph b. ʿEli ha-Kohen Fāsī, Fustat",
+        "order": "311.00000000000000000000"
+      },
+      {
+        "id": 624,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "312.00000000000000000000"
+      },
+      {
+        "id": 625,
+        "value": "Letter to Joseph b. ʿEli ha-Kohen Fāsī, Tyre",
+        "order": "313.00000000000000000000"
+      },
+      {
+        "id": 626,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "314.00000000000000000000"
+      },
+      {
+        "id": 627,
+        "value": "Letter to Yeshuʿah b. Samuel, Fustat",
+        "order": "315.00000000000000000000"
+      },
+      {
+        "id": 628,
+        "value": "Letter to Nahray b. Nissim and Barhūn, Fustat, on deaths in Jerusalem",
+        "order": "316.00000000000000000000"
+      },
+      {
+        "id": 629,
+        "value": "Letter to Abū al-ʿAlāʾ Joseph b. Daʾud b. Shaʿya, Fustat, on paper shipments",
+        "order": "317.00000000000000000000"
+      },
+      {
+        "id": 630,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "318.00000000000000000000"
+      },
+      {
+        "id": 631,
+        "value": "Letter to a Jerusalemite asking the academy’s help over a debt",
+        "order": "319.00000000000000000000"
+      },
+      {
+        "id": 632,
+        "value": "Letter to an Andalusian merchant staying in Ramla",
+        "order": "320.00000000000000000000"
+      },
+      {
+        "id": 633,
+        "value": "Letter to Shemaiah he-Ḥaver, Jerusalem",
+        "order": "321.00000000000000000000"
+      },
+      {
+        "id": 634,
+        "value": "Letter to Shemaiah he-Ḥaver, Jerusalem, asking for a ban",
+        "order": "322.00000000000000000000"
       }
     ],
     "publisher": "",

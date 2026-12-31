@@ -11340,5 +11340,2457 @@
         "order": "87.00000000000000000000"
       }
     ]
+  },
+  "574": {
+    "id": 574,
+    "order": "285.00000000000000000000",
+    "title": "Letter to his sister Balluṭah in Toledo",
+    "reference": "",
+    "author": [
+      {
+        "id": 446,
+        "value": "Simeon b. Saul b. Israel al-Ṭulayṭulī",
+        "order": "136.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 134,
+        "value": "CUL-TS, TS 13 J 9, f. 4",
+        "order": "102.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 79,
+        "value": "October 1057",
+        "order": "47.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__574",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "575": {
+    "id": 575,
+    "order": "286.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 447,
+        "value": "Barhūn b. Mūsā al-Tāhirtī",
+        "order": "137.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 135,
+        "value": "CUL-TS, TS Box Misc. 28, f. 225",
+        "order": "103.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 49,
+        "value": "c. 1045 CE",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__575",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "576": {
+    "id": 576,
+    "order": "287.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 448,
+        "value": "Moses b. Jacob he-Ḥaver",
+        "order": "138.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 136,
+        "value": "CUL-TS, TS 13 J 13, f. 5",
+        "order": "104.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 80,
+        "value": "22 March 1053",
+        "order": "48.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__576",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "577": {
+    "id": 577,
+    "order": "288.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim on the postponed pilgrimage of Mūsā b. Barhūn",
+    "reference": "",
+    "author": [
+      {
+        "id": 448,
+        "value": "Moses b. Jacob he-Ḥaver",
+        "order": "138.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 137,
+        "value": "CUL-TS, TS 13 J 6, f. 22",
+        "order": "105.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 81,
+        "value": "June 1053",
+        "order": "49.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__577",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "578": {
+    "id": 578,
+    "order": "289.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 448,
+        "value": "Moses b. Jacob he-Ḥaver",
+        "order": "138.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 138,
+        "value": "CUL-TS, TS 13 J 17, f. 18",
+        "order": "106.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 82,
+        "value": "28 July 1053",
+        "order": "50.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__578",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "579": {
+    "id": 579,
+    "order": "290.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat, on hardship and the consolation of the place",
+    "reference": "",
+    "author": [
+      {
+        "id": 448,
+        "value": "Moses b. Jacob he-Ḥaver",
+        "order": "138.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 139,
+        "value": "UPenn, Dropsie 411",
+        "order": "107.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 83,
+        "value": "27 May 1054",
+        "order": "51.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__579",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "580": {
+    "id": 580,
+    "order": "291.00000000000000000000",
+    "title": "Letter to Isaac b. Jacob he-Ḥaver, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 449,
+        "value": "Ḥayyim he-Ḥaver b. Solomon",
+        "order": "139.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 140,
+        "value": "LHAS, DK 333",
+        "order": "108.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 68,
+        "value": "c. 1055 CE",
+        "order": "36.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__580",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "581": {
+    "id": 581,
+    "order": "292.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat, after captivity in Byzantium",
+    "reference": "",
+    "author": [
+      {
+        "id": 450,
+        "value": "Israel b. Nathan",
+        "order": "140.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 141,
+        "value": "CUL-TS, TS 13 J 16, f. 4",
+        "order": "109.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 84,
+        "value": "22 September 1051",
+        "order": "52.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__581",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "582": {
+    "id": 582,
+    "order": "293.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 450,
+        "value": "Israel b. Nathan",
+        "order": "140.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 142,
+        "value": "CUL-TS, TS 13 J 16, f. 7",
+        "order": "110.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 85,
+        "value": "11 January 1052",
+        "order": "53.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__582",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "583": {
+    "id": 583,
+    "order": "294.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 450,
+        "value": "Israel b. Nathan",
+        "order": "140.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 143,
+        "value": "CUL-TS, TS 13 J 14, f. 18",
+        "order": "111.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 86,
+        "value": "probably 7 October 1059",
+        "order": "54.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__583",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "584": {
+    "id": 584,
+    "order": "295.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim (fragment)",
+    "reference": "",
+    "author": [
+      {
+        "id": 450,
+        "value": "Israel b. Nathan",
+        "order": "140.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 144,
+        "value": "CUL-TS, TS 8 J 38, f. 7",
+        "order": "112.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 77,
+        "value": "c. 1060 CE",
+        "order": "45.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 276,
+        "value": "Tyre",
+        "order": "53.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__584",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "585": {
+    "id": 585,
+    "order": "296.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim on the cloth market of Jerusalem (fragment)",
+    "reference": "",
+    "author": [
+      {
+        "id": 450,
+        "value": "Israel b. Nathan",
+        "order": "140.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 145,
+        "value": "JTS, JTS Geniza Misc. 15",
+        "order": "113.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 77,
+        "value": "c. 1060 CE",
+        "order": "45.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__585",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "586": {
+    "id": 586,
+    "order": "297.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 450,
+        "value": "Israel b. Nathan",
+        "order": "140.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 146,
+        "value": "ULC, ULC Or 1080 J 78",
+        "order": "114.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 87,
+        "value": "29 November 1061",
+        "order": "55.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__586",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "587": {
+    "id": 587,
+    "order": "298.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 450,
+        "value": "Israel b. Nathan",
+        "order": "140.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 147,
+        "value": "CUL-TS, TS 12.364",
+        "order": "115.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 88,
+        "value": "31 December 1061",
+        "order": "56.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__587",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "588": {
+    "id": 588,
+    "order": "299.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 450,
+        "value": "Israel b. Nathan",
+        "order": "140.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 148,
+        "value": "CUL-TS, TS 13 J 26, f. 4",
+        "order": "116.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 89,
+        "value": "14 March 1062",
+        "order": "57.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__588",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "589": {
+    "id": 589,
+    "order": "300.00000000000000000000",
+    "title": "Letter to Ismāʿīl b. Isaac al-Andalusī, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 450,
+        "value": "Israel b. Nathan",
+        "order": "140.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 149,
+        "value": "CUL-TS, TS 10 J 15, f. 12",
+        "order": "117.00000000000000000000"
+      },
+      {
+        "id": 150,
+        "value": "LHAS, DK XV",
+        "order": "118.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 73,
+        "value": "c. 1065 CE",
+        "order": "41.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__589",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "590": {
+    "id": 590,
+    "order": "301.00000000000000000000",
+    "title": "Letter to his partner Makhlūf b. Azariah, Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 452,
+        "value": "Isaac b. David b. Sighmār",
+        "order": "142.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 150,
+        "value": "LHAS, DK XV",
+        "order": "118.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 49,
+        "value": "c. 1045 CE",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 273,
+        "value": "Fustat",
+        "order": "50.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__590",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "591": {
+    "id": 591,
+    "order": "302.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat, on his arrival in Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 451,
+        "value": "Solomon b. Moses al-Safāquṣī",
+        "order": "141.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 151,
+        "value": "CUL-TS, TS Box Misc. 25, f. 124",
+        "order": "119.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 90,
+        "value": "26 December 1059",
+        "order": "58.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__591",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "615": {
+    "id": 615,
+    "order": "303.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim",
+    "reference": "",
+    "author": [
+      {
+        "id": 484,
+        "value": "Joseph b. Sahl al-Baradānī",
+        "order": "143.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 181,
+        "value": "CUL-TS, TS 10 J 15, f. 5",
+        "order": "120.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 77,
+        "value": "c. 1060 CE",
+        "order": "45.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 312,
+        "value": "Tripoli",
+        "order": "57.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__615",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "616": {
+    "id": 616,
+    "order": "304.00000000000000000000",
+    "title": "Letter to Joseph b. Nahum al-Baradānī, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 485,
+        "value": "Jacob b. Samuel al-Andalusī",
+        "order": "144.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 182,
+        "value": "CUL-TS, TS Box Misc. 28, f. 199",
+        "order": "121.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 77,
+        "value": "c. 1060 CE",
+        "order": "45.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__616",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "617": {
+    "id": 617,
+    "order": "305.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 486,
+        "value": "Joseph b. Yeshuʿah al-Aṭrābulusī",
+        "order": "145.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 183,
+        "value": "Bodl., Bodl MS Heb d 66, f. 60",
+        "order": "122.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 77,
+        "value": "c. 1060 CE",
+        "order": "45.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 312,
+        "value": "Tripoli",
+        "order": "57.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__617",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "618": {
+    "id": 618,
+    "order": "306.00000000000000000000",
+    "title": "Letter to Ḥayyim b. ʿAmmār, Alexandria",
+    "reference": "",
+    "author": [
+      {
+        "id": 487,
+        "value": "Avon b. Ẓedaqah",
+        "order": "146.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 184,
+        "value": "CUL-TS, TS 13 J 25, f. 12",
+        "order": "123.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 118,
+        "value": "17 March 1055",
+        "order": "59.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__618",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "619": {
+    "id": 619,
+    "order": "307.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 487,
+        "value": "Avon b. Ẓedaqah",
+        "order": "146.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 185,
+        "value": "CUL-TS, TS 8 J 19, f. 23",
+        "order": "124.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 119,
+        "value": "10 March 1064",
+        "order": "60.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__619",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "620": {
+    "id": 620,
+    "order": "308.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat, on burial troubles in Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 487,
+        "value": "Avon b. Ẓedaqah",
+        "order": "146.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 186,
+        "value": "CUL-TS, TS 10 J 5, f. 10 + TS 10 J 11, f. 13",
+        "order": "125.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 120,
+        "value": "11 November 1064",
+        "order": "61.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__620",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "621": {
+    "id": 621,
+    "order": "309.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 487,
+        "value": "Avon b. Ẓedaqah",
+        "order": "146.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 187,
+        "value": "FGA, Gottheil–Worrell 27",
+        "order": "126.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 121,
+        "value": "28 August 1065",
+        "order": "62.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__621",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "622": {
+    "id": 622,
+    "order": "310.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat, on a dispute with Ibn ʿAllūsh al-Jazzār",
+    "reference": "",
+    "author": [
+      {
+        "id": 487,
+        "value": "Avon b. Ẓedaqah",
+        "order": "146.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 188,
+        "value": "JTS, ENA 4100, f. 8",
+        "order": "127.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 73,
+        "value": "c. 1065 CE",
+        "order": "41.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__622",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "623": {
+    "id": 623,
+    "order": "311.00000000000000000000",
+    "title": "Letter to Joseph b. ʿEli ha-Kohen Fāsī, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 488,
+        "value": "Abraham b. Isaac al-Andalusī",
+        "order": "147.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 189,
+        "value": "AIU, Consistoire israélite VII E 4",
+        "order": "128.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 60,
+        "value": "c. 1050 CE",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__623",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "624": {
+    "id": 624,
+    "order": "312.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 488,
+        "value": "Abraham b. Isaac al-Andalusī",
+        "order": "147.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 190,
+        "value": "CUL-TS, TS 10 J 16, f. 10",
+        "order": "129.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 73,
+        "value": "c. 1065 CE",
+        "order": "41.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__624",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "625": {
+    "id": 625,
+    "order": "313.00000000000000000000",
+    "title": "Letter to Joseph b. ʿEli ha-Kohen Fāsī, Tyre",
+    "reference": "",
+    "author": [
+      {
+        "id": 489,
+        "value": "Nahray b. Nissim",
+        "order": "148.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 191,
+        "value": "NLI, National Library Jerusalem, 4°577.3, no. 2",
+        "order": "130.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 122,
+        "value": "c. 1067 CE",
+        "order": "63.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 273,
+        "value": "Fustat",
+        "order": "50.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__625",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "626": {
+    "id": 626,
+    "order": "314.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 490,
+        "value": "Ismāʿīl b. Isaac al-Andalusī",
+        "order": "149.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 192,
+        "value": "CUL-TS, TS 10 J 5, f. 12",
+        "order": "131.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 73,
+        "value": "c. 1065 CE",
+        "order": "41.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 276,
+        "value": "Tyre",
+        "order": "53.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__626",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "627": {
+    "id": 627,
+    "order": "315.00000000000000000000",
+    "title": "Letter to Yeshuʿah b. Samuel, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 490,
+        "value": "Ismāʿīl b. Isaac al-Andalusī",
+        "order": "149.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 193,
+        "value": "CUL-TS, TS 13 J 23, f. 22",
+        "order": "132.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 73,
+        "value": "c. 1065 CE",
+        "order": "41.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__627",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "628": {
+    "id": 628,
+    "order": "316.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim and Barhūn, Fustat, on deaths in Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 491,
+        "value": "Abraham b. ʿAmram",
+        "order": "150.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 194,
+        "value": "Bodl., Bodl MS Heb b 3, f. 24",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 122,
+        "value": "c. 1067 CE",
+        "order": "63.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__628",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "629": {
+    "id": 629,
+    "order": "317.00000000000000000000",
+    "title": "Letter to Abū al-ʿAlāʾ Joseph b. Daʾud b. Shaʿya, Fustat, on paper shipments",
+    "reference": "",
+    "author": [
+      {
+        "id": 492,
+        "value": "Mūsā b. Jacob",
+        "order": "151.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 195,
+        "value": "ULC, ULC Or 1080 J 42",
+        "order": "134.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 123,
+        "value": "14 January 1058",
+        "order": "64.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 276,
+        "value": "Tyre",
+        "order": "53.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__629",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "630": {
+    "id": 630,
+    "order": "318.00000000000000000000",
+    "title": "Letter to Nahray b. Nissim, Fustat",
+    "reference": "",
+    "author": [
+      {
+        "id": 493,
+        "value": "Shemaiah he-Ḥaver b. Yeshuʿah",
+        "order": "152.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 196,
+        "value": "CUL-TS, TS AS 145.107",
+        "order": "135.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 124,
+        "value": "c. 1053 CE",
+        "order": "65.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__630",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "631": {
+    "id": 631,
+    "order": "319.00000000000000000000",
+    "title": "Letter to a Jerusalemite asking the academy’s help over a debt",
+    "reference": "",
+    "author": [
+      {
+        "id": 494,
+        "value": "Maghribi merchant",
+        "order": "153.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 197,
+        "value": "ULC, Mosseri V 363 (5) [= L. 162a]",
+        "order": "136.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 73,
+        "value": "c. 1065 CE",
+        "order": "41.00000000000000000000"
+      }
+    ],
+    "place": [],
+    "loi_id": "loi_work__631",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "632": {
+    "id": 632,
+    "order": "320.00000000000000000000",
+    "title": "Letter to an Andalusian merchant staying in Ramla",
+    "reference": "",
+    "author": [
+      {
+        "id": 495,
+        "value": "Abraham he-Ḥaver b. ʿAmram",
+        "order": "154.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 198,
+        "value": "Bodl., Bodl MS Heb d 66, f. 12",
+        "order": "137.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 60,
+        "value": "c. 1050 CE",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 36,
+        "value": "Jerusalem",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__632",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "633": {
+    "id": 633,
+    "order": "321.00000000000000000000",
+    "title": "Letter to Shemaiah he-Ḥaver, Jerusalem",
+    "reference": "",
+    "author": [
+      {
+        "id": 496,
+        "value": "Salāma ha-Kohen b. Joseph",
+        "order": "155.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 199,
+        "value": "Private Collection, MS Chapira 1*",
+        "order": "138.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 125,
+        "value": "May 1054",
+        "order": "66.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 274,
+        "value": "Ramla",
+        "order": "51.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__633",
+    "corpus": [
+      {
+        "id": 1,
+        "value": "Geniza fragments",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "language": [
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
+  },
+  "634": {
+    "id": 634,
+    "order": "322.00000000000000000000",
+    "title": "Letter to Shemaiah he-Ḥaver, Jerusalem, asking for a ban",
+    "reference": "",
+    "author": [
+      {
+        "id": 497,
+        "value": "a communal servant of Ashkelon",
+        "order": "156.00000000000000000000"
+      }
+    ],
+    "manuscript": [
+      {
+        "id": 200,
+        "value": "ULC, Mosseri V 363 (4) [= L. II 30d]",
+        "order": "139.00000000000000000000"
+      }
+    ],
+    "date": [
+      {
+        "id": 60,
+        "value": "c. 1050 CE",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "place": [
+      {
+        "id": 179,
+        "value": "Ashkelon",
+        "order": "20.00000000000000000000"
+      }
+    ],
+    "loi_id": "loi_work__634",
+    "corpus": [],
+    "language": [
+      {
+        "id": 1,
+        "value": "Hebrew",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "Judaeo-Arabic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "genre": [
+      {
+        "id": 37,
+        "value": "Letter (iggeret)",
+        "order": "5.00000000000000000000"
+      }
+    ],
+    "edition": [
+      {
+        "id": 343,
+        "value": "Ereẓ Yisraʾel ba-Tequfah ha-Muslemit ha-Rishonah (634–1099), vol. III",
+        "order": "87.00000000000000000000"
+      }
+    ]
   }
 }

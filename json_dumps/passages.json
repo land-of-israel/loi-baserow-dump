@@ -28702,7 +28702,13 @@
     "loi_id": "loi_passage__561",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 762,
+        "value": "II Chronicles 15:5",
+        "order": "545.00000000000000000000"
+      }
+    ],
     "commentary": "Innerer Zustand des Landes während der türkmenischen Invasion, topographisch durchbuchstabiert (Tyros, Jerusalem, Ramla, Askalon, Jaffa). Die heiklen Sätze stehen im arabischen Brief auf Hebräisch: Sprachwechsel als Schutz.",
     "work": [
       {
@@ -28713,10 +28719,88 @@
     ],
     "german_translation": "[S. 85–86, Z. 13–14]\nUnd unser Herr weiß, warum ich zögere, nach Ägypten zu kommen: wegen der Nachrichten, die jeden Tag eintreffen, von der Furcht und dem Hunger.\n\n[S. 86, Z. 16–19]\n(…) denn ich bin eingeschlossen und kann an keinen Ort hinausgehen. Tyros ist verschlossen; niemand kann von Jerusalem nach Ramla hinausgehen, und alle Wege gelten als gefährlich. Und bewahrheitet hat sich: „Wer auszog und wer einzog, hatte keinen Frieden“ (2 Chr 15,5; vgl. Sach 8,10). Und die Gerüchte von jeder Seite und Ecke sind schlimm.\n\n[S. 86, Z. 26–28]\n(…) wenn er Flachs bekommt, so komme er damit nach Askalon und steige damit von Askalon herauf; denn wer irgendetwas nach Jaffa bringt, dem nimmt es der Offizier, der in Jaffa ist, und gibt es dem Herrn der Heerlager.",
     "page": "p. 85–86, v. 13–14; p. 86, v. 16–19; p. 86, v. 26–28",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 39,
+        "value": "Jerusalem",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 886,
+        "value": "insecure roads",
+        "order": "639.00000000000000000000"
+      },
+      {
+        "id": 1104,
+        "value": "Turkmen invasion",
+        "order": "857.00000000000000000000"
+      },
+      {
+        "id": 1105,
+        "value": "siege",
+        "order": "858.00000000000000000000"
+      },
+      {
+        "id": 1106,
+        "value": "Tyre",
+        "order": "859.00000000000000000000"
+      },
+      {
+        "id": 1107,
+        "value": "Ashkelon",
+        "order": "860.00000000000000000000"
+      },
+      {
+        "id": 1108,
+        "value": "Jaffa",
+        "order": "861.00000000000000000000"
+      },
+      {
+        "id": 1109,
+        "value": "famine",
+        "order": "862.00000000000000000000"
+      },
+      {
+        "id": 1110,
+        "value": "code-switching into Hebrew",
+        "order": "863.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      },
+      {
+        "id": 261,
+        "value": "Ashqelon",
+        "order": "38.00000000000000000000"
+      },
+      {
+        "id": 418,
+        "value": "Ramla",
+        "order": "132.00000000000000000000"
+      },
+      {
+        "id": 440,
+        "value": "Ẓor",
+        "order": "154.00000000000000000000"
+      },
+      {
+        "id": 441,
+        "value": "Yafo",
+        "order": "155.00000000000000000000"
+      }
+    ]
   },
   "562": {
     "id": 562,
@@ -28728,13 +28812,72 @@
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "Selbstzeugnis andalusischer Siedler: der kranke Vater hält sich „an den Ölberg und den Tempel des Herrn\", so oft er kann. Dazu der Fall eines Paares zwischen Karäern (Samartiqa) und Rabbaniten und die Ansiedlung in einem Dorf „in al-Schaʾm, nahe Jerusalem\". Adresse: „Haus des Friedens\".",
-    "work": [],
+    "work": [
+      {
+        "id": 574,
+        "value": "Letter to his sister Balluṭah in Toledo",
+        "order": "285.00000000000000000000"
+      }
+    ],
     "german_translation": "[S. 90, Z. 2–3]\n(Gott vereine uns) in diesem geheiligten Jerusalem in seinem Erbarmen.\n\n[S. 91, Z. 22]\n(…) ich erbitte, dass wir an diesem besonderen Ort vereint werden.\n\n[S. 91–92, Z. 24–25]\n(…) dass er (noch) vor die Tür des Hauses hinausgehe. Und er war beharrlich am Ölberg und am Heiligtum des Herrn, solange er konnte und Kraft in ihm war; Gott lohne es ihm.\n\n[S. 92, Z. 29–32]\nWas Ibrāhīm b. Fadānj und Ibrāhīm b. al-Hārūnī betrifft: Sie kamen nach Jerusalem aus den Ländern von Rūm nach Prüfungen, die über sie gingen, wie ihr wisst. Und als Ibn Fadānj mit seiner Frau und ihren Söhnen, arm und klagend (?), nach Ramla kam, //vor ihrer Ankunft in Jerusalem//, hielten es die Toledanerinnen für richtig, bei den Karäern über sie zu reden, dass ihm seine Frau verboten sei.\n\n[S. 94, Z. 8–10]\nUnd jetzt zieht der erwähnte Ibrāhīm mit seinem Sohn hinaus in ein Dorf in al-Schaʾm, nahe Jerusalem; sie haben dort beide einen Laden und leben davon, und es geht ihnen gut, und sie sind geschützt.\n\n[S. 95, unterer Rand, Z. 1–2]\nEs gelange nach al-Andalus, in die Stadt Toledo, in die Hand der Balluṭa bat Saul b. Israel von ihrem Vater Saul und ihrem Bruder Simeon, die im Haus des Friedens wohnen, Gott baue es auf in unseren Tagen.",
     "page": "p. 90, v. 2–3; p. 91, v. 22; p. 91–92, v. 24–25; p. 92, v. 29–32; p. 94, v. 8–10; p. 95, unterer Rand, v. 1–2",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 528,
+        "value": "Mount of Olives",
+        "order": "312.00000000000000000000"
+      },
+      {
+        "id": 932,
+        "value": "Toledo",
+        "order": "685.00000000000000000000"
+      },
+      {
+        "id": 998,
+        "value": "Karaites and Rabbanites",
+        "order": "751.00000000000000000000"
+      },
+      {
+        "id": 1111,
+        "value": "Andalusian settlers",
+        "order": "864.00000000000000000000"
+      },
+      {
+        "id": 1112,
+        "value": "Temple",
+        "order": "865.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 38,
+        "value": "Har ha-Zeitim",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      },
+      {
+        "id": 421,
+        "value": "al-Shaʾm",
+        "order": "135.00000000000000000000"
+      }
+    ]
   },
   "563": {
     "id": 563,
@@ -28746,13 +28889,57 @@
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "Maghrebinischer Kaufmann mit Vater auf Wallfahrt: Jom Kippur in Jerusalem, danach Hebron. Knapper Beleg der Wegfolge Jerusalem–Hebron.",
-    "work": [],
+    "work": [
+      {
+        "id": 575,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "286.00000000000000000000"
+      }
+    ],
     "german_translation": "[S. 96, Z. 3]\n(…) [viele (Jahre) und] lasse mich bald deine Freude sehen; aus Jerusalem, Gott baue es auf. Die Lage ist Friede und Gesundheit.\n\n[S. 100, Z. 10]\nUnd mein Herr, der Greis, mein Vater, betet für dich und entbietet dir den Gruß. Und jetzt, nach dem Fasten, gehen wir zu den Gräbern der Väter. Und Frieden.",
     "page": "p. 96, v. 3; p. 100, v. 10",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 970,
+        "value": "pilgrimage",
+        "order": "723.00000000000000000000"
+      },
+      {
+        "id": 1081,
+        "value": "Yom Kippur",
+        "order": "834.00000000000000000000"
+      },
+      {
+        "id": 1095,
+        "value": "graves of the fathers",
+        "order": "848.00000000000000000000"
+      },
+      {
+        "id": 1096,
+        "value": "Hebron",
+        "order": "849.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      },
+      {
+        "id": 438,
+        "value": "Qivrei Avot",
+        "order": "152.00000000000000000000"
+      }
+    ]
   },
   "564": {
     "id": 564,
@@ -28764,13 +28951,57 @@
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "Explizit: „Der Zustand von al-Schaʾm\" als Landesganzes (Wege, Preise); Gil übersetzt „Ereẓ Israel\". Jerusalem ist „dieser geheiligte Ort\", an dem das Gebet angenommen werde.",
-    "work": [],
+    "work": [
+      {
+        "id": 576,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "287.00000000000000000000"
+      }
+    ],
     "german_translation": "[S. 102, Z. 18–20]\nUnd schon hat sich der Zustand von al-Schaʾm in diesen Tagen gebessert, durch die Sicherung der Wege und das Fallen des Preises; ich bitte Gott um die Vollendung der Wohltat in seiner Güte.\n\n[S. 103, Z. 22–26]\n(Gott entferne) von deinem Herzen jede Sorge und nehme von uns das gute Gebet für dich an diesem geheiligten Ort an. Mein Brief ist vom Ende des zweiten Adar; ich bitte Gott, dass er das Kommende zum gesegnetsten und glücklichsten der Monate für dich mache und dich vieler Jahre würdige, und ganz Israel, froh und fröhlich beim Bau seines Hauses und der Vollendung seines Tempels, und uns in ihm versammle beim Kommen seines Gesalbten in Bälde.",
     "page": "p. 102, v. 18–20; p. 103, v. 22–26",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 858,
+        "value": "intercession",
+        "order": "611.00000000000000000000"
+      },
+      {
+        "id": 1112,
+        "value": "Temple",
+        "order": "865.00000000000000000000"
+      },
+      {
+        "id": 1113,
+        "value": "al-Shaʾm as the Land",
+        "order": "866.00000000000000000000"
+      },
+      {
+        "id": 1114,
+        "value": "safe roads",
+        "order": "867.00000000000000000000"
+      },
+      {
+        "id": 1115,
+        "value": "fall in prices",
+        "order": "868.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 421,
+        "value": "al-Shaʾm",
+        "order": "135.00000000000000000000"
+      }
+    ]
   },
   "565": {
     "id": 565,
@@ -28780,13 +29011,57 @@
     "loi_id": "loi_passage__565",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 747,
+        "value": "Isaiah 66:10",
+        "order": "530.00000000000000000000"
+      },
+      {
+        "id": 765,
+        "value": "Psalms 42:5",
+        "order": "548.00000000000000000000"
+      }
+    ],
     "commentary": "Theologie der Wallfahrt im Kaufmannsbrief: Am ehesten soll man „zu diesem Haus\" in den Tagen der Trauer aufbrechen, „denn das ist sein Zustand in dieser Zeit\", bis man einst in Freude hinaufziehe (Ps 42,5). Persönliche Trauer und Trauer des Tempels fallen zusammen. In der früheren Bd.-3-Liste nicht hervorgehoben.",
-    "work": [],
+    "work": [
+      {
+        "id": 577,
+        "value": "Letter to Nahray b. Nissim on the postponed pilgrimage of Mūsā b. Barhūn",
+        "order": "288.00000000000000000000"
+      }
+    ],
     "german_translation": "[S. 105, Z. 14–15]\n(…) deinem Brief, dass er (erst) in den Tagen des Festes (ayyām al-ḥajj) ankommt: Das vermehrt meinen Kummer und Schmerz, und du hast mir nicht mitgeteilt, was der Grund seines Zögerns ist.\n\n[S. 105, Z. 22–25]\nUnd ich sage gewiss: Die gebotenste Zeit, zu der sich ein Mensch zu diesem Haus wenden soll, sind die Tage der Trauer; denn das ist sein (des Hauses) Zustand in dieser Zeit, bis Gott, der Erhabene, (uns) der Tage würdigt, da man in Freude und Jubel zu ihm hinaufzieht, wie sein Getreuer sagte: „Ich wallte mit ihnen zum Haus Gottes mit Jubel- und Dankesschall“ (Ps 42,5).",
     "page": "p. 105, v. 14–15; p. 105, v. 22–25",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 360,
+        "value": "Sukkot",
+        "order": "144.00000000000000000000"
+      },
+      {
+        "id": 970,
+        "value": "pilgrimage",
+        "order": "723.00000000000000000000"
+      },
+      {
+        "id": 1116,
+        "value": "days of mourning",
+        "order": "869.00000000000000000000"
+      },
+      {
+        "id": 1117,
+        "value": "mourning for the Temple",
+        "order": "870.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
     "designations": []
   },
@@ -28800,11 +29075,39 @@
     "parallel_text": [],
     "bibl_quotes": [],
     "commentary": "Absenderangabe als Aussage: Ein Zuwanderer aus dem Maghreb nennt Jerusalem „al-waṭan al-muqaddas\". Waṭan meint sonst die Geburtsheimat (vgl. Nr. 575). Bezeichnungsbeleg ersten Ranges, sonst Geschäftsbrief.",
-    "work": [],
+    "work": [
+      {
+        "id": 578,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "289.00000000000000000000"
+      }
+    ],
     "german_translation": "[S. 108, Z. 2–3]\nMein Brief (kommt) aus der geheiligten Heimat und dem ausgezeichneten Ort, am Mittwoch, als zehn (Tage) vergangen waren von Av.",
     "page": "p. 108, v. 2–3",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 1118,
+        "value": "waṭan",
+        "order": "871.00000000000000000000"
+      },
+      {
+        "id": 1119,
+        "value": "hallowed homeland",
+        "order": "872.00000000000000000000"
+      },
+      {
+        "id": 1120,
+        "value": "designation of Jerusalem",
+        "order": "873.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
     "designations": []
   },
@@ -28815,14 +29118,58 @@
     "text": "[p. 111, v. 2–3]\n\nכתאבי אליך מן אלוטן אלמקדס ואלמוצע (3) אלמפצל\n\n&nbsp;\n\n[p. 112, v. 22–28]\n\nואמא (23) חאלי יאסידי פי מעישה אלמוצע וציקהא מא יכאד אן יכפא (24) ענך אד הוא משהור וישכו בה מן יקדר לנפסה בקוה אלגסם (25) ואלמאל פכיף מן עדם אלחאלין גיר אנה רב אלבית תעאלי קד (26) מכן מן אלנפס אלאלתדאד ואלסרור ברויה אלמוצע אלמקדס (27) ומן אלגסם ברויה אליסיר כתיר ואלתגלד עלי אלמצץ ואלמשקה (28) ללכון בין ידיה פי אלמוצע אלדי אכתארה\n\n&nbsp;\n\n[p. 113, v. 33]\n\nענך מא נסר בה ויתקבל מנא צאלח אלדעא לך פי הדא אל[מו]צע אלשריף",
     "loi_id": "loi_passage__567",
     "translation": "",
-    "parallel_text": [],
+    "parallel_text": [
+      {
+        "id": 217,
+        "value": "Qurʾān 106:3",
+        "order": "89.00000000000000000000"
+      }
+    ],
     "bibl_quotes": [],
     "commentary": "Ausformulierte affektive Bindung: Der Erwerb am Ort ist eng, aber der „Herr des Hauses\" gibt der Seele Freude am Anblick des geheiligten Ortes und dem Leib Genügsamkeit, um „vor ihm zu sein an dem Ort, den er erwählt hat\" (Dtn 12).",
-    "work": [],
+    "work": [
+      {
+        "id": 579,
+        "value": "Letter to Nahray b. Nissim, Fustat, on hardship and the consolation of the place",
+        "order": "290.00000000000000000000"
+      }
+    ],
     "german_translation": "[S. 111, Z. 2–3]\nMein Brief an dich (kommt) aus der geheiligten Heimat und dem ausgezeichneten Ort.\n\n[S. 112, Z. 22–28]\nWas aber meine Lage betrifft, mein Herr, im Erwerb des Ortes und seiner Enge, so ist sie dir kaum verborgen, denn sie ist allbekannt; und es klagt darüber (selbst), wer durch Körperkraft und Geld für sich sorgen kann, wie erst, wem beides fehlt! Nur dass der Herr des Hauses, erhaben ist er, der Seele Genuss und Freude gegeben hat am Anblick des geheiligten Ortes und dem Leib, das Wenige als viel anzusehen und Schmerz und Mühsal zu ertragen, um vor ihm zu sein an dem Ort, den er erwählt hat.\n\n[S. 113, Z. 33]\n(…) von dir, was uns freut, und er nehme von uns das gute Gebet für dich an an diesem edlen [Or]t.",
     "page": "p. 111, v. 2–3; p. 112, v. 22–28; p. 113, v. 33",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 1121,
+        "value": "love of the place",
+        "order": "874.00000000000000000000"
+      },
+      {
+        "id": 1122,
+        "value": "sight of the hallowed place",
+        "order": "875.00000000000000000000"
+      },
+      {
+        "id": 1123,
+        "value": "hardship",
+        "order": "876.00000000000000000000"
+      },
+      {
+        "id": 1124,
+        "value": "affective attachment",
+        "order": "877.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
     "designations": []
   },
@@ -28834,15 +29181,60 @@
     "loi_id": "loi_passage__568",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 766,
+        "value": "II Samuel 19:38",
+        "order": "549.00000000000000000000"
+      },
+      {
+        "id": 767,
+        "value": "Ecclesiastes 9:11",
+        "order": "550.00000000000000000000"
+      }
+    ],
     "commentary": "Der Sohn eines Aleppiners in Fustat wird mit Barsillai (2 Sam 19,38) und Koh 9,11 zur Rückkehr „ins gesegnete Jerusalem\" gedrängt: Gott lässt den Unterhalt nicht verloren gehen, Eifer schafft ihn nicht.",
-    "work": [],
+    "work": [
+      {
+        "id": 580,
+        "value": "Letter to Isaac b. Jacob he-Ḥaver, Fustat",
+        "order": "291.00000000000000000000"
+      }
+    ],
     "german_translation": "[S. 115, Z. 5–10]\n(Sei darauf bedacht, zurückzukehren) in das gesegnete Jerusalem, denn der Heilige, gepriesen sei er, lässt nicht verloren gehen. Und du weißt, mein Herr, was Barsillai sagte: „Lass doch deinen Knecht zurückkehren“ usw. (2 Sam 19,38). Was aber den Unterhalt betrifft, so ist er nichts, was durch Eifer (kommt), wie du ja weißt, was der Gottesfreund, Friede über ihn, sagte: „Denn nicht den Schnellen (gehört) der Lauf“ usw. (Koh 9,11).",
     "page": "p. 115, v. 5–10",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 837,
+        "value": "return to Jerusalem",
+        "order": "590.00000000000000000000"
+      },
+      {
+        "id": 1125,
+        "value": "exhortation",
+        "order": "878.00000000000000000000"
+      },
+      {
+        "id": 1126,
+        "value": "livelihood",
+        "order": "879.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
-    "designations": []
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
   },
   "569": {
     "id": 569,
@@ -28852,14 +29244,1945 @@
     "loi_id": "loi_passage__569",
     "translation": "",
     "parallel_text": [],
-    "bibl_quotes": [],
+    "bibl_quotes": [
+      {
+        "id": 768,
+        "value": "Psalms 139:14",
+        "order": "551.00000000000000000000"
+      },
+      {
+        "id": 769,
+        "value": "Psalms 35:10",
+        "order": "552.00000000000000000000"
+      }
+    ],
     "commentary": "Bedingter Entschluss (nach Gil Gelübde) aus der Haft in Konstantinopel: Wird er befreit, bleibt er in Jerusalem. Rūm wird verflucht, Jerusalem gesegnet; der Aufenthalt gilt zunächst „für dieses Jahr\". Biographische Anwendung der Alija-Gelübde.",
-    "work": [],
+    "work": [
+      {
+        "id": 581,
+        "value": "Letter to Nahray b. Nissim, Fustat, after captivity in Byzantium",
+        "order": "292.00000000000000000000"
+      }
+    ],
     "german_translation": "[S. 120, Z. 2–9]\n(Mein Brief kommt) aus Jerusalem, Gott baue es auf, am Vortag von Sukkot, nach meiner Ankunft aus dem Land Rūm, der Gott Israels mache es zur Wüste! Und Gott hat mir Güte erwiesen und mich gerettet nach gewaltigen Nöten; käme ich, dir das darzulegen, so reichten mir zwei Traglasten Papier nicht. So sage ich nur und danke dem Gott Israels: „Ich danke dir dafür, dass ich so staunenswert wunderbar gemacht bin; wunderbar sind deine Werke, und meine Seele weiß es wohl“ (Ps 139,14). Und es heißt: „Der den Elenden rettet vor dem, der stärker ist als er“ (Ps 35,10). Und Gott hat mich aus dem Gefängnis in Konstantinopel herausgeführt. Und ich pflegte zu sagen, als ich im Land Rūm war: Wenn Gott mich rettet, bleibe ich in Jerusalem. Und jetzt, mein Bruder, bin ich (entschlossen) zum Bleiben in diesem Jahr hier. Und ich kam an nach (viel) Mühsal (…)",
     "page": "p. 120, v. 2–9",
-    "keywords": [],
-    "spatial_coding": [],
+    "keywords": [
+      {
+        "id": 360,
+        "value": "Sukkot",
+        "order": "144.00000000000000000000"
+      },
+      {
+        "id": 1127,
+        "value": "vow to dwell in Jerusalem",
+        "order": "880.00000000000000000000"
+      },
+      {
+        "id": 1128,
+        "value": "captivity",
+        "order": "881.00000000000000000000"
+      },
+      {
+        "id": 1129,
+        "value": "Constantinople",
+        "order": "882.00000000000000000000"
+      },
+      {
+        "id": 1130,
+        "value": "Byzantium",
+        "order": "883.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      },
+      {
+        "id": 442,
+        "value": "Balad al-Rūm",
+        "order": "156.00000000000000000000"
+      }
+    ]
+  },
+  "570": {
+    "id": 570,
+    "order": "404.00000000000000000000",
+    "title": "In This Place of Which It Is Said: The People That Dwell Therein Are Forgiven Their Iniquity",
+    "text": "[p. 130, oberer Rand, v. 1–5]\n\nוחק הדא אל (2) מוצע אל (3) מקדס לקד (4) כתבתה וכרקה (5) אנסאן שיך\n\n&nbsp;\n\n[p. 131, Rand, v. 3–5]\n\nואנא דאעי לך ולסידי אבוסחק ברהון סלמה אללה (4) פי הדא אלמוצע אלדי קיל פיה העם היושב בה נשוא עון אסל אללה יגמענא כלנא (5) אלי הדא אלמוצע אלמקדס ויעגל בדלך קריב",
+    "loi_id": "loi_passage__570",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 9,
+        "value": "Isaiah 33:24",
+        "order": "9.00000000000000000000"
+      },
+      {
+        "id": 770,
+        "value": "bKetubbot 111a",
+        "order": "553.00000000000000000000"
+      }
+    ],
+    "commentary": "Jes 33,24 als Ortsqualität: Wer in Jerusalem wohnt, dem ist die Schuld vergeben (so die Deutung bKetubbot 111a). Der Zuwanderer begründet damit Fürbitte und Einladung. Dazu Schwur „bei diesem geheiligten Ort\".",
+    "work": [
+      {
+        "id": 582,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "293.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 130, oberer Rand, Z. 1–5]\nBeim Recht dieses geheiligten Ortes: Ich habe ihn (den Brief) geschrieben, und ein alter Mann zerriss ihn.\n\n[S. 131, Rand, Z. 3–5]\nUnd ich bete für dich und für meinen Herrn Abū Isḥāq Barhūn, Gott bewahre ihn, an diesem Ort, von dem gesagt ist: „Dem Volk, das darin wohnt, ist die Schuld vergeben“ (Jes 33,24). Ich bitte Gott, dass er uns alle an diesem geheiligten Ort versammle und es bald beschleunige.",
+    "page": "p. 130, oberer Rand, v. 1–5; p. 131, Rand, v. 3–5",
+    "keywords": [
+      {
+        "id": 1060,
+        "value": "dwelling in Jerusalem",
+        "order": "813.00000000000000000000"
+      },
+      {
+        "id": 1131,
+        "value": "forgiveness of sin",
+        "order": "884.00000000000000000000"
+      },
+      {
+        "id": 1132,
+        "value": "atoning power of the place",
+        "order": "885.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
     "diaspora_type_cohen": [],
     "designations": []
+  },
+  "571": {
+    "id": 571,
+    "order": "405.00000000000000000000",
+    "title": "At the Gates of Mercy, for I Go to Them on Mondays and Thursdays",
+    "text": "[p. 136–137, v. 16–19]\n\nואנא פי כל אלאוקאת (17) אדעו לך ולה עלי אבואב אלרחמה לאני אמצי אליהם אל (18) אתנין ואלכמיס ועלי סאיר אלאבואב אללה יתקבל מני (19) פיכם צאלח אלדעא\n\n&nbsp;\n\n[p. 138, verso v. 5–7]\n\nוקד (6) עולת עלי אני אשתי הונא אן שא אללה למא אתצל בי חדית (7) אלמא ואיצא אני מתבות במצר פי אלכראג קאטן",
+    "loi_id": "loi_passage__571",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Regelmäßiger Ritus außerhalb der Feste: Gebet an den Toren des Erbarmens montags und donnerstags „und an den übrigen Toren\". Mo/Do sind Tora- und Fasttage. Entschluss zu überwintern, teils aus Steuergründen.",
+    "work": [
+      {
+        "id": 583,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "294.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 136–137, Z. 16–19]\nUnd ich bete zu allen Zeiten für dich und für ihn an den Toren des Erbarmens, denn ich gehe zu ihnen am Montag und am Donnerstag, und an den übrigen Toren. Gott nehme von mir das gute Gebet für euch an.\n\n[S. 138, verso Z. 5–7]\nUnd ich habe beschlossen, hier zu überwintern, so Gott will, nachdem mich die Nachricht vom Wasser (dem Nilstand) erreicht hat; auch bin ich in Ägypten im Kharāj als Ansässiger (qāṭin) eingetragen.",
+    "page": "p. 136–137, v. 16–19; p. 138, verso v. 5–7",
+    "keywords": [
+      {
+        "id": 858,
+        "value": "intercession",
+        "order": "611.00000000000000000000"
+      },
+      {
+        "id": 981,
+        "value": "Gate of Mercy",
+        "order": "734.00000000000000000000"
+      },
+      {
+        "id": 1133,
+        "value": "regular circuit of the gates",
+        "order": "886.00000000000000000000"
+      },
+      {
+        "id": 1134,
+        "value": "wintering in Jerusalem",
+        "order": "887.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": []
+  },
+  "572": {
+    "id": 572,
+    "order": "406.00000000000000000000",
+    "title": "To Winter in al-Shaʾm or Laodicea",
+    "text": "[p. 157, v. 4–6]  \nלאנה (5) יריד ישתי פי אלשאם או אללאדקיה פאחב מתפצלא (6) תנגז אמורה ולא ישתי במצר",
+    "loi_id": "loi_passage__572",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Bezeichnungsbeleg: al-Schaʾm steht hier neben Laodicea als etwas anderem; Gil schließt daraus die enge Bedeutung „Ereẓ Israel\". Nützlich für die Abgrenzung des Landesnamens. Sachlich nur Steuerfrage.",
+    "work": [
+      {
+        "id": 584,
+        "value": "Letter to Nahray b. Nissim (fragment)",
+        "order": "295.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 157, Z. 4–6]\n(…) denn er will in al-Schaʾm oder in al-Lādhiqiyya überwintern; so möchte ich, dass du gütigst seine Angelegenheiten erledigst und er nicht in Ägypten überwintere.",
+    "page": "p. 157, v. 4–6",
+    "keywords": [
+      {
+        "id": 1021,
+        "value": "designation of the Land",
+        "order": "774.00000000000000000000"
+      },
+      {
+        "id": 1135,
+        "value": "Laodicea",
+        "order": "888.00000000000000000000"
+      },
+      {
+        "id": 1136,
+        "value": "poll tax",
+        "order": "889.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 421,
+        "value": "al-Shaʾm",
+        "order": "135.00000000000000000000"
+      },
+      {
+        "id": 443,
+        "value": "al-Lādhiqiyya",
+        "order": "157.00000000000000000000"
+      }
+    ]
+  },
+  "573": {
+    "id": 573,
+    "order": "407.00000000000000000000",
+    "title": "Corals Sell Poorly in Jerusalem, for It Is a Poor City",
+    "text": "[p. 158, v. 1–4]  \n[ו]דכרת אמר אלשש ואלדי יראד הנא אכתרה אסוד וסמאני וגמיע (2) אלאלואן ואלקרמזי קליל אלכרוג פי בית אלמקדס ולכן רבמא יבאע (3) פי אלרמלה או פי עסקלאן ואמא אלמרגאן פהו צעיף אלכרוג פי אלקדס (4) לאנה בלד צעיף",
+    "loi_id": "loi_passage__573",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Kontrastfall: Jerusalem rein als schwacher Markt. Im selben Satz wechseln „Bet al-Maqdis\" und „al-Quds\" ohne Bedeutungsunterschied.",
+    "work": [
+      {
+        "id": 585,
+        "value": "Letter to Nahray b. Nissim on the cloth market of Jerusalem (fragment)",
+        "order": "296.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 158, Z. 1–4]\n[Und] du erwähntest die Sache des feinen Leinens (shash). Was hier verlangt wird, ist meist schwarz und himmelblau und alle Farben; Karmesin aber geht in Bet al-Maqdis wenig, doch wird es vielleicht in Ramla oder in Askalon verkauft. Was die Korallen betrifft, so gehen sie in al-Quds schlecht, denn es ist eine schwache (arme) Stadt.",
+    "page": "p. 158, v. 1–4",
+    "keywords": [
+      {
+        "id": 942,
+        "value": "poverty",
+        "order": "695.00000000000000000000"
+      },
+      {
+        "id": 1137,
+        "value": "market of Jerusalem",
+        "order": "890.00000000000000000000"
+      },
+      {
+        "id": 1138,
+        "value": "corals",
+        "order": "891.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 122,
+        "value": "Miqdash",
+        "order": "27.00000000000000000000"
+      },
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "574": {
+    "id": 574,
+    "order": "408.00000000000000000000",
+    "title": "Of the People of Rūm Who Came, One Is in Jerusalem until Now",
+    "text": "[p. 163, v. 4–5]\n\n(5) תונסי גא אלי אלקדס ורגע אלי צור\n\n&nbsp;\n\n[p. 163, v. 20; p. 164, rechter Rand, v. 1–16]\n\nען אלרום אלדי גאו כאן פי אלשאם קדים אנס[אן אסמה] (Rand 1) ר רויה (2) אכו ר לוי (3) אנא אערף (4) ר לוי ווצל (5) שיך אסמה (6) ר שמעון (7) ווצל אכר (8) אסמה (9) ר יצחק (10) והו באל(11)קדס אלי (12) אלאן וידכרו (13) אן ר (14) יצחק (15) אעלם (16) מן פיהם",
+    "loi_id": "loi_passage__574",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Explizit al-Schaʾm: Ankömmlinge aus Byzanz; einige ziehen weiter, ein Gelehrter bleibt in Jerusalem. Beleg für Durchgang und Niederlassung.",
+    "work": [
+      {
+        "id": 586,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "297.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 163, Z. 4–5]\n(…) al-Tūnisī kam nach Jerusalem und kehrte nach Tyros zurück.\n\n[S. 163, Z. 20; S. 164, rechter Rand, Z. 1–16]\n(…) nach denen aus Rūm, die kamen: Früher war in al-Schaʾm ein Mann [namens] R. Rūya (?), der Bruder des R. Levi; ich kenne R. Levi. Und es kam ein Greis namens R. Simeon, und es kam ein anderer namens R. Isaak; der ist in Jerusalem bis jetzt, und man sagt, dass R. Isaak der Gelehrteste unter ihnen ist.",
+    "page": "p. 163, v. 4–5; p. 163, v. 20; p. 164, rechter Rand, v. 1–16",
+    "keywords": [
+      {
+        "id": 1139,
+        "value": "immigrants from Byzantium",
+        "order": "892.00000000000000000000"
+      },
+      {
+        "id": 1140,
+        "value": "scholars",
+        "order": "893.00000000000000000000"
+      },
+      {
+        "id": 1141,
+        "value": "settlement in Jerusalem",
+        "order": "894.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      },
+      {
+        "id": 421,
+        "value": "al-Shaʾm",
+        "order": "135.00000000000000000000"
+      }
+    ]
+  },
+  "575": {
+    "id": 575,
+    "order": "409.00000000000000000000",
+    "title": "And in Jerusalem There Is Hunger",
+    "text": "[p. 167, v. 5–6]  \nואלקדס פיה רעב אלקפיז אלקמח בתלתה דנאניר יגי בתלתה ונצף (6) לאן תראב וגרבלה אללה יפרג ענא וען אלצעפא",
+    "loi_id": "loi_passage__575",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Kurzbeleg für die Notlage: Hungersnot in Jerusalem mit Weizenpreis. Nahrays Frau hält sich dort auf.",
+    "work": [
+      {
+        "id": 587,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "298.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 167, Z. 5–6]\nUnd in Jerusalem ist Hunger: der Qafīz Weizen um drei Dinar, er kommt auf dreieinhalb, denn (es ist) Staub (darin), und das Sieben. Gott schaffe uns und den Schwachen Erleichterung.",
+    "page": "p. 167, v. 5–6",
+    "keywords": [
+      {
+        "id": 39,
+        "value": "Jerusalem",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 942,
+        "value": "poverty",
+        "order": "695.00000000000000000000"
+      },
+      {
+        "id": 1109,
+        "value": "famine",
+        "order": "862.00000000000000000000"
+      },
+      {
+        "id": 1142,
+        "value": "price of wheat",
+        "order": "895.00000000000000000000"
+      },
+      {
+        "id": 1143,
+        "value": "women from Nahray’s family in Jerusalem",
+        "order": "896.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "576": {
+    "id": 576,
+    "order": "410.00000000000000000000",
+    "title": "Our Meeting in This Place and the Ingathering of All Israel",
+    "text": "[p. 170, v. 3–4]  \nוש[וק] אליך ק[רב] אללה (4) אלאגתמאע בך פי הדא אלמוצע וקיבוץ כל ישראל",
+    "loi_id": "loi_passage__576",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 771,
+        "value": "Psalms 147:2",
+        "order": "554.00000000000000000000"
+      }
+    ],
+    "commentary": "Der gewöhnliche Wiedersehenswunsch wird in einem Atemzug mit der „Sammlung ganz Israels\" verbunden: Privater Besuch und Endzeithoffnung teilen den Ort.",
+    "work": [
+      {
+        "id": 588,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "299.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 170, Z. 3–4]\n(…) und Sehnsucht nach dir; Gott bringe nahe die Begegnung mit dir an diesem Ort und die Sammlung ganz Israels.",
+    "page": "p. 170, v. 3–4",
+    "keywords": [
+      {
+        "id": 1144,
+        "value": "ingathering of exiles",
+        "order": "897.00000000000000000000"
+      },
+      {
+        "id": 1145,
+        "value": "epistolary formula",
+        "order": "898.00000000000000000000"
+      },
+      {
+        "id": 1146,
+        "value": "reunion",
+        "order": "899.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": []
+  },
+  "577": {
+    "id": 577,
+    "order": "411.00000000000000000000",
+    "title": "By the Right of This Noble Place, Do Not Cut Off Your Letters",
+    "text": "[p. 177, v. 5–6]  \nואנת תעלם קלובנא (6) ואחואלנא ובאללה עליך ובחק הדא אלמוצע אלשריף לא תקטע כתבך ענא",
+    "loi_id": "loi_passage__577",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Beschwörung „beim Recht dieses edlen Ortes\": Jerusalem als Schwur- und Bittinstanz im Familienbrief. Gehört zur Reihe wa-ḥaqq al-Quds.",
+    "work": [
+      {
+        "id": 589,
+        "value": "Letter to Ismāʿīl b. Isaac al-Andalusī, Fustat",
+        "order": "300.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 177, Z. 5–6]\nUnd du kennst unsere Herzen und unsere Lage. Bei Gott, und beim Recht dieses edlen Ortes: Schneide deine Briefe nicht von uns ab!",
+    "page": "p. 177, v. 5–6",
+    "keywords": [
+      {
+        "id": 673,
+        "value": "oath",
+        "order": "426.00000000000000000000"
+      },
+      {
+        "id": 1147,
+        "value": "noble place",
+        "order": "900.00000000000000000000"
+      },
+      {
+        "id": 1148,
+        "value": "adjuration",
+        "order": "901.00000000000000000000"
+      },
+      {
+        "id": 1149,
+        "value": "family in Jerusalem",
+        "order": "902.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": []
+  },
+  "578": {
+    "id": 578,
+    "order": "412.00000000000000000000",
+    "title": "I Reckoned the Month of Tishri Would Find You in Jerusalem, May It Soon Be Built",
+    "text": "[p. 180, v. 14–15]\n\nלאני חסבת אן יאכדך שהר תשרי פי אלקדס יבנה במהרה חתי ערפוני (15) אנך לם תלחק אלאעיאד\n\n&nbsp;\n\n[p. 183, Adresse]\n\nיצל אלי אלקדס יבנה במהרה",
+    "loi_id": "loi_passage__578",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Die Wallfahrt ordnet den Geschäftskalender: Post wird so gesandt, dass sie den Partner im Tischri in Jerusalem erreicht. Bauwunsch auch in der Adresse.",
+    "work": [
+      {
+        "id": 590,
+        "value": "Letter to his partner Makhlūf b. Azariah, Jerusalem",
+        "order": "301.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 180, Z. 14–15]\n(…) denn ich rechnete, dass dich der Monat Tischri in Jerusalem antreffen würde, es werde bald gebaut, bis man mir mitteilte, dass du die Feste nicht erreichst.\n\n[S. 183, Adresse]\nEs gelange nach Jerusalem, es werde bald gebaut.",
+    "page": "p. 180, v. 14–15; p. 183, Adresse",
+    "keywords": [
+      {
+        "id": 1150,
+        "value": "Tishri",
+        "order": "903.00000000000000000000"
+      },
+      {
+        "id": 1151,
+        "value": "pilgrimage season",
+        "order": "904.00000000000000000000"
+      },
+      {
+        "id": 1152,
+        "value": "festivals",
+        "order": "905.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "579": {
+    "id": 579,
+    "order": "413.00000000000000000000",
+    "title": "That Exalted Sight: Arrival in Jerusalem through Snow",
+    "text": "[p. 196, v. 2–6]\n\nמן אלקדס אלמבארך דרכנא אללה ואיאך בנאה ועמארתה בכל ישראיל (!) (3) יום אלגמעה לי בקין מן טבת ען חאל סלאמה ונעמה ושכר ללה [אלדי] (4) דרכני דלך אלוקת ודלך אלמשאהדה אלגלילה אסל אללה תעאלי אלתופיק (5) לנא וכל ישראיל (!) ברחמתה במא קאל שובו אלאי (!) ואשובה אליכם (6) אללה תעאלי הו אלגפיר אלרחים\n\n&nbsp;\n\n[p. 196, v. 9–12]\n\nוקד וצלת יאמולאי אלי קדס סאלם פי (10) אלעאפיה פי גמסי (!) בעד משקה עצימה ותלג אכדנא פי אלטריק וכאן (11) אלעאקבה אלי כיר לאן מן אמל כיר לקיה ואללה לם יציע ועדוה (!) (12) [וכ]אן עאקבה דלך כיר",
+    "loi_id": "loi_passage__579",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 772,
+        "value": "Zechariah 1:3",
+        "order": "555.00000000000000000000"
+      },
+      {
+        "id": 805,
+        "value": "Malachi 3:7",
+        "order": "556.00000000000000000000"
+      }
+    ],
+    "commentary": "Ankunftsbrief: Das „erhabene Schauen\" Jerusalems wird sofort mit Umkehr (Sach 1,3) verbunden; die Mühsal der Winterreise endet „zum Guten\". Gute Ergänzung zu den Aussagen über den Anblick des Orts (Nr. 462, 575).",
+    "work": [
+      {
+        "id": 591,
+        "value": "Letter to Nahray b. Nissim, Fustat, on his arrival in Jerusalem",
+        "order": "302.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 196, Z. 2–6]\n(Mein Brief kommt) aus dem gesegneten Jerusalem, Gott lasse uns und dich seinen Bau und seine Besiedlung mit ganz Israel erreichen (d. h. erleben), am Freitag, als zehn (Tage) von Tevet übrig waren, in Frieden und Wohlergehen und Dank an Gott, [der] mich diese Zeit und dieses erhabene Schauen erreichen ließ. Ich bitte Gott, den Erhabenen, um Gelingen für uns und ganz Israel in seinem Erbarmen, wie er gesagt hat: „Kehrt um zu mir, so kehre ich um zu euch“ (Sach 1,3; Mal 3,7). Gott, der Erhabene, ist der Vergebende, der Barmherzige.\n\n[S. 196, Z. 9–12]\nUnd ich kam, mein Herr, in Jerusalem heil an, gesund an meinem Leib, nach großer Mühsal und Schnee, der uns auf dem Weg überfiel. Und das Ende war zum Guten, denn wer auf Gutes hofft, der findet es, und Gott lässt sein Versprechen nicht verloren gehen; [und] der Ausgang davon war gut.",
+    "page": "p. 196, v. 2–6; p. 196, v. 9–12",
+    "keywords": [
+      {
+        "id": 1091,
+        "value": "arrival in Jerusalem",
+        "order": "844.00000000000000000000"
+      },
+      {
+        "id": 1153,
+        "value": "sight of the holy city",
+        "order": "906.00000000000000000000"
+      },
+      {
+        "id": 1154,
+        "value": "Maghribi pilgrim",
+        "order": "907.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "613": {
+    "id": 613,
+    "order": "414.00000000000000000000",
+    "title": "They Resolved to Send the Agent Out to al-Shaʾm",
+    "text": "[p. 201, v. 11–12]  \nוקד וצלני כתאב מן אלרמלה מן צדיק ידכר הדא אלחאל ואנהם מעולון (12) עלי אכראג אלוכיל אלי אלשאם וארגו יכון פי כרוגה כירה ווצולה באלקרב",
+    "loi_id": "loi_passage__613",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Bezeichnungsbeleg: Nach dem Tod des Handelsagenten wird aus Ramla die Entsendung eines neuen „nach al-Schaʾm\" gemeldet; Gil übersetzt „Ereẓ Israel\". Schreiber sitzt selbst in Tripoli.",
+    "work": [
+      {
+        "id": 615,
+        "value": "Letter to Nahray b. Nissim",
+        "order": "303.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 201, Z. 11–12]\nUnd es erreichte mich ein Brief aus Ramla von einem Freund, der diesen Umstand erwähnt und dass sie entschlossen sind, den Agenten nach al-Schaʾm hinauszusenden; und ich hoffe, dass in seinem Auszug Gutes liegt und er bald ankommt.",
+    "page": "p. 201, v. 11–12",
+    "keywords": [
+      {
+        "id": 1021,
+        "value": "designation of the Land",
+        "order": "774.00000000000000000000"
+      },
+      {
+        "id": 1180,
+        "value": "merchants’ agent (wakīl)",
+        "order": "908.00000000000000000000"
+      },
+      {
+        "id": 1181,
+        "value": "Ramla",
+        "order": "909.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 418,
+        "value": "Ramla",
+        "order": "132.00000000000000000000"
+      },
+      {
+        "id": 421,
+        "value": "al-Shaʾm",
+        "order": "135.00000000000000000000"
+      }
+    ]
+  },
+  "614": {
+    "id": 614,
+    "order": "415.00000000000000000000",
+    "title": "A Dinar for the Head, a Half for the Av, a Quarter for the Third",
+    "text": "[p. 207, v. 2.4–7]  \n(2) [מן א]ל[ק]דס לה כלון מן אדר שני ערפך אללה ברכתה (…) (4) [וס]רני סלאמתך אדמהא (!) אללה לך [ב]רחמתה ודכרת דפע דינאר לסידנא [אלר]ייס (5) [ואיצא] נצף דינאר לסידנא א[ב] ואיצא רבעי לסיד[נא] אלשלישי [אדאם אללה] (6) עזהמא ודפעת דלך כמא רסמת אלגמלה דינאר ונצף ורבע וקבצת חגה (7) מן סידי אלרביעי",
+    "loi_id": "loi_passage__614",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Gaben an die Jeschiwa nach Rang gestaffelt (Raʾīs 1, Av ½, Dritter ¼ Dinar), quittiert vom „Vierten\". Institutionell-ökonomische Seite der Bindung an Jerusalem; Landname nur in der Ortsangabe.",
+    "work": [
+      {
+        "id": 616,
+        "value": "Letter to Joseph b. Nahum al-Baradānī, Fustat",
+        "order": "304.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 207, Z. 2.4–7]\n[Aus Jeru]salem, am fünften des zweiten Adar, Gott lasse dich seinen Segen erfahren. (…) Und dein Wohlergehen freute mich, Gott lasse es dir in seinem Erbarmen dauern. Und du erwähntest die Zahlung eines Dinars an unseren Herrn, den Raʾīs, [und auch] eines halben Dinars an unseren Herrn, den Av, und auch eines Viertels an [unseren] Herrn, den Dritten, [Gott lasse] ihre Ehre [dauern]. Und ich zahlte dies, wie du angeordnet hattest, insgesamt einen Dinar, einen halben und ein Viertel, und empfing eine Quittung von meinem Herrn, dem Vierten.",
+    "page": "p. 207, v. 2.4–7",
+    "keywords": [
+      {
+        "id": 1182,
+        "value": "donations to the academy",
+        "order": "910.00000000000000000000"
+      },
+      {
+        "id": 1183,
+        "value": "hierarchy of the academy",
+        "order": "911.00000000000000000000"
+      },
+      {
+        "id": 1184,
+        "value": "money transfer to Jerusalem",
+        "order": "912.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "615": {
+    "id": 615,
+    "order": "416.00000000000000000000",
+    "title": "May God Make Your Journey from Blessed Jerusalem an Atonement and Forgiveness",
+    "text": "[p. 215, v. 4–5]  \nסלאמתה מן אלקדס אלמבארך אתקבל אללה מנה דעאה וגעל מציה כפ[רה] (5) וסליחה ולא כייב דעאה",
+    "loi_id": "loi_passage__615",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Wunschformel mit Inhalt: Die Jerusalemreise wirke „Sühne und Vergebung\", die dort gesprochenen Gebete würden angenommen. Kaufmännische Wallfahrtstheologie in einem Satz.",
+    "work": [
+      {
+        "id": 617,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "305.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 215, Z. 4–5]\n(…) sein heiles (Kommen) aus dem gesegneten Jerusalem. Gott nehme von ihm sein Gebet an, mache seine Reise zur Süh[ne] und Vergebung und lasse sein Gebet nicht fehlgehen.",
+    "page": "p. 215, v. 4–5",
+    "keywords": [
+      {
+        "id": 970,
+        "value": "pilgrimage",
+        "order": "723.00000000000000000000"
+      },
+      {
+        "id": 982,
+        "value": "Tripoli in Libya",
+        "order": "735.00000000000000000000"
+      },
+      {
+        "id": 1185,
+        "value": "atonement",
+        "order": "913.00000000000000000000"
+      },
+      {
+        "id": 1186,
+        "value": "forgiveness",
+        "order": "914.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "616": {
+    "id": 616,
+    "order": "417.00000000000000000000",
+    "title": "By the Right of Jerusalem, Your Letter Has Arrived",
+    "text": "[p. 218, v. 1–2]\n\nמן אלמסתקר מן אלקדס (2) אלמעמור אלנצף מן אדר ראשון סאעה וחק אלקדס וצול כתאבך אלכרים\n\n&nbsp;\n\n[p. 221, v. 30–31]\n\nואמא מא אטתעררת בה מן כט אליד אלדי לא ישך אחד אנה כט (31) ידי פהו משהור פי בית אלמקדס ענד אלצגיר ואלכביר",
+    "loi_id": "loi_passage__616",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Schwur „wa-ḥaqq al-Quds\" im Alltagsgebrauch, dazu der Ort als Öffentlichkeit: Die Handschrift des Schreibers sei „in Bayt al-Maqdis bei Klein und Groß bekannt\". Zwei Jerusalem-Namen in einem Brief.",
+    "work": [
+      {
+        "id": 618,
+        "value": "Letter to Ḥayyim b. ʿAmmār, Alexandria",
+        "order": "306.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 218, Z. 1–2]\n(Mein Brief kommt) von der Wohnstätte in Jerusalem, dem (wieder) erbauten, Mitte des ersten Adar, im Augenblick (beim Recht Jerusalems!) der Ankunft deines edlen Briefes.\n\n[S. 221, Z. 30–31]\nUnd was die Handschrift angeht, deretwegen du dich schämst (?), von der niemand bezweifelt, dass es meine Handschrift ist, so ist sie in Bayt al-Maqdis bei Klein und Groß bekannt.",
+    "page": "p. 218, v. 1–2; p. 221, v. 30–31",
+    "keywords": [
+      {
+        "id": 673,
+        "value": "oath",
+        "order": "426.00000000000000000000"
+      },
+      {
+        "id": 1187,
+        "value": "accusation",
+        "order": "915.00000000000000000000"
+      },
+      {
+        "id": 1188,
+        "value": "reputation",
+        "order": "916.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "617": {
+    "id": 617,
+    "order": "418.00000000000000000000",
+    "title": "By Glorious Jerusalem, I Eat Only What Is My Own; There Is No Profit in This City",
+    "text": "[p. 231, v. 11–15]  \nומא לי ולגירי פי הדה (12) אלדיאר ממן הו אלמשארך אלמהתבל בחואיג אצדקאה גיר מולאי אלשיך טול אללה עמרה (13) ואנא ארגב אליה חרסה אללה לידבר חאלי פיהא כמא ידבר חאל נפסה ולא תלחקני הדה אלכסארה (14) אלעטימה לאן ואלקדס אלגליל מא נאכל אלא ויוכל מני מא לי פי אלבלד פאיד וכל מא נרא פי (15) חרכה אנמא חרכתה עליה",
+    "loi_id": "loi_passage__617",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Schwur „wa-l-Quds al-jalīl\" und im selben Atemzug die Klage, dass die Stadt keinen Verdienst gibt. „Diese Länder\" (hāḏihi l-diyār) als Raum ohne geschäftliche Solidarität.",
+    "work": [
+      {
+        "id": 619,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "307.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 231, Z. 11–15]\nUnd weder ich noch andere haben in diesen Ländern jemanden, der teilnimmt und sich um die Belange seiner Freunde kümmert, außer meinem Herrn, dem Greis, Gott verlängere sein Leben. Und ich bitte ihn, Gott behüte ihn, dass er meine Sache darin besorge, wie er seine eigene besorgt, und mich dieser gewaltige Verlust nicht treffe. Denn, bei dem erhabenen Jerusalem: Wir essen nur, indem von meinem (Vermögen) gezehrt wird; ich habe in der Stadt keinen Gewinn, und jeder, den ich in Bewegung sehe, bewegt sich nur für sich selbst.",
+    "page": "p. 231, v. 11–15",
+    "keywords": [
+      {
+        "id": 673,
+        "value": "oath",
+        "order": "426.00000000000000000000"
+      },
+      {
+        "id": 999,
+        "value": "trade",
+        "order": "752.00000000000000000000"
+      },
+      {
+        "id": 1189,
+        "value": "no livelihood in Jerusalem",
+        "order": "917.00000000000000000000"
+      },
+      {
+        "id": 1190,
+        "value": "lack of solidarity",
+        "order": "918.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "618": {
+    "id": 618,
+    "order": "419.00000000000000000000",
+    "title": "Two Dinars for Every Corpse: By Which Gate May We Carry Our Dead?",
+    "text": "[p. 234, v. 2–3]\n\nיום אלאתנין יומין בקין מן תשרי אעאד אללה עליה הדה אלאעיאד שנים רבות (3) ואשהדנא ואיאה בניאן קדסה\n\n&nbsp;\n\n[p. 234, v. 6–13]\n\nוכאן ופאתהא לילת שמחת תורה ואקאמת יומין לם תדפן (7) מן אלחאל אלדי בלג מולאי ודלך אן מן יום גנאזת סידנא אלנשיא ראס אלמתיבה מנענא (8) אלגואז באלמיית עלי דאר אלגמאעה וקיל לנא מא תטא מן הנא אלא/ אן תזנו עלי (9) כל מיית דינרין פקלנא ומן אין נגוזו קאלו מן באב ציון או מן באב סלואן מן ברא א[ל] (10) בלד ולו גזנא מן הדה אלמואצע למא וצלנא באלמיית אלא והו חרפה וקלסה מן אלרגם ו[אל] (11) שתם פלמא אן תופית אלמרחומה קלנא נדפנוהא פי //אל//דאר או פי אחד אלדכאנין מתאעהא (12) וכאנת צרות ומצוקות ולחקנא מן דלך רגף עטים פאעטינא שוחד ואכרגנאהא באלליל (13) אלי סמרתקה ואגתמעת אלגמאעה תם ואכרגנאהא אלי אלמקאבר מן סמרתקה ונחן באכיין",
+    "loi_id": "loi_passage__618",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 838,
+        "value": "Jeremiah 20:8",
+        "order": "557.00000000000000000000"
+      }
+    ],
+    "commentary": "Bewegungsrecht der Toten in der Stadt: Leichenzüge sind am „Haus der Gemeinschaft\" vorbei verboten oder kosten zwei Dinar; über Zionstor oder Siloam-Tor droht Steinigung und Schmähung. Man trägt die Tote nachts über die „Samartiqa\" hinaus. Daneben Bauwunsch für das Heiligtum. Konkrete Topographie der Ohnmacht.",
+    "work": [
+      {
+        "id": 620,
+        "value": "Letter to Nahray b. Nissim, Fustat, on burial troubles in Jerusalem",
+        "order": "308.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 234, Z. 2–3]\n(…) am Montag, als zwei Tage von Tischri übrig waren; Gott bringe ihm diese Feste viele Jahre wieder und lasse uns und ihn den Bau seines Heiligtums sehen.\n\n[S. 234, Z. 6–13]\nUnd ihr Tod war in der Nacht von Simchat Tora, und sie blieb zwei Tage unbegraben wegen der Lage, die meinem Herrn bekannt wurde: Seit dem Tag des Begräbnisses unseres Herrn, des Nasi, des Hauptes der Jeschiwa, verwehrte man uns, mit dem Toten am Haus der Gemeinschaft vorbeizuziehen, und es wurde uns gesagt: Hier tretet ihr nicht her, außer ihr zahlt für jeden Toten zwei Dinar. Wir sagten: Und wo sollen wir vorbeiziehen? Sie sagten: durch das Zionstor oder durch das Siloam-Tor, außerhalb der Stadt. Und zögen wir an diesen Orten vorbei, so kämen wir mit dem Toten nur an als Schmach und Spott (vgl. Ps 44,14), durch Steinwürfe und Beschimpfung. Und als die Selige starb, sagten wir: Wir begraben sie im Haus oder in einem ihrer beiden Läden. Und es waren Nöte und Bedrängnisse, und uns ergriff darüber gewaltiges Beben. So gaben wir Bestechung und trugen sie nachts hinaus zur Samartiqa, und die Gemeinde versammelte sich dort, und wir trugen sie von der Samartiqa hinaus zu den Gräbern, weinend.",
+    "page": "p. 234, v. 2–3; p. 234, v. 6–13",
+    "keywords": [
+      {
+        "id": 322,
+        "value": "Simḥat Torah",
+        "order": "106.00000000000000000000"
+      },
+      {
+        "id": 439,
+        "value": "burial",
+        "order": "223.00000000000000000000"
+      },
+      {
+        "id": 945,
+        "value": "rebuilding of the Temple",
+        "order": "698.00000000000000000000"
+      },
+      {
+        "id": 1191,
+        "value": "funeral procession",
+        "order": "919.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 3,
+        "value": "Ẓiyyon",
+        "order": "3.00000000000000000000"
+      }
+    ]
+  },
+  "619": {
+    "id": 619,
+    "order": "420.00000000000000000000",
+    "title": "The Quarter of the Jews near the Synagogue; Isaac Went to the Graves of the Fathers",
+    "text": "[p. 243, v. 6–7.10]\n\nוכאן (7) הדא אלסבת ענדי וענד אהלי מתל סבת תשעה באב (…) (10) ולא עזא בעדה ווחק הדא אלקדס לקד מראר כתירה נתמנא אלמות\n\n&nbsp;\n\n[p. 243, v. 14–15]\n\nואעגב כל עגיב אן אסחק חפטה אללה בעד צברנא (15) עליה אליום י שהור מצא לקברי אבות ואשתרא קמח בשקאק כאנת מעה\n\n&nbsp;\n\n[p. 244–245, v. 26.29–31]\n\nוכאנו עלי אנהם יכתרון דאר בגואר אלכניסיה לאנסאן מסלם (…) (29) והי חגרה בגואר (30) אצחאבנא פיהא גמיע חואיגהא ואלחמאם בגוארהא פי חארה אליהוד קריבה מן אל (31) כניסיה",
+    "loi_id": "loi_passage__619",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Wohnen im „Judenviertel\" (ḥārat al-yahūd) nahe der Synagoge, Badehaus daneben; Miete bei einem Muslim. Reise nach Hebron zugleich als Weizenkauf. Trauer um einen Toten „wie am Schabbat des 9. Av\"; Schwur bei Jerusalem.",
+    "work": [
+      {
+        "id": 621,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "309.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 243, Z. 6–7.10]\nUnd dieser Schabbat war bei mir und den Meinen wie der Schabbat des neunten Av (…) und nach ihm gibt es keinen Trost. Und beim Recht dieses Jerusalem: Viele Male wünsche ich mir den Tod.\n\n[S. 243, Z. 14–15]\nUnd das Verwunderlichste von allem: Isaak, Gott bewahre ihn, ging, nachdem wir uns mit ihm bis heute zehn Monate geduldet hatten, zu den Gräbern der Väter und kaufte Weizen für Stoffe, die er bei sich hatte.\n\n[S. 244–245, Z. 26.29–31]\nUnd sie hatten vor, ein Haus in der Nachbarschaft der Synagoge zu mieten, das einem Muslim gehört (…). Und es ist ein Gemach in der Nachbarschaft unserer Leute, mit allem Nötigen, und das Bad ist in seiner Nachbarschaft, im Viertel der Juden, nahe der Synagoge.",
+    "page": "p. 243, v. 6–7.10; p. 243, v. 14–15; p. 244–245, v. 26.29–31",
+    "keywords": [
+      {
+        "id": 223,
+        "value": "synagogue",
+        "order": "37.00000000000000000000"
+      },
+      {
+        "id": 310,
+        "value": "Ninth of Av",
+        "order": "94.00000000000000000000"
+      },
+      {
+        "id": 1095,
+        "value": "graves of the fathers",
+        "order": "848.00000000000000000000"
+      },
+      {
+        "id": 1096,
+        "value": "Hebron",
+        "order": "849.00000000000000000000"
+      },
+      {
+        "id": 1098,
+        "value": "oath by Jerusalem",
+        "order": "851.00000000000000000000"
+      },
+      {
+        "id": 1192,
+        "value": "Jewish quarter of Jerusalem",
+        "order": "920.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 83,
+        "value": "Yehudah",
+        "order": "19.00000000000000000000"
+      },
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      },
+      {
+        "id": 438,
+        "value": "Qivrei Avot",
+        "order": "152.00000000000000000000"
+      }
+    ]
+  },
+  "620": {
+    "id": 620,
+    "order": "421.00000000000000000000",
+    "title": "To the Graves of the Fathers and on to Zoar; Up to Jerusalem for Passover",
+    "text": "[p. 252, v. 4–6]\n\nוחק אלקדס מן אלמרורות מעהם מא לא אקוא אצפה (5) ואנא אכתצר למולאי דלך כלה פלמא כאן פי אלחגיג (6) אשתרינא ענב\n\n&nbsp;\n\n[p. 252, v. 10–11]\n\nפאקאם יום (11) אלסבת ויום אלאחד קאל נמור אלי זגר\n\n&nbsp;\n\n[p. 254, v. 28–32]\n\nלקברי אבות לימצי מנהא אלי זגר כאף ורגע בעד (29) אן אקאם י איאם פענד רגועה אנתטרת ליעטיני (30) אלשי וירדה עליי לם יפעל מצא בה ללרמלה ישתרי (31) צאבון נפק ג דנניר פי אבכאר ללפסח וטלע ללקדס (32) בלא צאבון קאל הו גאלי ועייד אלפסח",
+    "loi_id": "loi_passage__620",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Innere Wege des Landes: Hebron–Zoar–Ramla–Jerusalem im Rhythmus der Wallfahrt (ḥajīj) und des Pessachfests, verbunden mit Handel. Doppelter Schwur „beim Recht Jerusalems\".",
+    "work": [
+      {
+        "id": 622,
+        "value": "Letter to Nahray b. Nissim, Fustat, on a dispute with Ibn ʿAllūsh al-Jazzār",
+        "order": "310.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 252, Z. 4–6]\n(Ich erlitt,) beim Recht Jerusalems, von ihnen Bitternisse, die ich nicht zu beschreiben vermag, und ich kürze meinem Herrn all dies ab. Und als die Wallfahrt war, kauften wir Trauben.\n\n[S. 252, Z. 10–11]\nUnd er blieb den Tag des Schabbat, und am Sonntag sagte er: Ich gehe nach Zoar.\n\n[S. 254, Z. 28–32]\n(Er ging) zu den Gräbern der Väter, um von dort nach Zoar zu gehen; er fürchtete sich und kehrte zurück, nachdem er zehn Tage geblieben war. Bei seiner Rückkehr wartete ich, dass er mir das Geld gebe und zurückzahle. Er tat es nicht, ging damit nach Ramla, Seife zu kaufen, gab drei Dinar für Erstlinge zu Pessach aus und stieg nach Jerusalem hinauf ohne Seife; er sagte, sie sei teuer. Und er feierte das Pessachfest.",
+    "page": "p. 252, v. 4–6; p. 252, v. 10–11; p. 254, v. 28–32",
+    "keywords": [
+      {
+        "id": 673,
+        "value": "oath",
+        "order": "426.00000000000000000000"
+      },
+      {
+        "id": 1095,
+        "value": "graves of the fathers",
+        "order": "848.00000000000000000000"
+      },
+      {
+        "id": 1096,
+        "value": "Hebron",
+        "order": "849.00000000000000000000"
+      },
+      {
+        "id": 1151,
+        "value": "pilgrimage season",
+        "order": "904.00000000000000000000"
+      },
+      {
+        "id": 1181,
+        "value": "Ramla",
+        "order": "909.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      },
+      {
+        "id": 432,
+        "value": "Zughar (Ẓoʿar)",
+        "order": "146.00000000000000000000"
+      },
+      {
+        "id": 438,
+        "value": "Qivrei Avot",
+        "order": "152.00000000000000000000"
+      }
+    ]
+  },
+  "621": {
+    "id": 621,
+    "order": "422.00000000000000000000",
+    "title": "The Land Is Dead and Its People Poor, Especially in Jerusalem",
+    "text": "[p. 258, v. 18–22]\n\nאמא הונא [מ]א נקדר נלבס אכתר מן תוב קטן מרקע (19) לאן אלבלד ללאחדאת כלאל לם יפתחו דכאן יפתחו דאר אללה תעאלא (20) ימנן לנא אלכלאץ אגמעין ואמא מא דכרתה אן כנת גאלס הונא או (21) אן כאן לי הונא מעאש אלבלד מיית ואהלה פקרא מותא וכאץ בית (22) אלמקדס ומא ידבח הונא דביחה לא פי חל ולא פי סבת ואלטיר הונא מא ילחק\n\n&nbsp;\n\n[p. 259, v. 23–24]\n\nואלבלד בארד במדה כתיר וא[נא] אן שא אללה נסאפר בעד אלציאם צום אל (24) צגיר\n\n&nbsp;\n\n[p. 260, verso v. 15–17]\n\nוקד גאז עלי הונא ופי אלרמלה וגע אן עטים ומא טמע בנא אחד (16) לא אנא ולא מן ענדי ובקינא פי אלרמלה שהר עלי אלפרשה ופי (17) אלקדס אכתר",
+    "loi_id": "loi_passage__621",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Negativaussage aus der Innensicht: „Das Land ist tot, seine Leute arm und tot, besonders Bayt al-Maqdis\". Die Stadt untersteht den bewaffneten Banden (aḥdāth); keine Schlachtung, kaltes Wetter. Dennoch wartet er bis nach dem Fasten (nach Gil 9. Av). al-balad hier „Land\" in Unterscheidung von Jerusalem.",
+    "work": [
+      {
+        "id": 623,
+        "value": "Letter to Joseph b. ʿEli ha-Kohen Fāsī, Fustat",
+        "order": "311.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 258, Z. 18–22]\nWas aber hier angeht: Wir können nicht mehr tragen als ein geflicktes Baumwollkleid, denn das Land ist den Aḥdāth preisgegeben. Kein Laden wird geöffnet (noch) ein Haus. Gott, der Erhabene, gewähre uns allen Rettung. Und was du erwähntest, ob ich hier sitzen bleibe oder ob ich hier einen Unterhalt habe: Das Land ist tot, und seine Leute sind Arme, Tote, und besonders Bayt al-Maqdis. Und man schlachtet hier kein Schlachttier, weder am Werktag noch am Schabbat, und Geflügel ist hier nicht zu bekommen.\n\n[S. 259, Z. 23–24]\nUnd das Land ist seit einer Weile sehr kalt. Und ich werde, so Gott will, nach dem Fasten reisen, dem kleinen Fasten.\n\n[S. 260, verso Z. 15–17]\nUnd mich traf hier und in Ramla eine gewaltige Krankheit, niemand beneide uns darum (?), weder mich noch die Meinen. Wir blieben in Ramla einen Monat auf dem Lager und in Jerusalem länger.",
+    "page": "p. 258, v. 18–22; p. 259, v. 23–24; p. 260, verso v. 15–17",
+    "keywords": [
+      {
+        "id": 942,
+        "value": "poverty",
+        "order": "695.00000000000000000000"
+      },
+      {
+        "id": 1193,
+        "value": "dead land",
+        "order": "921.00000000000000000000"
+      },
+      {
+        "id": 1194,
+        "value": "Jerusalem worse than the rest",
+        "order": "922.00000000000000000000"
+      },
+      {
+        "id": 1195,
+        "value": "Andalusian merchant",
+        "order": "923.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 122,
+        "value": "Miqdash",
+        "order": "27.00000000000000000000"
+      },
+      {
+        "id": 418,
+        "value": "Ramla",
+        "order": "132.00000000000000000000"
+      },
+      {
+        "id": 476,
+        "value": "al-Balad",
+        "order": "158.00000000000000000000"
+      }
+    ]
+  },
+  "622": {
+    "id": 622,
+    "order": "423.00000000000000000000",
+    "title": "Not in Ashkelon, nor in Ramla, nor in Jerusalem: The Liveliest Prices in al-Shaʾm",
+    "text": "[p. 262, v. 3–6]\n\nוכנת מעתקד אן (4) נגד לך הונא כתאב לנתפרג בה פמא וגדת לך שי לא פי עסקלאן ולא פי אלרמלה (5) ולא פי אלקדס פאחב מנך אן לא תתרכני מן כתבך [ ] ואנא פי גד (6) יומנא הדא מנחדר אלי אלרמלה\n\n&nbsp;\n\n[p. 262, v. 9–11]\n\nלאן מא צעדת מן עסקלאן אלא וקד תרכת אלמראכב מקלעה לכל מוצע ואלי תניס (10) ואלי גירהא ואלכתאן פי עסקלאן הי נאפק ארגו ילחק בה החדה אלאסעאר פהי אחיא (11) מא פי אלשאם",
+    "loi_id": "loi_passage__622",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Askalon, Ramla und Jerusalem werden als Stationen eines Landes aufgezählt und mit „al-Schaʾm\" zusammengefasst. Damit liegt Askalon hier ausdrücklich im Raum al-Schaʾm (vgl. den Streit in Nr. 550).",
+    "work": [
+      {
+        "id": 624,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "312.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 262, Z. 3–6]\nUnd ich war überzeugt, hier einen Brief von dir zu finden, an dem wir uns erfreuen könnten, und fand von dir nichts, weder in Askalon noch in Ramla noch in Jerusalem. So möchte ich, dass du mich nicht ohne deine Briefe lässt […]. Und ich ziehe morgen nach Ramla hinab.\n\n[S. 262, Z. 9–11]\nDenn als ich von Askalon hinaufzog, hatte ich die Schiffe auslaufend zurückgelassen, nach jedem Ort, nach Tinnīs und anderswohin. Und der Flachs geht in Askalon gut; ich hoffe, dass er diese Preise erreicht, denn sie sind die lebhaftesten, die es in al-Schaʾm gibt.",
+    "page": "p. 262, v. 3–6; p. 262, v. 9–11",
+    "keywords": [
+      {
+        "id": 1021,
+        "value": "designation of the Land",
+        "order": "774.00000000000000000000"
+      },
+      {
+        "id": 1107,
+        "value": "Ashkelon",
+        "order": "860.00000000000000000000"
+      },
+      {
+        "id": 1181,
+        "value": "Ramla",
+        "order": "909.00000000000000000000"
+      },
+      {
+        "id": 1196,
+        "value": "al-Shaʾm",
+        "order": "924.00000000000000000000"
+      },
+      {
+        "id": 1197,
+        "value": "ascent and descent",
+        "order": "925.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 261,
+        "value": "Ashqelon",
+        "order": "38.00000000000000000000"
+      },
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      },
+      {
+        "id": 418,
+        "value": "Ramla",
+        "order": "132.00000000000000000000"
+      },
+      {
+        "id": 421,
+        "value": "al-Shaʾm",
+        "order": "135.00000000000000000000"
+      }
+    ]
+  },
+  "623": {
+    "id": 623,
+    "order": "424.00000000000000000000",
+    "title": "The People of al-Shaʾm and the Maghribis Sought It: Spices of al-Shaʾm and of the East",
+    "text": "[p. 272, v. 6–9]\n\nאלניל קד (7) זאד סערה פי הדה אלסבועין טלבוה אלשאמין ואלמגארבה וענדי אנה יזיד לאן אלמגארבה (8) ישתרוה לאגל קלה אלכתאן וגלאה ולאגל אנה מביוע פי אלמגרב אלסכר ו דנא ונצ (9) אלזרניך ואסקאט אלשאם ואסקאט אלשרק פי אלמגרב כלהא מביועה\n\n&nbsp;\n\n[p. 275, v. 8]\n\nוהו ידבר פי כרוגה אלי אלשאם",
+    "loi_id": "loi_passage__623",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Wirtschaftsgeographie aus Fustat: „al-Schāmiyyīn\" neben „al-Maghāriba\", Waren „von al-Schaʾm\" neben solchen „des Ostens\". Gil versteht al-Schaʾm bei Nahrai stets als Ereẓ Israel mit nächster Umgebung (Anm. zu Z. 7).",
+    "work": [
+      {
+        "id": 625,
+        "value": "Letter to Joseph b. ʿEli ha-Kohen Fāsī, Tyre",
+        "order": "313.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 272, Z. 6–9]\nDer Indigo ist in diesen zwei Wochen im Preis gestiegen: Es verlangten ihn die Leute von al-Schaʾm und die Maghrebiner. Und ich meine, dass er (weiter) steigt, denn die Maghrebiner kaufen ihn, weil Flachs selten und teuer ist und weil er sich im Westen verkaufen lässt. Der Zucker (kostet) sechseinhalb Dinar. Auripigment, die Kleinwaren von al-Schaʾm und die Kleinwaren des Ostens sind im Westen alle verkäuflich.\n\n[S. 275, Z. 8]\n(…) und er plant, nach al-Schaʾm auszuziehen.",
+    "page": "p. 272, v. 6–9; p. 275, v. 8",
+    "keywords": [
+      {
+        "id": 1021,
+        "value": "designation of the Land",
+        "order": "774.00000000000000000000"
+      },
+      {
+        "id": 1106,
+        "value": "Tyre",
+        "order": "859.00000000000000000000"
+      },
+      {
+        "id": 1198,
+        "value": "Maghribis",
+        "order": "926.00000000000000000000"
+      },
+      {
+        "id": 1199,
+        "value": "spices",
+        "order": "927.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 421,
+        "value": "al-Shaʾm",
+        "order": "135.00000000000000000000"
+      },
+      {
+        "id": 477,
+        "value": "al-Sharq",
+        "order": "159.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "al-Maghrib",
+        "order": "160.00000000000000000000"
+      }
+    ]
+  },
+  "624": {
+    "id": 624,
+    "order": "425.00000000000000000000",
+    "title": "I Am Going Up to Jerusalem; By Means of Four Cubits of Ground",
+    "text": "[p. 279, v. 16]\n\nואנא פי הדא אלוקת טאלעא אלי אלקדס אלמעמור\n\n&nbsp;\n\n[p. 281, v. 16–18]\n\nפקד געלת מולאי אלשיך אבו יעקב (17) יצחק בן יוס[ף] אלאנדלסי וכילא פי קבצה מנה וגעלת ידה מתל ידי ופעלה כפעלי ומניתיו והרשיתיו (18) אגב ארבע אמות קרקע עם מחמת שלש מאות וחמשים זוזים שיש (!) שיש לי אצל סהל בן סלמה (!) זה",
+    "loi_id": "loi_passage__624",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Zwei Belege: „In dieser Zeit steige ich nach Jerusalem hinauf\" und eine Vollmacht im Brief, übertragen „auf Grund von vier Ellen Boden\", hier OHNE Nennung des Landes Israel. Wichtiger Kontrollfall der Vier-Ellen-Gruppe: Die Klausel funktioniert auch verkürzt.",
+    "work": [
+      {
+        "id": 626,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "314.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 279, Z. 16]\nUnd ich steige in dieser Zeit hinauf nach Jerusalem, dem (wieder) erbauten.\n\n[S. 281, Z. 16–18]\n(…) so habe ich meinen Herrn, den Greis Abū Jaʿqūb Isaak b. Joseph al-Andalusī, zum Bevollmächtigten eingesetzt, sie von ihm in Empfang zu nehmen, und habe seine Hand gemacht wie meine Hand und sein Tun wie mein Tun. Und ich setzte ihn ein und ermächtigte ihn auf Grund von vier Ellen Boden, wegen dreihundertfünfzig Zuz, die ich bei diesem Sahl b. Salāma habe.",
+    "page": "p. 279, v. 16; p. 281, v. 16–18",
+    "keywords": [
+      {
+        "id": 139,
+        "value": "qinyan agav",
+        "order": "16.00000000000000000000"
+      },
+      {
+        "id": 171,
+        "value": "arba' ammot",
+        "order": "17.00000000000000000000"
+      },
+      {
+        "id": 948,
+        "value": "power of attorney",
+        "order": "701.00000000000000000000"
+      },
+      {
+        "id": 1072,
+        "value": "going up to Jerusalem",
+        "order": "825.00000000000000000000"
+      },
+      {
+        "id": 1135,
+        "value": "Laodicea",
+        "order": "888.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "625": {
+    "id": 625,
+    "order": "426.00000000000000000000",
+    "title": "Merchants of Toledo or Pilgrims Returned to Madrid; the Joy of Jerusalem with All Israel",
+    "text": "[p. 283, v. 3–4]\n\nאעאדה עליה סנין כתירה ואעואם מתצלה בששון ובשמחת לבב (4) וישיתהו ברכה בקרב הארץ ויראהו בשמחת ירושלים עם כל ישראל חברים אמן\n\n&nbsp;\n\n[p. 284, rechter Rand, v. 2]\n\nלעלה יראעי מן אהל טליטלה תגאר או מן קד אנצרף מן אלחג מן מגריט לעל יוצלה אליהמא",
+    "loi_id": "loi_passage__625",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 839,
+        "value": "Isaiah 19:24",
+        "order": "558.00000000000000000000"
+      },
+      {
+        "id": 840,
+        "value": "Judges 20:11",
+        "order": "559.00000000000000000000"
+      },
+      {
+        "id": 841,
+        "value": "yḤagigah 3,6",
+        "order": "560.00000000000000000000"
+      }
+    ],
+    "commentary": "Jerusalempilger aus Madrid und Toledo als Nachrichtenweg nach al-Andalus. Der Eingangswunsch „die Freude Jerusalems mit ganz Israel als Gefährten\" nimmt die Wallfahrtsformel (yChagiga 3,6) auf.",
+    "work": [
+      {
+        "id": 627,
+        "value": "Letter to Yeshuʿah b. Samuel, Fustat",
+        "order": "315.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 283, Z. 3–4]\n(Gott) bringe ihm (den Tischri) viele Jahre und zusammenhängende Zeiten wieder in Wonne und Herzensfreude (vgl. Jes 30,29) und setze ihn zum Segen inmitten der Erde (Jes 19,24) und lasse ihn die Freude Jerusalems sehen, mit ganz Israel als Gefährten (vgl. Ri 20,11), Amen.\n\n[S. 284, rechter Rand, Z. 2]\nVielleicht achtet er auf Händler unter den Leuten von Toledo oder auf einen aus Madrid, der von der Wallfahrt zurückgekehrt ist, dass er ihn (den Brief) ihnen beiden überbringe.",
+    "page": "p. 283, v. 3–4; p. 284, rechter Rand, v. 2",
+    "keywords": [
+      {
+        "id": 932,
+        "value": "Toledo",
+        "order": "685.00000000000000000000"
+      },
+      {
+        "id": 1200,
+        "value": "pilgrims from Spain",
+        "order": "928.00000000000000000000"
+      },
+      {
+        "id": 1201,
+        "value": "Madrid",
+        "order": "929.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 40,
+        "value": "Yerushalayim",
+        "order": "8.00000000000000000000"
+      }
+    ]
+  },
+  "626": {
+    "id": 626,
+    "order": "427.00000000000000000000",
+    "title": "He Merited Coming to This Place While Alive",
+    "text": "[p. 289, v. 7–8]  \nופאת מר משה זל בן רב אברהם תיהרתי לעמרי אנה זכא אלמעלות טובות מן וצולה להדא אלמוצע (8) באלחיאה ומן אלצלאה עליה בחבר וופאתה בחצרה ולדה יל",
+    "loi_id": "loi_passage__626",
+    "translation": "",
+    "parallel_text": [
+      {
+        "id": 250,
+        "value": "bKetubbot 111a",
+        "order": "90.00000000000000000000"
+      }
+    ],
+    "bibl_quotes": [],
+    "commentary": "Rangordnung der Verdienste im Sterben: Der tote Tāhartī erlangte, „lebend an diesen Ort zu kommen\", das Totengebet eines Ḥaver und den Tod in Gegenwart seines Sohnes. Gil: nicht nur Begräbnis in Jerusalem, sondern Leben dort. Direkter Anschluss an die Begräbnisdebatte (bKetubbot 111a).",
+    "work": [
+      {
+        "id": 628,
+        "value": "Letter to Nahray b. Nissim and Barhūn, Fustat, on deaths in Jerusalem",
+        "order": "316.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 289, Z. 7–8]\n(…) und der Tod des Herrn Mose, sein Andenken zum Segen, Sohn des Rav Abraham Tāhartī. Bei meinem Leben: Er erlangte die guten Vorzüge, nämlich sein Kommen an diesen Ort bei Lebzeiten, das Gebet über ihn durch einen Ḥaver und sein Sterben in Gegenwart seines Sohnes, er lebe lange.",
+    "page": "p. 289, v. 7–8",
+    "keywords": [
+      {
+        "id": 439,
+        "value": "burial",
+        "order": "223.00000000000000000000"
+      },
+      {
+        "id": 1202,
+        "value": "death in Jerusalem",
+        "order": "930.00000000000000000000"
+      },
+      {
+        "id": 1203,
+        "value": "merit",
+        "order": "931.00000000000000000000"
+      },
+      {
+        "id": 1204,
+        "value": "coming alive to the place",
+        "order": "932.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": []
+  },
+  "627": {
+    "id": 627,
+    "order": "428.00000000000000000000",
+    "title": "From Damascus to the Whole of al-Shaʾm",
+    "text": "[p. 301, v. 6–8]  \nוכאן וקת מא כפי ען מולי (7) אלשיך מן דמשק אלא אלשאם כלה פלמא תפצל אללה סבחאנה (8) ווצל אלא צור",
+    "loi_id": "loi_passage__627",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Grenzbeleg zum Landesnamen: „von Damaskus bis zum ganzen al-Schaʾm\". al-Schaʾm schließt hier Syrien mit ein; Gil übersetzt „Syrien und Ereẓ Israel\". Gegenprobe zu Nr. 459, 476.",
+    "work": [
+      {
+        "id": 629,
+        "value": "Letter to Abū al-ʿAlāʾ Joseph b. Daʾud b. Shaʿya, Fustat, on paper shipments",
+        "order": "317.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 301, Z. 6–8]\nUnd es war eine Zeit (der Wirren), wie meinem Herrn, dem Greis, nicht verborgen ist, von Damaskus bis zu ganz al-Schaʾm. Und als Gott, gepriesen sei er, Güte erwies und er nach Tyros gelangte (…)",
+    "page": "p. 301, v. 6–8",
+    "keywords": [
+      {
+        "id": 1106,
+        "value": "Tyre",
+        "order": "859.00000000000000000000"
+      },
+      {
+        "id": 1205,
+        "value": "Damascus",
+        "order": "933.00000000000000000000"
+      },
+      {
+        "id": 1206,
+        "value": "paper trade",
+        "order": "934.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 421,
+        "value": "al-Shaʾm",
+        "order": "135.00000000000000000000"
+      },
+      {
+        "id": 440,
+        "value": "Ẓor",
+        "order": "154.00000000000000000000"
+      },
+      {
+        "id": 479,
+        "value": "Dammeseq",
+        "order": "161.00000000000000000000"
+      }
+    ]
+  },
+  "628": {
+    "id": 628,
+    "order": "429.00000000000000000000",
+    "title": "At the Gates of the Temple and on the Mount of Olives, under the Wings of His Shekhinah",
+    "text": "[p. 307, v. 14–20]  \nוכי ברחמיי שמים שלום אני בעיר קודש אלהינו (15) [ ] צלו מסתופף תחת כנפי שכינתו יהי שמו (16) מבורך מפואר ועל כל תגמולוהי ואם חיו [ ]ות הלבבות (17) הם מחוברות גם תפילותיי וברכותיי עליו יחי לעד סדורות בכל יום ויום (18) לא ימושו מפי תמיד כמו חוב התפילה הקבועה גם בעת עמידתי (19) על שערי בית המקדש יבנה במהרה בימינו ובימיו ועל הר הזתים (20) אני מברכיהו ושואל מהאל שיצליחהו ויסעדיהו ויגונניהו",
+    "loi_id": "loi_passage__628",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [
+      {
+        "id": 842,
+        "value": "Ruth 2:12",
+        "order": "561.00000000000000000000"
+      },
+      {
+        "id": 843,
+        "value": "Psalms 116:12",
+        "order": "562.00000000000000000000"
+      }
+    ],
+    "commentary": "Hebräische Vollform: Der Schreiber sitzt „in der heiligen Stadt unseres Gottes […] geborgen unter den Flügeln seiner Schechina\" und segnet Nahrai täglich „an den Toren des Heiligtums und auf dem Ölberg\", neben dem Pflichtgebet. Gebetsort und Schechina-Aussage in einem Satz. Neufund.",
+    "work": [
+      {
+        "id": 630,
+        "value": "Letter to Nahray b. Nissim, Fustat",
+        "order": "318.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 307, Z. 14–20]\n(…) und dass es mir durch das Erbarmen des Himmels wohl ergeht in der heiligen Stadt unseres Gottes, […] seines Schattens, geborgen unter den Flügeln seiner Schechina (vgl. Ps 91,1.4; Rut 2,12), sein Name sei gepriesen und verherrlicht für all seine Wohltaten (vgl. Ps 116,12). Und wenn auch […], so sind die Herzen verbunden. Auch meine Gebete und meine Segnungen über ihn, er lebe ewig, sind geordnet an jedem einzelnen Tag; sie weichen nie aus meinem Mund, wie die Pflicht des festen Gebets. Auch zur Zeit, da ich an den Toren des Hauses des Heiligtums stehe, es werde bald gebaut, in unseren und in seinen Tagen, und auf dem Ölberg, segne ich ihn und bitte Gott, dass er ihm Gelingen gebe, ihn stütze und ihn beschirme.",
+    "page": "p. 307, v. 14–20",
+    "keywords": [
+      {
+        "id": 528,
+        "value": "Mount of Olives",
+        "order": "312.00000000000000000000"
+      },
+      {
+        "id": 945,
+        "value": "rebuilding of the Temple",
+        "order": "698.00000000000000000000"
+      },
+      {
+        "id": 1048,
+        "value": "gates of the Temple",
+        "order": "801.00000000000000000000"
+      },
+      {
+        "id": 1207,
+        "value": "wings of the Shekhinah",
+        "order": "935.00000000000000000000"
+      },
+      {
+        "id": 1208,
+        "value": "daily intercession",
+        "order": "936.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 3,
+        "value": "symbolic",
+        "order": "3.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 2,
+        "value": "Ir ha-Kodesh",
+        "order": "2.00000000000000000000"
+      },
+      {
+        "id": 38,
+        "value": "Har ha-Zeitim",
+        "order": "6.00000000000000000000"
+      },
+      {
+        "id": 122,
+        "value": "Miqdash",
+        "order": "27.00000000000000000000"
+      }
+    ]
+  },
+  "629": {
+    "id": 629,
+    "order": "430.00000000000000000000",
+    "title": "To the Head of the Academy of Jerusalem through Your Hands",
+    "text": "[p. 309, v. 6–7]\n\nוכתבת אליה מד ג סנין (7) אן יסלם אלדנניר לראס מתיבה אלקדס עלי ידיך\n\n&nbsp;\n\n[p. 309, v. 10–11.15]\n\nוכתבת כתאבא אלי סידי אל[יה] (11) ראס מתיבה אלקדס גואב לכתאבה אלואצל עלי ידיך (…) (15) ותנפדהא אלי מתיבה אלקדס",
+    "loi_id": "loi_passage__629",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Bezeichnungsbeleg: Die Akademie heißt „matībat al-Quds\", ihr Haupt „raʾs matībat al-Quds\", mit Elijah identifiziert. Schuldsache, die über das Haupt der Akademie abgewickelt wird. Der Adressat ist nach Gil ein Jerusalemer.",
+    "work": [
+      {
+        "id": 631,
+        "value": "Letter to a Jerusalemite asking the academy’s help over a debt",
+        "order": "319.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 309, Z. 6–7]\nUnd ich schrieb ihm vor drei Jahren, dass er die Dinare dem Haupt der Akademie von Jerusalem durch deine Hände übergebe.\n\n[S. 309, Z. 10–11.15]\nUnd ich schrieb einen Brief an meinen Herrn El[ija], das Haupt der Akademie von Jerusalem, als Antwort auf seinen durch dich eingetroffenen Brief (…) und sende sie an die Akademie von Jerusalem.",
+    "page": "p. 309, v. 6–7; p. 309, v. 10–11.15",
+    "keywords": [
+      {
+        "id": 1209,
+        "value": "academy of Jerusalem",
+        "order": "937.00000000000000000000"
+      },
+      {
+        "id": 1210,
+        "value": "Maghribi merchant",
+        "order": "938.00000000000000000000"
+      },
+      {
+        "id": 1211,
+        "value": "court record",
+        "order": "939.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      },
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "630": {
+    "id": 630,
+    "order": "431.00000000000000000000",
+    "title": "We Never Cease Praying at the Gates and on the Mount",
+    "text": "[p. 318, v. 24–26]  \nואנא מא נכליה מן אלדעא (25) עלי אלאבואב ופי אלגבל ואללה יתקבל מנא צאלח אל (26) דעא פיה ופי גמאעה ישראל כלהם אמין (!) וכן יהי רצון",
+    "loi_id": "loi_passage__630",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Kurzformel des Gebetsorts: „an den Toren und auf dem Berg\" (al-jabal = Ölberg) für den Empfänger „und für die ganze Gemeinschaft Israels\".",
+    "work": [
+      {
+        "id": 632,
+        "value": "Letter to an Andalusian merchant staying in Ramla",
+        "order": "320.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 318, Z. 24–26]\nUnd ich lasse ihn nicht ohne Gebet an den Toren und auf dem Berg. Und Gott nehme von uns das gute Gebet für ihn und für die ganze Gemeinschaft Israels an, Amen, und so sei es (sein) Wille.",
+    "page": "p. 318, v. 24–26",
+    "keywords": [
+      {
+        "id": 528,
+        "value": "Mount of Olives",
+        "order": "312.00000000000000000000"
+      },
+      {
+        "id": 858,
+        "value": "intercession",
+        "order": "611.00000000000000000000"
+      },
+      {
+        "id": 1212,
+        "value": "gates",
+        "order": "940.00000000000000000000"
+      },
+      {
+        "id": 1213,
+        "value": "Maghreb",
+        "order": "941.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": []
+  },
+  "631": {
+    "id": 631,
+    "order": "432.00000000000000000000",
+    "title": "To Jerusalem the Inhabited, the Gate of the Cave",
+    "text": "[p. 320, v. 11–12]\n\nויקול אן כל מן פי בית אלמקדס יפזע (12) מנהם\n\n&nbsp;\n\n[p. 321, v. 22]\n\nוכאן ימור ויתרדד אלא עסקלאן ואלא [אלקודס] וינזל אלרמלה\n\n&nbsp;\n\n[p. 322, Adresse (links), v. 3]\n\nאלקודס אלמנעמר באב אלמגארה",
+    "loi_id": "loi_passage__631",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Topographischer Beleg in der Adresse: „al-Quds al-munʿamar, Bāb al-Maghāra\" (Tor der Höhle), Wohnort eines Ḥaver; vgl. die „Höhle der Juden\" in Nr. 546. Im Text Furcht aller „in Bayt al-Maqdis\" und Pendeln Ramla–Askalon–Jerusalem.",
+    "work": [
+      {
+        "id": 633,
+        "value": "Letter to Shemaiah he-Ḥaver, Jerusalem",
+        "order": "321.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 320, Z. 11–12]\nUnd er sagt, dass jeder in Bayt al-Maqdis sich vor ihnen fürchtet.\n\n[S. 321, Z. 22]\nUnd er zog hin und her nach Askalon und nach [Jerusalem] und stieg nach Ramla hinab.\n\n[S. 322, Adresse (links), Z. 3]\nJerusalem, das bewohnte, Tor der Höhle.",
+    "page": "p. 320, v. 11–12; p. 321, v. 22; p. 322, Adresse (links), v. 3",
+    "keywords": [
+      {
+        "id": 1107,
+        "value": "Ashkelon",
+        "order": "860.00000000000000000000"
+      },
+      {
+        "id": 1214,
+        "value": "address",
+        "order": "942.00000000000000000000"
+      },
+      {
+        "id": 1215,
+        "value": "gate of the cave",
+        "order": "943.00000000000000000000"
+      },
+      {
+        "id": 1216,
+        "value": "cave synagogue",
+        "order": "944.00000000000000000000"
+      },
+      {
+        "id": 1217,
+        "value": "Ramla",
+        "order": "945.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 2,
+        "value": "cultural",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
+  },
+  "632": {
+    "id": 632,
+    "order": "433.00000000000000000000",
+    "title": "Proclaim the Ban There in Jerusalem against Those Who Slander the Children",
+    "text": "[p. 323–324, v. 7–8.16–18]  \nואנא אסלך יאסיידי אן אתגרד ותגדד מגהודך (8) [ ]ן תחרם עלי מן ישנע אלדריה (…) (16) ולייס יחסם אלמאדה אלא (17) [ ]תם פי אלקדס וקד כתבת איצא אלי סיידנא אב שצ פאללה אללה (18) [לא] תתגאפל עני בוגה ולא סבב ותחרם עלי מן ישנע אלדריה",
+    "loi_id": "loi_passage__632",
+    "translation": "",
+    "parallel_text": [],
+    "bibl_quotes": [],
+    "commentary": "Askalon wendet sich an Jerusalem als Bann-Instanz: „dort in al-Quds\" soll über die Verleumder der Bann verhängt werden. Polemischer Vergleich der Gegner mit „Unbeschnittenen und Kreuzesdienern\".",
+    "work": [
+      {
+        "id": 634,
+        "value": "Letter to Shemaiah he-Ḥaver, Jerusalem, asking for a ban",
+        "order": "322.00000000000000000000"
+      }
+    ],
+    "german_translation": "[S. 323–324, Z. 7–8.16–18]\nUnd ich bitte dich, mein Herr, dass du dich aufraffst und deine Mühe erneuerst […] den Bann aussprichst über den, der die Kinder verleumdet (…). Und es schneidet die Sache nichts ab als […] dort in Jerusalem. Und ich habe auch an unseren Herrn, den Av, geschrieben. Bei Gott, bei Gott, vernachlässige mich [nicht], in keiner Weise und aus keinem Grund, und sprich den Bann aus über den, der die Kinder verleumdet!",
+    "page": "p. 323–324, v. 7–8.16–18",
+    "keywords": [
+      {
+        "id": 422,
+        "value": "ban",
+        "order": "206.00000000000000000000"
+      },
+      {
+        "id": 1218,
+        "value": "Ashkelon and Jerusalem",
+        "order": "946.00000000000000000000"
+      },
+      {
+        "id": 1219,
+        "value": "communal conflict",
+        "order": "947.00000000000000000000"
+      }
+    ],
+    "spatial_coding": [
+      {
+        "id": 1,
+        "value": "legal",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "diaspora_type_cohen": [],
+    "designations": [
+      {
+        "id": 261,
+        "value": "Ashqelon",
+        "order": "38.00000000000000000000"
+      },
+      {
+        "id": 417,
+        "value": "al-Quds",
+        "order": "131.00000000000000000000"
+      }
+    ]
   }
 }

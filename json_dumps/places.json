@@ -254,6 +254,16 @@
         "id": 435,
         "value": "Ereẓ ha-Qodesh",
         "order": "149.00000000000000000000"
+      },
+      {
+        "id": 441,
+        "value": "Yafo",
+        "order": "155.00000000000000000000"
+      },
+      {
+        "id": 476,
+        "value": "al-Balad",
+        "order": "158.00000000000000000000"
       }
     ],
     "edition": []
@@ -786,6 +796,11 @@
         "id": 157,
         "value": "Edom",
         "order": "30.00000000000000000000"
+      },
+      {
+        "id": 442,
+        "value": "Balad al-Rūm",
+        "order": "156.00000000000000000000"
       }
     ],
     "edition": []
@@ -956,6 +971,11 @@
         "id": 420,
         "value": "Kalneh",
         "order": "134.00000000000000000000"
+      },
+      {
+        "id": 443,
+        "value": "al-Lādhiqiyya",
+        "order": "157.00000000000000000000"
       }
     ],
     "edition": []
@@ -1095,6 +1115,11 @@
         "id": 426,
         "value": "al-Gharb",
         "order": "140.00000000000000000000"
+      },
+      {
+        "id": 478,
+        "value": "al-Maghrib",
+        "order": "160.00000000000000000000"
       }
     ],
     "edition": []
@@ -1456,7 +1481,13 @@
     "loi_id": "loi_place__275",
     "wikidata": "",
     "note": "",
-    "designations": [],
+    "designations": [
+      {
+        "id": 479,
+        "value": "Dammeseq",
+        "order": "161.00000000000000000000"
+      }
+    ],
     "edition": []
   },
   "276": {
@@ -1467,7 +1498,13 @@
     "loi_id": "loi_place__276",
     "wikidata": "",
     "note": "",
-    "designations": [],
+    "designations": [
+      {
+        "id": 440,
+        "value": "Ẓor",
+        "order": "154.00000000000000000000"
+      }
+    ],
     "edition": []
   },
   "277": {
@@ -1513,6 +1550,17 @@
         "order": "152.00000000000000000000"
       }
     ],
+    "edition": []
+  },
+  "312": {
+    "id": 312,
+    "order": "57.00000000000000000000",
+    "name": "Tripoli",
+    "geonames": "",
+    "loi_id": "loi_place__312",
+    "wikidata": "",
+    "note": "",
+    "designations": [],
     "edition": []
   }
 }
